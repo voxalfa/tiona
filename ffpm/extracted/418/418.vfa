@@ -1,0 +1,143 @@
+[#] title="AMORONY FO MADIO"
+[#] author="Ph. Razafindraraoty, 1908 - 1983"
+[#] composer="Ph. Razafindraraoty, 1908 - 1983"
+[#] meter="7.7.7.7.D"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[$] dynamics={mf:0}
+
+[S] | m : - . m ! s : s ||
+[A] | d : - . d ! m : m ||
+[T] | s : - . s ! s : s ||
+[B] | d : - . d ! d : d ||
+
+--
+
+[$] dynamics={p:0}
+
+[S] | d : r ! m : - ||
+[A] | d : t-1 ! d : - ||
+[T] | s : s ! s : - ||
+[B] | m : r ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : - . m ! l : s ||
+[A] | d : - . d ! l-1 : l-1 ||
+[T] | s : - . s ! m : m ||
+[B] | d : - . d ! di : di ||
+
+--
+
+[S] | f : m ! r : - ||
+[A] | l-1 . t-1 : d ! t-1 : - ||
+[T] | f : s ! s : - ||
+[B] | r : d ! s-1 : - ||
+
+--
+
+[$] dynamics={mf:0}
+
+[S] | m : - . m ! s : s ||
+[A] | d : - . d ! m : m ||
+[T] | s : - . s ! d+1 : d+1 ||
+[B] | d : - . d ! d : d ||
+
+--
+
+[$] dynamics={p:0}
+
+[S] | d : r ! m : - ||
+[A] | d : t-1 ! d : - ||
+[T] | s : s ! s : - ||
+[B] | m : r ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : - . m ! s : f ||
+[A] | d : - . d ! t-1 : t-1 ||
+[T] | s : - . s ! s : r ||
+[B] | d : - . d ! s-1 : s-1 ||
+
+--
+
+[S] | m : r ! d : - ||
+[A] | d : t-1 ! s-1 : - ||
+[T] | s : f ! m : - ||
+[B] | s-1 : s-1 ! d : - ||
+
+--
+
+[$] dynamics={f:0}
+
+[S] | d : - . l ! l : l ||
+[A] | d : - . d ! d : d ||
+[T] | m : - . f ! f : f ||
+[B] | d : - . f-1 ! f-1 : f-1 ||
+
+--
+
+[S] | l : l ! s : - ||
+[A] | d : r ! m : - ||
+[T] | f : f ! s : - ||
+[B] | l-1 : t-1 ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | d : - . l ! l : s ||
+[A] | d : - . d ! d : d ||
+[T] | m : - . f ! f : s ||
+[B] | d : - . f-1 ! f-1 : m-1 ||
+
+--
+
+[S] | f : m ! r : - ||
+[A] | t-1 : d ! t-1 : - ||
+[T] | s : s ! s : - ||
+[B] | r-1 : d-1 ! s-1 : - ||
+
+--
+
+[$] dynamics={p:0}
+
+[S] | m : - . m ! m : r ||
+[A] | d : - . d ! d : t-1 ||
+[T] | s : - . s ! s : s ||
+[B] | d : - . d ! d : s-1 ||
+
+--
+
+[$] dynamics={mf:0}
+
+[S] | d : r ! m : - ||
+[A] | l-1 : t-1 ! d : - ||
+[T] | m : s ! s : - ||
+[B] | l-1 : s-1 ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : - . m ! s : f ||
+[A] | d : - . d ! t-1 : t-1 ||
+[T] | s : - . s ! s : r ||
+[B] | d : - . d ! s-1 : s-1 ||
+
+--
+
+[$] tempo={rit:0..2}
+
+[S] | m : r ! d : - ||
+[A] | d : t-1 ! s-1 : - ||
+[T] | s : f ! m : - ||
+[B] | s-1 : s-1 ! d-1 : - ||

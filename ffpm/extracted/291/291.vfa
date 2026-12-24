@@ -1,0 +1,58 @@
+[#] title="EFA TONGA ZANA-DRAY TSITOHA"
+[#] author="Valborg Andersen 1851 - 1935"
+[#] composer="(Feon-kira danoà 1867)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] | s : - . m ! s : l ||
+[A] | m : - . d ! m : f ||
+[T] | s : - . s ! s : s ||
+[B] | d : - . d ! d : d ||
+
+--
+
+[S] | f : - . r ! f : s ||
+[A] | r : - . t-1 ! r : r ||
+[T] | s : s ! s : s ||
+[B] | s-1 : s-1 ! s-1 : s-1 ||
+
+--
+
+[S] | m : - . d ! m : s ||
+[A] | d : - . s-1 ! d : m ||
+[T] | s : s ! s : s ||
+[B] | d : s-1 ! m-1 : d-1 ||
+
+--
+
+[$] jump={DC:2}
+
+[S] | r : - ! - : ||
+[A] | t-1 : - ! - : ||
+[T] | s : - ! - : ||
+[B] | s-1 : - ! - : ||
+
+--
+
+[S] | d : - ! l : l ||
+[A] | s-1 : - ! d : d ||
+[T] | m : - ! f : f ||
+[B] | d : - ! f-1 : l-1 ||
+
+--
+
+[S] | s : - ! m : d ||
+[A] | d : - ! d : d ||
+[T] | m : - ! s : s ||
+[B] | d : - ! d : m-1 ||
+
+--
+
+[S] | r : - ! d : - ||
+[A] | t-1 : - ! d : - ||
+[T] | f : - ! m : - ||
+[B] | s-1 : - ! d : - ||

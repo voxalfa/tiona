@@ -1,0 +1,61 @@
+[S] : . m | m : m . m ! s : f . m ||
+[A] : . d | d : d . d ! m : r . d ||
+[T] : . s | s : s . s ! s : s . s ||
+[B] : . d | d : d . d ! d : d . d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | r : m . f ! m : . m ||
+[A] | t-1 : d . r ! d : . d ||
+[T] | s : s . s ! s : . s ||
+[B] | s-1 : s-1 . s-1 ! d : . d ||
+
+--
+
+[S] | l : l . l ! s : fi . fi ||
+[A] | m : m . m ! r : d . d ||
+[T] | d+1 : d+1 . d+1 ! t : l . l ||
+[B] | l-1 : l-1 . l-1 ! r : r . r ||
+
+--
+
+[$] barline={double:3}
+
+[S] | l : - ! s : . r ||
+[A] | d : - ! t-1 : . t-1 ||
+[T] | fi : - ! s : . s ||
+[B] | r : - ! s-1 : . s-1 ||
+
+--
+
+[S] | m : m . m ! s : f . m ||
+[A] | d : d . d ! m : r . d ||
+[T] | s : s . s ! s : s . s ||
+[B] | d : d . d ! d : d . d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | r : m . f ! m : . m ||
+[A] | t-1 : d . r ! d : . d ||
+[T] | s : s . s ! s : . s ||
+[B] | s-1 : s-1 . s-1 ! d : . d ||
+
+--
+
+[S] | l : l . l ! s : d . d ||
+[A] | d : d . d ! d : d . d ||
+[T] | f : f . f ! s : m . m ||
+[B] | f-1 : f-1 . f-1 ! m-1 : l-1 . l-1 ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] | r : - ! d : - ||
+[A] | t-1 : - ! d : - ||
+[T] | f : - ! m : - ||
+[B] | s-1 : - ! d : - ||

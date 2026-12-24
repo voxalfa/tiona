@@ -1,0 +1,69 @@
+[#] title="EFA VELONA NY TOMPO"
+[#] author="W.E. Cousins, 1840 - 1939"
+[#] composer="(Darmstadter Gesangbuch 1698)"
+[#] meter="8.7.8.7.7.7"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] | d+1 : s ! l : l ||
+[A] | m : s ! f : f ||
+[T] | s : d+1 ! d+1 : r+1 ||
+[B] | d : m ! f : r . d ||
+
+--
+
+[S] | s : - . f ! m : d ||
+[A] | r : t-1 ! d : d ||
+[T] | s : s ! s : m ||
+[B] | t-1 : s-1 ! d : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | s : l . t ! d+1 : t ||
+[A] | r : r ! m : m ||
+[T] | s : fi . s ! s : s ||
+[B] | t-1 : ` l-1 . s-1 ` ! d : s-1 ||
+
+--
+
+[$] jump={DC:2}
+
+[S] | l : l ! s : - ||
+[A] | m : r ! t-1 : - ||
+[T] | s : fi ! s : - ||
+[B] | d : r ! s-1 : - ||
+
+--
+
+[S] | r+1 : r+1 ! r+1 : ` d+1 . r+1 ` ||
+[A] | s : l ! s : s ||
+[T] | t : ` r+1 . d+1 ` ! t : ` d+1 . t ` ||
+[B] | s : fi ! s . f : ` m . r ` ||
+
+--
+
+[S] | m+1 : ` r+1 . d+1 ` ! r+1 : - ||
+[A] | s : s ! s : - ||
+[T] | d+1 : t . d+1 ! t : - ||
+[B] | d : ` s . m ` ! s : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | d+1 : s ! l . t : d+1 ||
+[A] | m : s ! f : s ||
+[T] | d+1 : d+1 ! ` d+1 . r+1 ` : m+1 ||
+[B] | l : m ! f : m ||
+
+--
+
+[S] | r+1 : r+1 ! d+1 : - ||
+[A] | l : s . f ! m : - ||
+[T] | ` r+1 . d+1 ` : t ! d+1 : - ||
+[B] | f : s ! d : - ||

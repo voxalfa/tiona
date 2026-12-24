@@ -1,0 +1,127 @@
+[#] title="HE, SAMBATRA JESOSY O"
+[#] author={"N.J. Holm, 1778 - 1845", "Nad. M.J.Meeg, 1851 - 1924"}
+[#] composer="L.M. Lindeman, 1812 - 1887"
+[#] meter="8.6.8.6.8.8.8.6"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={108} | voices={S,A,T,B}
+
+---
+
+[S] : d+1 | s : - . l ! s : f ||
+[A] : m | s : - . f ! r : r ||
+[T] : s | d+1 : - . d+1 ! t : t ||
+[B] : d | m : - . f ! s : s ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m : - . r ! m . : s ||
+[A] | d : - . r ! d . : r ||
+[T] | s : - . s ! s . : s ||
+[B] | d : - . t-1 ! d . : t-1 ||
+
+--
+
+[S] | l : d+1 ! t : l ||
+[A] | m : d ! r : r ||
+[T] | s : s ! s : ` fi . d+1 ` ||
+[B] | d : m ! r : r ||
+
+--
+
+[S] | s : - ! - : d+1 ||
+[A] | r : - ! - : m ||
+[T] | t : - ! - : s ||
+[B] | s : - ! - : d ||
+
+--
+
+[S] | s : - . l ! s : f ||
+[A] | s : - . f ! r : r ||
+[T] | d+1 : - . d+1 ! t : t ||
+[B] | m : - . f ! s : s ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m : - . r ! m . : s ||
+[A] | d : - . r ! d . : r ||
+[T] | s : - . s ! s . : s ||
+[B] | d : - . t-1 ! d . : t-1 ||
+
+--
+
+[S] | l : d+1 ! t : l ||
+[A] | m : d ! r : r ||
+[T] | s : s ! s : ` fi . d+1 ` ||
+[B] | d : m ! r : r ||
+
+--
+
+[S] | s : - ! - : s ||
+[A] | r : - ! - : d ||
+[T] | t : - ! - : s ||
+[B] | s : - ! - : m ||
+
+--
+
+[S] | l : t ! d+1 : m ||
+[A] | d : r ! d : d ||
+[T] | l : f ! m : s ||
+[B] | f : r ! d : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | f : s ! l . : f ||
+[A] | d : d ! d . : r ||
+[T] | l : s ! f . : l ||
+[B] | f : m ! f . : r ||
+
+--
+
+[S] | r : m ! f : l ||
+[A] | t-1 : d ! r : m ||
+[T] | s : s ! l : m ||
+[B] | s : m ! r : d ||
+
+--
+
+[S] | s : f ! m : s ||
+[A] | r : t-1 ! d : m ||
+[T] | s : s ! s : d+1 ||
+[B] | t-1 : s-1 ! d-1 : d ||
+
+--
+
+[S] | l : - . d+1 ! t : t ||
+[A] | f : - . f ! f : f ||
+[T] | d+1 : - . d+1 ! r+1 : r+1 ||
+[B] | f : - . l ! l : s ||
+
+--
+
+[$] barline={double:3}
+
+[S] | d+1 : - . m+1 ! r+1 . : m+1 ||
+[A] | m : - . s ! l . : s ||
+[T] | d+1 : - . d+1 ! d+1 . : d+1 ||
+[B] | l : - . m ! f . : m ||
+
+--
+
+[S] | d+1 : l ! r+1 : t ||
+[A] | m : f ! f : s ||
+[T] | d+1 : d+1 ! l : r+1 ||
+[B] | l : l ! f : s ||
+
+--
+
+[S] | d+1 : - ! - ||
+[A] | m : - ! - ||
+[T] | d+1 : - ! - ||
+[B] | d : - ! - ||

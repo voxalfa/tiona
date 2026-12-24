@@ -1,0 +1,67 @@
+[#] title="MAHARETA, MAHARETA"
+[#] author="W.E. Cousins, 1840 - 1939"
+[#] composer="W. Boyce, 1710 - 1779"
+[#] meter="8.7.8.7"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] | m : d ! s : m ||
+[A] | d : d ! r : d ||
+[T] | s : m ! s : s ||
+[B] | d : d ! t-1 : d ||
+
+--
+
+[S] | r : f ! f : m ||
+[A] | d : t-1 ! r : d ||
+[T] | l : s ! s : s ||
+[B] | f-1 : s-1 ! d : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | l : s ! t : d+1 ||
+[A] | d : d ! f : m ||
+[T] | f : s ! f : s ||
+[B] | f : m ! r : d ||
+
+--
+
+[S] | f : m ! r : - ||
+[A] | r : d ! t-1 : - ||
+[T] | s : s ! s : - ||
+[B] | t-1 : d ! s-1 : - ||
+
+--
+
+[S] | m : d ! s : t ||
+[A] | d : d ! r : t-1 ||
+[T] | s : m ! s : s ||
+[B] | d : d ! t-1 : m ||
+
+--
+
+[S] | l : d+1 ! d+1 : t ||
+[A] | m : r ! r : r ||
+[T] | s : ` fi . l ` ! l : s ||
+[B] | d : r ! s-1 : s-1 ||
+
+--
+
+[$] barline={double:0}
+
+[S] | d+1 : l ! s : m ||
+[A] | d : d ! t-1 : d ||
+[T] | s : f ! s : s ||
+[B] | m : f ! r : d ||
+
+--
+
+[S] | ` f . m ` : r ! d : - ||
+[A] | ` r . d ` : t-1 ! d : - ||
+[T] | l : ` r . f ` ! m : - ||
+[B] | f-1 : s-1 ! d : - ||

@@ -1,0 +1,53 @@
+[S] | m . , f : s . , d+1 : d+1 ||
+[A] | d . , r : m . , m : m ||
+[T] | s . , s : s . , s : s ||
+[B] | d . , d : d . , d : d ||
+
+--
+
+[S] | r . , m : f . , l : l ||
+[A] | r . , di : r . , r : r ||
+[T] | l . , l : l . , l : l ||
+[B] | f . , m : r . , f : f ||
+
+--
+
+[S] | r . , m : f l s : r l s ||
+[A] | t-1 . , d : r f m : t f m ||
+[T] | s . , s : s s s : s s s ||
+[B] | s . , s : s s s : s-1 s-1 s-1 ||
+
+--
+
+[S] | m : - : - ||
+[A] | d : - : - ||
+[T] | s : - : - ||
+[B] | d : - : - ||
+
+--
+
+[S] | s . , s : s s s : d+1 ||
+[A] | m . , m : m m m : m ||
+[T] | s . , s : s s s : s ||
+[B] | d . , d : d d d : d ||
+
+--
+
+[S] | l . l : l l l : f+1 . , m ||
+[A] | d . , d : d d d : l ||
+[T] | l . , l : l l l : l . , di+1 ||
+[B] | f . , f : f f f : r . , m ||
+
+--
+
+[S] | r+1 . , d+1 : d+1 s d+1 : t t r+1 ||
+[A] | l . , l : s s s : f f f ||
+[T] | r+1 . , ri+1 : m+1 m+1 m+1 : r+1 r+1 t ||
+[B] | f . , fi : s s s : s-1 s-1 s-1 ||
+
+--
+
+[S] | d+1 : - : - ||
+[A] | m : - : - ||
+[T] | d+1 : - : - ||
+[B] | d : - : - ||

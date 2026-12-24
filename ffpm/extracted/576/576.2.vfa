@@ -1,0 +1,101 @@
+[#] title="RY SAKAIZAN'NY MPANOTA"
+[#] author="Rabary, 1864 - 1947"
+[#] composer="E.J. Hopkins, 1818 - 1901"
+[#] meter="8.7.8.7.4.7"
+[#] language="mg"
+
+[$] key={E} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] : d . r | m : - . m : r . m ||
+[A] : s-1 . s-1 | d : - . d : d . d ||
+[T] : m . f | s : - . s : f . s ||
+[B] : d . d | d : - . d : d . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | s : f : m . r ||
+[A] | d : d : l-1 . l-1 ||
+[T] | l : l : s . f ||
+[B] | f-1 : f , : f-1 . f-1 ||
+
+--
+
+[S] | d : - . d : r . r ||
+[A] | s-1 : - . d : d . t-1 ||
+[T] | m : - . m : r . s ||
+[B] | s-1 : - . s-1 : s-1 . s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | m : - : m . l ||
+[A] | d : - : d . d ||
+[T] | s : - : s . m ||
+[B] | d : - : d . d ||
+
+--
+
+[S] | s : - . f : m . r ||
+[A] | t-1 : - . t-1 : t-1 . t-1 ||
+[T] | r : - . l : s . f ||
+[B] | s-1 : - . s-1 : s-1 . s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r : d : m . m ||
+[A] | t-1 : d : l-1 . l-1 ||
+[T] | f : m : m . fi ||
+[B] | l-1 : l , : d . d ||
+
+--
+
+[S] | r . m : fi : l ||
+[A] | t-1 . r : d : d ||
+[T] | s . t : l : fi ||
+[B] | r . r : r : s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | s : - : s . s ||
+[A] | t-1 : - : t-1 . t-1 ||
+[T] | s : - : s . s ||
+[B] | s-1 : - : s . f ||
+
+--
+
+[S] | d+1 : - : s ||
+[A] | d : - : t , ||
+[T] | ` s : l ` : f ||
+[B] | m : - : r ||
+
+--
+
+[$] barline={double:0}
+
+[S] | d . r : m : m ||
+[A] | d . s-1 : d : l-1 ||
+[T] | m . r : d : di ||
+[B] | d . t-1 : l-1 : s-1 ||
+
+--
+
+[S] | r : - : r ||
+[A] | ` l-1 : r ` : t-1 ||
+[T] | ` r : l ` : f ||
+[B] | ` f-1 : r-1 ` : s-1 ||
+
+--
+
+[S] | d : - ||
+[A] | d : - ||
+[T] | m : - ||
+[B] | d : - ||

@@ -1,0 +1,112 @@
+[#] title="AVELAO ISIKA"
+[#] author="Maintimolaly"
+[#] composer="(Union, 3)"
+[#] meter="S.M"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] | d+1 : s . , l ! s . , f : m . r ||
+[A] | m : d . , f ! m . r : d . t-1 ||
+[T] | s : d+1 . , d+1 ! d+1 . s : s . f ||
+[B] | d : m . , f ! s : s-1 ||
+
+--
+
+[$] barline={double:1.5}
+
+[S] | d : - . s ! ` d+1 . t ` : ` l . s ` ||
+[A] | d : - . m ! ` m . r ` : ` f . m ` ||
+[T] | m : - . d+1 ! s : d+1 ||
+[B] | d : - . d ! ` m . s ` : d ||
+
+--
+
+[S] | ` l . s ` : ` f . m ` ! ` m : r ` ||
+[A] | ` l-1 . d ` : ` t-1 . d ` ! ` d : t-1 ` ||
+[T] | d+1 : s ! s : - ||
+[B] | ` f . m ` : ` r . d ` ! s-1 : - ||
+
+--
+
+[S] | s : s . , l ! t . s : l . t ||
+[A] | t-1 : t-1 . , d ! r . t-1 : d . r ||
+
+++
+
+[T] | : ! : ||
+[B] | : ! : ||
+
+--
+
+[S] | d+1 : ! : ||
+[A] | m : ! : ||
+
+++
+
+[T] | m : m . f ! s . m : d+1 . l ||
+[B] | d : d . , r ! m . d : m . fi ||
+
+--
+
+[$] barline={double:0} | mark={S:0}
+
+[S] | r+1 : r+1 . , d+1 ! t . r+1 : r . fi ||
+[A] | s : s . , fi ! s . r : r . r ||
+
+++
+
+[T] | t : t . , l ! s . s : fi . l ||
+[B] | s : s . , r ! s . t-1 : r . r ||
+
+--
+
+[$] barline={double:1}
+
+[S] | s : . s ! d+1 . , d+1 : d+1 . s ||
+
+++
+
+[A] | r : ! : . t-1 ||
+[T] | t : ! : . s ||
+
+++
+
+[B] | s-1 : . s ! m . , d : m . s ||
+
+--
+
+[S] | d+1 : . r+1 ! m+1 . , m+1 : m+1 . r+1 ||
+
+++
+
+[A] | m . , m : m . s ! s : . s ||
+[T] | s . , d+1 : d+1 . t ! d+1 : . t ||
+
+++
+
+[B] | d : . s ! d+1 . , d+1 : d+1 . s ||
+
+--
+
+[S] | m+1 : . m+1 ! r+1 : d+1 ||
+
+++
+
+[A] | s . , s : s . s ! f . l : s . m ||
+[T] | d+1 . , d+1 : m+1 . d+1 ! l . l : d+1 . s ||
+
+++
+
+[B] | d+1 : . d+1 ! f : m ||
+
+--
+
+[$] jump={DS}
+
+[S] | d+1 : t ! d+1 : - ||
+[A] | r : - . r ! m : - ||
+[T] | s : s ! s : - ||
+[B] | f : s ! d : - ||

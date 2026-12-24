@@ -1,0 +1,133 @@
+[#] title="HALELOIA, HALELOIA!"
+[#] author="H. Rabeony 1860 eo ho eo - 1956"
+[#] composer="H. Rabeony 1860 eo ho eo - 1956"
+[#] meter="8.7.8.7.D"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] : s-1 . , s-1 | d : d ! - : s . , f ||
+[A] : s-1 . , s-1 | s-1 : s-1 ! - : d . t-1 ||
+[T] : m . , m | m : m ! - : s . , s ||
+[B] : d . , d | d : d ! - : m . , r ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m : d ! - : d . , d ||
+[A] | d : d ! - : s-1 . , s-1 ||
+[T] | s : m ! - : m . , m ||
+[B] | d : d ! - : d . , d ||
+
+--
+
+[S] | d : - . d ! d : f ||
+[A] | l-1 : - . l-1 ! l-1 : si-1 ||
+[T] | f : - . f ! f : f ||
+[B] | d : - . d ! d : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m : - ! - : m . , m ||
+[A] | s-1 : - ! - : s-1 . , s-1 ||
+[T] | m : - ! - : m . , m ||
+[B] | d : - ! - : d . , d ||
+
+--
+
+[S] | r : r ! - : m . , t-1 ||
+[A] | s-1 : s-1 ! - : si-1 . , si-1 ||
+[T] | r : r ! - : m . , m ||
+[B] | t-1 : t-1 ! - : t-1 . , m-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | r : d ! - : d . , t-1 ||
+[A] | si-1 : l-1 ! - : l-1 . , s-1 ||
+[T] | m : m ! - : m . , m ||
+[B] | m-1 : l-1 ! - : l-1 . , l-1 ||
+
+--
+
+[S] | l-1 : r ! r : m ||
+[A] | fi-1 : fi-1 ! fi-1 : fi-1 ||
+[T] | r : r ! r : d ||
+[B] | r-1 : r-1 ! r-1 : r-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | r : - ! - : s-1 . , s-1 ||
+[A] | s-1 : - ! - : s-1 . , s-1 ||
+[T] | t-1 : - ! - : r . , r ||
+[B] | s-1 : - ! - : t-1 . , t-1 ||
+
+--
+
+[S] | d : d ! - : s . , f ||
+[A] | s-1 : s-1 ! - : d . , t-1 ||
+[T] | m : m ! - : s . , s ||
+[B] | d : d ! - : m . , r ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m : d ! - : d . , t-1 ||
+[A] | d : d ! - : s-1 . , s-1 ||
+[T] | s : m ! - : m . , m ||
+[B] | d : d ! - : d . , d ||
+
+--
+
+[S] | l-1 : t-1 ! d : r ||
+[A] | f-1 : s-1 ! l-1 : l-1 ||
+[T] | d : d ! f : r ||
+[B] | f-1 : f-1 ! f-1 : f-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m : - ! - : m . , f ||
+[A] | si-1 : - ! - : d . , t-1 ||
+[T] | t-1 : - ! - : s . , s ||
+[B] | m-1 : - ! - : m . , r ||
+
+--
+
+[S] | s : s ! - : f . , m ||
+[A] | d : d ! - : t-1 . , d ||
+[T] | s : s ! - : s . , s ||
+[B] | d : m ! - : r . , d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | l : l ! - : l . , l ||
+[A] | d : d ! - : d . , d ||
+[T] | f : f ! - : f . , f ||
+[B] | f-1 : f-1 ! - : f-1 . , f-1 ||
+
+--
+
+[S] | s : m ! r : s ||
+[A] | d : d ! d : t-1 ||
+[T] | m : s ! f : s . f ||
+[B] | s-1 : s-1 ! s-1 : s-1 ||
+
+--
+
+[S] | d : - ! - ||
+[A] | s-1 : - ! - ||
+[T] | m : - ! - ||
+[B] | d : - ! - ||

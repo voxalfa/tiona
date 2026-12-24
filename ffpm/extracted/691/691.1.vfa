@@ -1,0 +1,69 @@
+[#] title="NY LAPAN'ANDRIAMANITRA"
+[#] author="C.T . Price, 1847 - 1933"
+[#] composer="J. Mainzer, 1801 - 1851"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={80} | voices={S,A,T,B}
+
+---
+
+[S] : s | s : s ! d+1 : t ||
+[A] : m | d : r ! m : s ||
+[T] : s | m+1 : r+1 ! d+1 : d+1 ||
+[B] : d | d+1 : t ! l : m ||
+
+--
+
+[$] barline={double:3}
+
+[S] | l : l ! s : l ||
+[A] | f : f ! m : m ||
+[T] | d+1 : l . t ! d+1 : d+1 ||
+[B] | f : f ! d : l-1 ||
+
+--
+
+[S] | f : s ! m : d+1 ||
+[A] | r : r ! d : l ||
+[T] | l : s ! s : m+1 ||
+[B] | r : t-1 ! d : l-1 ||
+
+--
+
+[S] | t : l ! s : s ||
+[A] | s : fi ! r : r ||
+[T] | r+1 : d+1 ! t : t ||
+[B] | r : r ! s : f ||
+
+--
+
+[S] | s : s ! d+1 : t ||
+[A] | m : f ! m : s ||
+[T] | d+1 : t ! d+1 : d+1 ||
+[B] | m : r ! d : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | l : l ! s : s ||
+[A] | s : f ! f : m ||
+[T] | d+1 : r+1 ! r+1 : d+1 ||
+[B] | f : r . d ! t-1 : d ||
+
+--
+
+[S] | l : t ! d+1 : ` m+1 . r+1 ` ||
+[A] | f : f ! m : f ||
+[T] | d+1 : r+1 ! d+1 : l ||
+[B] | f : r ! l : f ||
+
+--
+
+[$] tempo={rit:0..2} | touches={fermata:2}
+
+[S] | d+1 : t ! d+1 ||
+[A] | m : r ! m ||
+[T] | s : s ! s ||
+[B] | s : s-1 ! d ||

@@ -1,0 +1,129 @@
+[$] touches={fermata:2}
+
+[S] : m | m . , r : r : f ||
+[A] : d | d . , t-1 : t-1 : r ||
+[T] : s | s . , s : s : s ||
+[B] : d | s-1 . , s-1 : s-1 : s-1 ||
+
+--
+
+[$] barline={double:2} | touches={fermata:1}
+
+[S] | f . m : m : s ||
+[A] | r . d : d : m ||
+[T] | s . s : s : d+1 ||
+[B] | d . d : d : d ||
+
+--
+
+[S] | s : - . m : d . m ||
+[A] | m : - . d : d . d ||
+[T] | d+1 : - . s : s . s ||
+[B] | d : - . d : m . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r : - : m ||
+[A] | t-1 : - : d ||
+[T] | s : - : s ||
+[B] | s-1 : - : d ||
+
+--
+
+[S] | f . s : l : - . l ||
+[A] | d . d : d : - . d ||
+[T] | f . m : f : - . f ||
+[B] | l-1 . s-1 : f-1 : - . f-1 ||
+
+--
+
+[$] barline={double:2} | touches={fermata:1}
+
+[S] | l . s : s : s ||
+[A] | d . d : d : d ||
+[T] | f . m : m : m ||
+[B] | d . d : d : d ||
+
+--
+
+[S] | s : - . s : f . r ||
+[A] | t-1 : - . t-1 : t-1 . t-1 ||
+[T] | r : - . r : r . r ||
+[B] | s-1 : - . s-1 : s-1 . s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d : - : m ||
+[A] | d : - : d ||
+[T] | m : - : s ||
+[B] | d : - : d ||
+
+--
+
+[$] touches={fermata:1}
+
+[S] | m . , r : r : f ||
+[A] | d . , t-1 : t-1 : r ||
+[T] | s . , s : s-1 : s ||
+[B] | s-1 . , s-1 : s-1 : s-1 ||
+
+--
+
+[$] touches={fermata:1}
+
+[S] | f . m : m : s ||
+[A] | r . d : d : m ||
+[T] | s . s : s : d+1 ||
+[B] | d . d : d : d ||
+
+--
+
+[S] | s : - . m : d . m ||
+[A] | m : - . d : d . d ||
+[T] | s-1 : - . s : s . s ||
+[B] | d-1 : - . d : m . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r : - : m ||
+[A] | t-1 : - : d ||
+[T] | s : - : s ||
+[B] | s-1 : - : d ||
+
+--
+
+[S] | f . s : l : - . l ||
+[A] | d . d : d : - . d ||
+[T] | f . m : f : - . f ||
+[B] | l-1 . s-1 : f-1 : - . f-1 ||
+
+--
+
+[$] barline={double:2} | touches={fermata:1}
+
+[S] | l . s : s : s ||
+[A] | d . d : d : d ||
+[T] | f . m : m : m ||
+[B] | d . d : d : d ||
+
+--
+
+[S] | s : - . s : f . r ||
+[A] | t-1 : - . t-1 : t-1 . t-1 ||
+[T] | r : - . r : r . f ||
+[B] | s-1 : - . s-1 : s-1 . s-1 ||
+
+--
+
+[$] touches={fermata:0}
+
+[S] | d : - ||
+[A] | s-1 : - ||
+[T] | m : - ||
+[B] | d : - ||

@@ -1,0 +1,212 @@
+[#] title="ENDREY! ITY FAHOTANA"
+[#] author="Rakotomanga"
+[#] meter="7.6.7.6.D"
+[#] language="mg"
+
+[$] key={Db} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] : s | s : - . l : t . d+1 ||
+[A] : m | m : - . m : m . m ||
+[T] : d+1 | d+1 : - . d+1 : t . l ||
+[B] : d | d : - . d : d . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d+1 : t : l ||
+[A] | f : f : f ||
+[T] | s : s : t ||
+[B] | r : s : s ||
+
+--
+
+[S] | t : - . l : s . , l ||
+[A] | f : - . f : f . , f ||
+[T] | r+1 : - . d+1 : t . , t ||
+[B] | s : - . s : s . , s ||
+
+--
+
+[S] | s : - : s ||
+[A] | m : - : m ||
+[T] | d+1 : - : d+1 ||
+[B] | d : - : d ||
+
+--
+
+[S] | s : - . l : t . d+1 ||
+[A] | m : - . m : m . m ||
+[T] | d+1 : - . d+1 : t . l ||
+[B] | d : - . d : d . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d+1 : t : r+1 ||
+[A] | f : f : f ||
+[T] | s : s : t ||
+[B] | r : s : s ||
+
+--
+
+[S] | r+1 : - d+1 : t . , l ||
+[A] | fi : - . fi : s . , fi ||
+[T] | l : - . l : s . , d+1 ||
+[B] | r : - . r : r . , r ||
+
+--
+
+[$] barline={double:2}
+
+[S] | s : - ||
+[A] | s : - ||
+[T] | t : - ||
+[B] | s : - ||
+
+--
+
+[S] : s | s : - . s : l . t ||
+[A] : r | r : - . r : s . s ||
+[T] : t | t : - . t : d+1 . r+1 ||
+[B] : s | s : - . s : s . f ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r+1 : d+1 : s ||
+[A] | s : s : s ||
+[T] | d+1 : d+1 : d+1 ||
+[B] | m : m : m ||
+
+--
+
+[S] | s : - . s : l . , s ||
+[A] | f : - . f : f . , f ||
+[T] | t : - . r+1 : t . , t ||
+[B] | r : - . t-1 : s-1 . , s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | s : - ||
+[A] | m : - ||
+[T] | d+1 : - ||
+[B] | d : - ||
+
+--
+
+[S] : s | d+1 : - . d+1 : d+1 . t ||
+[A] : m | m : - . m : f . s ||
+[T] : d+1 | s : - . s : s . d+1 ||
+[B] : d | d : - . d : r . m ||
+
+--
+
+[$] barline={double:2}
+
+[S] | t : l : ` f . l ` ||
+[A] | s : f : f ||
+[T] | d+1 : d+1 : ` l . d+1 ` ||
+[B] | f : f : f ||
+
+--
+
+[S] | s : - . d+1 : d+1 . t ||
+[A] | m : - . s : f . , f ||
+[T] | d+1 : - . d+1 : r+1 . r+1 ||
+[B] | s : - . m : r . , s ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d+1 : - ||
+[A] | m : - ||
+[T] | d+1 : - ||
+[B] | d : - ||
+
+--
+
+[$] mark={S:0}
+
+[S] : s | d+1 : - . d+1 : t . l ||
+[A] : m | m : - . m : m . m ||
+
+++
+
+[T] : | . s : s . s : s . s ||
+[B] : | . d : d . d : d . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | t : t : f ||
+[A] | f : f : r ||
+
+++
+
+[T] | s : s : ||
+[B] | r : r : ||
+
+--
+
+[S] | t : - . t : l . s ||
+[A] | f : - . f : f . , f ||
+
+++
+
+[T] | . r+1 : r+1 . r+1 : d+1 . t ||
+[B] | . s : s . s : s . s ||
+
+--
+
+[$] barline={double:2} | touches={fermata:1}
+
+[S] | ` l : s ` . d ||
+[A] | m : - . d ||
+
+++
+
+[T] | d+1 : - . d ||
+[B] | d : - . d ||
+
+--
+
+[S] : m . s | d+1 : - : d+1 ||
+[A] : m . s | m : - : m ||
+[T] : m . s | d+1 : - : d+1 ||
+[B] : m . s | d+1 : - : ta ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r+1 : d+1 : ` t . l ` ||
+[A] | f : f : ri ||
+[T] | d+1 : l : d+1 ||
+[B] | l : f : fi ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] | s : d+1 : r+1 . t ||
+[A] | m : m : f . , f ||
+[T] | d+1 : s : t . , r+1 ||
+[B] | s : s : s . , s ||
+
+--
+
+[$] jump={DS}
+
+[S] | d+1 : - ||
+[A] | m : - ||
+[T] | d+1 : - ||
+[B] | d : - ||

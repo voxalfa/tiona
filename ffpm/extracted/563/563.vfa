@@ -1,0 +1,65 @@
+[#] title="RY MANA-MANJO"
+[#] author="J. Richardson, 1844 - 1922"
+[#] composer="(Old St. Company, P.76)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={3,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] : m | m : d : m ||
+[A] : d | d : d : d ||
+[T] : s | s : m : s ||
+[B] : d | d : d : d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r : - : r ||
+[A] | t-1 : - : t-1 ||
+[T] | s : - : s ||
+[B] | s-1 : - : s-1 ||
+
+--
+
+[S] | s : r : f ||
+[A] | t-1 : t-1 : r ||
+[T] | r : s : s ||
+[B] | s-1 : s-1 : s-1 ||
+
+--
+
+[S] | m : - : s ||
+[A] | d : - : d ||
+[T] | s : - : m ||
+[B] | d : - : d ||
+
+--
+
+[S] | l : f : l ||
+[A] | d : d : d ||
+[T] | f : l : f ||
+[B] | f : f : f ||
+
+--
+
+[S] | s : m : d ||
+[A] | d : d : d ||
+[T] | s : s : m ||
+[B] | m : d : d ||
+
+--
+
+[S] | r : - : - ||
+[A] | t-1 : - : - ||
+[T] | f : - : - ||
+[B] | s-1 : - : - ||
+
+--
+
+[S] | d : - ||
+[A] | d : - ||
+[T] | m : - ||
+[B] | d : - ||

@@ -1,0 +1,71 @@
+[#] title="HIANAO, RY JESO O"
+[#] author="G. Mondain, 1872 - 1954"
+[#] composer="(Etoile du Matin,3)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] | m : m . , m ! m : f ||
+[A] | d : d . , d ! d : d ||
+[T] | s : s . , f ! s : l ||
+[B] | d : d . , d ! d : d ||
+
+--
+
+[S] | m : - ! - : - ||
+[A] | d : - ! - : - ||
+[T] | s : - ! - : - ||
+[B] | d : - ! - : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : m . , m ! r : m ||
+[A] | d : d . , d ! t-1 : d ||
+[T] | s : s . , s ! s : s ||
+[B] | d : d . , d ! s-1 : d ||
+
+--
+
+[S] | r : - ! - : - ||
+[A] | t-1 : - ! - : - ||
+[T] | s : - ! - : - ||
+[B] | s-1 : - ! - : - ||
+
+--
+
+[S] | s : m . , f ! s : m ||
+[A] | d : d . , r ! m : d ||
+[T] | m : s . , s ! d+1 : s ||
+[B] | d : d . , d ! d : d ||
+
+--
+
+[$] mark={S:0}
+
+[S] | f : r . , m ! f : r ||
+[A] | r : r . , d ! t-1 : r ||
+[T] | s : s . , s ! s : s ||
+[B] | t-1 : t-1 . , d ! r : t-1 ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : m . , r ! d : t-1 ||
+[A] | d : l-1 . , l-1 ! s-1 : f-1 ||
+[T] | s : s . , f ! m : r ||
+[B] | d : f-1 . , f-1 ! s-1 : s-1 ||
+
+--
+
+[$] jump={DS}
+
+[S] | d : - ! - : - ||
+[A] | m-1 : - ! - : - ||
+[T] | d : - ! - : - ||
+[B] | d : - ! - : - ||

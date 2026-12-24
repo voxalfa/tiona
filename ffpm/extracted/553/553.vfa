@@ -1,0 +1,97 @@
+[#] title="ANY AN-DANITRA AMBONY"
+[#] author={"F.W. Krummacher 1796 - 1868", "Nad. L. Dahle 1843 - 1925"}
+[#] composer="J. Commontan 1840 - 1920 eo ho eo"
+[#] meter="8.7.D"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] | m : r . m ! d : m . l ||
+[A] | d : d . d ! d : d . r ||
+[T] | s : f . s ! m : d . f ||
+[B] | d : d . d ! d : d . t-1 ||
+
+--
+
+[S] | ` s : f ` ! m : - ||
+[A] | ` m : r ` ! d : - ||
+[T] | ` m : s ` ! s : - ||
+[B] | ` d : s-1 ` ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | r : s . l ! t : l . t ||
+[A] | t-1 : t-1 . d ! r : d . r ||
+[T] | s : s . s ! s : fi . fi ||
+[B] | r : r . r ! r : r . r ||
+
+--
+
+[S] | s : - ! - : - ||
+[A] | t-1 : - ! - : - ||
+[T] | s : - ! - : - ||
+[B] | s-1 : - ! - : - ||
+
+--
+
+[S] | d+1 : t . l ! s : f . m ||
+[A] | d : r . f ! m : r . d ||
+[T] | m : s . s ! s : s . s ||
+[B] | l-1 : t-1 . t-1 ! d : r . m ||
+
+--
+
+[S] | l : - ! s : - ||
+[A] | d : - ! d : - ||
+[T] | f : - ! s : - ||
+[B] | f : - ! m : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | f : m . , m ! r : m . r ||
+[A] | t-1 : d . , d ! t-1 : d . t-1 ||
+[T] | s : s . , s ! s : s . s ||
+[B] | r : d . , d ! s-1 : s . f ||
+
+--
+
+[S] | s : - ! - : - ||
+[A] | d : - ! - : - ||
+[T] | s : - ! - : - ||
+[B] | m : - ! - : - ||
+
+--
+
+[S] | d+1 : t . l ! s : f . m ||
+[A] | d : d . d ! d : r . d ||
+[T] | l : s . f ! m : s . s ||
+[B] | f : f . f ! d : t-1 . d ||
+
+--
+
+[S] | l : - ! s : - ||
+[A] | d : - ! d : - ||
+[T] | f : - ! s : - ||
+[B] | f : - ! m : - ||
+
+--
+
+[$] tempo={rit:0..3.75} | barline={double:0}
+
+[S] | f : m . , m ! r : m . , r ||
+[A] | t-1 : d . , d ! t-1 : d . , t-1 ||
+[T] | s : s . , s ! s : s . , f ||
+[B] | r : d . , d ! s-1 : s-1 . , s-1 ||
+
+--
+
+[S] | d : - ! - : - ||
+[A] | d : - ! - : - ||
+[T] | m : - ! - : - ||
+[B] | d : - ! - : - ||

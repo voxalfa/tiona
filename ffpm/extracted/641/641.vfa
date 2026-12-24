@@ -1,0 +1,131 @@
+[#] title="RY KAPITENY, BE NY ADY MANJO"
+[#] author="Rajaonary, 1850 - 1903"
+[#] composer="P.P. Bliss, 1838 - 1876"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] | s-1 : m . , f ! m . r : m . s ||
+[A] | s-1 : s-1 . , l-1 ! s-1 . , f-1 : s-1 . , m-1 ||
+[T] | m-1 : - ! - : - ||
+[B] | d-1 : d-1 ! d-1 : d-1 ||
+
+--
+
+[S] | d : m . , m ! r : - ||
+[A] | s-1 : d . , d ! r : - ||
+[T] | - : - ! t-1 : - ||
+[B] | d : d-1 ! s-1 : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | r : r . , di ! r . m : f . s ||
+[A] | r : r ! r . m : r . m ||
+[T] | t-1 : t-1 . , ta-1 ! t-1 . d : t-1 . d ||
+[B] | s-1 : s-1 ! s-1 : s-1 ||
+
+--
+
+[S] | l : s . , f ! m : - ||
+[A] | l-1 : m . r ! s-1 : - ||
+[T] | f : d . t-1 ! d : - ||
+[B] | s-1 : s-1 ! d-1 : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | s-1 : m . , f ! m . r : m . s ||
+[A] | m-1 : s-1 ! s-1 : s-1 ||
+[T] | d : d ! d : d ||
+[B] | d-1 : d-1 ! d-1 : d-1 ||
+
+--
+
+[S] | d : r . m ! f : - ||
+[A] | ta-1 : ta-1 ! d : - ||
+[T] | m : m ! l-1 : - ||
+[B] | d : s-1 ! f-1 : - ||
+
+--
+
+[S] | f . m : r . di ! r . m : f . l ||
+
+++
+
+[A] | r . m : r . di ! r : d ||
+[T] | l-1 . d : l-1 . l-1 ! l-1 : l-1 ||
+[B] | f-1 . s-1 : f-1 . m-1 ! f-1 : f-1 ||
+
+--
+
+[S] | s : t-1 . , t-1 ! d : - ||
+
+++
+
+[A] | r : f ! s : - ||
+[T] | t-1 : t-1 ! m : - ||
+[B] | s-1 : s-1 ! d-1 : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | s : m . , f ! s : m . , f ||
+
+++
+
+[A] | d : d . , d ! d : d . , d ||
+[T] | m : d . , r ! m : d . , r ||
+[B] | d : d . , d ! d : d . , d ||
+
+--
+
+[S] | s : l . , s ! r : - ||
+[A] | d : d . , d ! t-1 : - ||
+[T] | m : f . , m ! s : - ||
+[B] | d : d . , d ! s-1 : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | f : r . , m ! f . f : f . s ||
+[A] | t-1 : r . , d ! t-1 . t-1 : t-1 . t-1 ||
+[T] | r : t-1 . , d ! r . r : r . r ||
+[B] | s-1 : s-1 . , s-1 ! s-1 . s-1 : s-1 . s-1 ||
+
+--
+
+[S] | l : s . , f ! m : - | s-1 : m . , f ! m . r : m . s ||
+[A] | t-1 : t-1 . t-1 ! d : - | s-1 : d . , d ! d . d : d . d ||
+[T] | r : s . , s ! s : - | m : s . , l ! s . s : s . m ||
+[B] | s-1 : s-1 . , s-1 ! d : - | d : d . , d ! d . d : d . d ||
+
+--
+
+[S] | d . d : r . m ! f : - ||
+[A] | d . ta-1 : ta-1 . ta-1 ! l-1 : - ||
+[T] | m . m : s . s ! f : - ||
+[B] | d . d : d . d ! f-1 : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | f . m : r . di ! r . m : f . l ||
+[A] | l-1 . l-1 : l-1 . l-1 ! l-1 . l-1 : l-1 . l-1 ||
+[T] | f . f : f . f ! f . f : f . f ||
+[B] | f-1 . f-1 : f-1 . f-1 ! f-1 . f-1 : f-1 . f-1 ||
+
+--
+
+[S] | s : t-1 . , t-1 ! d : - ||
+[A] | t-1 : s-1 . , s-1 ! s-1 : - ||
+[T] | r : f . , f ! m : - ||
+[B] | s-1 : s-1 . , s-1 ! d-1 : - ||

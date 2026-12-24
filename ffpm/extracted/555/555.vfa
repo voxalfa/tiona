@@ -1,0 +1,67 @@
+[#] title="RAHOVIANA NO HO LANY"
+[#] author="L. Stueland 1843 - 1930"
+[#] composer="A.P. Berggreen 1801 - 1880"
+[#] meter="8.8.7.7"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] : s . f | m : m ! f : l ||
+[A] : r . r | d : d ! d : f ||
+[T] : s . s | s : s ! d+1 : d+1 ||
+[B] : t-1 . t-1 | d : ta-1 ! l-1 : f-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | l : - ! s : d+1 . t ||
+[A] | f : - ! m : s . s ||
+[T] | d+1 : - ! d+1 : d+1 . d+1 ||
+[B] | d : - ! d : m . m ||
+
+--
+
+[S] | l : l ! r+1 : d+1 ||
+[A] | s : f ! l : l ||
+[T] | d+1 : d+1 ! r+1 : r+1 ||
+[B] | f : f ! fi : fi ||
+
+--
+
+[S] | d+1 : - ! t : l . s ||
+[A] | l : - ! s : r . r ||
+[T] | r+1 : - ! r+1 : t . t ||
+[B] | s : - ! s : f . f ||
+
+--
+
+[S] | s : m ! l : s ||
+[A] | d : m ! m : m ||
+[T] | d+1 : t ! l : l ||
+[B] | m : d ! di : di ||
+
+--
+
+[$] barline={double:3}
+
+[S] | f : - ! - : s . f ||
+[A] | r : - ! - : r . r ||
+[T] | l : - ! - : s . s ||
+[B] | r : - ! - : t-1 . t-1 ||
+
+--
+
+[S] | m : d+1 ! d+1 : t ||
+[A] | d : m ! r : r ||
+[T] | s : l ! l : s ||
+[B] | d : l-1 ! f-1 : s-1 ||
+
+--
+
+[S] | d+1 : - ! - ||
+[A] | m : - ! - ||
+[T] | s : - ! - ||
+[B] | d : - ! - ||

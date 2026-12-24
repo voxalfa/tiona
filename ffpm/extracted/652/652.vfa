@@ -1,0 +1,65 @@
+[#] title="O, RY JESOSY, OMEO NY HERY"
+[#] author={"P.B. Sinold, 1657 - 1742", "Nad. C. Borchgrevink, 1841 - 1919"}
+[#] composer="H. Buvarp, 1909 - 1970"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={76} | voices={S,A,T,B}
+
+---
+
+[S] | d : r . m ! s : s . s ||
+[A] | s : t-1 . d ! r : d . t-1 ||
+[T] | m : s . s ! s : s . s ||
+[B] | d : r . d ! t-1 : l-1 . s-1 ||
+
+--
+
+[S] | m : f . l ! l : s ||
+[A] | d : d . d ! d : d ||
+[T] | s : f . f ! f : m ||
+[B] | d : l-1 . f-1 ! d : d ||
+
+--
+
+[S] | d+1 : t . l ! s : m . f ||
+[A] | d : r . d ! d : d . d ||
+[T] | m : si . l ! m : s . l ||
+[B] | l-1 : m . f ! d : d . l-1 ||
+
+--
+
+[$] jump={DC:2}
+
+[S] | l : s . m ! r : - ||
+[A] | t-1 : d . d ! t-1 : - ||
+[T] | f : s . s ! s : - ||
+[B] | r : m . d ! s-1 : - ||
+
+--
+
+[S] | f : f . f ! m : ||
+[A] | r : d . t-1 ! d : ||
+[T] | s : s . s ! s : ||
+[B] | t-1 : l-1 . s-1 ! d : ||
+
+--
+
+[S] | l : l . l ! s : ||
+[A] | f : f . f ! m : ||
+[T] | l . t : d+1 . r+1 ! s : ||
+[B] | ` f-1 . s-1 ` : l-1 . t-1 ! d : ||
+
+--
+
+[S] | d+1 : t . l ! s : f . m ||
+[A] | m : m . d ! d : d . ta-1 ||
+[T] | l : s . l ! s : l . d ||
+[B] | l-1 : m . f ! m : l-1 . s-1 ||
+
+--
+
+[S] | r : d . r ! d : - ||
+[A] | l-1 : s-1 . t-1 ! s-1 : - ||
+[T] | r : m . f ! m : - ||
+[B] | f-1 : s-1 . s-1 ! d-1 : - ||

@@ -1,0 +1,193 @@
+[#] title="NY HIRAKO IZAO, RAY BE FITIA"
+[#] author={"Sarah F. Adams 1805 -1848", "Nad. D.O. Jones 1880 - 1951"}
+[#] composer="A. Sullivan 1842 - 1900"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={2,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] | m : r . m ||
+[A] | s-1 : s-1 . s-1 ||
+[T] | s : f . s ||
+[B] | d : d . d ||
+
+--
+
+[S] | d . s-1 : l-1 ||
+[A] | s-1 . m-1 : f-1 ||
+[T] | m . d : d ||
+[B] | d . d : f-1 ||
+
+--
+
+[$] barline={double:0}
+
+[S] | s-1 : t-1 . r ||
+[A] | f-1 : f-1 . f-1 ||
+[T] | t-1 : r . t-1 ||
+[B] | s-1 : s-1 . s-1 ||
+
+--
+
+[S] | m : - ||
+[A] | m-1 : - ||
+[T] | d : - ||
+[B] | d-1 : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : r . m ||
+[A] | s-1 : s-1 . s-1 ||
+[T] | s : f . s ||
+[B] | d : d . d ||
+
+--
+
+[S] | d . s-1 : l-1 . d ||
+[A] | s-1 . m-1 : f-1 . l-1 ||
+[T] | m . d : d . d ||
+[B] | d . d : f-1 . f-1 ||
+
+--
+
+[S] | s-1 : t-1 . r ||
+
+++
+
+[A] | s-1 : s-1 . s-1 ||
+
+++
+
+[T] | t-1 : f . f ||
+
+++
+
+[B] | s-1 : s-1 . s-1 ||
+
+--
+
+[S] | d : - ||
+
+++
+
+[A] | s-1 : - ||
+
+++
+
+[T] | m : - ||
+
+++
+
+[B] | d : - ||
+
+--
+
+[$] key={C} | barline={double:0} | dynamics={f:0}
+
+[S] | d+1 : d+1 . r+1 ||
+
+++
+
+[$] dynamics={f:0}
+
+[A] | s : s . s ||
+
+++
+
+[$] dynamics={f:0}
+
+[T] | m+1 : d+1 . t ||
+
+++
+
+[$] dynamics={f:0}
+
+[B] | d : m . s ||
+
+--
+
+[S] | m+1 . r+1 : d+1 . t ||
+
+++
+
+[A] | s . f : m ||
+
+++
+
+[T] | d+1 . , d+1 : d+1 ||
+
+++
+
+[B] | d+1 . , d : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | l : t . m ||
+
+++
+
+[A] | m : m . m ||
+
+++
+
+[T] | d+1 : si . si ||
+
+++
+
+[B] | m : m . m ||
+
+--
+
+[$] key={G}
+
+[S] | f . m : r ||
+
+++
+
+[A] | l-1 . l-1 : t-1 ||
+
+++
+
+[T] | r . m : f ||
+
+++
+
+[B] | r-1 . r-1 : s-1 ||
+
+--
+
+[S] | m : r . m ||
+[A] | d : d . d ||
+[T] | m : f . s ||
+[B] | d : d . d ||
+
+--
+
+[S] | ` d : l-1 ` ||
+[A] | ` s-1 : f-1 ` ||
+[T] | ` m : d ` ||
+[B] | ` d : f-1 ` ||
+
+--
+
+[$] barline={double:0} | mark={S:0}
+
+[S] | s-1 : t-1 . r ||
+[A] | f-1 : s-1 . t-1 ||
+[T] | t-1 : f . f ||
+[B] | s-1 : s-1 . s-1 ||
+
+--
+
+[$] jump={DS}
+
+[S] | d : - ||
+[A] | d : - ||
+[T] | m : - ||
+[B] | d : - ||

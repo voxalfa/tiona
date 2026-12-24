@@ -1,0 +1,104 @@
+[#] title="NY TENY MASINA SY TO"
+[#] author={"Hira alemàna", "Nad. L. Dahle, 1843 - 1925"}
+[#] composer="J.A.P. Schulz, 1747 - 1800"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] : . d | m : s ! d+1 : d+1 ||
+[A] : . d | d : r ! m : m ||
+[T] : . m | s : t ! d+1 : d+1 ||
+[B] : . d | d : t-1 ! l-1 : l-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m+1 : - . r+1 ! d+1 . : s ||
+[A] | s : - . s ! m . : m ||
+[T] | d+1 : - . t ! d+1 . : d+1 ||
+[B] | s-1 : - . s-1 ! d . : d ||
+
+--
+
+[S] | d+1 : s ! l : s ||
+[A] | m : m ! f : r ||
+[T] | d+1 : d+1 ! d+1 : t ||
+[B] | d : d ! f : f ||
+
+--
+
+[S] | d+1 : - . r+1 ! t : . t ||
+[A] | s : - . r ! s : . s ||
+[T] | d+1 : - . l ! r+1 : . r+1 ||
+[B] | m : - . fi ! s : . s ||
+
+--
+
+[S] | d+1 : - . t ! d+1 . t : d+1 . t ||
+[A] | l : - . s ! fi . s : fi . s ||
+[T] | r+1 : - . r+1 ! r+1 . r+1 : r+1 . r+1 ||
+[B] | fi : - . s ! l . s : l . s ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m+1 : - ! r+1 . : t ||
+[A] | s : - ! s . : s ||
+[T] | d+1 : - ! t . : r+1 ||
+[B] | ` d : m ` ! s . : s ||
+
+--
+
+[S] | ` l . m+1 ` : ` r+1 . d+1 ` ! t . t : d+1 . l ||
+[A] | ` fi . l ` : ` t . l ` ! s . s : l . m ||
+[T] | r+1 : r+1 ! s . s : m+1 . d+1 ||
+[B] | r : r ! m . m : d . d ||
+
+--
+
+[S] | ` s : l ` ! s : r+1 ||
+[A] | ` r : fi ` ! s : s ||
+[T] | ` t : d+1 ` ! t : t ||
+[B] | r : - ! s-1 : f ||
+
+--
+
+[S] | r+1 : m+1 ! f+1 : - . t ||
+[A] | s : s ! l : - . s ||
+[T] | t : di+1 ! r+1 : - . r+1 ||
+[B] | f : m ! r : - . s ||
+
+--
+
+[S] | d+1 : m+1 ! r+1 : - . ||
+[A] | s : s ! s : - . ||
+[T] | d+1 : d+1 ! t : - . ||
+[B] | m : d ! s : - . ||
+
+--
+
+[$] barline={double:0}
+
+[S] | d+1 : t . l ! s : - . d+1 ||
+[A] | m : s . f ! m : - . m ||
+[T] | d+1 : m+1 . d+1 ! d+1 : - . d+1 ||
+[B] | l : m . f ! d : - . d ||
+
+--
+
+[S] | m+1 : - ! r+1 : - ||
+[A] | s : - ! f : - ||
+[T] | d+1 : - ! t : - ||
+[B] | s : - ! s-1 : - ||
+
+--
+
+[S] | d+1 : - ! - : - ||
+[A] | m : - ! - : - ||
+[T] | d+1 : - ! - : - ||
+[B] | d : - ! - : - ||

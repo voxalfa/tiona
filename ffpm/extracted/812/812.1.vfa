@@ -1,0 +1,67 @@
+[#] title="RY JESO ZOKINAY O !"
+[#] author="H. Rabeony, 1860 eo ho eo - 1956"
+[#] composer="(Feon-kira alemàna)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={E} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] : s . l | s : m ! d : r ||
+[A] : d | d : d ! s-1 : t-1 ||
+[T] : ` m . f ` | m : s ! s : s ||
+[B] : d | d : d ! m : r ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m : - ! d : s-1 ||
+[A] | d : - ! s-1 : m-1 ||
+[T] | s : - ! m : d ||
+[B] | d : - ! d : m-1 ||
+
+--
+
+[S] | l-1 : l-1 ! t-1 : t-1 ||
+[A] | f-1 : f-1 ! s-1 : s-1 ||
+[T] | d : d ! f : f ||
+[B] | f-1 : f-1 ! s-1 : s-1 ||
+
+--
+
+[S] | d : - ! - : ` d . r ` ||
+[A] | s-1 : - ! - : s-1 ||
+[T] | m : - ! - : s ||
+[B] | d : - ! - : ` m . r ` ||
+
+--
+
+[S] | m : m ! m : m ||
+[A] | d : d ! d : d ||
+[T] | s : s ! s : s ||
+[B] | d : d ! ta-1 : ta-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | ` f : - . s ` ! l : l ||
+[A] | ` d : - . d ` ! d : t-1 ||
+[T] | ` f : - . m ` ! f : f ||
+[B] | ` l-1 : - . d ` ! f : r ||
+
+--
+
+[S] | s : d . r ! m : r ||
+[A] | d : d ! d : t-1 ||
+[T] | s : l ! s : f ||
+[B] | m : f ! s : s-1 ||
+
+--
+
+[S] | d : - ! - ||
+[A] | s-1 : - ! - ||
+[T] | m : - ! - ||
+[B] | d : - ! - ||

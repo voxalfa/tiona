@@ -1,0 +1,97 @@
+[#] title="NAMPALAHELO ANAO"
+[#] author="S. Randrianandraina 1912 -"
+[#] composer="H. Isaac 1450 - 1517"
+[#] meter="8.8.6.8.8.6"
+[#] language="mg"
+
+[$] key={A} | time={4,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] : m | d : r ! ` m . f ` : s ||
+[A] : d | l-1 : t-1 ! ` d . r ` : m ||
+[T] : s | f : f ! s : d ||
+[B] : d | f : ` m . r ` ! d : - . ta-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | f : - ! m : m ||
+[A] | ` m : r . d ` ! t-1 : d ||
+[T] | ` d : r ` ! m : l ||
+[B] | l-1 : - ! si-1 : l-1 ||
+
+--
+
+[S] | s : s ! r : ` m . r ` ||
+[A] | d : d ! t-1 : ` r . d ` ||
+[T] | s : s ! s : s ||
+[B] | ` m-1 . r-1 ` : ` m-1 . f-1 ` ! s-1 : d ||
+
+--
+
+[S] | d : - ! t-1 : s-1 ||
+[A] | l-1 : - ! s-1 : ` s-1 . f-1 ` ||
+[T] | ` s : fi ` ! t-1 : t-1 ||
+[B] | ` r-1 : ri-1 ` ! m-1 : f-1 ||
+
+--
+
+[S] | d : r ! ` m . f , s ` : f . m ||
+[A] | s-1 : ` l-1 . t-1 ` ! ` d . r , m ` : r . d ||
+[T] | m : f ! ` s . d ` : t-1 . d ||
+[B] | d : t-1 ! d : f-1 . f-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | r : - ! - : m ||
+[A] | t-1 : - ! - : t-1 ||
+[T] | s : - ! - : m ||
+[B] | s-1 : - ! - : si-1 ||
+
+--
+
+[S] | d : r ! ` m . f ` : s ||
+[A] | l-1 : s-1 ! s-1 : l-1 ||
+[T] | m : r ! d . r : m ||
+[B] | l-1 : t-1 ! d : di ||
+
+--
+
+[S] | f : - ! m : ` m . f ` ||
+[A] | ` l-1 : si-1 ` ! l-1 : l-1 ||
+[T] | ` r : t-1 ` ! di : d ||
+[B] | r : - ! l-1 : l-1 ||
+
+--
+
+[S] | s : s ! r : m ||
+[A] | s-1 : d . t-1 ! l-1 : ` s-1 . f-1 , m-1 ` ||
+[T] | d : d ! d : t-1 ||
+[B] | ` m-1 . r-1 ` : m-1 ! fi-1 : s-1 ||
+
+--
+
+[S] | d : - ! t-1 : s-1 ||
+[A] | l-1 : - ! s-1 : s-1 ||
+[T] | ` m : r ` ! r : m ||
+[B] | ` s-1 : fi-1 ` ! s-1 : m-1 ||
+
+--
+
+[S] | d : r ! ` m . f ` : ` s . f ` ||
+[A] | s-1 : f-1 ! ` m-1 . s-1 ` : d ||
+[T] | m : r ! s : - . l ||
+[B] | ` l-1 . s-1 ` : ` l-1 . t-1 ` ! d : ` m . f ` ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] | m : r ! d ||
+[A] | d : t-1 ! s-1 ||
+[T] | s : f ! m ||
+[B] | s : s-1 ! d-1 ||

@@ -1,0 +1,60 @@
+[#] title="NY TOMPO RAHA VAO NANAO VELOMA"
+[#] author={"Harriet Auber, 1773 - 1862", "Hira Anglikana"}
+[#] composer="J.B. Dykes, 1823 - 1876"
+[#] meter="8.6.8.4"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] : d | d : - . d ! r : m ||
+[A] : s-1 | s-1 : - . d ! d : d ||
+[T] : m | m : - . m ! f : s ||
+[B] : d | d : - . d ! d : d ||
+
+--
+
+[$] barline={double:3} | touches={fermata:2}
+
+[S] | f : - . f ! m : s d+1 | m : m ! fi ||
+[A] | d : - . d ! d : ` d . t ` , d | d : d ! d ||
+[T] | l : - . l ! s : ` m . f ` s | s : s ! l ||
+[B] | f-1 : - . f-1 ! d : ` d . r ` m | d : l-1 ! r ||
+
+--
+
+[S] : s | - : - ! f ||
+[A] : t-1 | - : - ! t-1 ||
+[T] : s | - : - ! r ||
+[B] : s-1 | - : - ! s-1 ||
+
+--
+
+[S] : m | - . m : f ! s ||
+[A] : s-1 | - . d : d ! ta-1 ||
+[T] : m | - . s : l ! m ||
+[B] : d | - . d : d ! d ||
+
+--
+
+[$] barline={double:3} | touches={fermata:2}
+
+[S] : l | l : s ! m ||
+[A] : l-1 | t-1 : d ! d ||
+[T] : f | f : s ! s ||
+[B] : f | r : m ! d ||
+
+--
+
+[S] : s | - : - ! f ||
+[A] : d | - : t-1 ! - ||
+[T] : m | - : ` r ! s ` ||
+[B] : s-1 | - : s-1 ! - ||
+
+--
+
+[S] : m | - : - ||
+[A] : d | - : - ||
+[T] : s | - : - ||
+[B] : d | - : - ||

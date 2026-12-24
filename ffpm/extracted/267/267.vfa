@@ -1,0 +1,127 @@
+[#] title="HE, NY ANDON'NY MARAINA"
+[#] author="Johanesa, Ambato 1880 eo ho eo - 1914"
+[#] composer="R. Lowry 1826 - 1899"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={108} | voices={S,A,T,B}
+
+---
+
+[S] | m : m ! m . , r : m . , f ||
+[A] | d : d ! d . , t-1 : d . , r ||
+[T] | s : s ! s . , s : s . , s ||
+[B] | d : m ! s . , f : m . , r ||
+
+--
+
+[S] | s : - ! m : - ||
+[A] | m : - ! d : - ||
+[T] | s : - ! s : - ||
+[B] | d : - ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | f : f ! f . , s : f . , m ||
+[A] | r : r ! r . , m : r . , d ||
+[T] | s : s ! s . , s : s . , s ||
+[B] | t-1 : t-1 ! d . , d : d . , d ||
+
+--
+
+[S] | r : - ! - : - ||
+[A] | t-1 : - ! - : - ||
+[T] | s : - ! - : - ||
+[B] | s-1 : - ! - : - ||
+
+--
+
+[S] | m : m ! m . , r : m . , f ||
+[A] | d : d ! d . , t-1 : d . , r ||
+[T] | s : s ! s . , s : s . , s ||
+[B] | d : m ! s . , f : m . , r ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : - ! m : m . f ||
+[A] | m : - ! d : d . d ||
+[T] | s : - ! s : l . l ||
+[B] | d : - ! d : l-1 . l-1 ||
+
+--
+
+[S] | r : ` r . m ` ! f : ` m . r ` ||
+[A] | d : d ! d : t-1 ||
+[T] | l : l . s ! l : s . f ||
+[B] | f-1 : ` f-1 . m-1 ` ! r-1 : s-1 ||
+
+--
+
+[S] | d : - ! - : - ||
+[A] | d : - ! - : - ||
+[T] | m : - ! - : - ||
+[B] | d : - ! - : - ||
+
+--
+
+[S] | l : l ! d+1 . , t : d+1 . , l ||
+[A] | d : d ! d . , d : d . , f ||
+[T] | f : f ! l . , s : l . , d+1 ||
+[B] | f : f ! f . , f : f . , f ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : - ! m : . m ||
+[A] | m : - ! d : . d ||
+[T] | d+1 : - ! s : . s ||
+[B] | d : - ! d : . d ||
+
+--
+
+[S] | f . , m : f . , m ! f . , m : f . r ||
+[A] | r . , d : r . , d ! r . , d : r . t-1 ||
+[T] | s . , s : s . , s ! s . , s : s . s ||
+[B] | s-1 . , s-1 : s-1 . , s-1 ! s-1 . , s-1 : s-1 . s-1 ||
+
+--
+
+[S] | m : - ! s : - ||
+[A] | d : - ! d : - ||
+[T] | s : - ! m : - ||
+[B] | d : - ! d : - ||
+
+--
+
+[S] | l . , l : l . , l ! d+1 . , t : d+1 . , l ||
+[A] | d . , d : d . , d ! d . , d : d . , f ||
+[T] | f . , f : f . , f ! l . , s : l . , d+1 ||
+[B] | f . , f : f . , f ! f . , f : f . , f ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : - ! m . : m ||
+[A] | m : - ! d . : d ||
+[T] | d+1 : - ! s . : l ||
+[B] | d : - ! d . : l-1 ||
+
+--
+
+[S] | r . r : r . , m ! f : ` m . r ` ||
+[A] | d . d : d . , d ! d : t-1 ||
+[T] | l . l : l . , s ! l : s . f ||
+[B] | f-1 . f-1 : f-1 . , m-1 ! r-1 : s-1 ||
+
+--
+
+[S] | d : - ! - : - ||
+[A] | s-1 : - ! - : - ||
+[T] | m : - ! - : - ||
+[B] | d : - ! - : - ||

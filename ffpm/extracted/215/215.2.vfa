@@ -1,0 +1,99 @@
+[#] title="NY TENY MASINA SY TO"
+[#] author={"Hira alemàna", "Nad. L. Dahle 1843 - 1925"}
+[#] composer="(Pilgrimssonger)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={F} | time={3,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] . s-1 : s-1 . d | m : - . d : r . t-1 ||
+[A] . s-1 : s-1 . s-1 | s-1 : - . l-1 : l-1 . s-1 ||
+[T] . m : m . m | m : - . m : f . f ||
+[B] . d : d . d | d : - . l-1 : f-1 . s-1 ||
+
+--
+
+[$] barline={double:1}
+
+[S] | d : . d : d . m ||
+[A] | s-1 : . d : d . d ||
+[T] | m : . s : s . s ||
+[B] | d : . m : m . m ||
+
+--
+
+[S] | s : - . m : f . r ||
+[A] | d : - . d : l-1 . t-1 ||
+[T] | s : - . l : f . s ||
+[B] | m : - . m : r . s-1 ||
+
+--
+
+[$] barline={double:1}
+
+[S] | m : . d : d . d ||
+[A] | d : . d : d . d ||
+[T] | s : . s : s . s ||
+[B] | d : . m : m . m ||
+
+--
+
+[S] | l : - . l : d+1 . l ||
+[A] | d : - . d : d . d ||
+[T] | f : - . f : l . f ||
+[B] | f : - . f : f . f ||
+
+--
+
+[$] touches={fermata:1}
+
+[S] | s : m . s : s . s ||
+[A] | d : d . d : d . d ||
+[T] | m : s . m : m . m ||
+[B] | d : d . d : d . d ||
+
+--
+
+[S] | s : - . f : r . f ||
+[A] | t-1 : - . t-1 : t-1 . t-1 ||
+[T] | r : - . s : s . s ||
+[B] | s-1 : - . s-1 : s-1 . s-1 ||
+
+--
+
+[$] touches={fermata:1}
+
+[S] | m : s . s : s . m ||
+[A] | d : d . t-1 : d . d ||
+[T] | s : m . s : m . d ||
+[B] | d : d . r : d . s-1 ||
+
+--
+
+[S] | s : - . s : l . t ||
+[A] | d : - . d : d . r ||
+[T] | m : - . m : f . s ||
+[B] | d : - . m : r . r ||
+
+--
+
+[S] | d+1 : . d+1 : t . l ||
+[A] | m : . d : d . d ||
+[T] | s : . l : s . f ||
+[B] | d : . f-1 : f-1 . f-1 ||
+
+--
+
+[S] | s : - . m : f . r ||
+[A] | d : - . d : t-1 . t-1 ||
+[T] | m : - . d : s . f ||
+[B] | s-1 : - . s-1 : s-1 . s-1 ||
+
+--
+
+[S] | d ||
+[A] | s-1 ||
+[T] | m ||
+[B] | d ||

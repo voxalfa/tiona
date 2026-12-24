@@ -1,0 +1,137 @@
+[#] title="FIADANANA BE"
+[#] author={"P. Anderssen, 1851 - 1935", "Rajaobelona, 1868 - 1938"}
+[#] composer="W.H. Doane, 1832 - 1915"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={E} | time={4,4} | tempo={112} | voices={S,A,T,B}
+
+---
+
+[$] barline={double:4}
+
+[S] : m . , f | s : s . , s ! s : d . r ||
+[A] : d . , d | m : m . , m ! m : s-1 . s-1 ||
+[T] : s . , s | s : s . , s ! s : m . f ||
+[B] : d . , d | d : d . , d ! d : d . d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m : m . , m ! m : r . m ||
+[A] | d : d . , d ! d : t-1 . d ||
+[T] | s : s . , s ! s : s . s ||
+[B] | d : d . , d ! d : d . d ||
+
+--
+
+[S] | f : f . , m ! f : m . f ||
+[A] | r : r . , di ! r : di . r ||
+[T] | s : s . , s ! s : s . s ||
+[B] | s-1 : s-1 . , s-1 ! s-1 : s-1 . s-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | l : s . , fi ! s : m . , f ||
+[A] | f : m . , ri ! m : d . , d ||
+[T] | s : s . , s ! s : s . , s ||
+[B] | d : d . , d ! d : d . , d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : s . , s ! s : d . r ||
+[A] | m : m . , m ! m : s-1 . s-1 ||
+[T] | s : s . , s ! s : m . f ||
+[B] | d : d . , d ! d : d . d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m : m . , m ! m : m . m ||
+[A] | d : d . , d ! d : d . d ||
+[T] | s : s . , s ! s : s . s ||
+[B] | d : d . , d ! d : d . d ||
+
+--
+
+[S] | r : s . s ! fi : s . l ||
+[A] | r : r . r ! r : r . r ||
+[T] | s : t . t ! l : t . fi ||
+[B] | t-1 : s-1 . t-1 ! r : r . r ||
+
+--
+
+[$] barline={double:3} | mark={S:2} | jump={DS:2}
+
+[S] | t : t . , l ! s : m . , f ||
+[A] | r : r . , d ! t-1 : d . , r ||
+[T] | s : s . , fi ! s : ||
+[B] | r : r . , r ! s-1 : ||
+
+--
+
+[S] | s : - ! - : d+1 . m ||
+[A] | m : - ! - : m . , d ||
+[T] | : s . , s ! s : s . , s ||
+[B] | : d . , d ! d : d . , d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | r : - ! - : r . , m ||
+[A] | t-1 : - ! - : t-1 . , d ||
+[T] | s : s . , s ! s : ||
+[B] | s-1 : s-1 . , s-1 ! s-1 : ||
+
+--
+
+[S] | f : - ! - : s . , f ||
+[A] | r : - ! - : t-1 . , r ||
+[T] | : s . , s ! s : s . , s ||
+[B] | : s-1 . , s-1 ! s-1 : s-1 . , s-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m : - ! - : m . , f ||
+[A] | d : - ! - : d . , t-1 ||
+[T] | s : s . , s ! s : s . , s ||
+[B] | d : d . , d ! d : d . , r ||
+
+--
+
+[S] | s : - ! - : d+1 . , t ||
+[A] | d : - ! - : d . , d ||
+[T] | s : f ! m : m . , s ||
+[B] | m : r ! d : d . , d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | l : - ! - : t ||
+[A] | r : di ! r : r ||
+[T] | f : s ! f : s ||
+[B] | f : m ! r : f ||
+
+--
+
+[S] | d+1 . s : l . , f ! ` m : r ` ||
+[A] | d . d : d . , r ! ` d : t-1 ` ||
+[T] | s . m : f . , l ! ` s : f ` ||
+[B] | m . d : f-1 . , f-1 ! s-1 : - ||
+
+--
+
+[S] | d : - ! - ||
+[A] | d : - ! - ||
+[T] | m : - ! - ||
+[B] | d : - ! - ||

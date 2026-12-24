@@ -1,0 +1,87 @@
+[#] title="NY FOKO, RY MPAMONJY"
+[#] author={"Frances R. Havergal, 1836 - 1879", "Nad. J. Ramala, 1876 - 1916"}
+[#] composer="P.P. Bliss, 1838 - 1876"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={3,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] : s | d+1 : - . s : l . s ||
+[A] : m | m : - . m : f . m ||
+[T] : d+1 | d+1 : - . d+1 : d+1 . d+1 ||
+[B] : d | d : - . d : d . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | s : m : s ||
+[A] | m : d : m ||
+[T] | d+1 : s : d+1 ||
+[B] | d : d : d ||
+
+--
+
+[S] | l . d+1 : d+1 : t ||
+[A] | f . f : m : r ||
+[T] | d+1 . l : s : s ||
+[B] | f . f : s : s-1 ||
+
+--
+
+[$] barline={double:2} | jump={DC:1}
+
+[S] | d+1 : - : d+1 ||
+[A] | m : - : m ||
+[T] | s : - : d+1 ||
+[B] | d : - : d ||
+
+--
+
+[S] | r+1 . r+1 : r+1 : ` m+1 . , r+1 ` ||
+[A] | f . f : f : ` s . , f ` ||
+[T] | t . t : t : t ||
+[B] | s . s : s : s ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d+1 . l : s : d+1 ||
+[A] | m . f : m : m ||
+[T] | d+1 . d+1 : d+1 : d+1 ||
+[B] | l . f : d : d ||
+
+--
+
+[S] | r+1 . r+1 : r+1 : ` m+1 . , r+1 ` ||
+[A] | f . f : f : ` s . , f ` ||
+[T] | t . t : t : t ||
+[B] | s . s : s : s ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d+1 . l : s : s ||
+[A] | m . f : m : m ||
+[T] | d+1 . d+1 : d+1 : d+1 ||
+[B] | l . f : d : d ||
+
+--
+
+[S] | l . l : d+1 : l ||
+[A] | f . f : f : f ||
+[T] | d+1 . d+1 : l : d+1 ||
+[B] | f . f : f : f ||
+
+--
+
+[$] touches={fermata:1}
+
+[S] | s . t : d+1 ||
+[A] | m . r : m ||
+[T] | d+1 . s : s ||
+[B] | s . s : d ||

@@ -1,0 +1,131 @@
+[#] title="ENGA KA HANANA ELATRA SOA"
+[#] author={"Marion Aird, 1815 - 1888", "Nad. Ramboatiana, 1850 - 1945"}
+[#] composer="J.H. Bayley"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] | d : d . r ! m : m . f ||
+[A] | s-1 : s-1 . t-1 ! d : d . d ||
+[T] | m : m . f ! s : s . l ||
+[B] | d : d . s-1 ! d : d . d ||
+
+--
+
+[S] | s : l . s ! m : - ||
+[A] | d : d . d ! d : - ||
+[T] | m : f . m ! s : - ||
+[B] | d : f-1 . d ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | s : f . m ! r : - ||
+[A] | d : t-1 . d ! t-1 : - ||
+[T] | s : s . s ! s : - ||
+[B] | m : r . d ! s-1 : - ||
+
+--
+
+[$] mark={S:0}
+
+[S] | f : m . r ! d : - ||
+[A] | r : d . t-1 ! s-1 : - ||
+[T] | s : s . f ! m : - ||
+[B] | t-1 : d . s-1 ! d : - ||
+
+--
+
+[S] | d : d . r ! m : m . f ||
+[A] | d : d . d ! d : d . d ||
+[T] | m : m . f ! s : s . l ||
+[B] | d : d . d ! d : d . d ||
+
+--
+
+[S] | s : l . s ! m : - ||
+[A] | d : d . d ! d : - ||
+[T] | m : f . m ! s : - ||
+[B] | d : d . d ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | s : f . m ! r : - ||
+[A] | d : t-1 . d ! t-1 : - ||
+[T] | m : s . s ! s : - ||
+[B] | s-1 : s-1 . s-1 ! s-1 : - ||
+
+--
+
+[$] jump={DS:0}
+
+[S] | r : m . r ! d : - ||
+[A] | t-1 : d . t-1 ! s-1 : - ||
+[T] | s : s . f ! m : - ||
+[B] | s-1 : s-1 . s-1 ! d : - ||
+
+--
+
+[S] | ` s . f ` : f . m ! r : s-1 . s-1 ||
+[A] | ` t-1 . r ` : r . d ! t-1 : s-1 . s-1 ||
+[T] | s : s . s ! s : s . s ||
+[B] | ` s-1 . t-1 ` : t-1 . d ! s-1 : s-1 . s-1 ||
+
+--
+
+[S] | ` f . m ` : m . r ! d : - ||
+[A] | ` r . d ` : d . t-1 ! d : - ||
+[T] | s : s . s ! s : - ||
+[B] | ` t-1 . d ` : d . f ! m : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | ` s . f ` : f . m ! r : s-1 . s-1 ||
+[A] | ` d . t-1 ` : t-1 . d ! t-1 : s-1 . s-1 ||
+[T] | ` m . r ` : r . d ! s : r . r ||
+[B] | s-1 : s-1 . s-1 ! s-1 : t-1 . t-1 ||
+
+--
+
+[S] | ` f . m ` : m . r ! d : - ||
+[A] | ` r . d ` : d . t-1 ! d : - ||
+[T] | s : s . s ! s : - ||
+[B] | s-1 : d . f ! m : - ||
+
+--
+
+[S] | d : d . r ! m : m . f ||
+[A] | s-1 : s-1 . t-1 ! d : d . r ||
+[T] | m : m . f ! s : s . s ||
+[B] | d : d . d ! d : d . d ||
+
+--
+
+[S] | s : l . s ! m : - ||
+[A] | m : ri . m ! d : - ||
+[T] | s : fi . s ! s : - ||
+[B] | d : d . d ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | s : f . m ! r : m . r ||
+[A] | d : t-1 . d ! t-1 : t-1 . t-1 ||
+[T] | s : s . s ! s : f . f ||
+[B] | m : r . d ! s-1 : s-1 . s-1 ||
+
+--
+
+[S] | d : - ! - : - ||
+[A] | d : - ! - : - ||
+[T] | m : - ! - : - ||
+[B] | d : - ! - : - ||

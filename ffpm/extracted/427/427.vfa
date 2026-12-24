@@ -1,0 +1,127 @@
+[#] title="HO VAVOLOMBELONAO"
+[#] author="G. Andriamanantena"
+[#] composer="Rakotoarivony D., 1930 -"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] | d : r+1 m+1 f ! s : r+1 ||
+[A] | d : r+1 m+1 f ! s : f ||
+[T] | d : r+1 m+1 f ! s : t ||
+[B] | d : r+1 m+1 f ! s : s-1 ||
+
+--
+
+[S] | d+1 : - ! s : - ||
+[A] | m : - ! m : - ||
+[T] | s : - ! d+1 : - ||
+[B] | d+1 : - ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | l . , l : s . , d+1 ! s : f ||
+[A] | f . , f : m . , m ! r : r ||
+[T] | d+1 . , d+1 : d+1 . , s ! t : t ||
+[B] | f . , f : m . , m ! r : s ||
+
+--
+
+[S] | m : - ! m : - ||
+[A] | d : - ! d : - ||
+[T] | s : - ! s : - ||
+[B] | d : - ! d : - ||
+
+--
+
+[S] | d : r+1 m+1 f ! s : l ||
+[A] | d : r+1 m+1 f ! s : m ||
+[T] | d : r+1 m+1 f ! s : d+1 ||
+[B] | d : r+1 m+1 f ! s : d ||
+
+--
+
+[S] | fi : - ! r+1 : - ||
+[A] | r : - ! fi : - ||
+[T] | l : - ! d+1 : - ||
+[B] | r : - ! r : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | t . , r+1 : t . , s ! t : l ||
+[A] | s . , s : r . , r ! s : fi ||
+[T] | r+1 . , t : s . , t ! ` r+1 . m+1 ` : ` r+1 . d+1 ` ||
+[B] | s . , s : s . , s ! r : r ||
+
+--
+
+[S] | s : - ! s : - ||
+[A] | r : - ! f : - ||
+[T] | t : - ! r+1 : - ||
+[B] | s : - ! s : - ||
+
+--
+
+[S] | d+1 . , t : d+1 . , r+1 ! m+1 : d+1 ||
+[A] | m . , r : m . , f ! s : m ||
+[T] | s . , s : s . , t ! d+1 : s ||
+[B] | d . , r : m . , s ! d+1 : m ||
+
+--
+
+[S] | l : - ! - : - ||
+[A] | ` f : s ! f ` : - ||
+[T] | ` l : di+1 ! r+1 ` : - ||
+[B] | ` f : m ! r ` : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | l . , t : d+1 . , l ! r+1 : m+1 ||
+[A] | fi . , s : l . , fi ! s : fi ||
+[T] | r+1 . , r+1 : r+1 . , r+1 ! r+1 : d+1 ||
+[B] | r . , r : fi . , l ! r : r ||
+
+--
+
+[S] | r+1 : - ! - : - ||
+[A] | s : - ! - : - ||
+[T] | ` t : - . d+1 ` ! r+1 . t : d+1 . r+1 ||
+[B] | ` s : - . l ` ! s . f : m . r ||
+
+--
+
+[S] | m . , r : m . , f ! s : ta ||
+[A] | d . , d : d . , r ! m : s ||
+[T] | s . , s : s . , l ! ta : d+1 ||
+[B] | d . , d : d . , r ! m : m ||
+
+--
+
+[$] barline={double:2}
+
+[S] | l : - ! r+1 . , d+1 : t . , l ||
+[A] | f : - ! f . , f : r . , ri ||
+[T] | d+1 : - ! l . , l : t . , t ||
+[B] | f : - ! r . , r : f . , fi ||
+
+--
+
+[S] | s : - ! r+1 : - ||
+[A] | m : - ! f : - ||
+[T] | d+1 : - ! t : - ||
+[B] | s : - ! s : - ||
+
+--
+
+[S] | d+1 : - ! - : - ||
+[A] | m : - ! - : - ||
+[T] | s : - ! - : - ||
+[B] | d : - ! - : - ||

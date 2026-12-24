@@ -1,0 +1,121 @@
+[S] : s-1 . s-1 | d : d : m . m ||
+[A] : s-1 . s-1 | d : d : d . d ||
+[T] : s-1 . s-1 | d : d : s . s ||
+[B] : s-1 . s-1 | d : d : d . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | s : m : m . f ||
+[A] | m : d : d . t-1 ||
+[T] | s : s : s . s ||
+[B] | d : d : d . r ||
+
+--
+
+[S] | s : - . l : s . m ||
+[A] | d : - . d : d . d ||
+[T] | s : - . f : s . s ||
+[B] | m : - . f : m . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r : - : t-1 . d ||
+[A] | t-1 : - : s-1 . s-1 ||
+[T] | s : - : f . m ||
+[B] | s-1 : - : s-1 . s-1 ||
+
+--
+
+[S] | r : - . r : d . r ||
+[A] | t : - . t-1 : d . t-1 ||
+[T] | r : - . f : m . s ||
+[B] | s-1 : - . s-1 : s-1 . s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | m : s : s . si ||
+[A] | d : d : s-1 . t-1 ||
+[T] | s : m : m . m ||
+[B] | s-1 : d : d . t-1 ||
+
+--
+
+[S] | l . f : m : r ||
+[A] | d . d : d : t-1 ||
+[T] | m . f : s : f ||
+[B] | l . l : s-1 : s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d : - : s-1 . s-1 ||
+[A] | s-1 : - : s-1 . s-1 ||
+[T] | m : - : s-1 . s-1 ||
+[B] | d : - : s-1 . s-1 ||
+
+--
+
+[S] | d : d : d . r ||
+[A] | d : d : s-1 . t-1 ||
+[T] | d : d : m . s ||
+[B] | d : d : d . s-1 ||
+
+--
+
+[S] | m : m : r . m ||
+[A] | d : d : t-1 . ta-1 ||
+[T] | s : s : s . m ||
+[B] | d : d : s-1 . s-1 ||
+
+--
+
+[S] | f : - . r : s . f ||
+[A] | l-1 : - . t-1 : d . t-1 ||
+[T] | d : - . f : m . r ||
+[B] | f-1 : - . s-1 : s-1 . s-1 ||
+
+--
+
+[$] barline={double:2} | dynamics={p:2}
+
+[S] | m : - : m . f ||
+[A] | s : - : s-1 . t-1 ||
+[T] | d : - : s . s ||
+[B] | d-1 : - : d . r ||
+
+--
+
+[S] | s : m : r . m ||
+[A] | d : d : t-1 . d ||
+[T] | s : s : s . m ||
+[B] | m : d : s-1 . d ||
+
+--
+
+[$] barline={double:2} | touches={fermata:1}
+
+[S] | f : l , : d . l-1 ||
+[A] | l-1 : f , : l-1 . f-1 ||
+[T] | d : d : d . d ||
+[B] | f-1 : f , : f-1 . f-1 ||
+
+--
+
+[S] | s-1 . d : m : r ||
+[A] | m-1 . s-1 : d : t-1 ||
+[T] | d . m : s : s . f ||
+[B] | s-1 . s-1 : s-1 : s-1 ||
+
+--
+
+[S] | d : - : ||
+[A] | d : - : ||
+[T] | m : - : ||
+[B] | d-1 : - : ||

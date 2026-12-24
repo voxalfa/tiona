@@ -1,0 +1,97 @@
+[#] title="MBA TSAROVY RE, RANKIZY"
+[#] author="C. Borchgrevink, 1841 - 1919"
+[#] composer="(Feon-kira soedoà)"
+[#] meter="8.7.8.7"
+[#] language="mg"
+
+[$] key={G} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] : s-1 . d | m : m : r . d ||
+[A] : s-1 . s-1 | d : s-1 : s-1 . s-1 ||
+[T] : m . m | s : m : f . m ||
+[B] : d . d | d : d : d . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r : r : r . m ||
+[A] | l-1 : l , : r . di ||
+[T] | f : f : l . s ||
+[B] | f-1 : f , : f . m ||
+
+--
+
+[S] | f : f : m . r ||
+[A] | r : d : t-1 . t-1 ||
+[T] | l : l : s . s ||
+[B] | r : r : s-1 . s-1 ||
+
+--
+
+[S] | m : - : s-1 . d ||
+[A] | d : - : s-1 . s-1 ||
+[T] | s : - : m . m ||
+[B] | d : - : d . d ||
+
+--
+
+[S] | m : m : r . d ||
+[A] | d : s-1 : l-1 . d ||
+[T] | s : m : f . s ||
+[B] | d : d : f-1 . m-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r : r : r . m ||
+[A] | d : t , : t-1 . t-1 ||
+[T] | l : s : s . s ||
+[B] | f-1 : s , : s-1 . s-1 ||
+
+--
+
+[S] | r . d : t-1 : l-1 ||
+[A] | l-1 . l-1 : s-1 : fi-1 ||
+[T] | fi . fi : r : d ||
+[B] | l-1 . l-1 : r-1 : r-1 ||
+
+--
+
+[S] | s-1 : - : s . f ||
+[A] | s-1 : - : s-1 . s-1 ||
+[T] | t-1 : - : r . r ||
+[B] | s-1 : - : t-1 . t-1 ||
+
+--
+
+[S] | m : s : f . m ||
+[A] | s-1 : d : d . d ||
+[T] | m : m : f . s ||
+[B] | d : d : l-1 . s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r : f : m . r ||
+[A] | d : d : t-1 . t-1 ||
+[T] | l : l : s . f ||
+[B] | f-1 : r , : s-1 . s-1 ||
+
+--
+
+[S] | d . s-1 : m : r ||
+[A] | l-1 . s-1 : s-1 : f-1 ||
+[T] | m . m : d : t-1 ||
+[B] | l-1 . m-1 : s-1 : s-1 ||
+
+--
+
+[S] | d : - ||
+[A] | m-1 : - ||
+[T] | d : - ||
+[B] | d-1 : - ||

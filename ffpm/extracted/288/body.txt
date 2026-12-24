@@ -1,0 +1,18 @@
+[S] | s-1 . s-1 : d . d ! m . m : m . m d . , r | d . l-1 : s-1 ! - s-1 . s-1 : t-1 . t-1 | r . r : r . r ||
+[A] | m-1 . m-1 : s-1 . s-1 ! d . d : d , d l-1 , si-1 | l-1 . f-1 : m-1 ! - f-1 . f-1 : s-1 . s-1 | t-1 . t-1 : t-1 . t-1 ||
+[T] | d . d : m . m ! s . s : s . s f . , f | f . t-1 : d ! - t-1 . t-1 : r . r | f . f : f . f ||
+[B] | d-1 . d-1 : d . d ! d . d : d . d f-1 . , f-1 | f-1 . r-1 : d-1 ! - s-1 . s-1 : s-1 . s-1 | s-1 . s-1 : s-1 . s-1 ||
+
+--
+
+[S] ! m . , m : m . r | d : - s-1 . s-1 ! d . d : m . m | m . m d . , r : d . l-1 ! s-1 : - ||
+[A] ! d . , d : t-1 . , t-1 | s-1 : - m-1 . m-1 ! s-1 . s-1 : d . d | d , d l-1 , si-1 : l-1 . f-1 ! m-1 : - ||
+[T] ! s . , s : s . f | m : - d . d ! m . m : s . s | s . s f . , f : f . t-1 ! d : - ||
+[B] ! s-1 . , s-1 : s-1 . s-1 | d : - d-1 . d-1 ! d . d : d . d | d . d f-1 . , f-1 : f-1 . r-1 ! d-1 : - ||
+
+--
+
+[S] | d . d : d . d ! d . r : m . d d . , t-1 | l-1 . t-1 : d ! - ||
+[A] | l-1 . l-1 : f-1 . f-1 ! s-1 . t-1 : d . s , s-1 . , s-1 | s-1 . s-1 : s-1 ! - ||
+[T] | m . m : r . r ! m . f : s . m m . , r | d . r : m ! - ||
+[B] | l-1 . l-1 : si-1 . si-1 ! s-1 . s-1 : s-1 . s , s-1 . , s-1 | s-1 . s-1 : d-1 ! - ||

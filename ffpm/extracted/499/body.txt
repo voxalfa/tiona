@@ -1,0 +1,119 @@
+[S] | s : s . l ! s . f : m . f ||
+[A] | d : d . d ! d . d : d . d ||
+[T] | m : m . f ! m . r : d . r ||
+[B] | d : d . d ! d . d : d . d ||
+
+--
+
+[S] | s : l ! r : - ||
+[A] | d : d ! t-1 : - ||
+[T] | m : f ! r : - ||
+[B] | d : f-1 ! s-1 : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | f : f . s ! f . m : r . m ||
+[A] | r : r . m ! r . d : t-1 . d ||
+[T] | s : s . s ! s . s : s . s ||
+[B] | s-1 : s-1 . s-1 ! s-1 . s-1 : s-1 . s-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | f : s ! m : . d ||
+[A] | r : t-1 ! d : . d ||
+[T] | s : s ! s : . ta ||
+[B] | s-1 : s-1 ! d : . m ||
+
+--
+
+[S] | d : d ! d+1 : - . l ||
+[A] | d : d ! d : - . d ||
+[T] | l : l ! s : - . l ||
+[B] | f : f ! m : - . f ||
+
+--
+
+[S] | l : l ! s : - . s ||
+[A] | t-1 : t-1 ! d : - . r ||
+[T] | f : f ! s : - . t ||
+[B] | r : r ! m : - . f ||
+
+--
+
+[S] | s . l : s . f ! m : r ||
+[A] | d . t-1 : d . r ! d : t-1 ||
+[T] | s . f : s . l ! s : f ||
+[B] | m . r : m . f ! s : s-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | d : - ! - : m . f ||
+[A] | d : - ! - : d . d ||
+[T] | m : - ! - : d . r ||
+[B] | d : - ! - : d . d ||
+
+--
+
+[S] | s : s . l ! ` s . f ` : ` m . f ` ||
+[A] | d : d . d ! d : d ||
+[T] | m : m . f ! ` m . r ` : ` d . r ` ||
+[B] | d : d . d ! d : d ||
+
+--
+
+[$] barline={double:3} | touches={fermata:2}
+
+[S] | s : l ! r : r . m ||
+[A] | d : d ! t , : t-1 . di ||
+[T] | m : f ! r : s . s ||
+[B] | d : f-1 ! s , : s-1 . s-1 ||
+
+--
+
+[S] | f : f . s ! ` f . m ` : ` r . m ` ||
+[A] | r : r . m ! ` r . d ` : ` t-1 . d ` ||
+[T] | s : s . s ! s : s ||
+[B] | s-1 : s-1 . s-1 ! s-1 : s-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | f : s ! m : . d ||
+[A] | r : t-1 ! d : . d ||
+[T] | s : s ! s : . ta ||
+[B] | s-1 : s-1 ! d : . m ||
+
+--
+
+[S] | d : d ! d+1 : - . l ||
+[A] | d : d ! d : - . d ||
+[T] | l : l ! s : - . l ||
+[B] | f : f ! m : - . f ||
+
+--
+
+[S] | l : l ! s - . s : ||
+[A] | t-1 : t-1 ! d - . r : ||
+[T] | f : f ! s - . t : ||
+[B] | r : r ! m : - . f ||
+
+--
+
+[S] | s . l : s . f ! m : r ||
+[A] | d . t-1 : d . r ! d : t-1 ||
+[T] | s . f : s . l ! s : f ||
+[B] | m . r : m . f ! s : s-1 ||
+
+--
+
+[S] | d : - ! - : - ||
+[A] | d : - ! - : - ||
+[T] | m : - ! - : - ||
+[B] | d : - ! - : - ||

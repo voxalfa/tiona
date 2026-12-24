@@ -1,0 +1,99 @@
+[#] title="HE, TONGA HO ANTSIKA"
+[#] author="J. Andrianaivoravelona, 1835 - 1897"
+[#] composer={"M. T eschner, 1584 - 1635", "Nar. J.S. Bach, 1685 - 1750"}
+[#] meter="7.6.7.6.D"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={96} | voices={S,A,T,B}
+
+---
+
+[S] ! d : - | s : s ! l : t ||
+[A] ! d : - | r : m ! f : f ||
+[T] ! m : - | s : d+1 ! d+1 : r+1 ||
+[B] ! d : - | t : d ! f : r ||
+
+--
+
+[$] barline={double:3}
+
+[S] | d+1 : - ! d+1 : m+1 ||
+[A] | ` m : f ` ! m : s ||
+[T] | ` s : l ` ! s : d+1 ||
+[B] | d : - ! d : d ||
+
+--
+
+[S] | r+1 : d+1 ! d+1 : t ||
+[A] | s : m ! r : r ||
+[T] | t : d+1 ! l : s ||
+[B] | s : l ! f : s-1 ||
+
+--
+
+[$] jump={DC:1}
+
+[S] | d+1 : - ! : d+1 ||
+[A] | m : - ! : m ||
+[T] | s : - ! : s-1 ||
+[B] | d : - ! : d ||
+
+--
+
+[S] | m+1 : m+1 ! r+1 : d+1 ||
+[A] | s : m ! s : s . fi ||
+[T] | d+1 : d+1 ! t : d+1 ||
+[B] | d : d ! s : l ||
+
+--
+
+[$] barline={double:3}
+
+[S] | t : - ! s : s ||
+[A] | s : - ! s : m ||
+[T] | r+1 : - ! t : t ||
+[B] | s : - ! s : m ||
+
+--
+
+[S] | d+1 : t ! l : l ||
+[A] | m : m ! m : r ||
+[T] | l : s ! s : fi ||
+[B] | l-1 : t-1 ! d : r ||
+
+--
+
+[S] | s : - ! : s ||
+[A] | t-1 : - ! : r ||
+[T] | s : - ! : s ||
+[B] | s-1 : - ! : t-1 ||
+
+--
+
+[S] | m : s ! l : s ||
+[A] | d : d ! d : m ||
+[T] | s : s ! f : d+1 ||
+[B] | d : m ! f : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : - ! m : s ||
+[A] | r : - ! d : d ||
+[T] | ` d+1 : t ` ! d+1 : m ||
+[B] | s : - ! d : d ||
+
+--
+
+[S] | f : m ! r : r ||
+[A] | d : d ! d : t-1 ||
+[T] | f : s ! l : s . , f ||
+[B] | l-1 : s-1 ! f-1 : s-1 ||
+
+--
+
+[S] | d : - ||
+[A] | d : - ||
+[T] | m : - ||
+[B] | d : - ||

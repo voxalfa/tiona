@@ -1,0 +1,127 @@
+[#] title="IRIKO E, RY JESO"
+[#] author="J. Andrianaivoravelona 1835 - 1897"
+[#] composer="(Sullivan, 578)"
+[#] meter="7.6.8.6.D"
+[#] language="mg"
+
+[$] key={E} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] : ` m . f ` | s : d+1 ! d+1 : t ||
+[A] : ` d . t-1 ` | d : d ! d : d ||
+[T] : s | s : m ! f : s ||
+[B] : ` d . r ` | m : d ! r : m ||
+
+--
+
+[$] barline={double:3}
+
+[S] | t : l ! - : s ||
+[A] | d : d ! - : d ||
+[T] | f : f ! - : s ||
+[B] | f : f ! - : m ||
+
+--
+
+[S] | f : - . m ! f : s ||
+[A] | d : - . d ! t-1 : t-1 ||
+[T] | l : - . l ! s : s ||
+[B] | r : - . r ! s-1 : s-1 ||
+
+--
+
+[S] | m : - ! - : m ||
+[A] | d : - ! - : d ||
+[T] | s : - ! - : s ||
+[B] | d : - ! - : d ||
+
+--
+
+[S] | m : r ! d : s ||
+[A] | t-1 : t-1 ! d : d ||
+[T] | s : s ! s : s ||
+[B] | s : f ! m : m ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : f ! f : m ||
+[A] | t-1 : t-1 ! t-1 : d ||
+[T] | s : s ! s : s ||
+[B] | r : r ! r : d ||
+
+--
+
+[S] | r : l-1 ! t-1 : d ||
+[A] | l-1 : l-1 ! l-1 : fi-1 ||
+[T] | f : - . m ! r : r ||
+[B] | f-1 : f-1 ! fi-1 : r-1 ||
+
+--
+
+[S] | t-1 : - ! - : r ||
+[A] | s-1 : - ! - : t-1 ||
+[T] | r : - ! - : s ||
+[B] | s-1 : - ! - : s ||
+
+--
+
+[S] | r : - . r ! r : m ||
+[A] | l-1 : - . l-1 ! r : di ||
+[T] | l : - . l-1 ! l : l ||
+[B] | f : - . f ! f : m ||
+
+--
+
+[$] barline={double:3}
+
+[S] | f : f ! - : f ||
+[A] | r : r ! - : r ||
+[T] | l : l ! - : l ||
+[B] | r : r ! - : r ||
+
+--
+
+[S] | d : - . d ! d : r ||
+[A] | l-1 : - . l-1 ! d : l-1 ||
+[T] | l : - . l ! l : l ||
+[B] | f : - . f ! f : f ||
+
+--
+
+[S] | m : - ! - : f ||
+[A] | t-1 : - ! - : t ||
+[T] | si : - ! - : s ||
+[B] | m : - ! - : r ||
+
+--
+
+[S] | m : s ! d+1 : t ||
+[A] | d : d ! d : d ||
+[T] | s : m ! s : s ||
+[B] | d : d ! m-1 : m-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | t : l ! l : s ||
+[A] | d : d ! d : di ||
+[T] | s : f ! f : m ||
+[B] | f-1 : f-1 ! f-1 : l-1 ||
+
+--
+
+[S] | f : l-1 ! t-1 : r ||
+[A] | r : l-1 ! s-1 : s-1 ||
+[T] | r : r ! f : f ||
+[B] | r-1 : f-1 ! s-1 : s-1 ||
+
+--
+
+[S] | d : - ! - ||
+[A] | s-1 : - ! - ||
+[T] | m : - ! - ||
+[B] | d : - ! - ||

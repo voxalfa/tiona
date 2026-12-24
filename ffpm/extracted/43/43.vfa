@@ -1,0 +1,101 @@
+[#] title="MANENOA, RY FARARA"
+[#] author="Maintimolaly"
+[#] composer="(St Albans)"
+[#] meter="8.7.8.7.4.7"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] | m : - . f ! r : s ||
+[A] | d : - . d ! r : t-1 ||
+[T] | s : - . l ! s : s ||
+[B] | d : - . l-1 ! t-1 : s-1 ||
+
+--
+
+[S] | d : r ! t-1 : d ||
+[A] | d : l-1 ! s-1 : s-1 ||
+[T] | m : f ! r : m ||
+[B] | l-1 : f-1 ! s-1 : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | f : m ! l : s ||
+[A] | d : d ! d : d ||
+[T] | f : s ! l : m ||
+[B] | l-1 : d ! f : m ||
+
+--
+
+[S] | f : m ! ` m : r ` ||
+[A] | ` l-1 . t-1 ` : d ! ` d : t-1 ` ||
+[T] | f : s ! s : - ||
+[B] | r : d ! s-1 : - ||
+
+--
+
+[S] | m : - . f ! r : s ||
+[A] | d : d ! t-1 : t-1 ||
+[T] | s : - . l ! s : s ||
+[B] | d : - . f-1 ! s-1 : m-1 ||
+
+--
+
+[S] | d : r ! t-1 : d ||
+[A] | l-1 : l-1 ! s-1 : d ||
+[T] | m : r ! r : s ||
+[B] | l-1 : fi-1 ! ` s-1 . f-1 ` : m , ||
+
+--
+
+[$] barline={double:0}
+
+[S] | f : m ! ` r . fi ` : ` s . l ` ||
+[A] | ` d . r ` : d ! ` r . d ` : ` r . l-1 ` ||
+[T] | ` l . s ` : s ! ` s . l ` : ` s . m ` ||
+[B] | ` l-1 . t-1 ` : d ! ` t-1 . l-1 ` : ` t-1 . d ` ||
+
+--
+
+[S] | s : fi ! s : - ||
+[A] | l-1 . t-1 : d ! t-1 : - ||
+[T] | r : - ! r : - ||
+[B] | r : r-1 ! s-1 : - ||
+
+--
+
+[S] | m : - . f ! ` r . d ` : r ||
+[A] | d : - . d ! ` t-1 . l-1 ` : t-1 ||
+[T] | m : - . l ! s : s ||
+[B] | d : f-1 ! s-1 : s-1 ||
+
+--
+
+[$] mark={S:0}
+
+[S] | f : - . s ! ` m . r ` : m ||
+[A] | r : - . t-1 ! ` d . t-1 ` : d ||
+[T] | l-1 : - . s ! s : s ||
+[B] | r : s-1 ! d : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | s : - . l ! s : ` f . m ` ||
+[A] | d : d ! d : d ||
+[T] | m : ri ! m : l ||
+[B] | d : fi-1 ! s-1 : ` l-1 . d ` ||
+
+--
+
+[$] jump={DS}
+
+[S] | m : r ! d : - ||
+[A] | d : t-1 ! d : - ||
+[T] | s : - . f ! m : - ||
+[B] | s-1 : s-1 ! d : - ||

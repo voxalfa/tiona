@@ -1,0 +1,127 @@
+[#] title="RY JEHOVAH TOMPON'AINA"
+[#] author="Noasy Naivojaona, 1895 - 1962"
+[#] composer="Noasy Naivojaona, 1895 - 1962"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] | m : s ! l : s ||
+[A] | d : m ! f : m ||
+[T] | s : d+1 ! d+1 : d+1 ||
+[B] | d : d ! d : d ||
+
+--
+
+[S] | d+1 : - . l ! s : m ||
+[A] | m : - . d ! d : d ||
+[T] | s : - . f ! s : s ||
+[B] | d : - . f ! m : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | d : r ! m : l ||
+[A] | s-1 : t-1 ! d : d ||
+[T] | m : s ! s : f ||
+[B] | d : s-1 ! d : f ||
+
+--
+
+[S] | s : m ! r : - ||
+[A] | d : d ! t-1 : - ||
+[T] | s : s ! s : - ||
+[B] | m : d ! s-1 : - ||
+
+--
+
+[S] | m : s ! l : s ||
+[A] | d : m ! f : r ||
+[T] | s : d+1 ! d+1 : t ||
+[B] | d : d ! f : f ||
+
+--
+
+[S] | d+1 : - . s ! t : l ||
+[A] | s : - . s ! s : f ||
+[T] | d+1 : - . d+1 ! d+1 : d+1 ||
+[B] | m : - . m ! f : f ||
+
+--
+
+[$] barline={double:0}
+
+[S] | s : f ! m : d ||
+[A] | m : d ! d : l-1 ||
+[T] | d+1 : l ! s : m ||
+[B] | d : f-1 ! s-1 : l-1 ||
+
+--
+
+[S] | r : m ! d : - ||
+[A] | t-1 : t-1 ! s-1 : - ||
+[T] | f : s ! m : - ||
+[B] | s-1 : s-1 ! d : - ||
+
+--
+
+[S] | r : s ! f : r ||
+[A] | t-1 : t-1 ! r : t-1 ||
+[T] | s : s ! s : s ||
+[B] | s-1 : s-1 ! s-1 : s-1 ||
+
+--
+
+[S] | l : - . s ! s : m ||
+[A] | d : - . d ! d : d ||
+[T] | f : - . m ! m : s ||
+[B] | d : - . d ! d : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | s : fi ! s : l ||
+[A] | t-1 : d ! r : ` r . d ` ||
+[T] | s : l ! s : fi ||
+[B] | r : d ! ` t-1 . d ` : r ||
+
+--
+
+[S] | s : - ! - : - ||
+[A] | t-1 : - ! - : - ||
+[T] | s : - ! - : - ||
+[B] | s-1 : - ! - : - ||
+
+--
+
+[S] | d+1 : - . s ! t : l ||
+[A] | d : - . d ! s : f ||
+[T] | s : - . d+1 ! d+1 : d+1 ||
+[B] | m : - . m ! f : f ||
+
+--
+
+[S] | s : - . f ! m : d ||
+[A] | m : - . d ! t-1 : l-1 ||
+[T] | d+1 : - . l ! s : m ||
+[B] | d : - . d ! s-1 : l-1 ||
+
+--
+
+[$] barline={double:0}
+
+[S] | r : f ! m : r ||
+[A] | d : d ! d : t-1 ||
+[T] | f : r ! s : f ||
+[B] | f-1 : r-1 ! s-1 : s-1 ||
+
+--
+
+[S] | d : - ! - : - ||
+[A] | s-1 : - ! - : - ||
+[T] | m : - ! - : - ||
+[B] | d : - ! - : - ||

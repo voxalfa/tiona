@@ -1,0 +1,67 @@
+[#] title="IZAHAY ANKIZY"
+[#] author={"Ramino, 1869 - 1943", "Te-hidera Anao, Ry Jeso Mpamonjy!", "Ka henoy izao.", "Izahay izao;", "Hira mifamaly, Tianay hatao.", "Hankalaza Anao;", "Hira lalandava", "Satrinay hatao.", "T . Rowlands, 1852 - 1921"}
+[#] composer={"S. Baring- Gould, 1834 - 1924", "Jeso Tomponay, Faly sady ravo", "Raha hatoninay.", "Mi araka aminao", "Nefa mavomavo", "Ka antsoy izao.", "I zay trotroinao;", "Na kamboty aza, Tonga zanakao.", "S. Baring- Gould, 1834 - 1924"}
+[#] meter="6.5.6.5"
+[#] language="mg"
+
+[$] key={Ab} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] | m : m ! f : f ||
+[A] | s-1 : s-1 ! l-1 : d ||
+[T] | d : d ! d : d ||
+[B] | d-1 : d-1 ! l-1 : l-1 ||
+
+--
+
+[S] | s : - ! m : - ||
+[A] | t-1 : - ! s-1 : - ||
+[T] | r : - ! m : - ||
+[B] | s-1 : - ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | f : f ! m : m ||
+[A] | l-1 : l-1 ! s-1 : s-1 ||
+[T] | d : d ! d : d ||
+[B] | f-1 : f-1 ! d-1 : d-1 ||
+
+--
+
+[S] | r : - ! - : - ||
+[A] | s-1 : - ! - : - ||
+[T] | t-1 : - ! - : - ||
+[B] | s-1 : - ! - : - ||
+
+--
+
+[S] | m : m ! r : d ||
+[A] | s-1 : s-1 ! s-1 : s-1 ||
+[T] | t-1 : t-1 ! t-1 : d ||
+[B] | m-1 : m-1 ! s-1 : l-1 ||
+
+--
+
+[S] | f : - ! m : - ||
+[A] | l-1 : - ! s-1 : - ||
+[T] | d : - ! d : - ||
+[B] | f-1 : - ! d-1 : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : m ! r : r ||
+[A] | l-1 : s-1 ! l-1 : ` s-1 . f-1 ` ||
+[T] | d : d ! d : t-1 ||
+[B] | l-1 : m-1 ! f-1 : s-1 ||
+
+--
+
+[S] | d : - ! - : - ||
+[A] | m-1 : - ! - : - ||
+[T] | d : - ! - : - ||
+[B] | d-1 : - ! - : - ||

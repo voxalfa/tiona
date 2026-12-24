@@ -1,0 +1,97 @@
+[#] title="RY JESO TOMPO VELONA"
+[#] author="J.A. Hooulder, 1844 - 1932"
+[#] composer="H.C. Zeuner, 1795 - 1857 (Manaraka ny famankian-teny fahadimy)"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={C} | time={2,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] : s | l . t : d+1 . l ||
+[A] : m | f . s : s . f ||
+[T] : d+1 | d+1 . r+1 : d+1 . d+1 ||
+[B] : d | f . r : m . f ||
+
+--
+
+[S] | s : f ||
+[A] | m : r ||
+[T] | d+1 : t ||
+[B] | s : s-1 ||
+
+--
+
+[$] barline={double:1} | touches={fermata:0}
+
+[S] | m : m+1 ||
+[A] | d : s ||
+[T] | s : d+1 ||
+[B] | d : d+1 ||
+
+--
+
+[S] | r+1 . t : d+1 . r+1 ||
+[A] | s . s : fi . s ||
+[T] | r+1 . r+1 : r+1 . r+1 ||
+[B] | t . s : l . t ||
+
+--
+
+[S] | d+1 : l ||
+[A] | l : fi ||
+[T] | m+1 : r+1 ||
+[B] | l : r ||
+
+--
+
+[S] | t : - . t ||
+[A] | s : - . s ||
+[T] | r+1 : - . r+1 ||
+[B] | s : - . s ||
+
+--
+
+[S] | d+1 : l ||
+[A] | m : f ||
+[T] | d+1 : d+1 ||
+[B] | l : f ||
+
+--
+
+[S] | s . m : f . s ||
+[A] | m . d : r . m ||
+[T] | d+1 . d+1 : d+1 . d+1 ||
+[B] | d . d : d . d ||
+
+--
+
+[$] barline={double:1} | touches={fermata:0}
+
+[S] | l : r+1 ||
+[A] | f : l ||
+[T] | d+1 : f+1 ||
+[B] | f : r ||
+
+--
+
+[S] | t . t : d+1 . l ||
+[A] | s . s : s . f ||
+[T] | r+1 . r+1 : d+1 . d+1 ||
+[B] | s . f : m . f ||
+
+--
+
+[S] | s : s ||
+[A] | m : r ||
+[T] | d+1 : t ||
+[B] | s : s-1 ||
+
+--
+
+[$] touches={fermata:0}
+
+[S] | s ||
+[A] | m ||
+[T] | d+1 ||
+[B] | d ||

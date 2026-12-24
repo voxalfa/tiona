@@ -1,0 +1,99 @@
+[#] title="TOMPO O, OVAY NY FOKO"
+[#] author="G. Cousins, 1842 - 1926"
+[#] composer="Nar. G.C. Stebbins, 1846 - 1959"
+[#] meter="8.7.8.7.8.7"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={112} | voices={S,A,T,B}
+
+---
+
+[S] | m : - . ri ! m : d ||
+[A] | d : - . d ! d : d ||
+[T] | s : - . fi ! s : m ||
+[B] | d : - . d ! d : d ||
+
+--
+
+[S] | s : - . fi ! s : m ||
+[A] | d : - . d ! d : d ||
+[T] | m : - . ri ! m : s ||
+[B] | d : - . d ! d : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | r : - . di ! r . f : m . , r ||
+[A] | t-1 : - . ta-1 ! t-1 . t-1 : d . , t-1 ||
+[T] | f : - . m ! f . r : s . , f ||
+[B] | s-1 : - . s-1 ! s-1 . s-1 : s-1 . , s-1 ||
+
+--
+
+[$] jump={DC:3}
+
+[S] | d : - ! - : - ||
+[A] | d : - ! - : - ||
+[T] | m : - ! - : - ||
+[B] | d : - ! - : - ||
+
+--
+
+[S] | l : - . si ! l : f ||
+[A] | d : - . d ! d : d ||
+[T] | f : - . m ! f : r ||
+[B] | f : - . f ! f : l-1 ||
+
+--
+
+[S] | s : - . fi ! s : m ||
+[A] | d : - . d ! d : d ||
+[T] | m : - . ri ! m : s ||
+[B] | d : - . d ! d : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | l : - . s ! f . m : r . , d ||
+[A] | d : - . d ! t-1 . d : s-1 . , fi-1 ||
+[T] | f : - . s ! s . s : s . , r ||
+[B] | f : - . m ! r . d : t-1 . , l-1 ||
+
+--
+
+[S] | ` t-1 : - ! s : f ` ||
+[A] | ` s-1 : - ! t-1 : r ` ||
+[T] | ` r : - ! s ` : - ||
+[B] | s-1 : - ! - : - ||
+
+--
+
+[S] | m : - . ri ! m : d ||
+[A] | d : - . d ! d : d ||
+[T] | s : - . fi ! s : m ||
+[B] | d : - . d ! d : d ||
+
+--
+
+[S] | s : - . fi ! s : m ||
+[A] | d : - . d ! d : d ||
+[T] | m : - . ri ! m : s ||
+[B] | d : - . d ! d : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | r : - . di ! r . f : m . , r ||
+[A] | t-1 : - . ta-1 ! t-1 . t-1 : d . , t-1 ||
+[T] | f : - . m ! f . r : s . , f ||
+[B] | s-1 : - . s-1 ! s-1 . s-1 : s-1 . , s-1 ||
+
+--
+
+[S] | d : - ! - : - ||
+[A] | d : - ! - : - ||
+[T] | m : - ! - : - ||
+[B] | d : - ! - : - ||

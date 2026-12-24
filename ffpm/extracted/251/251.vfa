@@ -1,0 +1,97 @@
+[#] title="RY JESO ZANA-JANAHARY"
+[#] author={"J. Allen, 1734 - 1804", "Nad. J. Johnson, 1864 - 1916"}
+[#] composer="L.M. Lindeman, 1812 - 1887"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] : s | m : d ! m : r ||
+[A] : t-1 | d : d ! d : t-1 ||
+[T] : r | m : s ! s : s ||
+[B] : s-1 | d : m ! s : s-1 ||
+
+--
+
+[S] | f : m ! r : - ||
+[A] | l-1 : s-1 ! l-1 : - ||
+[T] | ` d . r ` : m ! ` f : l-1 ` ||
+[B] | ` l-1 . t-1 ` : d ! f-1 : - ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m : - ! : d ||
+[A] | si-1 : - ! : l-1 ||
+[T] | t-1 : - ! : l-1 ||
+[B] | m-1 : - ! : f-1 ||
+
+--
+
+[S] | t-1 : d ! r : s ||
+[A] | s-1 : s-1 ! t-1 : d ||
+[T] | f : m ! s : s ||
+[B] | s-1 : d ! f : m ||
+
+--
+
+[S] | l : - ! t : - ||
+[A] | d : - ! r : - ||
+[T] | s : - ! fi : - ||
+[B] | r : - ! r : - ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : - ! : r ||
+[A] | t-1 : - ! : t-1 ||
+[T] | r : - ! : s ||
+[B] | s-1 : - ! : s-1 ||
+
+--
+
+[S] | f : m ! r : d ||
+[A] | t-1 : d ! l-1 : l-1 ||
+[T] | f : s ! f : ri ||
+[B] | r : d ! f-1 : fi-1 ||
+
+--
+
+[S] | t-1 : l ! s : - ||
+[A] | s-1 : f ! m : - ||
+[T] | r : r ! ` m : ta ` ||
+[B] | s-1 : t-1 ! d : - ||
+
+--
+
+[$] barline={double:3}
+
+[S] | l : - ! : s ||
+[A] | d : - ! : t-1 ||
+[T] | l : - ! : f ||
+[B] | f : - ! : r ||
+
+--
+
+[S] | m : s ! d+1 : d ||
+[A] | d : r ! d : d ||
+[T] | s : r ! m : f ||
+[B] | d : t-1 ! l-1 : l-1 ||
+
+--
+
+[S] | m : - ! r : - ||
+[A] | d : - ! t-1 : - ||
+[T] | s : - ! f : - ||
+[B] | s-1 : - ! s-1 : - ||
+
+--
+
+[S] | d : - ! - ||
+[A] | d : - ! - ||
+[T] | m : - ! - ||
+[B] | d : - ! - ||

@@ -1,0 +1,73 @@
+[#] title="ILAY ORA TAO GETSEMANE"
+[#] author={"E.P. Hammond, 1831 -1910", "Nad. A. Valen 1844 - 1906"}
+[#] composer={"Asa Hull, 1850 - 1900", "eo ho eo"}
+[#] meter="C.M.D"
+[#] language="mg"
+
+[$] key={F} | time={3,4} | tempo={80} | voices={S,A,T,B}
+
+---
+
+[$] dynamics={p:0} | touches={fermata:2}
+
+[S] : m | m . , r : r : f ||
+[A] : d | d . , t-1 : t-1 : r ||
+[T] : s | s . , s : s : s ||
+[B] : d | d . , s-1 : s-1 : s-1 ||
+
+--
+
+[$] barline={double:2} | dynamics={f:2} | touches={fermata:1}
+
+[S] | f . , m : m : s ||
+[A] | r . , d : d : m ||
+[T] | s . , s : s : d+1 ||
+[B] | t-1 . d : d : d ||
+
+--
+
+[S] | s . , m : d : m ||
+[A] | m . , d : s-1 : d ||
+[T] | d+1 . , s : s : s ||
+[B] | d . , d : m : d ||
+
+--
+
+[S] | r : - : m ||
+[A] | t-1 : - : d ||
+[T] | s : - : s ||
+[B] | s-1 : - : d ||
+
+--
+
+[$] dynamics={p:0}
+
+[S] | f . s : l : - . l ||
+[A] | d . d : d : - . d ||
+[T] | f . m : f : - . f ||
+[B] | l-1 . s-1 : f-1 : - . f-1 ||
+
+--
+
+[$] barline={double:2} | touches={fermata:1}
+
+[S] | l . s : s : m ||
+[A] | d . d : d : d ||
+[T] | f . m : m : m ||
+[B] | d . d : d : d ||
+
+--
+
+[S] | s : - . s : f . r ||
+[A] | t-1 : - . t-1 : t-1 . t-1 ||
+[T] | r : - . r : s . f ||
+[B] | s-1 : - . s-1 : s-1 . s-1 ||
+
+--
+
+[$] jump={DC:1}
+
+[S] | d : - ||
+[A] | d : - ||
+[T] | m : - ||
+[B] | d : - ||

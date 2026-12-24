@@ -1,0 +1,93 @@
+[S] : m . r | d : d : m . s ||
+[A] : d . t-1 | d : d : d . d ||
+[T] : s . f | m : m : s . m ||
+[B] : d . d | d : d : d . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r : r : m . s ||
+[A] | t-1 : t , : d . m ||
+[T] | s : s : s . d+1 ||
+[B] | s-1 : s , : d . d ||
+
+--
+
+[S] | l : s : m . r ||
+[A] | f : m : d . t-1 ||
+[T] | d+1 : d+1 : s . f ||
+[B] | d : d : s-1 . s-1 ||
+
+--
+
+[$] jump={DC:1}
+
+[S] | d : - : s . l , t ||
+[A] | d : - : s . f ||
+[T] | m : - : s . s ||
+[B] | d : - : m . r ||
+
+--
+
+[S] | d+1 : t : l . s ||
+[A] | m : s : f . m ||
+[T] | s : d+1 : d+1 . d+1 ||
+[B] | d : d : d . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | ` l . s ` : m : s . l , t ||
+[A] | ` f . m ` : d : m . f ||
+[T] | d+1 : d : s . s ||
+[B] | d : d : m . r ||
+
+--
+
+[S] | d+1 : t : l . s ||
+[A] | m : s : f . f ||
+[T] | s : d+1 : d+1 . t ||
+[B] | d : m : f . s ||
+
+--
+
+[S] | d+1 : - : m . r ||
+[A] | m : - : d . t-1 ||
+[T] | d+1 : - : s . f ||
+[B] | d : - : d . d ||
+
+--
+
+[$] mark={S:0}
+
+[S] | d : d : m . s ||
+[A] | d : d : d . d ||
+[T] | m : m : s . m ||
+[B] | d : d : d . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r : r : m . s ||
+[A] | t-1 : t , : d . m ||
+[T] | s : s : s . d+1 ||
+[B] | s-1 : s , : d . d ||
+
+--
+
+[S] | l : s : m . r ||
+[A] | f : m : d . t-1 ||
+[T] | d+1 : d+1 : s . f ||
+[B] | d : d : s-1 . s-1 ||
+
+--
+
+[$] jump={DS}
+
+[S] | d : - ||
+[A] | d : - ||
+[T] | m : - ||
+[B] | d : - ||

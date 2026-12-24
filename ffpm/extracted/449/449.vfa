@@ -1,0 +1,131 @@
+[#] title="INJAY REKO, TOMPO O"
+[#] author={"L. Hartsough, 1828 - 1919", "Nad. J. Andrianaivoravelona, 1877 -1961"}
+[#] composer="L. Hartsough, 1828 - 1919"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] : ` d . m ` | s : - . m : r . d ||
+[A] : d | m : - . d : t-1 . d ||
+[T] : ` m . s ` | d+1 : - . s : s . s ||
+[B] : d | d : - . d : d . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d : - : d ||
+[A] | d : - : d ||
+[T] | m : - : m ||
+[B] | d : - : d ||
+
+--
+
+[S] | r : - . f : l . s ||
+[A] | t-1 : - . r : f . m ||
+[T] | s : - . l : d+1 . d+1 ||
+[B] | s-1 : - . s-1 : d . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | m : - : s ||
+[A] | d : - : m ||
+[T] | s : - : s ||
+[B] | d : - : d ||
+
+--
+
+[S] | d+1 : - . t : l . s ||
+[A] | m : - . s : f . m ||
+[T] | s : - . s : d+1 . d+1 ||
+[B] | d : - . d : d . d ||
+
+--
+
+[$] barline={double:2} | touches={fermata:1}
+
+[S] | l . s : m : d ||
+[A] | f . m : d : d ||
+[T] | d+1 . d+1 : s : m ||
+[B] | d . d : d : d ||
+
+--
+
+[S] | r : - . d : m . r ||
+[A] | t-1 : - . s-1 : d . t-1 ||
+[T] | s : - . m : s . f ||
+[B] | s-1 : - . s-1 : s-1 . s-1 ||
+
+--
+
+[S] | d : - : ||
+[A] | d : - : ||
+[T] | m : - : ||
+[B] | d : - : ||
+
+--
+
+[$] barline={double:0}
+
+[S] | d+1 : - . t : l . s ||
+[A] | m : - . m : f . m ||
+[T] | s : - . s : d+1 . d+1 ||
+[B] | d : - . d : d . d ||
+
+--
+
+[S] | l : - : - ||
+[A] | f : - : - ||
+[T] | d+1 : - : - ||
+[B] | d : - : - ||
+
+--
+
+[S] | s : - , m r , d ||
+[A] | m : - , d t-1 , d ||
+[T] | d+1 : - , s s , m ||
+[B] | d : - , d s-1 , s-1 ||
+
+--
+
+[S] : r | - : - ||
+[A] : t-1 | - : - ||
+[T] : s | - : - ||
+[B] : s-1 | - : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] : s | - . l : m . r ||
+[A] : d | - . d : d . t-1 ||
+[T] : m | - . f : s . s ||
+[B] : d | - . d : d . d ||
+
+--
+
+[$] barline={double:2} | touches={fermata:1}
+
+[S] : d . r | m : d ||
+[A] : d . t-1 | d : d ||
+[T] : m . s | s : m ||
+[B] : d . d | d : d ||
+
+--
+
+[S] : r | - . d : m . r ||
+[A] : t-1 | - . s-1 : d . t-1 ||
+[T] : s | - . m : s . f ||
+[B] : s-1 | - . s-1 : s-1 . s-1 ||
+
+--
+
+[S] : d | - ||
+[A] : d | - ||
+[T] : m | - ||
+[B] : d | - ||

@@ -1,0 +1,66 @@
+[#] title="NY LAPAN'ANDRIAMANITRA"
+[#] composer="(Mively in-efatra isam-bara)"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={D} | time={12,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[$] mark={S:0}
+
+[S] : s | m : m : m ! ` f : m ` : f ! s : - : d+1 ! l : - : l ||
+[A] : s | d : d : d ! ` r : d ` : r ! m : - : m ! f : - : f ||
+[T] : s | s : s : s ! ` l : s ` : t ! d+1 : - : d+1 ! d+1 : - : l ||
+[B] : s-1 | d : d : d ! d : - : d ! d : - : d ! f : - : r ||
+
+--
+
+[S] | s : - : s ! f : m : r ! m : - : m ! ` m : s ` : f ||
+[A] | d : - : d ! t-1 : t-1 : t-1 ! d : - : d ! ` d : m ` : r ||
+[T] | m : - : m ! r : s : f ! s : - : s ! ` s : t ` : l ||
+[B] | s-1 : - : s-1 ! s-1 : s-1 : s-1 ! d : - : d ! ` d : m ` : r ||
+
+--
+
+[S] | m : - : m ! ` f : m ` : f ! s : - : d+1 ! l : - : l ||
+[A] | d : - : d ! ` r : d ` : r ! m : - : m ! f : - : f ||
+[T] | s : - : s ! ` l : s ` : t ! d+1 : - : d+1 ! d+1 : - : l ||
+[B] | d : - : d ! d : - : d ! d : - : d ! f : - : r ||
+
+--
+
+[S] | s : - : s ! f : m : r ! m : - : m ! m : - : s ||
+[A] | d : - : d ! t-1 : t-1 : t-1 ! d : - : d ! d : - : d ||
+[T] | m : - : m ! r : s : f ! s : - : s ! s : - : s ||
+[B] | s-1 : - : s-1 ! s-1 : s-1 : s-1 ! d : - : d ! d : - : s ||
+
+--
+
+[S] | t : - : d+1 ! ` r+1 : d+1 ` : t ! l : - : f ! l : - : f ||
+[A] | s : - : l ! ` t : l ` : s ! f : - : d ! f : - : f ||
+[T] | r+1 : - : d+1 ! ` t : d+1 ` : r+1 ! d+1 : - : r+1 ! d+1 : - : l ||
+[B] | s : - : s ! s : - : s ! f : - : f ! f : - : f ||
+
+--
+
+[S] | l : - : t ! ` d+1 : t ` : l ! s : - : m ! s : - : m ||
+[A] | f : - : s ! ` l : s ` : f ! m : - : d ! m : - : d ||
+[T] | d+1 : - : r+1 ! r+1 : - : t ! d+1 : - : s ! d+1 : - : s ||
+[B] | f : - : f ! f : - : f ! d : - : d ! m : - : d ||
+
+--
+
+[S] | s : s : l ! ` t : l ` : s ! f : - : r ! f : - : r ||
+[A] | d : m : m ! ` s : f ` : m ! r : - : l-1 ! t-1 : - : l-1 ||
+[T] | m : s : d+1 ! ` r+1 : d+1 ` : t ! s : - : r ! f : - : r ||
+[B] | d : d : m ! s : - : s ! s-1 : - : s-1 ! s-1 : - : s-1 ||
+
+--
+
+[$] barline={double:11} | jump={DS:11}
+
+[S] | f : - : s ! ` l : s ` : f ! m : - : m ! ` m : s ` : f ||
+[A] | r : - : m ! ` f : m ` : r ! d : - : d ! ` d : m ` : r ||
+[T] | s : - : s ! s : - : l ! s : - : s ! ` s : t ` : l ||
+[B] | s-1 : - : s-1 ! ` s-1 : l-1 ` : t-1 ! d : - : d ! ` d : m ` : s-1 ||

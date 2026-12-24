@@ -1,0 +1,67 @@
+[#] title="ANDRIAMANITRA TOMPO Ô !"
+[#] author="Anglikana (Litany for Children)"
+[#] composer={"Fizarana I", "J.J. Dykes, 1823 - 1876"}
+[#] meter="7.7.7.7"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] | m : - . m ! r : m ||
+[A] | d : - . d ! d : d ||
+[T] | s : - . s ! f : s ||
+[B] | d : - . d ! d : d ||
+
+--
+
+[S] | f : s . l ! s : - ||
+[A] | d : d ! d : - ||
+[T] | l : s . f ! m : - ||
+[B] | d : d ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | s : l . s ! m : d ||
+[A] | d : d ! d : d ||
+[T] | d+1 : d+1 ! s : s ||
+[B] | m : ` f . m ` ! d : m ||
+
+--
+
+[S] | m : - . r ! r : - ||
+[A] | d : - . d ! t-1 : - ||
+[T] | s : - . l ! s : - ||
+[B] | s : - . fi ! s : - ||
+
+--
+
+[S] | m : - . r ! ` m . f ` : s ||
+[A] | d : - . t-1 ! ` d . r ` : m ||
+[T] | s : - . s ! s : s ||
+[B] | d : - . f ! ` m . r ` : d ||
+
+--
+
+[S] | l : d+1 ! ` t : l ` ||
+[A] | f : f ! ` t-1 : d . r ` ||
+[T] | f : l ! ` s : l . t ` ||
+[B] | f-1 : f ! f : - ||
+
+--
+
+[$] barline={double:0} | dynamics={p:0}
+
+[S] | ` s : m ` ! s : - . f ||
+[A] | ` m : d ` ! m : - . r ||
+[T] | ` d+1 : s ` ! l : - . l ||
+[B] | ` d : d ` ! f-1 : - . f-1 ||
+
+--
+
+[S] | m : - . r ! d : - ||
+[A] | d : - . t-1 ! d : - ||
+[T] | s : f ! m : - ||
+[B] | s-1 : s-1 ! d : - ||

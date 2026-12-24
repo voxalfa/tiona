@@ -1,0 +1,133 @@
+[#] title="RY JESO MPAMONJY, MPANAVOTRA ANAY"
+[#] author="P. Ranaivo, 1861 - 1946"
+[#] composer="(Voice of praise, 497)"
+[#] meter="11.11.11.11"
+[#] language="mg"
+
+[$] key={D} | time={6,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] : d | d : m : m ! m : s : s ||
+[A] : s-1 | s-1 : d : d ! d : m : d ||
+[T] : m | m : s : s ! s : s : s ||
+[B] : d | d : d : d ! d : d : d ||
+
+--
+
+[$] barline={double:5}
+
+[S] | s : m : l ! s : - : s ||
+[A] | t-1 : d : d ! d : - : d ||
+[T] | s : s : f ! m : - : m ||
+[B] | s-1 : d : d ! d : - : d ||
+
+--
+
+[S] | s : r : m ! f : - : l . l ||
+[A] | t-1 : t-1 : d ! r : - : f . f ||
+[T] | r : s : s ! s : - : d+1 . d+1 ||
+[B] | s-1 : s-1 : s-1 ! s-1 : - : s-1 . s-1 ||
+
+--
+
+[$] barline={double:5}
+
+[S] | l : s : fi ! s : - : d ||
+[A] | f : m : ri ! m : - : d ||
+[T] | d+1 : s : l ! s : - : m ||
+[B] | d : d : d ! d : - : d ||
+
+--
+
+[S] | d : m : m ! m : s : s ||
+[A] | d : d : d ! d : m : m ||
+[T] | m : s : s ! s : d+1 : d+1 ||
+[B] | d : d : d ! d : d : d ||
+
+--
+
+[$] barline={double:5}
+
+[S] | s : m : l ! s : - : s ||
+[A] | m : d : f ! m : - : m ||
+[T] | d+1 : d+1 : d+1 ! d+1 : - : s ||
+[B] | d : d : d ! d : - : d ||
+
+--
+
+[S] | s : s : l ! t : t : t ||
+[A] | r : r : r ! r : r : r ||
+[T] | s : s : fi ! s : s : s ||
+[B] | t-1 : t-1 : r ! s : s : s ||
+
+--
+
+[$] barline={double:5}
+
+[S] | l : t : l ! s : - : l . , s ||
+[A] | d : r : d ! t-1 : - : f . , m ||
+[T] | fi : fi : fi ! s : - : ||
+[B] | r : r : r ! s-1 : - : ||
+
+--
+
+[$] barline={double:5}
+
+[S] | s : - : - ! m : - : l . , s ||
+[A] | m : - : - ! d : - : f . , m ||
+[T] | : : s . s ! s : s : ||
+[B] | : : d . d ! d : d : ||
+
+--
+
+[S] | s : - : - ! m : - : d+1 ||
+[A] | m : - : - ! d : - : m ||
+[T] | : : s . s ! s : s : d+1 ||
+[B] | : : d . d ! d : d : ` d . m ` ||
+
+--
+
+[S] | t : - : t ! l : - : t ||
+[A] | f : - : f ! f : - : f ||
+[T] | r+1 : - : r+1 ! r+1 : - : r+1 ||
+[B] | s : - : s ! s : - : s ||
+
+--
+
+[$] barline={double:5}
+
+[S] | ` r+1 : - : d+1 ` ! t : - : l . , s ||
+[A] | ` f : - : m ` ! f : - : f . , m ||
+[T] | ` t : - : d+1 ` ! r+1 : - : ||
+[B] | s : - : - ! s-1 : - : ||
+
+--
+
+[$] barline={double:5}
+
+[S] | s : - : - ! m : - : l . , s ||
+[A] | m : - : - ! d : - : f . , m ||
+[T] | : : d+1 . d+1 ! d+1 : s : ||
+[B] | : : d . d ! d : d : ||
+
+--
+
+[S] | s : - : - ! m : - : d+1 ||
+[A] | m : - : - ! d : - : m ||
+[T] | : : s . s ! s : s : d+1 ||
+[B] | : : d . d ! d : d : ` d . m ` ||
+
+--
+
+[S] | t : - : t ! l : - : t ||
+[A] | r : - : r ! f : - : f ||
+[T] | s : - : s ! s : - : s ||
+[B] | s : - : s ! s : - : s ||
+
+--
+
+[S] | d+1 : - : - ! - : - ||
+[A] | m : - : - ! - : - ||
+[T] | s : - : - ! - : - ||
+[B] | d : - : - ! - : - ||

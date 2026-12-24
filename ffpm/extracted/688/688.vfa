@@ -1,0 +1,131 @@
+[#] title="MISY TANY MAHAFALY"
+[#] author="J. Richardson, 1844 - 1922"
+[#] composer="G.F. Root, 1820 - 1895"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={3,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] : m . , f | s : d+1 : m+1 . , r+1 ||
+[A] : d . , r | m : m : s . , f ||
+[T] : s . , s | d+1 : s : d+1 . , t ||
+[B] : d . , d | d : d : s . , s ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d+1 : s : m . , f ||
+[A] | m : m : d . , t-1 ||
+[T] | d+1 : s : s . , s ||
+[B] | d : d : d . , r ||
+
+--
+
+[S] | s : - . l : s . m ||
+[A] | d : - . d : d . d ||
+[T] | d+1 : - . d+1 : s . s ||
+[B] | m : - . f : m . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r : - : m . , f ||
+[A] | t-1 : - : d . , r ||
+[T] | s : - : s . , s ||
+[B] | s-1 : - : d . , d ||
+
+--
+
+[S] | s : d+1 : m+1 . , r+1 ||
+[A] | m : s : s . , f ||
+[T] | d+1 : d+1 : d+1 . , t ||
+[B] | d : m : s . , si ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d+1 : s : l . r+1 ||
+[A] | m : d : d . f ||
+[T] | d+1 : d+1 : l . l ||
+[B] | l : m : f . r ||
+
+--
+
+[S] | d+1 : - : t ||
+[A] | m : - : r ||
+[T] | s : - : s ||
+[B] | s-1 : - : s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d+1 : - : t . , d+1 ||
+[A] | m : - : s . , s ||
+[T] | s : - : r+1 . , d+1 ||
+[B] | d : - : s . , s ||
+
+--
+
+[S] | r+1 : r+1 : m+1 . , r+1 ||
+[A] | s : s : s . , s ||
+[T] | t : t : d+1 . , t ||
+[B] | s : s : s . , s ||
+
+--
+
+[S] | r+1 : t : t . , d+1 ||
+[A] | l : s : s . , s ||
+[T] | r+1 : r+1 : r+1 . , d+1 ||
+[B] | fi : s : s . , m ||
+
+--
+
+[S] | r+1 : s : t . , l ||
+[A] | s : ` t-1 . , di ` : r . , d ||
+[T] | t : s : fi . , fi ||
+[B] | t-1 : m : r . , r ||
+
+--
+
+[$] barline={double:2}
+
+[S] | ` s : f ` : m . , f ||
+[A] | t-1 : - : d . , r ||
+[T] | s : - : s . , s ||
+[B] | s-1 : - : d . , d ||
+
+--
+
+[S] | s : d+1 : m+1 . , r+1 ||
+[A] | m : s : s . , f ||
+[T] | d+1 : d+1 : t . , t ||
+[B] | d : m : s . , si ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d+1 : s : l . r+1 ||
+[A] | m : d : f . f ||
+[T] | d+1 : d+1 : l . l ||
+[B] | l : m : f . r ||
+
+--
+
+[S] | d+1 : - : t ||
+[A] | m : - : r ||
+[T] | s : - : s ||
+[B] | s-1 : - : s-1 ||
+
+--
+
+[S] | d+1 : - ||
+[A] | m : - ||
+[T] | s : - ||
+[B] | d : - ||

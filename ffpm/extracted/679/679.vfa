@@ -1,0 +1,136 @@
+[#] title="MOA TE-HIARA-DIA"
+[#] author="O. Eilertsen, 1860 - 1894"
+[#] composer="G. Ruud, 1920 - 1970"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={96} | voices={S,A,T,B}
+
+---
+
+[S] | s : m ! l : t ||
+[A] | d : d ! d : r ||
+[T] | m : s ! f : f ||
+[B] | d : d ! f : r ||
+
+--
+
+[S] | d+1 : ` t . l ` ! l : s ||
+[A] | d : d ! d : d ||
+[T] | s : f ! f : m ||
+[B] | m : f ! d : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | f : m ! r : f ||
+[A] | r : d ! t-1 : r ||
+[T] | s : s ! s : s ||
+[B] | t-1 : d ! s-1 : s-1 ||
+
+--
+
+[S] | l : ` s . f ` ! f : m ||
+[A] | f : ` m . r ` ! r : d ||
+[T] | s : s ! s : s ||
+[B] | s-1 : t-1 ! d : d ||
+
+--
+
+[S] | s : s ! d+1 : r+1 ||
+[A] | m : f ! s : s ||
+[T] | d+1 : t ! d+1 : t ||
+[B] | d : r ! m : s ||
+
+--
+
+[S] | m+1 : ` r+1 . d+1 ` ! t : l ||
+[A] | s : s ! s : f ||
+[T] | d+1 : d+1 ! d+1 : d+1 ||
+[B] | d : m ! f : f ||
+
+--
+
+[$] barline={double:0}
+
+[S] | ` t : d+1 ` ! r+1 : ` d+1 . t ` ||
+[A] | s : - ! s : s ||
+[T] | ` r+1 : d+1 ` ! t : ` d+1 . r+1 ` ||
+[B] | ` f : m ` ! r : r ||
+
+--
+
+[$] jump={DC:2}
+
+[S] | l : l ! s : - ||
+[A] | s : fi ! s : - ||
+[T] | m+1 : ` r+1 . d+1 ` ! t : - ||
+[B] | d+1 : r+1 ! s : - ||
+
+--
+
+[S] | d+1 : s ! m : s ||
+[A] | m : r ! d : r ||
+[T] | s : s ! s : t ||
+[B] | d : t-1 ! d : f ||
+
+--
+
+[S] | d+1 : - . r+1 ! d+1 : t ||
+[A] | s : - . s ! f : f ||
+[T] | d+1 : - . d+1 ! r+1 : s ||
+[B] | m : - . m ! r : r ||
+
+--
+
+[$] barline={double:0}
+
+[S] | l : m ! f : s ||
+[A] | m : di ! r : di ||
+[T] | l : l ! l : l ||
+[B] | di : di ! r : m ||
+
+--
+
+[S] | l : t ! d+1 : r+1 ||
+[A] | r : r ! m : s ||
+[T] | l : si ! l : t ||
+[B] | f : m ! l : s ||
+
+--
+
+[S] | m+1 : - . m+1 ! r+1 : s ||
+[A] | s : - . s ! s : s ||
+[T] | d+1 : - . d+1 ! r+1 : r+1 ||
+[B] | d+1 : - . d+1 ! t : t ||
+
+--
+
+[S] | d+1 : - . d+1 ! t : m ||
+[A] | l : - . l ! s : m ||
+[T] | m+1 : - . m+1 ! m+1 : m+1 ||
+[B] | l : - . l ! m : m ||
+
+--
+
+[$] barline={double:0}
+
+[S] | l : - ! t : d+1 ||
+[A] | f : - ! s : s ||
+[T] | d+1 : - ! r+1 : d+1 ||
+[B] | f : - ! f : m ||
+
+--
+
+[S] | r+1 : - ! t : - ||
+[A] | f : - ! ` r : f ` ||
+[T] | l : - ! s : - ||
+[B] | f : - ! s : - ||
+
+--
+
+[S] | d+1 : - ! - : - ||
+[A] | m : - ! - : - ||
+[T] | s : - ! - : - ||
+[B] | d : - ! - : - ||

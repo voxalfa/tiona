@@ -1,0 +1,99 @@
+[#] title="ZANAHARY TSY MBA TIA"
+[#] author={"M.B. Landstad 1802 - 1880", "Nad. M.J. Meeg 1851 - 1924"}
+[#] composer="L.M.Lindeman 1812 - 1887"
+[#] meter="8.7.8.7.8.8.8.7"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] | d : m ! s : s ||
+[A] | d : d ! r : d ||
+[T] | m : s ! r : m ||
+[B] | d : d ! t-1 : d ||
+
+--
+
+[S] | l : - . d+1 ! s : m . ||
+[A] | d : - . d ! r : d . ||
+[T] | f : - . f ! r : s . ||
+[B] | f-1 : - . l-1 ! t-1 : d . ||
+
+--
+
+[$] barline={double:0}
+
+[S] | l : s ! f : m ||
+[A] | d : d ! r : d ||
+[T] | f : m ! r : s ||
+[B] | l-1 : l-1 ! t-1 : d ||
+
+--
+
+[$] jump={DC:2}
+
+[S] | s : m ! r : - ||
+[A] | d : d ! t-1 : - ||
+[T] | s : s ! s : - ||
+[B] | m : d ! s-1 : - ||
+
+--
+
+[S] | r : s ! s : fi ||
+[A] | r : t-1 ! d : d ||
+[T] | s : s ! l : l ||
+[B] | t-1 : m ! l-1 : r ||
+
+--
+
+[S] | s : - . t ! t : l . ||
+[A] | t-1 : - . di ! r : r . ||
+[T] | s : - . s ! s : fi . ||
+[B] | m : - . m ! r : r . ||
+
+--
+
+[$] barline={double:0}
+
+[S] | t : s ! l : t ||
+[A] | r : r ! m : s ||
+[T] | s : t ! d+1 : r+1 ||
+[B] | s : s ! s : s ||
+
+--
+
+[S] | d+1 : - . s ! l : m ||
+[A] | s : - . d ! d : di ||
+[T] | d+1 : - . ta ! l : l ||
+[B] | m : - . m ! f : l-1 ||
+
+--
+
+[S] | f : f ! l : l ||
+[A] | r : r ! f : f ||
+[T] | l : l ! r+1 : r+1 ||
+[B] | r : f ! r+1 : d+1 ||
+
+--
+
+[S] | r+1 : - . d+1 ! t : s . ||
+[A] | s : - . s ! s : f . ||
+[T] | r+1 : - . r+1 ! r+1 : t . ||
+[B] | t : - . l ! s : s . ||
+
+--
+
+[$] barline={double:0}
+
+[S] | d+1 : l ! s : s ||
+[A] | m : f ! s : m ||
+[T] | d+1 : d+1 ! d+1 : d+1 ||
+[B] | l : f ! m : d ||
+
+--
+
+[S] | d+1 : t ! d+1 : - ||
+[A] | s : f ! m : - ||
+[T] | m+1 : r+1 ! d+1 : - ||
+[B] | s : s-1 ! d : - ||

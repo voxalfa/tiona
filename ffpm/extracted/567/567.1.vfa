@@ -1,0 +1,104 @@
+[#] title="AZA MALAHELO"
+[#] author="R. Baron, 1847 - 1907"
+[#] composer="(Voice of praise, 224 B)"
+[#] meter="6.5.6.5.D"
+[#] language="mg"
+
+[$] key={Eb} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] | s : - . s : f . m ||
+[A] | m : - . m : r . d ||
+[T] | d+1 : - . d+1 : s . s ||
+[B] | d : - . d : t-1 . d ||
+
+--
+
+[S] | m : r : - ||
+[A] | d : t-1 : - ||
+[T] | s : s : - ||
+[B] | s-1 : s-1 : - ||
+
+--
+
+[S] | f : - . f : m . r ||
+[A] | r : - . r : d . t-1 ||
+[T] | t : - . s : s . s ||
+[B] | s-1 : - . s-1 : s-1 . s-1 ||
+
+--
+
+[S] | m : - : - ||
+[A] | d : - : - ||
+[T] | s : - : - ||
+[B] | d : - : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | s : - . s : l . t ||
+[A] | m : - . m : f . f ||
+[T] | d+1 : - . d+1 : d+1 . s ||
+[B] | d : - . d : d . d ||
+
+--
+
+[S] | d+1 : s : - ||
+[A] | m : m : - ||
+[T] | s : d+1 : - ||
+[B] | d : - . d : - ||
+
+--
+
+[S] | s . f : m : r ||
+[A] | m . r : d : t-1 ||
+[T] | d+1 . l : s : f ||
+[B] | d . f : s : s-1 ||
+
+--
+
+[S] | d : - : - . ||
+[A] | d : - : - . ||
+[T] | m : - : - . ||
+[B] | d : - : - . ||
+
+--
+
+[$] barline={double:0}
+
+[S] | t : - . t : l . s ||
+[A] | r : - . r : r . r ||
+[T] | s : - . s : d+1 . t ||
+[B] | s : - . s : fi . s ||
+
+--
+
+[S] | s : fi : - . ||
+[A] | r : r : - . ||
+[T] | t : l : - . ||
+[B] | r : r : - . ||
+
+--
+
+[$] barline={double:0}
+
+[S] | l : - . l : s . fi ||
+[A] | d : - . d : t-1 . l-1 ||
+[T] | fi : - . fi : s . l ||
+[B] | r : - . r : r . r ||
+
+--
+
+[S] | s : - : - ||
+[A] | t-1 : - : - ||
+[T] | s : - : - ||
+[B] | s-1 : - : - ||
+
+--
+
+[S] | s : - . s : l . t d+1 | s : - , d , r : m | r d : - : - ||
+[A] | m : - . m : f . f m | m : - , d , d : d | t-1 d : - : - ||
+[T] | d+1 : - . d+1 : d+1 . s s | d+1 : - , s , l : s | f m : - : - ||
+[B] | d : - . d : d . d d | d : - , m , f : s | s-1 d : - : - ||

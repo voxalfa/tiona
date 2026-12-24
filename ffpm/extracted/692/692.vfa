@@ -1,0 +1,127 @@
+[#] title="HE! MISY TANY SOA"
+[#] author={"A. Young, 1807 - 1889", "Nad. J.A. Houlder, 1844 - 1932"}
+[#] composer="(Indian air; air télégu)"
+[#] meter="6.4.6.4.6.7.6.4"
+[#] language="mg"
+
+[$] key={D} | time={2,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] | m : m . r ||
+[A] | d : d . t-1 ||
+[T] | s : s . s ||
+[B] | d : d . s-1 ||
+
+--
+
+[S] | m . s : s ||
+[A] | d . m : m ||
+[T] | s . s : s ||
+[B] | d . d : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : m . , r ||
+[A] | d : t-1 . , t-1 ||
+[T] | s : s . , f ||
+[B] | s-1 : s-1 . , s-1 ||
+
+--
+
+[S] | d : - ||
+[A] | d : - ||
+[T] | m : - ||
+[B] | d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : m . r ||
+[A] | d : d . t-1 ||
+[T] | s : s . s ||
+[B] | d : d . s-1 ||
+
+--
+
+[S] | m . s : s ||
+[A] | d . m : m ||
+[T] | s . s : s ||
+[B] | d . d : d ||
+
+--
+
+[S] | m : m . , r ||
+[A] | d : d . , t-1 ||
+[T] | s : s . , f ||
+[B] | s-1 : s-1 . , s-1 ||
+
+--
+
+[S] | d : - ||
+[A] | d : - ||
+[T] | m : - ||
+[B] | d : - ||
+
+--
+
+[S] | d+1 : d+1 . l ||
+[A] | m : m . m ||
+[T] | d+1 : s . d+1 ||
+[B] | d . r : m . l ||
+
+--
+
+[S] | l . s : s ||
+[A] | f . s : ` m . d ` ||
+[T] | d+1 . d+1 : d+1 ||
+[B] | d . d : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m . , r : m . s ||
+[A] | d . , t-1 : d . m ||
+[T] | s . , f : m . d+1 ||
+[B] | d . , d : d . d ||
+
+--
+
+[S] | l . s : s ||
+[A] | f . m : m ||
+[T] | d+1 . d+1 : d+1 ||
+[B] | d . d : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | d+1 : d+1 . l ||
+[A] | ` m . r ` : d . f ||
+[T] | s : s . l ||
+[B] | ` d . r ` : m . d ||
+
+--
+
+[S] | l . s : s ||
+[A] | f . d : ` d . m ` ||
+[T] | d+1 . d+1 : s ||
+[B] | d . d : ` m . d ` ||
+
+--
+
+[S] | m : m . , r ||
+[A] | d : t-1 . , t-1 ||
+[T] | s : s . , f ||
+[B] | s : s-1 . , s-1 ||
+
+--
+
+[S] | d : - ||
+[A] | d : - ||
+[T] | m : - ||
+[B] | d : - ||

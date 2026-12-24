@@ -1,0 +1,164 @@
+[#] title="JESOSY NO ASANDRATRO"
+[#] author="Rajaobelona 1868 - 1938"
+[#] composer="P.Nilsen - Lund, (?) 1842 - 1914"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] : ` d . r ` | m : m ! m . , r : m . , f ||
+[A] : d | d : d ! d . , t : d . , r ||
+[T] : ` m . f ` | s : s ! s . , s : s . , s ||
+[B] : d | d : m ! s . , f : m . , r ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : - ! - : ` d . r ` ||
+[A] | m : - ! - : ` d . t-1 ` ||
+[T] | s : - ! - : ` m . f ` ||
+[B] | d : - ! - : ` m . r ` ||
+
+--
+
+[S] | m : m ! m . , s : f . , m ||
+[A] | d : r ! d . , d : r . , d ||
+[T] | s : si ! l . , l : s . , s ||
+[B] | d : t-1 ! l-1 . , l-1 : t-1 . , d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | r : - ! - : ` d . r ` ||
+[A] | t-1 : - ! - : d ||
+[T] | s : - ! - : ` m . f ` ||
+[B] | s-1 : - ! - : d ||
+
+--
+
+[S] | m : m ! m . , r : m . , s ||
+[A] | d : d ! s-1 . , s-1 : d . , d ||
+[T] | s : s ! d . , r : d . , m ||
+[B] | d : d ! d . , t-1 : l-1 . , s-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | l : - ! - : l ||
+[A] | d : - ! - : d ||
+[T] | f : - ! - : f ||
+[B] | f-1 : - ! - : f-1 ||
+
+--
+
+[S] | s . , m : d . , r ! m : r ||
+[A] | d . , d : d . , d ! d : t-1 ||
+[T] | s . , s : m . , l ! s : f ||
+[B] | m-1 . , s-1 : l-1 . , f-1 ! s-1 : s-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | d : - ! - : ` r . m ` ||
+[A] | d : - ! - : t-1 ||
+[T] | m : - ! - : s ||
+[B] | d-1 : - ! - : s-1 ||
+
+--
+
+[S] | f : f ! m . , m : r . , r ||
+[A] | d-1 : s ! s-1 . , s-1 : si-1 . , si-1 ||
+[T] | f : r ! d . , d : m . , m ||
+[B] | l-1 : t-1 ! d . , d : t-1 . , t-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | d : - ! - : r ||
+[A] | l-1 : - ! - : t-1 ||
+[T] | m : - ! - : s ||
+[B] | l-1 : - ! - : s-1 ||
+
+--
+
+[S] | m : l ! s . , s : fi . , fi ||
+[A] | d : m ! r . , r : d . , d ||
+[T] | s : d+1 ! t . , t : l . , l ||
+[B] | d : l-1 ! r . , r : r-1 . , r-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : - ! - : ` d . r ` ||
+[A] | t-1 : - ! - : d ||
+[T] | s : - ! - : ` m . f ` ||
+[B] | s-1 : - ! - : d ||
+
+--
+
+[S] | m : m ! m . , r : m . , s ||
+[A] | d : d ! s-1 . , s-1 : d . , d ||
+[T] | s : s ! d . , r : d . , m ||
+[B] | d : d ! d . , t-1 : l-1 . , s-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | l : - ! - : l ||
+[A] | d : - ! - : d ||
+[T] | f : - ! - : f ||
+[B] | f-1 : - ! - : f-1 ||
+
+--
+
+[S] | s . , m : d . , r ! m : r ||
+[A] | d . , d : d . , d ! d : t-1 ||
+[T] | s . , s : m . , l ! s : f ||
+[B] | m-1 . , s-1 : l-1 . , f-1 ! s-1 : s-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | d : - ! - : ` r . m ` ||
+[A] | d : - ! - : ` t-1 . d ` ||
+[T] | m : - ! - : s ||
+[B] | d-1 : - ! - : s-1 ||
+
+--
+
+[S] | f : - ! - : r ||
+[A] | r : - ! - : t-1 ||
+[T] | s : - ! - : s ||
+[B] | s-1 : - ! - : f ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s . , l : s . , f ! m : s ||
+[A] | d . , d : d . , t-1 ! d : d ||
+[T] | s . , f : s . , s ! s : m ||
+[B] | m . , f : m . , r ! d : d ||
+
+--
+
+[S] | l . , l : s . , f ! m : r ||
+[A] | d . , d : d . , r ! d : t-1 ||
+[T] | f . , f : s . , l ! s : f ||
+[B] | f . , f : m . , f ! s : s-1 ||
+
+--
+
+[S] | d : - ! - ||
+[A] | d : - ! - ||
+[T] | m : - ! - ||
+[B] | d-1 : - ! - ||

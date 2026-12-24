@@ -1,0 +1,131 @@
+[#] title="RY JESOSY, MBA AMPIO"
+[#] author="C. Borchgrevink, 1841 - 1919"
+[#] composer="I.D. Sankey, 1840 - 1908"
+[#] meter="8.7.8.7.D"
+[#] language="mg"
+
+[$] key={F} | time={3,4} | tempo={120} | voices={S,A,T,B}
+
+---
+
+[S] : m . f | s : - . m : f . l ||
+[A] : d . r | m : - . d : d . d ||
+[T] : s . s | s : - . s : l . f ||
+[B] : d . d | d : - . d : d . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | s : m : m . m ||
+[A] | d : d : d . d ||
+[T] | m : s : s . s ||
+[B] | d : d : d . d ||
+
+--
+
+[S] | f : - . m : r . d ||
+[A] | d : - . d : l-1 . l-1 ||
+[T] | l : - . s : fi . fi ||
+[B] | d : - . d : l-1 . l-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | ` m : r ` : m . f ||
+[A] | ` d : t ` , : d . r ||
+[T] | s : - : s . s ||
+[B] | s-1 : - : d . d ||
+
+--
+
+[S] | s : - . m : f . l ||
+[A] | m : - . d : d . d ||
+[T] | s : - . s : l . f ||
+[B] | d : - . d : d . d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | s : m : d . r ||
+[A] | d : d : d . d ||
+[T] | m : s : m . f ||
+[B] | d : d : d . d ||
+
+--
+
+[S] | m . f : m : r ||
+[A] | d . d : d : t-1 ||
+[T] | s . l : s : f ||
+[B] | s-1 . f-1 : s-1 : s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d : - : s . s ||
+[A] | d : - : t-1 . t-1 ||
+[T] | m : - : r . r ||
+[B] | d : - : s-1 . s-1 ||
+
+--
+
+[S] | s : - , s l , t ||
+[A] | d : - , d d , f ||
+[T] | m : - , m f , f ||
+[B] | d : - , d f , r ||
+
+--
+
+[S] : d+1 | s : s . s ||
+[A] : m | d : d . d ||
+[T] : s | m : m . m ||
+[B] : d | d : d . d ||
+
+--
+
+[S] : s | - . s : t . l ||
+[A] : t-1 | - . t-1 : d . d ||
+[T] : r | - . r : fi . fi ||
+[B] : r | - . r : r . r ||
+
+--
+
+[$] barline={double:2}
+
+[S] : ` s | f ` : m . f ||
+[A] : t-1 | - : d . r ||
+[T] : s | - : s . s ||
+[B] : s-1 | - : d . d ||
+
+--
+
+[S] : s | - . s : l . t ||
+[A] : m | - . d : d . f ||
+[T] : s | - . m : f . s ||
+[B] : d | - . d : f . r ||
+
+--
+
+[$] barline={double:2}
+
+[S] : d+1 | s : f . l ||
+[A] : m | d : d . d ||
+[T] : s | m : l . f ||
+[B] : d | d : f-1 . f-1 ||
+
+--
+
+[S] : s . d | m : r ||
+[A] : d . d | d : t-1 ||
+[T] : m . m | s : f ||
+[B] : s-1 . s-1 | s-1 : s-1 ||
+
+--
+
+[S] : d | - ||
+[A] : d | - ||
+[T] : m | - ||
+[B] : d | - ||

@@ -1,0 +1,133 @@
+[#] title="JESO KRISTY, TOMPONAY"
+[#] author="J. Richardson, 1844 - 1922"
+[#] composer="(Songs of Gladness, 104)"
+[#] meter="7.7.7.7"
+[#] language="mg"
+
+[$] key={E} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] | d : ` d . m ` ! ` m . r ` : ` f . r ` ||
+[A] | s-1 : d ! l-1 : l-1 ||
+[T] | m : ` m . s ` ! f : ` r . f ` ||
+[B] | d : d ! f-1 : f-1 ||
+
+--
+
+[S] | d : t-1 ! d : - ||
+[A] | s-1 : s-1 ! s-1 : - ||
+[T] | m : r ! m : - ||
+[B] | s-1 : s-1 ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : ` m . f ` ! ` s . m ` : ` d+1 . l ` ||
+[A] | d : ` d . r ` ! ` m . d ` : m ||
+[T] | s : s ! s : ` l . d+1 ` ||
+[B] | d : d ! d : d ||
+
+--
+
+[S] | s : fi ! s : - ||
+[A] | r : ` r . d ` ! t-1 : - ||
+[T] | t : l ! s : - ||
+[B] | r : r ! s-1 : - ||
+
+--
+
+[S] | s : ` r . m ` ! f : - . s ||
+[A] | t-1 : ` t-1 . d ` ! r : - . m ||
+[T] | r : s ! s : - . s ||
+[B] | s-1 : s-1 ! s-1 : - . d ||
+
+--
+
+[S] | l : l ! s : - ||
+[A] | f : f ! m : - ||
+[T] | d+1 : d+1 ! d+1 : - ||
+[B] | f-1 : ` f-1 . l-1 ` ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | d+1 : s ! ` t . l ` : ` s . f ` ||
+[A] | m : m ! ` s . f ` : ` m . r ` ||
+[T] | s : d+1 ! d+1 : l ||
+[B] | d : d ! f : f-1 ||
+
+--
+
+[S] | m : r ! d : - ||
+[A] | d : t-1 ! s-1 : - ||
+[T] | s : f ! m : - ||
+[B] | s-1 : s-1 ! d : - ||
+
+--
+
+[$] dynamics={pp:0}
+
+[S] | d : r ! m : . t-1 ||
+[A] | s-1 : t-1 ! d : . s-1 ||
+[T] | m : s ! s : . s ||
+[B] | d : s-1 ! d : . s-1 ||
+
+--
+
+[S] | d . d : r . r ! m : - ||
+[A] | s-1 . s-1 : t-1 . t-1 ! d : - ||
+[T] | m . m : s . s ! s : - ||
+[B] | d . d : s-1 . s-1 ! d : - ||
+
+--
+
+[$] barline={double:0} | dynamics={p:1} | mark={S:0}
+
+[S] | m : f ! s : . r ||
+[A] | d : t-1 ! d : . t-1 ||
+[T] | s : s ! s : . s ||
+[B] | d : r ! m : . s-1 ||
+
+--
+
+[S] | m . m : fi . fi ! s : - ||
+[A] | d . d : d . d ! t-1 : - ||
+[T] | s . s : l . l ! r : - ||
+[B] | d . d : l-1 . l-1 ! s-1 : - ||
+
+--
+
+[$] dynamics={f:0}
+
+[S] | d+1 : - . s ! l . s : - ||
+[A] | ` m . f : s ` . m ! f . m : - ||
+[T] | s : - . d+1 ! d+1 . d+1 : - ||
+[B] | ` d . r : m . d ` ! f . d : - ||
+
+--
+
+[$] barline={double:0} | jump={DS:0}
+
+[S] | d+1 : - . s ! l . s : - ||
+[A] | ` m . f : s ` . m ! f . m : - ||
+[T] | s : - . d+1 ! d+1 . d+1 : - ||
+[B] | ` d . r : m . d ` ! f . d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | d+1 : - . s ! ` t . l ` : ` s . f ` ||
+[A] | ` m . f : s ` . m ! ` s . f ` : ` m . r ` ||
+[T] | s : - . d+1 ! ` r+1 . t ` : ` d+1 . l ` ||
+[B] | ` d . r : m ` . d ! ` f . r ` : ` m . f ` ||
+
+--
+
+[S] | m : r ! d : - ||
+[A] | d : t-1 ! s-1 : - ||
+[T] | s : - . f ! m : - ||
+[B] | s : s-1 ! d : - ||

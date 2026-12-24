@@ -1,0 +1,67 @@
+[#] title="HALELOIA, ASANDRATRAY"
+[#] author="J. Ramala, 1876 - 1916"
+[#] composer="J. Ramala, 1876 - 1916"
+[#] meter="7.7.7.7"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] | d+1 : - . d+1 ! t : d+1 ||
+[A] | m : - . m ! r : m ||
+[T] | s : - . s ! s : s ||
+[B] | d : - . d ! d : d ||
+
+--
+
+[S] | l : - . d+1 ! s : - ||
+[A] | f : - . f ! m : - ||
+[T] | l : - . l ! d+1 : - ||
+[B] | d : - . d ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | l : - . l ! s : m ||
+[A] | f : - . f ! m : d ||
+[T] | d+1 : - . d+1 ! d+1 : s ||
+[B] | f : - . f ! s : s ||
+
+--
+
+[S] | f : - . s ! m : - ||
+[A] | r : - . t-1 ! d : - ||
+[T] | s : - . s ! s : - ||
+[B] | s-1 : - . s-1 ! d : - ||
+
+--
+
+[S] | m : - . f ! s : d+1 ||
+[A] | d : - . r ! m : m ||
+[T] | s : - . s ! d+1 : d+1 ||
+[B] | d : - . d ! d : d ||
+
+--
+
+[S] | t : - . d+1 ! l : - ||
+[A] | s : - . s ! f : - ||
+[T] | d+1 : - . d+1 ! d+1 : - ||
+[B] | m : - . m ! f : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | l : - . l ! s : d+1 ||
+[A] | f : - . f ! m : m ||
+[T] | d+1 : - . d+1 ! d+1 : s ||
+[B] | f : - . f ! s : s ||
+
+--
+
+[S] | r+1 : - . m+1 ! d+1 : - ||
+[A] | f : - . s ! m : - ||
+[T] | s : - . s ! s : - ||
+[B] | s : - . s-1 ! d : - ||

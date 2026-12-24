@@ -1,0 +1,149 @@
+[#] title="NY ANDRONAY MANDALO"
+[#] author="J. Andrianaivoravelona, 1835 - 1897"
+[#] composer="(H. Sunday School,9)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] : s . , f | m : s ! l : d+1 ||
+[A] : ` m . , r ` | d : m ! f : f ||
+[T] : s | s : d+1 ! d+1 : l ||
+[B] : d | d : d ! d : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | d+1 : s ! - : s . , l ||
+[A] | m : m ! - : m . , f ||
+[T] | s : d+1 ! - : d+1 . , d+1 ||
+[B] | d : d ! - : d . , d ||
+
+--
+
+[S] | s : m ! r : m ||
+[A] | m : d ! r : d ||
+[T] | d+1 : s ! s : s ||
+[B] | d : d ! t-1 : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : - ! - : s . , f ||
+[A] | r : - ! - : r ||
+[T] | t : - ! - : s ||
+[B] | s : - ! - : t-1 ||
+
+--
+
+[S] | m : s . , s ! l : d+1 . , d+1 ||
+[A] | d : m . , m ! f : f . , f ||
+[T] | s : d+1 . , d+1 ! d+1 : l . , l ||
+[B] | d : d . , d ! d : d . , d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | d+1 : r+1 ! m+1 : m+1 . , m+1 ||
+[A] | m : s ! s : d+1 . , d+1 ||
+[T] | s : t ! d+1 : s . , s ||
+[B] | d : s ! d : d . , d ||
+
+--
+
+[S] | r+1 : t ! t : l ||
+[A] | t : s ! s : fi ||
+[T] | s . l : t . d+1 ! r+1 : d+1 ||
+[B] | r : r ! r : r ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : - ! - : ||
+[A] | s : - ! - : ||
+[T] | t : - ! - : s . s ||
+[B] | s : - ! - : s . s ||
+
+--
+
+[S] | : ! : ||
+[A] | : ! : ||
+[T] | t . t : d+1 ! r+1 : r+1 . r+1 ||
+[B] | s . s : l ! t : t . t ||
+
+--
+
+[$] barline={double:3}
+
+[S] | : ! : r ||
+[A] | : ! : t-1 ||
+[T] | m+1 : d+1 ! r+1 : s ||
+[B] | d+1 : m ! s : s-1 ||
+
+--
+
+[S] | m : m ! s : m ||
+[A] | d : d ! m : d ||
+[T] | s : s ! d+1 : s ||
+[B] | d : d ! d : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | r : - ! - : s ||
+[A] | t-1 : - ! - : s ||
+[T] | s : - ! - : ||
+[B] | s-1 : - ! - : ||
+
+--
+
+[S] | ` f+1 . m+1 ` : ` r+1 . d+1 ` ! t : r+1 ||
+[A] | s . l : t . d+1 ! r : s ||
+[T] | : ! : ||
+[B] | : ! : ||
+
+--
+
+[$] barline={double:3}
+
+[S] | ` m+1 . r+1 ` : d . l ! s : s ||
+[A] | s . f : m . f ! m : m ||
+[T] | : ! : d+1 ||
+[B] | : ! : d ||
+
+--
+
+[S] | l : l ! t : t ||
+[A] | f : f ! f : f ||
+[T] | d+1 : l ! s : r+1 ||
+[B] | f : f ! s : s ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d+1 : - ! ` r+1 : m+1 ` ||
+[A] | m : - ! s : - ||
+[T] | d+1 : - ! ` f+1 : m+1 ` ||
+[B] | l : - ! ` t : d+1 ` ||
+
+--
+
+[S] | l : r+1 ! ` d+1 . t ` : l . t ||
+[A] | f : f ! f : f ||
+[T] | r+1 : r+1 ! r+1 : r+1 ||
+[B] | f : f ! s : s ||
+
+--
+
+[S] | d+1 : - ! - : ||
+[A] | m : - ! - : ||
+[T] | d+1 : - ! - : ||
+[B] | d : - ! - : ||

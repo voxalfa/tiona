@@ -1,0 +1,101 @@
+[#] title="LASA RE ILAY NAZOTO"
+[#] author="J. Andrianaivoravelona, 1835 - 1897"
+[#] composer="Ch. Rasoanaivo, 1876 - 1966"
+[#] meter="8.7.8.7.4.7"
+[#] language="mg"
+
+[$] key={F} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] : m . , f | m : - . m : m . , r ||
+[A] : d . , r | d : - . d-1 : t-1 . , t-1 ||
+[T] : l . , l | l : - . l : si . , si ||
+[B] : l-1 . , l-1 | l-1 : - . l-1 : m . , m ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r : d : d . , r ||
+[A] | t-1 : d : d . , d ||
+[T] | si : l : l . , l ||
+[B] | m : l : l . , s ||
+
+--
+
+[S] | r : - . r : d . , r ||
+[A] | l-1 : - . l-1 : d . , d ||
+[T] | l : - . l : l . , l ||
+[B] | f : - . f : f . , f ||
+
+--
+
+[S] | m : - : m . , f ||
+[A] | t-1 : - : d . , d ||
+[T] | si : - : s . , l ||
+[B] | m : - : d . , d ||
+
+--
+
+[S] | m : - . m : m . , r ||
+[A] | d : - . d : t-1 . , t-1 ||
+[T] | s : - . s : s . , f ||
+[B] | d : - . d : s-1 . , s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r : d : f . , f ||
+[A] | t-1 : d : d . , d ||
+[T] | f : m : l . , l ||
+[B] | si-1 : l-1 : f-1 . , f-1 ||
+
+--
+
+[S] | m : - . d : r . , r ||
+[A] | d : - . s-1 : s-1 . , s-1 ||
+[T] | s : - . m : f . , f ||
+[B] | s-1 : - . s-1 : s-1 . , s-1 ||
+
+--
+
+[S] | d : - : m . , m ||
+[A] | s-1 : - : d . , d ||
+[T] | m : - : s . , s ||
+[B] | d : - : d . , d ||
+
+--
+
+[$] barline={double:2} | dynamics={f:0} | mark={S:2.75}
+
+[S] | m : r : r . , r ||
+[A] | t-1 : t-1 : t-1 . , t-1 ||
+[T] | si : si : si . , si ||
+[B] | m : m-1 : m-1 . , m-1 ||
+
+--
+
+[$] barline={double:2} | dynamics={ff:2}
+
+[S] | r : d : l . , l ||
+[A] | t-1 : d : d . , d ||
+[T] | si : l : f . , f ||
+[B] | m-1 : l-1 : f-1 . , f-1 ||
+
+--
+
+[S] | s : - . d : r . , m ||
+[A] | d : - . s-1 : t-1 . , t-1 ||
+[T] | m : - . m : f . , s ||
+[B] | s-1 : - . s-1 : s-1 . , s-1 ||
+
+--
+
+[$] jump={DS}
+
+[S] | d : - ||
+[A] | d : - ||
+[T] | m : - ||
+[B] | d : - ||

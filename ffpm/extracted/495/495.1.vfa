@@ -1,0 +1,71 @@
+[#] title="JESO DIA TOKIKO"
+[#] author={"Luise H. Brandenburg, 1627 - 1667", "Nad. L. Stueland, 1843 - 1930"}
+[#] composer="J. Crüger, 1598 - 1662"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] | s : m ! l : t ||
+[A] | d : d ! d : r ||
+[T] | s : s ! f : f ||
+[B] | m : d ! l-1 : s-1 ||
+
+--
+
+[S] | d+1 : d+1 ! t : - ||
+[A] | d : r ! r : - ||
+[T] | m : fi ! s : - ||
+[B] | l-1 : r ! s-1 : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | l : d+1 ! s : m ||
+[A] | f : m ! r : d ||
+[T] | d+1 : d+1 ! r+1 : s ||
+[B] | l-1 : l-1 ! t-1 : d ||
+
+--
+
+[$] jump={DC:2} | touches={fermata:2, fermata:3}
+
+[S] | f : m ! r : d ||
+[A] | l-1 : d ! t-1 : d ||
+[T] | f : s ! f : m ||
+[B] | r : d ! s-1 : d ||
+
+--
+
+[S] | m : fi ! si : l ||
+[A] | d : d ! r : d ||
+[T] | l : l ! t : l ||
+[B] | l-1 : l-1 ! m : f ||
+
+--
+
+[S] | l : si ! l : - ||
+[A] | f : m ! m : - ||
+[T] | t : t ! d+1 : - ||
+[B] | r : m ! l-1 : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | t : d+1 ! r+1 : m+1 ||
+[A] | s : s ! f : m ||
+[T] | r+1 : d+1 ! t : d+1 ||
+[B] | f : m ! r : d ||
+
+--
+
+[$] touches={fermata:3}
+
+[S] | r+1 : r+1 ! d+1 : - ||
+[A] | l : s ! m : - ||
+[T] | d+1 : t ! s : - ||
+[B] | f : s ! d : - ||

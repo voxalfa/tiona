@@ -1,0 +1,123 @@
+[#] title="HIANAO, JEHOVAH TOMPO!"
+[#] author="J. Andrianaivoravelona, 1835 - 1897"
+[#] composer="T h. Hastings, 1784 - 1872"
+[#] meter="8.7.8.7.4.7"
+[#] language="mg"
+
+[$] key={D} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] : s . , s | s : m : d+1 . , s ||
+[A] : m . , m | m : d : m . , m ||
+[T] : d+1 . , d+1 | d+1 : s : s . , d+1 ||
+[B] : d . , d | d : d : d+1 . , d+1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | l : s : d+1 . , d+1 ||
+[A] | f : m : s . , s ||
+[T] | d+1 : d+1 : d+1 . , d+1 ||
+[B] | f : d : m . , m ||
+
+--
+
+[S] | r+1 . , r+1 : d+1 : t ||
+[A] | f . , f : m : r ||
+[T] | l . , l : s : s ||
+[B] | f . , f : s : s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d+1 : - : s . , s ||
+[A] | m : - : m . , m ||
+[T] | s : - : d+1 . , d+1 ||
+[B] | d : - : d . , d ||
+
+--
+
+[S] | s : m : d+1 . , s ||
+[A] | m : d : m . , m ||
+[T] | d+1 : s : s . , d+1 ||
+[B] | d : d : d . , d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | l : s : d+1 . , d+1 ||
+[A] | f : m : s . , s ||
+[T] | d+1 : d+1 : d+1 . , d+1 ||
+[B] | f : d : m . , m ||
+
+--
+
+[S] | r+1 . , r+1 : d+1 : t ||
+[A] | f . , f : m : r ||
+[T] | l . , l : s : s ||
+[B] | f . , f : s : s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d+1 : - : m . , m ||
+[A] | m : - : ||
+[T] | s : - : s . , s ||
+[B] | d : - : ||
+
+--
+
+[$] barline={double:2}
+
+[S] | m : d : m . , m ||
+[A] | : : ||
+[T] | s : m : s . , s ||
+[B] | : : ||
+
+--
+
+[S] | r . , r : d : t-1 ||
+[A] | : : ||
+[T] | f . , f : m : r ||
+[B] | : : ||
+
+--
+
+[$] barline={double:2} | mark={S:2}
+
+[S] | d : - : s . , s ||
+[A] | : : m . , m ||
+[T] | m : - : d+1 . , d+1 ||
+[B] | : : d . , d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | s : m : s . , s ||
+[A] | m : d : m . , m ||
+[T] | d+1 : s : d+1 . , d+1 ||
+[B] | d : d : d . , d ||
+
+--
+
+[$] tempo={rit:0..2}
+
+[S] | f . , f : m : r ||
+[A] | r . , r : d : t-1 ||
+[T] | l . , l : s : s ||
+[B] | f . , f : s : s-1 ||
+
+--
+
+[$] jump={DS}
+
+[S] | m : - ||
+[A] | d : - ||
+[T] | s : - ||
+[B] | d : - ||

@@ -1,0 +1,67 @@
+[#] title="MAMY NY FITIANAO"
+[#] author="W.E. Cousins 1840 - 1939"
+[#] composer="C.M. von Weber 1786 - 1826"
+[#] meter="7.7.7.7"
+[#] language="mg"
+
+[$] key={E} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] | m : r ! f : m ||
+[A] | d : d ! d : d ||
+[T] | s : f ! l : s ||
+[B] | d : d ! d : d ||
+
+--
+
+[S] | l : ` s . m ` ! r : - ||
+[A] | ri : ` m . d ` ! t-1 : - ||
+[T] | fi : s ! f : - ||
+[B] | d : d ! s-1 : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : m ! m : m ||
+[A] | d : d ! t-1 : ta-1 ||
+[T] | m : l ! si : s ||
+[B] | d : l-1 ! m : di ||
+
+--
+
+[S] | f : t-1 ! d : - ||
+[A] | l-1 : s-1 ! s-1 : - ||
+[T] | f : f ! m : - ||
+[B] | r : s-1 ! d : - ||
+
+--
+
+[S] | m : r ! f : m ||
+[A] | d : d ! d : d ||
+[T] | s : f ! l : s ||
+[B] | d : d ! d : d ||
+
+--
+
+[S] | l : ` s . m ` ! r : - ||
+[A] | ri : ` m . d ` ! t-1 : - ||
+[T] | fi : s ! f : - ||
+[B] | d : d ! s-1 : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : s ! ` s . f ` : ` m . r ` ||
+[A] | d : m ! ` m . r ` : l-1 ||
+[T] | ` m . s ` : ta ! l : f ||
+[B] | d : di ! r : f-1 ||
+
+--
+
+[S] | d : t-1 ! d : - ||
+[A] | s-1 : s-1 ! s-1 : - ||
+[T] | m : r ! m : - ||
+[B] | s-1 : s-1 ! d-1 : - ||

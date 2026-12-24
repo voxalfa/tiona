@@ -1,0 +1,67 @@
+[#] title="MANARAKA NY HAFATRAO"
+[#] author="J. Richardson 1844 - 1922"
+[#] composer="J. Stainer 1840 - 1901"
+[#] meter="C.M"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] : d | r : m ! l : s ||
+[A] : d | d : d ! d : d ||
+[T] : m | f : s ! f : s ||
+[B] : l-1 | d : d ! f : m ||
+
+--
+
+[$] barline={double:3}
+
+[S] | f : - . s ! m : r ||
+[A] | r : r ! d : r ||
+[T] | l : s ! s : s ||
+[B] | r : t-1 ! d : t-1 ||
+
+--
+
+[S] | f : m ! r : d ||
+[A] | d : t-1 ! l-1 : d ||
+[T] | d : m ! l : m ||
+[B] | l-1 : s-1 ! f-1 : l-1 ||
+
+--
+
+[S] | r : - ! - : r ||
+[A] | t-1 : - ! - : t-1 ||
+[T] | s : - ! - : s ||
+[B] | s-1 : - ! - : s-1 ||
+
+--
+
+[S] | m : f ! s : d+1 ||
+[A] | d : t-1 ! d : m ||
+[T] | s : s ! s : s ||
+[B] | d : r ! m : m ||
+
+--
+
+[$] barline={double:3}
+
+[S] | d+1 : t ! t : l ||
+[A] | m : r ! r : d ||
+[T] | si : si ! si : l ||
+[B] | m : m ! f : f ||
+
+--
+
+[S] | s : d ! f : f ||
+[A] | r : d ! d : t-1 ||
+[T] | f : m ! r : s ||
+[B] | t-1 : d ! s-1 : s-1 ||
+
+--
+
+[S] | m : - ! - ||
+[A] | d : - ! - ||
+[T] | s : - ! - ||
+[B] | d : - ! - ||

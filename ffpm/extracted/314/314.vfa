@@ -1,0 +1,247 @@
+[#] title="INJANY, MISY FEO"
+[#] author="J.H. Maunder"
+[#] composer={"J.D. Hammond", "Nad. E. T aylor, 1859 - 1937 (dikany malalaka)"}
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={112} | voices={S,A,T,B}
+
+---
+
+[S] : s | s : s ! l : - . s ||
+[A] : m | m : m ! f : - . f ||
+[T] : s | s : d+1 ! l : - . t ||
+[B] : d | d : d ! d : - . d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : m ! : m ||
+[A] | m : d ! : d ||
+[T] | d+1 : s ! : s ||
+[B] | d : d ! : d ||
+
+--
+
+[S] | m : r . m ! f : f ||
+[A] | d : d . d ! d : t-1 ||
+[T] | s : f . m ! r : s ||
+[B] | s-1 : s-1 . s-1 ! s-1 : s-1 ||
+
+--
+
+[S] | m : - ! : s ||
+[A] | d : - ! : m ||
+[T] | s : - ! : s ||
+[B] | d : - ! : d ||
+
+--
+
+[S] | s : s ! l : - . s ||
+[A] | m : m ! f : - . f ||
+[T] | s : d+1 ! l : - . t ||
+[B] | d : d ! d : - . d ||
+
+--
+
+[S] | s : m ! - : ||
+[A] | m : d ! - : ||
+[T] | d+1 : s ! - : ||
+[B] | d : d ! - : ||
+
+--
+
+[$] barline={double:0}
+
+[S] | r : s . t ! t : l ||
+[A] | t-1 : t-1 . t-1 ! d : d ||
+[T] | s : s . s ! m : fi ||
+[B] | r : r . r ! r : r ||
+
+--
+
+[S] | s : - ! : s ||
+[A] | t-1 : - ! : t-1 ||
+[T] | s : - ! : f ||
+[B] | s-1 : - ! : s-1 ||
+
+--
+
+[S] | s : s ! d+1 : - . l ||
+[A] | m : m ! f : - . f ||
+[T] | m : s ! l : - . t ||
+[B] | d : d ! d : - . d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : m ! : s ||
+[A] | m : d ! : d ||
+[T] | d+1 : s ! : s ||
+[B] | d : d ! : m ||
+
+--
+
+[S] | l : s ! m : d ||
+[A] | d : d ! d : d ||
+[T] | f : s ! s : fi ||
+[B] | f : m ! l-1 : r ||
+
+--
+
+[S] | r : - ! : s ||
+[A] | t-1 : - ! : t-1 ||
+[T] | s : - ! : s ||
+[B] | s-1 : - ! : f ||
+
+--
+
+[S] | s : m ! f : s ||
+[A] | d : d ! d : d ||
+[T] | s : s ! s : ta ||
+[B] | m : d ! r : m ||
+
+--
+
+[$] barline={double:3}
+
+[S] | l : - ! t : t ||
+[A] | d : - ! r : r ||
+[T] | l : - ! si : si ||
+[B] | f : - ! m : m ||
+
+--
+
+[S] | d+1 : - . f ! m : r ||
+[A] | d : - . d ! d : t-1 ||
+[T] | l : - . l ! s : f ||
+[B] | l-1 : - . r ! s : s-1 ||
+
+--
+
+[S] | d : - ! - : ||
+[A] | d : - ! - : ||
+[T] | m : - ! - : ||
+[B] | d : - ! - : ||
+
+--
+
+[$] barline={double:0} | dynamics={ff:0}
+
+[S] | d : - ! m : - ||
+[A] | d : - ! d : - ||
+[T] | m : - ! s : - ||
+[B] | d : - ! d : - ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : - ! - : d ||
+[A] | m : - ! - : d ||
+[T] | ta : - ! - : ta ||
+[B] | d : - ! - : d ||
+
+--
+
+[S] | f : - ! l : - ||
+[A] | d : - ! f : - ||
+[T] | l : - ! l : - ||
+[B] | d : - ! d : - ||
+
+--
+
+[S] | d+1 : - ! - : d+1 ||
+[A] | m : - ! - : m ||
+[T] | s : - ! - : s ||
+[B] | d : - ! - : d ||
+
+--
+
+[S] | t : - . l ! s : fi ||
+[A] | f : - . f ! t-1 : t-1 ||
+[T] | s : - . s ! f : f ||
+[B] | r : - . r ! s-1 : s-1 ||
+
+--
+
+[S] | l : s ! m : d ||
+[A] | d : d ! d : d ||
+[T] | m : m ! s : s ||
+[B] | d : d ! d : m ||
+
+--
+
+[S] | r : - ! l : - ||
+[A] | t-1 : - ! d : - ||
+[T] | s : - ! fi : - ||
+[B] | r : - ! r : - ||
+
+--
+
+[S] | s : - ! - : d ||
+[A] | t-1 : - ! - : d ||
+[T] | s : - ! - : m ||
+[B] | s : - ! - : d ||
+
+--
+
+[S] | d : - . r ! m : f ||
+[A] | d : - . d ! d : d ||
+[T] | m : - . f ! s : l ||
+[B] | d : - . d ! d : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : m ! : d ||
+[A] | d : d ! : d ||
+[T] | m : s ! : ta ||
+[B] | d : d ! : d ||
+
+--
+
+[S] | f : - . s ! l : t ||
+[A] | d : - . f ! f : f ||
+[T] | l : - . l ! l : si ||
+[B] | d : - . d ! d : d ||
+
+--
+
+[S] | d+1 : - ! - : d+1 ||
+[A] | m : - ! - : d ||
+[T] | s : - ! - : s ||
+[B] | d : - ! - : m ||
+
+--
+
+[S] | r+1 : - . d+1 ! t : l ||
+[A] | d : - . d ! d : d ||
+[T] | fi : - . fi ! fi : fi ||
+[B] | r : - . r ! r : r ||
+
+--
+
+[S] | d+1 : m ! f : s ||
+[A] | m : d ! d : s ||
+[T] | d+1 : d+1 ! d+1 : d+1 ||
+[B] | s : s ! l : m ||
+
+--
+
+[$] barline={double:0}
+
+[S] | l : - ! r+1 : - ||
+[A] | fi : - ! f : - ||
+[T] | d+1 : - ! t : - ||
+[B] | r : - ! s-1 : - ||
+
+--
+
+[S] | d+1 : - ! - ||
+[A] | m : - ! - ||
+[T] | d+1 : - ! - ||
+[B] | d : - ! - ||

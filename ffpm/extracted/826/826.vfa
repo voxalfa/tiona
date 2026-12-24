@@ -1,0 +1,146 @@
+[#] title="TAONA TOKANA SAROBIDY"
+[#] author="Georges Andriamantena (RADO)"
+[#] composer="Paul Ramilisona"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={112} | voices={S,A,T,B}
+
+---
+
+[S] : s-1 . , s-1 | m : m ! r : ` r . m ` , f ||
+[A] : s-1 . , s-1 | d : d ! t-1 : t-1 . t-1 , t-1 ||
+[T] : s . , s | s : s ! f : f . f , f ||
+[B] : s-1 . , s-1 | d : d ! r : r . r , r ||
+
+--
+
+[S] | s : d ! - : d . , d ||
+[A] | d : d ! - : d . , d ||
+[T] | s : s ! - : d+1 . , d+1 ||
+[B] | m : m ! - : d . , d ||
+
+--
+
+[S] | l : l ! s : s . l , s ||
+[A] | f : f ! m : m . f , m ||
+[T] | d+1 : d+1 ! di+1 : di+1 . di+1 , di+1 ||
+[B] | f : f ! l-1 : l-1 . l-1 , l-1 ||
+
+--
+
+[S] | f : f ! - : s-1 . , s-1 ||
+[A] | r : r ! - : s-1 . , s-1 ||
+[T] | l : l ! - : s . , s ||
+[B] | r : r ! - : s-1 . , s-1 ||
+
+--
+
+[S] | s : s ! f . , f : f . s , f ||
+[A] | r : r ! ` t-1 . , t-1 ` : s-1 . l-1 , t-1 ||
+[T] | s : s ! r . , r : ` r . m , f ` ||
+[B] | t-1 : t-1 ! ` s-1 . , s-1 ` : t-1 . d , r ||
+
+--
+
+[S] | m : m ! - : m . , m ||
+[A] | d : d ! - : d . , d ||
+[T] | s : s ! - : s . , s ||
+[B] | d : d ! - : d . , d ||
+
+--
+
+[S] | ` r : r ` . , m ! ` fi . , d+1 ` : t . , l ||
+[A] | ` l-1 : l-1 ` . , t-1 ! ` d . , m ` : r . , d ||
+[T] | ` fi : fi ` . , s ! l . , l : s . , fi ||
+[B] | ` r : r ` . , r ! r . , r : r . , r ||
+
+--
+
+[S] | s : s ! - : s-1 . , l-1 ||
+[A] | t-1 : t-1 ! - : r-1 . , m-1 ||
+[T] | r : r ! - : t-1 . , d ||
+[B] | s-1 : s-1 ! - : s-1 . , s-1 ||
+
+--
+
+[S] | t-1 : t-1 . , d ! r . , m : f . , t-1 ||
+[A] | f-1 : f-1 . , s-1 ! l-1 . , t-1 : d . , f-1 ||
+[T] | r : r . , m ! f . , s : l . , r ||
+[B] | s-1 : s-1 . , s-1 ! s-1 . , s-1 : s-1 . , s-1 ||
+
+--
+
+[S] | d : d ! - : d . , r ||
+[A] | s-1 : s-1 ! - : s-1 . , l-1 ||
+[T] | m : m ! - : m . , f ||
+[B] | d : d ! - : d . , d ||
+
+--
+
+[S] | m : m . , f ! s . , l : ta . , s ||
+[A] | ta-1 : ta-1 . , d ! r . , m : f . , m ||
+[T] | s : s . , l ! ta . , d+1 : r+1 . , ta ||
+[B] | d : d . , d ! d . , d : d . , d ||
+
+--
+
+[S] | l : l ! - : l . , t ||
+[A] | f : f ! - : f . , f ||
+[T] | d+1 : d+1 ! - : d+1 . , t ||
+[B] | f : f ! - : f . , f ||
+
+--
+
+[S] | d+1 : t . , d+1 ! r+1 . , d+1 : t . , l ||
+[A] | f : f . , f ! ri . , ri : ri . , ri ||
+[T] | l : l . , l ! l . , l : t . , d+1 ||
+[B] | f : f . , f ! fi . , fi : fi . , fi ||
+
+--
+
+[S] | s : m ! - . , s-1 : d . , r ||
+[A] | m : d ! - . , s-1 : d . , t-1 ||
+[T] | d+1 : s ! - . , s : l . , si ||
+[B] | s : s ! - . , s-1 : s-1 . , s-1 ||
+
+--
+
+[S] | m . , ri : m . , s ! f : r ||
+[A] | d . , t-1 : d . , m ! r : t-1 ||
+[T] | s . , fi : s . , d+1 ! t : s ||
+[B] | s-1 . , s-1 : s-1 . , s-1 ! s-1 : s-1 ||
+
+--
+
+[S] | s : - ! s : l . , t ||
+[A] | ` d : t ` ! d : r . , r ||
+[T] | ` m : r ` ! m : ta . , ta ||
+[B] | d : - ! d : m . , m ||
+
+--
+
+[S] | d+1 : t . , d+1 ! r+1 . , d+1 : t . , l ||
+[A] | d : d . , d ! ri . , ri : ri . , ri ||
+[T] | l : l . , l ! d+1 . , d+1 : d+1 . , d+1 ||
+[B] | f : f . , f ! fi . , fi : fi . , fi ||
+
+--
+
+[S] | s : d+1 ! l : f ||
+[A] | m : m ! f : r ||
+[T] | d+1 : r+1 ! d+1 : si ||
+[B] | s : ta ! l : f ||
+
+--
+
+[S] | m . , ri : m . , s ! f : r ||
+[A] | d . , t-1 : d . , d ! t-1 : s-1 ||
+[T] | s . , fi : s . , m ! r : f ||
+[B] | s . , s : s . , s ! s-1 : s-1 ||
+
+--
+
+[S] | d : d ! - ||
+[A] | s-1 : s-1 ! - ||
+[T] | m : m ! - ||
+[B] | d : d ! - ||

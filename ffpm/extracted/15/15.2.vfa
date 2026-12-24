@@ -1,0 +1,133 @@
+[#] title="AVIA HANKALAZA"
+[#] author="Noasy Naivojaona, 1895 - 1962"
+[#] composer="Feon-kiran'ny \"Frères Moraves\", (Siekla faha-15)"
+[#] meter="7.6.7.6.D"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] : s | d+1 : - . s ! ` f . m ` : r . d ||
+[A] : s | m : - . m ! d : d ||
+[T] : s | s : - . s ! l . s : ` f . m ` ||
+[B] : s | d : - . d ! d : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : s ! - : f ||
+[A] | d : t-1 ! - : r ||
+[T] | m : r ! - : s ||
+[B] | s-1 : s-1 ! - : t-1 ||
+
+--
+
+[S] | ` m . s ` : f . r ! d : t-1 ||
+[A] | d : l-1 ! s-1 : s-1 ||
+[T] | ` s . m ` : f ! m : r ||
+[B] | d : f-1 ! s-1 : s-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | d : - ! : s ||
+[A] | s-1 : - ! : r ||
+[T] | m : - ! : s ||
+[B] | d : - ! : t-1 ||
+
+--
+
+[S] | d+1 : - . s ! ` f . m ` : r . d ||
+[A] | d : - . r ! d : d ||
+[T] | m : - . s ! s : ` f . m ` ||
+[B] | l-1 : - . t-1 ! d : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : s ! - : f ||
+[A] | r : t-1 ! - : r ||
+[T] | f : s ! - : s ||
+[B] | t-1 : s-1 ! - : t-1 ||
+
+--
+
+[S] | ` m . s ` : f . r ! d : t-1 ||
+[A] | ` d . ta-1 ` : l-1 ! s-1 : s-1 ||
+[T] | ` s . m ` : f ! m : r ||
+[B] | d : f-1 ! s-1 : s-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | d : - ! : d ||
+[A] | s-1 : - ! : d ||
+[T] | m : - ! : s ||
+[B] | d : - ! : m ||
+
+--
+
+[S] | r : d ! f : m ||
+[A] | t-1 : d ! r : d ||
+[T] | s : s ! s : s ||
+[B] | f : m ! t-1 : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m : r ! - : r ||
+[A] | d : t-1 ! - : t-1 ||
+[T] | s : s ! - : s ||
+[B] | s-1 : s-1 ! - : s-1 ||
+
+--
+
+[S] | m : - . m ! d+1 : ` l . fi ` ||
+[A] | d : - . r ! m : d ||
+[T] | s : - . si ! l : ` fi . l ` ||
+[B] | d : - . t-1 ! l-1 : r ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : - ! : s ||
+[A] | t-1 : - ! : t-1 ||
+[T] | s : - ! : s ||
+[B] | s-1 : - ! : f ||
+
+--
+
+[S] | d+1 : - . s ! ` f . m ` : r . d ||
+[A] | d : - . d ! r . d : d ||
+[T] | s : - . s ! s : l ||
+[B] | m : - . m ! ` t-1 . d ` : ` f-1 . fi-1 ` ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : s ! - : f ||
+[A] | d : t-1 ! - : r ||
+[T] | r : r ! - : s ||
+[B] | s-1 : s-1 ! - : t-1 ||
+
+--
+
+[S] | ` m . s ` : f . r ! d : t-1 ||
+[A] | d : d . l-1 ! s-1 : s-1 ||
+[T] | s : l . f ! m : r ||
+[B] | ` d . m-1 ` : f-1 ! s-1 : s-1 ||
+
+--
+
+[S] | d : - ! - ||
+[A] | s-1 : - ! - ||
+[T] | m : - ! - ||
+[B] | d : - ! - ||

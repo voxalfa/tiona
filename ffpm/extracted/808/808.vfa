@@ -1,0 +1,97 @@
+[#] title="EO AN-TRATRANAO, JESOSY DIA MAHAFINARITRA"
+[#] author={"Maria Boberg, 1686 - 1772", "O. Eilertsen, 1860 - 1894"}
+[#] composer="A.C. Rutstrom, 1721 - 1772"
+[#] meter="8.7.8.7.D"
+[#] language="mg"
+
+[$] key={E} | time={2,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] : d . m | s . l : f . s ||
+[A] : d . m | m . f : r . r ||
+[T] : m . s | s . s : s . s ||
+[B] : d . d | d . d : t-1 . t-1 ||
+
+--
+
+[S] | m . s : d . m ||
+[A] | d . m : d . d ||
+[T] | s . s : m . s ||
+[B] | d . d : d . d ||
+
+--
+
+[S] | r . f : t-1 . r ||
+[A] | t-1 . t-1 : s-1 . t-1 ||
+[T] | s . s : f . f ||
+[B] | s-1 . s-1 : s-1 . s-1 ||
+
+--
+
+[$] barline={double:1} | jump={DC:0}
+
+[S] | d : r . , d ||
+[A] | s-1 : t-1 . , l-1 ||
+[T] | m : s . , r ||
+[B] | d : s-1 . , s-1 ||
+
+--
+
+[S] | t-1 . r : f . m ||
+[A] | s-1 . t-1 : r . d ||
+[T] | r . s : s . s ||
+[B] | s-1 . s-1 : t-1 . d ||
+
+--
+
+[S] | r . d : f . , m ||
+[A] | t-1 . d : r . , d ||
+[T] | f . m : s . , s ||
+[B] | s-1 . l-1 : t-1 . , d ||
+
+--
+
+[S] | r . s : fi . l ||
+[A] | t-1 . t-1 : r . d ||
+[T] | s . s : l . fi ||
+[B] | r . r : r . r ||
+
+--
+
+[$] barline={double:1}
+
+[S] | s : d . m ||
+[A] | t , : d . m ||
+[T] | s : m . s ||
+[B] | s , : d . d ||
+
+--
+
+[S] | s . l : f . s ||
+[A] | m . f : r . r ||
+[T] | s . s : s . s ||
+[B] | d . d : t-1 . t-1 ||
+
+--
+
+[$] barline={double:1}
+
+[S] | m , s : d , m ||
+[A] | d , m : d , d ||
+[T] | s , s : m , s ||
+[B] | d , d : d , d ||
+
+--
+
+[S] | r . f : t-1 . r ||
+[A] | t-1 . t-1 : s-1 . t-1 ||
+[T] | s . s : f . f ||
+[B] | s-1 . s-1 : s-1 . s-1 ||
+
+--
+
+[S] | d ||
+[A] | s-1 ||
+[T] | m ||
+[B] | d ||

@@ -1,0 +1,84 @@
+[#] title="TSY RENAO VA NY FEON'NY RAY"
+[#] author="J.A. Houlder, 1844 - 1932"
+[#] composer="(Sankey, 382)"
+[#] meter="C.M"
+[#] language="mg"
+
+[$] key={G} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] : d | t-1 . r : r : r ||
+[A] : s-1 | s-1 . t-1 : t-1 : t-1 ||
+[T] : m | r . f : f : f ||
+[B] : d | s-1 . s-1 : s-1 : s-1 ||
+
+--
+
+[S] | d . m : m ||
+[A] | d . d : d ||
+[T] | m . s : s ||
+[B] | d . d : d ||
+
+--
+
+[S] : m ||
+[A] : d ||
+[T] : s ||
+[B] : d ||
+
+--
+
+[S] | r . m : f : l ||
+[A] | t-1 . d : d : d ||
+[T] | s . s : f : f ||
+[B] | s-1 . d : l-1 : f-1 ||
+
+--
+
+[S] | s ||
+[A] | d ||
+[T] | m ||
+[B] | d ||
+
+--
+
+[S] : - : ||
+[A] : - : ||
+[T] : - : ||
+[B] : : - ||
+
+--
+
+[S] | m . s : s . f : f | r . f ||
+[A] | d . m : m . r : r | t-1 . r ||
+[T] | s : s . s : s | s ||
+[B] | d : s-1 . s-1 : s-1 | s-1 ||
+
+--
+
+[S] : f . m : m ||
+[A] : r . d : d ||
+[T] : s . s : s ||
+[B] : d . d : d ||
+
+--
+
+[S] | d . m ||
+[A] | s-1 . d ||
+[T] | m . s ||
+[B] | d ||
+
+--
+
+[S] : m . r : f | t-1 . r ||
+[A] : l-1 . l-1 : l-1 | s-1 ||
+[T] : f . f : r | f ||
+[B] : f-1 . f-1 : f-1 | s-1 ||
+
+--
+
+[S] : d : - ||
+[A] : s-1 : - ||
+[T] : m : - ||
+[B] : d : - ||

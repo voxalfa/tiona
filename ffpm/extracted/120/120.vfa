@@ -1,0 +1,111 @@
+[#] title="RY MINO O, AVIA RE"
+[#] author={"Dr M. Luther 1483 - 1546", "Nad. Rajaobelona 1868 - 1938"}
+[#] composer="(Feon-kira alemàna 1523)"
+[#] meter="8.7.8.7.8.8.7"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={96} | voices={S,A,T,B}
+
+---
+
+[S] : d | d : s-1 ! d : f ||
+[A] : m-1 | s-1 : s-1 ! m-1 : l-1 ||
+[T] : d | d : t-1 ! d : d ||
+[B] : d-1 | m-1 : s-1 ! l-1 : f-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m : r ! d : d ||
+[A] | s-1 : f-1 ! m-1 : d ||
+[T] | d : t-1 ! d : m ||
+[B] | s-1 : s-1 ! d-1 : l-1 ||
+
+--
+
+[S] | r : f ! m : r ||
+[A] | d : t-1 ! d : l-1 ||
+[T] | l : f ! s : f ||
+[B] | f-1 : r-1 ! m-1 : f-1 ||
+
+--
+
+[S] | ` l-1 : t-1 ` ! d : d ||
+[A] | ` m-1 : s-1 ` ! s-1 : f-1 ||
+[T] | ` d : r ` ! m : d ||
+[B] | ` l-1 : s-1 ` ! d : l-1 ||
+
+--
+
+[S] | d : s-1 ! d : f ||
+[A] | s-1 : f-1 ! m-1 : f-1 ||
+[T] | d : t-1 ! d : r ||
+[B] | m-1 : s-1 ! l-1 : t-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m : r ! d : d ||
+[A] | l-1 : si-1 ! l-1 : d ||
+[T] | m : m ! m : s ||
+[B] | d : t-1 ! l-1 : m-1 ||
+
+--
+
+[S] | r : f ! m : r ||
+[A] | d : t-1 ! d : l-1 ||
+[T] | l : f ! s : f ||
+[B] | f-1 : r-1 ! m-1 : f-1 ||
+
+--
+
+[S] | ` l-1 : t-1 ` ! d : d ||
+[A] | ` m-1 : s-1 ` ! s-1 : l-1 ||
+[T] | ` d : r ` ! m : f ||
+[B] | ` l-1 : s-1 ` ! d-1 : f-1 ||
+
+--
+
+[S] | f : m ! f : s ||
+[A] | l-1 : l-1 ! l-1 : s-1 ||
+[T] | f : di ! r : r ||
+[B] | r-1 : l-1 ! r : t-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : fi ! s : s ||
+[A] | l-1 : l-1 ! t-1 : d ||
+[T] | m : r ! r : m ||
+[B] | d : r ! s-1 : d ||
+
+--
+
+[S] | l : f ! s : - . f ||
+[A] | d : l-1 ! t-1 : - . s-1 ||
+[T] | f : f ! r : - . r ||
+[B] | f-1 : r-1 ! s-1 : - . t-1 ||
+
+--
+
+[S] | m : r ! d : m ||
+[A] | s-1 : t-1 ! d : s-1 ||
+[T] | d : f ! m : d ||
+[B] | d : s-1 ! l-1 : m-1 ||
+
+--
+
+[S] | r : s-1 ! d : r ||
+[A] | l-1 : s-1 ! m-1 : l-1 ||
+[T] | d : t-1 ! d : d ||
+[B] | f-1 : s-1 ! l-1 : f-1 ||
+
+--
+
+[S] | ` m : r ` ! d ||
+[A] | ` s-1 : - . f-1 ` ! m-1 ||
+[T] | ` d : t-1 ` ! s-1 ||
+[B] | s-1 : - ! d-1 ||

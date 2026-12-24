@@ -1,0 +1,129 @@
+[#] title="NY TRANON'NY RAIKO"
+[#] author="Ramahandry - Rainijohson"
+[#] composer="(Major, 188)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] : ` m . f ` | s : l . t ! d+1 : ` m . f ` ||
+[A] : ` d . r ` | m : f . f ! m : ` d . r ` ||
+[T] : d+1 | d+1 : d+1 . d+1 ! d+1 : d+1 ||
+[B] : d | d : d . d ! d : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : l . t ! d+1 : d+1 ||
+[A] | m : f . f ! m : m ||
+[T] | d+1 : d+1 . d+1 ! d+1 : d+1 ||
+[B] | d : d . d ! d : ` d . m ` ||
+
+--
+
+[S] | t : t . t ! t : l . t ||
+[A] | r : r . r ! r : d . r ||
+[T] | s : s . s ! s : s . s ||
+[B] | s : f . m ! r : s-1 . s-1 ||
+
+--
+
+[S] | d+1 : l . l ! s : ` m . f ` ||
+[A] | m : f . f ! m : ` d . r ` ||
+[T] | s : d+1 . d+1 ! d+1 : d+1 ||
+[B] | d : d . d ! d : d ||
+
+--
+
+[S] | s : l . t ! d+1 : ` m . f ` ||
+[A] | m : f . f ! m : ` d . r ` ||
+[T] | d+1 : d+1 . d+1 ! d+1 : d+1 ||
+[B] | d : d . d ! d : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : l . t ! d+1 : d+1 ||
+[A] | m : f . f ! m : m ||
+[T] | d+1 : d+1 . d+1 ! d+1 : d+1 ||
+[B] | d : d . d ! d : ` d . m ` ||
+
+--
+
+[S] | t : t . t ! t : l . t ||
+[A] | r : r . r ! r : d . r ||
+[T] | s : s . s ! s : s . s ||
+[B] | s : f . m ! r : s-1 . s-1 ||
+
+--
+
+[S] | d+1 : r+1 . r+1 ! d+1 : - ||
+[A] | m : f . f ! m : - ||
+[T] | s : t . t ! s : - ||
+[B] | s-1 : s . s ! d : - ||
+
+--
+
+[S] | l : l . , t ! d+1 : - ||
+[A] | f : f . , s ! l : - ||
+[T] | f : f . , f ! f : - ||
+[B] | f : f . , f ! f : - ||
+
+--
+
+[S] | s : s . m ! s : - ||
+[A] | m : m . d ! m : - ||
+[T] | d+1 : d+1 . d+1 ! d+1 : - ||
+[B] | d : d . d ! d : - ||
+
+--
+
+[$] barline={double:0} | mark={S:0}
+
+[S] | r : r . , m ! f : - ||
+[A] | t-1 : t-1 . , d ! r : - ||
+[T] | s : s . , s ! s : - ||
+[B] | s : s . , s ! s : - ||
+
+--
+
+[S] | l : s . fi ! s : - ||
+[A] | f : m . ri ! m : - ||
+[T] | s : s . l ! s : - ||
+[B] | d : d . d ! d : - ||
+
+--
+
+[$] jump={DS:3}
+
+[S] | l : l . , t ! d+1 : - ||
+[A] | f : f . , s ! l : - ||
+[T] | d+1 : d+1 . , d+1 ! d+1 : - ||
+[B] | f : f . , f ! f : - ||
+
+--
+
+[S] | s : s . m ! s : s ||
+[A] | m : m . d ! m : m ||
+[T] | d+1 : d+1 . d+1 ! d+1 : d+1 ||
+[B] | d : d . d ! d : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | l : l ! t : r+1 ||
+[A] | f : f ! r : f ||
+[T] | l : l ! s : s ||
+[B] | f : f ! s-1 : s-1 ||
+
+--
+
+[S] | d+1 : - ! - ||
+[A] | m : - ! - ||
+[T] | s : - ! - ||
+[B] | d : - ! - ||

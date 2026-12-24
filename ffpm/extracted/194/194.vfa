@@ -1,0 +1,71 @@
+[#] title="ANDRIANANAHARY O, ENDREY"
+[#] author="P. Nilsen-Lund, 1842 -1914"
+[#] composer={"P. Nilsen-Lund, 1842 -1914", "D.C.  Farany"}
+[#] meter="L.M.D"
+[#] language="mg"
+
+[$] key={Bb} | time={3,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] : . , s-1 | s-1 . , s-1 : s-1 . , s-1 : s-1 . , s-1 ||
+[A] : . , s-1 | s-1 . , s-1 : s-1 . , s-1 : s-1 . , s-1 ||
+[T] : . , m | m . , m : m . , m : m . , m ||
+[B] : . , d | d . , d : d . , d : d . , d ||
+
+--
+
+[$] barline={double:1}
+
+[S] | m : d : d . , d ||
+[A] | s-1 : s-1 : l-1 . , l-1 ||
+[T] | d : m : m . , m ||
+[B] | d : d : l-1 . , l-1 ||
+
+--
+
+[S] | r : f : t-1 . , t-1 ||
+[A] | l-1 : l-1 : s-1 . , s-1 ||
+[T] | r : r : r . , r ||
+[B] | f-1 : r-1 : s-1 . , s-1 ||
+
+--
+
+[$] barline={double:2} | jump={DC:0}
+
+[S] | d : : d ||
+[A] | s-1 : : s-1 ||
+[T] | m : : m ||
+[B] | d : : d ||
+
+--
+
+[S] | t-1 . , d : r : ` d . , t-1 ` ||
+[A] | s-1 . , s-1 : s-1 : s-1 ||
+[T] | r . , m : f : ` m . , r ` ||
+[B] | s-1 . , s-1 : s-1 : s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d . , r : m : d ||
+[A] | s-1 . , s-1 : s-1 : s-1 ||
+[T] | m . , r : d : m ||
+[B] | d . , d : d : d ||
+
+--
+
+[S] | t-1 . , d : r : ` d . , t-1 ` ||
+[A] | s-1 . , s-1 : s-1 : s-1 ||
+[T] | r . , m : f : ` m . , r ` ||
+[B] | s-1 . , s-1 : s-1 : s-1 ||
+
+--
+
+[$] jump={DC:1}
+
+[S] | d . , r : m : - ||
+[A] | s-1 . , s-1 : s-1 : - ||
+[T] | m . , r : d : - ||
+[B] | d . , d : d : - ||

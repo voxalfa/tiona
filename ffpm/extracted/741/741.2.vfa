@@ -1,0 +1,115 @@
+[#] title="JEHOVAH TOMPO O!"
+[#] author="W.E. Cousins, 1848 - 1939"
+[#] composer="\"Thesaurus Musicus\", London , 1744"
+[#] meter="6.6.4.6.6.6.4"
+[#] language="mg"
+
+[$] key={G} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] | d : d : r ||
+[A] | s-1 : l-1 : l-1 ||
+[T] | m : m : f ||
+[B] | d : l-1 : f-1 ||
+
+--
+
+[S] | t-1 : - . d : r ||
+[A] | s-1 : - . fi : s-1 ||
+[T] | r : - . r : r ||
+[B] | s-1 : - . l-1 : t-1 ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : m : f ||
+[A] | s-1 : ` l-1 . d ` : ` t-1 . l-1 ` ||
+[T] | m : d : r ||
+[B] | d : l-1 : f-1 ||
+
+--
+
+[S] | m : - . r : d ||
+[A] | ` s-1 : l-1 ` . t-1 : d ||
+[T] | s : - . f : m ||
+[B] | s-1 : - . si-1 : l-1 ||
+
+--
+
+[$] barline={double:0}
+
+[S] | r : d : t-1 ||
+[A] | l-1 : s-1 : s-1 ||
+[T] | f : m : r ||
+[B] | f-1 : s-1 : s-1 ||
+
+--
+
+[S] | d : - : - ||
+[A] | s-1 : - : - ||
+[T] | m : - : - ||
+[B] | d-1 : - : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | s : s : s ||
+[A] | d : d : d ||
+[T] | m : s : m ||
+[B] | d : m : s-1 ||
+
+--
+
+[S] | s : - . f : m ||
+[A] | m : - . r : d ||
+[T] | s : - . s : s ||
+[B] | d : - . t-1 : d ||
+
+--
+
+[$] barline={double:0}
+
+[S] | f : f : f ||
+[A] | t-1 : r : t-1 ||
+[T] | r : s : s ||
+[B] | s-1 : t-1 : r ||
+
+--
+
+[S] | f : - . m : r ||
+[A] | r : - . d : t-1 ||
+[T] | s : - . s : s ||
+[B] | s-1 : - . s-1 : s-1 ||
+
+--
+
+[S] | m : ` f . m ` : ` r . d ` ||
+[A] | d : ` t-1 . d ` : ` s-1 . l-1 ` ||
+[T] | s : s : ` s . fi ` ||
+[B] | d : ` r . d ` : ` t-1 . l-1 ` ||
+
+--
+
+[S] | m : - . f : s ||
+[A] | d : - . t-1 : d ||
+[T] | s : - . s : m ||
+[B] | ` s-1 . f-1 ` : ` m-1 . r-1 ` : d-1 ||
+
+--
+
+[$] barline={double:0}
+
+[S] | ` l . s , f ` : m : r ||
+[A] | l-1 : ` s-1 . d ` : t-1 ||
+[T] | d : ` d . m ` : ` s . f ` ||
+[B] | f-1 : s-1 : s-1 ||
+
+--
+
+[S] | d : - : - ||
+[A] | s-1 : - : - ||
+[T] | m : - : - ||
+[B] | d : - : - ||

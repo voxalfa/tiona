@@ -1,0 +1,69 @@
+[#] title="MANATONA, MANATONA"
+[#] author={"Hira englisy", "Nad. W.E. Cousins, 1840 - 1939"}
+[#] composer="(Feon-kira englisy namboarina)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={3,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] : d . , r | d : s-1 : m . , f ||
+[A] : s-1 . , l-1 | s-1 : s-1 : d . , d ||
+[T] : m . , f | m : m : s . , l ||
+[B] : d . , d | d : d : d . , d ||
+
+--
+
+[$] barline={double:2}
+
+[S] | m : d : s . , l ||
+[A] | d : s-1 : d . , d ||
+[T] | s : m : m . , f ||
+[B] | d : d : d . , d ||
+
+--
+
+[S] | s : f : m ||
+[A] | d : r : d ||
+[T] | m : s : s ||
+[B] | d : t-1 : d ||
+
+--
+
+[S] | r : - : m ||
+[A] | t-1 : - : d ||
+[T] | s : - : s ||
+[B] | s-1 : - : d ||
+
+--
+
+[$] barline={double:1} | mark={S:0}
+
+[S] | r : ` r . m ` : ` f . r ` ||
+[A] | t , : ` t-1 . d ` : ` r . t-1 ` ||
+[T] | s : s : s ||
+[B] | s-1 : s-1 : s-1 ||
+
+--
+
+[S] | m : d : d . , m ||
+[A] | d : s-1 : s-1 . , d ||
+[T] | s : m : m . , s ||
+[B] | d : d : d . , d ||
+
+--
+
+[S] | r : d : t-1 ||
+[A] | l-1 : s-1 : s-1 ||
+[T] | f : m : r ||
+[B] | f-1 : s-1 : s-1 ||
+
+--
+
+[$] jump={DS}
+
+[S] | d : - ||
+[A] | s-1 : - ||
+[T] | m : - ||
+[B] | d : - ||

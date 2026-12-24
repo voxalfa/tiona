@@ -1,0 +1,69 @@
+[#] title="RAHA MANAHY NY FANAHY"
+[#] author={"H.A. Brorson 1694 - 1764", "Nad. L. Dahle 1843 - 1925"}
+[#] composer="L.M. Lindeman 1812 - 1887"
+[#] meter="8.7.8.7.7.7"
+[#] language="mg"
+
+[$] key={Ab} | time={4,4} | tempo={90} | voices={S,A,T,B}
+
+---
+
+[S] | s-1 : m ! r : d ||
+[A] | m-1 : m-1 ! s-1 : s-1 ||
+[T] | s-1 : d ! t-1 : d ||
+[B] | d-1 : d-1 ! f-1 : m-1 ||
+
+--
+
+[S] | d : ` t-1 . l-1 ` ! t-1 : s-1 . ||
+[A] | f-1 : f-1 ! f-1 : s-1 . ||
+[T] | r : r ! r : t-1 . ||
+[B] | r-1 : r-1 ! s-1 : f-1 . ||
+
+--
+
+[$] barline={double:0}
+
+[S] | s : m ! d : r ||
+[A] | s-1 : s-1 ! s-1 : fi-1 ||
+[T] | d : d ! d : d ||
+[B] | m-1 : d-1 ! l : l ||
+
+--
+
+[$] jump={DC:2}
+
+[S] | t-1 : l-1 ! s-1 : - ||
+[A] | s-1 : fi-1 ! s-1 : - ||
+[T] | r : d ! t-1 : - ||
+[B] | ` t . d-1 ` : r-1 ! s-1 : - ||
+
+--
+
+[S] | s-1 : d ! d : t-1 ||
+[A] | s-1 : l-1 ! l-1 : s-1 ||
+[T] | t-1 : m ! r : r ||
+[B] | s-1 : fi-1 ! s-1 : s-1 ||
+
+--
+
+[S] | s-1 : m ! r : - . ||
+[A] | m-1 : fi-1 ! s-1 : - . ||
+[T] | d : d ! r : - . ||
+[B] | d : l-1 ! t-1 : - , ||
+
+--
+
+[$] barline={double:0}
+
+[S] | t-1 : d ! f : m ||
+[A] | s-1 : s-1 ! s-1 : fi-1 ||
+[T] | r : d ! t-1 : d ||
+[B] | ` s-1 , f-1 ` : m-1 ! r-1 : d ||
+
+--
+
+[S] | m : r ! d : - ||
+[A] | s-1 : f-1 ! m-1 : - ||
+[T] | t-1 : t-1 ! s-1 : - ||
+[B] | s-1 : s-1 ! d-1 : - ||

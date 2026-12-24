@@ -1,0 +1,127 @@
+[#] title="NANATONA ANAO, MPANAVOTRA O"
+[#] author="Valborg Andersen, 1851 - 1935"
+[#] composer="Ole Bull, 1810 - 1880"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={108} | voices={S,A,T,B}
+
+---
+
+[S] : . m | d : r . , t-1 ! l-1 : - . s-1 ||
+[A] : . s-1 | s-1 : l-1 . , f-1 ! fi-1 : - . s-1 ||
+[T] : . m | m : f . , r ! ri : - . m ||
+[B] : . d | d : d . , d ! d : - . d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | d : m . , f ! l : - . t ||
+[A] | s-1 : d . , d ! d : - . r ||
+[T] | m : s . , f ! f : - . f ||
+[B] | d : d . , l-1 ! f-1 : - . r ||
+
+--
+
+[S] | l : s . , m ! d : t-1 . , d ||
+[A] | t-1 : d . , d ! s-1 : s-1 . , s-1 ||
+[T] | f : m . , s ! s : f . , m ||
+[B] | s-1 : d . , d ! m : r . , d ||
+
+--
+
+[S] | l-1 : r ! - : . m ||
+[A] | fi-1 : s-1 ! - : . s-1 ||
+[T] | r : f ! - : . m ||
+[B] | r : t-1 ! - : . d ||
+
+--
+
+[S] | d : r . , t-1 ! l-1 : - . s-1 ||
+[A] | s-1 : l-1 . , f-1 ! fi-1 : - . s-1 ||
+[T] | m : f . , r ! ri : - . m ||
+[B] | d : d . , d ! d : - . d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | d : m . , f ! l : - . t ||
+[A] | s-1 : d . , d ! d : - . r ||
+[T] | m : s . , f ! f : - . f ||
+[B] | d : d . , l-1 ! f-1 : - . r ||
+
+--
+
+[S] | l : s . , m ! d : r . , t-1 ||
+[A] | t-1 : d . , d ! d : l-1 . , s-1 ||
+[T] | f : m . , s ! s : f . , f ||
+[B] | s-1 : d . , d ! m : r . , s-1 ||
+
+--
+
+[S] | s-1 : d ! - : . m ||
+[A] | s-1 : s-1 ! - : . d ||
+[T] | f : m ! - : . s ||
+[B] | d : d ! - : . d ||
+
+--
+
+[S] | l : si . , l ! t : - . d+1 ||
+[A] | d : m . , m ! m : - . m ||
+[T] | l : t . , t ! t : - . l ||
+[B] | f : m . , fi ! si : - . l ||
+
+--
+
+[$] barline={double:3}
+
+[S] | l : s . , f ! m : - . m ||
+[A] | f : m . , r ! d : - . r ||
+[T] | d+1 : t . , t ! s : - . s ||
+[B] | f : s . , s ! d : - . ta-1 ||
+
+--
+
+[S] | l : t . , di+1 ! r+1 : t . , l ||
+[A] | di : r . , m ! r : r . , d ||
+[T] | s : s . , s ! s : s . , m ||
+[B] | l-1 : l-1 . , ta-1 ! t-1 : s-1 . , d ||
+
+--
+
+[S] | r : s ! - : . m ||
+[A] | d : t-1 ! - : . s-1 ||
+[T] | fi : r ! - : . m ||
+[B] | r : s-1 ! - : . d ||
+
+--
+
+[S] | d : r . , t-1 ! l-1 : - . s-1 ||
+[A] | s-1 : l-1 . , f-1 ! fi-1 : - . s-1 ||
+[T] | m : f . , r ! ri : - . m ||
+[B] | d : d . , d ! d : - . d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | d : m . , f ! l : - . t ||
+[A] | s-1 : d . , d ! d : - . r ||
+[T] | m : s . , f ! f : - . f ||
+[B] | d : d . , l-1 ! f-1 : - . r ||
+
+--
+
+[S] | l : s . , m ! d : r . , t-1 ||
+[A] | t-1 : d . , d ! d : l-1 . , s-1 ||
+[T] | f : m . , s ! s : f . , f ||
+[B] | s-1 : d . , d ! m : r . , s-1 ||
+
+--
+
+[S] | s-1 : d ! - : - ||
+[A] | s-1 : s-1 ! - : - ||
+[T] | f : m ! - : - ||
+[B] | d : d ! - : - ||

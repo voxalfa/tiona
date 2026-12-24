@@ -1,0 +1,109 @@
+[S] : s-1 | d : r ! m : f ||
+[A] : m-1 | s-1 : s-1 ! s-1 : s-1 ||
+[T] : d | d : t-1 ! d : r ||
+[B] : d-1 | m-1 : s-1 ! d : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : - . f ! m . : l ||
+[A] | d : - . d ! d . : d ||
+[T] | m : - . r ! d . : f ||
+[B] | d : - . d ! d . : f ||
+
+--
+
+[S] | s : f ! m : ` f . m ` ||
+[A] | d : t-1 ! d : ` r . d ` ||
+[T] | s : s ! s : s ||
+[B] | m : r ! d : ` t-1 . d ` ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] | r : - ! d : s-1 ||
+[A] | ` d : t-1 ` ! s-1 : m-1 ||
+[T] | ` l : s ` ! m : d ||
+[B] | ` f-1 : s-1 ` ! d : d ||
+
+--
+
+[S] | d : r ! m : f ||
+[A] | s-1 : s-1 ! s-1 : s-1 ||
+[T] | d : t-1 ! d : r ||
+[B] | m-1 : s-1 ! d : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : - . f ! m . : l ||
+[A] | d : - . d ! d . : d ||
+[T] | m : - . r ! d . : f ||
+[B] | d : - . d ! d . : f ||
+
+--
+
+[S] | s : f ! m : ` f . m ` ||
+[A] | d : t-1 ! d : d ||
+[T] | s : s ! s : l ||
+[B] | m : r ! d : f-1 ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] | r : - ! d : s ||
+[A] | ` d : t-1 ` ! d : d ||
+[T] | ` s : f ` ! m : m ||
+[B] | s-1 : - ! d : m ||
+
+--
+
+[S] | l : l ! r : r ||
+[A] | d : d ! t-1 : t-1 ||
+[T] | f : f ! s : s ||
+[B] | f : f ! s : s ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : - . s ! d . : m ||
+[A] | d : - . d ! d . : l-1 ||
+[T] | s : - . s ! m . : d ||
+[B] | m : - . m ! l-1 . : d ||
+
+--
+
+[S] | r : d ! t-1 : ` d . t-1 ` ||
+[A] | s-1 : fi-1 ! s-1 : s-1 ||
+[T] | r : r ! r : ` m . r ` ||
+[B] | t-1 : l-1 ! s-1 : d-1 ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] | l-1 : l-1 ! s-1 : s ||
+[A] | s-1 : fi-1 ! s-1 : d ||
+[T] | d : d ! t-1 : m ||
+[B] | r-1 : r-1 ! s-1 : m ||
+
+--
+
+[S] | d : r ! m : ` f . m ` ||
+[A] | l-1 : t-1 ! d : d ||
+[T] | m : s ! s : l ||
+[B] | l-1 : s-1 ! d : f-1 ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] | r : - ! d ||
+[A] | ` d : t-1 ` ! d ||
+[T] | ` s : f ` ! m ||
+[B] | s-1 : - ! d ||

@@ -1,0 +1,127 @@
+[#] title="RY MPISAONA MALAHELO."
+[#] author="Hira anglikana."
+[#] composer="W.H. Monk, 1823 - 1889"
+[#] meter="8.7.8.7.D"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] | l-1 : t-1 ! d : r ||
+[A] | l-1 : si-1 ! l-1 : t-1 ||
+[T] | d : m ! m : s ||
+[B] | l-1 : m-1 ! l-1 : s-1 ||
+
+--
+
+[S] | m : l ! s : f ||
+[A] | d : d ! r : r ||
+[T] | m : m ! s : s ||
+[B] | d : l-1 ! t-1 : t-1 ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : m ! r : d ||
+[A] | d : s-1 ! si-1 : l-1 ||
+[T] | s : m ! m : m ||
+[B] | d : d ! t-1 : l-1 ||
+
+--
+
+[S] | t-1 : - . t-1 ! l-1 : - ||
+[A] | l-1 : si-1 ! l-1 : - ||
+[T] | f : m ! d : - ||
+[B] | r : m-1 ! l-1 : - ||
+
+--
+
+[S] | l-1 : t-1 ! d : r ||
+[A] | l-1 : si-1 ! l-1 : t-1 ||
+[T] | d : m ! m : s ||
+[B] | l-1 : m-1 ! l-1 : s-1 ||
+
+--
+
+[S] | m : l ! s : f ||
+[A] | d : d ! t-1 : r ||
+[T] | s : f ! r : s ||
+[B] | d : f-1 ! s-1 : t-1 ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : m ! r : d ||
+[A] | m : m ! t : d ||
+[T] | s : s ! s : m ||
+[B] | d : ` m-1 . f-1 ` ! s-1 : l-1 ||
+
+--
+
+[S] | r : - . r ! d : - ||
+[A] | d : t-1 ! d : - ||
+[T] | l : ` s . f ` ! m : - ||
+[B] | f-1 : s-1 ! d : - ||
+
+--
+
+[S] | m : m ! l-1 : t-1 ||
+[A] | d : s-1 ! l-1 : f-1 ||
+[T] | m : m ! f : r ||
+[B] | d : d ! f-1 : r-1 ||
+
+--
+
+[S] | d : r ! m : f ||
+[A] | l-1 : t-1 ! d : d ||
+[T] | m : s ! s : f ||
+[B] | l-1 : s-1 ! d : l-1 ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : m ! s : d ||
+[A] | d : d ! t-1 : d ||
+[T] | s : d ! r : d ||
+[B] | d : l-1 ! s-1 : l-1 ||
+
+--
+
+[S] | r : - . r ! m : - ||
+[A] | ` l-1 : t-1 ` . l-1 ! si-1 : - ||
+[T] | f : l-1 ! t-1 : - ||
+[B] | f-1 : f-1 ! m-1 : - ||
+
+--
+
+[S] | l-1 : t-1 ! d : r ||
+[A] | l-1 : si-1 ! l-1 : t-1 ||
+[T] | m : r ! m : s ||
+[B] | d : t-1 ! l-1 : s-1 ||
+
+--
+
+[S] | m : l ! s : f ||
+[A] | d : d ! r : r ||
+[T] | m : m ! s : s ||
+[B] | d : l-1 ! t-1 : t-1 ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : m ! r : d ||
+[A] | d : d ! t-1 : l-1 ||
+[T] | s : s ! s : m ||
+[B] | d : d ! s-1 : l-1 ||
+
+--
+
+[S] | t-1 : - . t-1 ! l-1 : - ||
+[A] | l-1 : si-1 ! l-1 : - ||
+[T] | ` f : m . r ` ! d : - ||
+[B] | r-1 : m-1 ! l-1 : - ||

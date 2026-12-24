@@ -1,0 +1,67 @@
+[#] title="IZAHO MINO NY MPAMORONA"
+[#] author="E. Rainimilavonjy 1869 - 1938"
+[#] composer="(feon-kira Soedoà)"
+[#] meter="10.10.10.10"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] ! . m : m . f | s : - . s ! s . s : l . f ||
+[A] ! . d : d . d | d : - . d ! d . d : d . r ||
+[T] ! . s : s . s | s : - . s ! s . s : f . l ||
+[B] ! . d : d . r | m : - . m ! m . m : f . f ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r : - ! . r : r . m ||
+[A] | t-1 : - ! . t-1 : t-1 . d ||
+[T] | s : - ! . s : s . s ||
+[B] | s : - ! . s : f . m ||
+
+--
+
+[S] | f : - . f ! f . f : s . f ||
+[A] | r : - . r ! r . r : m . r ||
+[T] | s : - . s ! s . s : s . s ||
+[B] | r : - . d ! t-1 . t-1 : l-1 . t-1 ||
+
+--
+
+[S] | m : - ! . m : m . f ||
+[A] | d : - ! . d : d . d ||
+[T] | s : - ! . s : s . s ||
+[B] | d : - ! . d : d . r ||
+
+--
+
+[S] | s : - . s ! d+1 . d+1 : d+1 . t ||
+[A] | d : - . d ! d . d : d . d ||
+[T] | s : - . s ! m . m : f . s ||
+[B] | m : - . m ! d . d : r . m ||
+
+--
+
+[$] barline={double:2}
+
+[S] | l : - ! . l : t . l ||
+[A] | d : - ! . d : r . t-1 ||
+[T] | f : - ! . f : s . f ||
+[B] | f : - ! . f-1 : r-1 . r-1 ||
+
+--
+
+[S] | s : - . s ! s . s : f . t-1 ||
+[A] | d : - . d ! t-1 . t-1 : t-1 . s-1 ||
+[T] | m : - . m ! m . m : r . f ||
+[B] | s-1 : - . s-1 ! s-1 . s-1 : s-1 . s-1 ||
+
+--
+
+[S] | d : - ! - ||
+[A] | s-1 : - ! - ||
+[T] | m : - ! - ||
+[B] | d : - ! - ||

@@ -1,0 +1,97 @@
+[#] title="IZA RE IRETO AVY?"
+[#] author={"H. Schenk, 1634 - 1681", "Nad. J. Richardson, 1844 - 1932"}
+[#] composer="W. Schulthes, 1816 - 1879"
+[#] meter="8.7.8.7.7.7"
+[#] language="mg"
+
+[$] key={Ab} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] | m : r ! d : - . d ||
+[A] | s-1 : t-1 ! l-1 : - . l-1 ||
+[T] | d : f ! m : - . m ||
+[B] | d : s-1 ! l-1 : - . l-1 ||
+
+--
+
+[S] | ` f . m ` : ` r . d ` ! d : t-1 ||
+[A] | l-1 : l-1 ! s-1 : s-1 ||
+[T] | ` r . di ` : ` r . ri ` ! r : r ||
+[B] | ` r-1 . m-1 ` : ` f-1 . fi-1 ` ! s-1 : s-1 ||
+
+--
+
+[$] barline={double:0}
+
+[S] | r : - . m ! d : d ||
+[A] | t-1 : s-1 ! s-1 : s-1 ||
+[T] | f : f ! m : m ||
+[B] | s-1 : t-1 ! d : l-1 ||
+
+--
+
+[S] | ` d . m ` : ` r . d ` ! r : - ||
+[A] | ` fi-1 . d ` : ` t-1 . l-1 ` ! t-1 : - ||
+[T] | r : fi ! s : - ||
+[B] | r : r-1 ! s-1 : - ||
+
+--
+
+[S] | r : m ! f : - . f ||
+[A] | l-1 : l-1 ! l-1 : l-1 ||
+[T] | r : di ! r : r ||
+[B] | f-1 : m-1 ! r-1 : f-1 ||
+
+--
+
+[S] | ` f . m ` : ` r . di ` ! m : r ||
+[A] | ta-1 : l-1 ! s-1 : f-1 ||
+[T] | ` r . m ` : ` f . m ` ! di : r ||
+[B] | s-1 : l-1 ! l-1 : r-1 ||
+
+--
+
+[$] barline={double:0}
+
+[S] | d : ` t-1 . d ` ! m : - . m ||
+[A] | fi-1 : fi-1 ! s-1 : s-1 ||
+[T] | r : r ! d : d ||
+[B] | r-1 : l-1 ! s-1 : s-1 ||
+
+--
+
+[S] | f : t-1 ! d : - ||
+[A] | s-1 : f-1 ! m-1 : - ||
+[T] | t-1 : r ! d : - ||
+[B] | s-1 : s-1 ! d-1 : - ||
+
+--
+
+[S] | m : ` r . m ` ! f : - . f ||
+[A] | ta-1 : ta-1 ! l-1 : - . l-1 ||
+[T] | s : s ! f : - . f ||
+[B] | d : d ! d : - . d ||
+
+--
+
+[S] | f : ` f . s ` ! ` f : m ` ||
+[A] | t-1 : t-1 ! d : - ||
+[T] | r : r ! s : - ||
+[B] | d : d ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | m : r ! d : ` r . m ` ||
+[A] | l-1 : l-1 ! s-1 : d ||
+[T] | l : f ! m : ` f . m ` ||
+[B] | f-1 : f-1 ! s-1 : s-1 ||
+
+--
+
+[S] | f : t-1 ! d : - ||
+[A] | ` t-1 . l-1 ` : s-1 ! s-1 : - ||
+[T] | r : f ! m : - ||
+[B] | s-1 : s-1 ! d-1 : - ||

@@ -1,0 +1,133 @@
+[#] title="RY FANAHY MPANAZAVA"
+[#] author={"Elevine Heede, 1820 - 1883", "Nad. Rajaobelona, 1868 - 1938", "Nad. M.J. Meeg, 1851 - 1924", "Nad. J. Johnson, 1864 - 1916"}
+[#] composer="Elevine Heede, 1820 - 1883"
+[#] meter="8.7.8.7.D"
+[#] language="mg"
+
+[$] key={C} | time={3,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] : m . f | s : - . d+1 : d+1 . l ||
+[A] : d . r | m : - . s : f . f ||
+[T] : s . s | s : - . s : l . d+1 ||
+[B] : d . d | d : - . m : f . f ||
+
+--
+
+[$] barline={double:2}
+
+[S] | s : m : s . l ||
+[A] | m : d : d . d ||
+[T] | d+1 : s : s . f ||
+[B] | d : d : m . f ||
+
+--
+
+[S] | s : - . m : f . s ||
+[A] | d : - . d : l-1 . t-1 ||
+[T] | s : - . s : s . s ||
+[B] | m : - . s : s-1 . s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] | m : - : m . f ||
+[A] | d : - : d . r ||
+[T] | s : - : s . s ||
+[B] | d : - : d . d ||
+
+--
+
+[S] | s : - . d+1 : d+1 . l ||
+[A] | m : - . s : f . f ||
+[T] | s : - . s : l . d+1 ||
+[B] | d : - . m : f . f ||
+
+--
+
+[$] barline={double:2}
+
+[S] | s : m : s . l ||
+[A] | m : d : m . m ||
+[T] | d+1 : s : s . s ||
+[B] | d : d : d . d ||
+
+--
+
+[S] | t : - . d+1 : t . l ||
+[A] | r : - . fi : s . fi ||
+[T] | s : - . l : t . d+1 ||
+[B] | r : - . r : r . r ||
+
+--
+
+[$] barline={double:2}
+
+[S] | s : - : s . s ||
+[A] | s : - : s . s ||
+[T] | t : - : t . t ||
+[B] | s : - : s . s ||
+
+--
+
+[S] | r+1 : - . t : l . s ||
+[A] | f : - . f : f . f ||
+[T] | t : - . r+1 : d+1 . t ||
+[B] | s : - . s : s . s ||
+
+--
+
+[$] barline={double:2}
+
+[S] | s : d+1 : s . d+1 ||
+[A] | m : m : m . m ||
+[T] | d+1 : s : s . s ||
+[B] | d : d : d . d ||
+
+--
+
+[S] | m+1 : - . m+1 : r+1 . d+1 ||
+[A] | s : - . s : f . m ||
+[T] | d+1 : - . d+1 : t . d+1 ||
+[B] | d : - . d : s . l ||
+
+--
+
+[$] barline={double:2}
+
+[S] | r+1 : - : l . s ||
+[A] | s : - : f . f ||
+[T] | t : - : t . t ||
+[B] | s : - : s . s ||
+
+--
+
+[S] | s : - . m : s . d+1 ||
+[A] | m : - . d : m . s ||
+[T] | d+1 : - . s : s . s ||
+[B] | d : - . d : d . m ||
+
+--
+
+[$] barline={double:2}
+
+[S] | d+1 : l : t . l ||
+[A] | f : f : s . f ||
+[T] | l : d+1 : d+1 . d+1 ||
+[B] | f : f : f . f ||
+
+--
+
+[S] | s . d+1 : m : r ||
+[A] | m . m : d : t-1 ||
+[T] | d+1 . s : s : f ||
+[B] | s . s : s : s-1 ||
+
+--
+
+[S] | d : - ||
+[A] | d : - ||
+[T] | m : - ||
+[B] | d : - ||

@@ -1,0 +1,133 @@
+[#] title="NALAIN'NY MPAHARY ITY ZAZA ITY"
+[#] author="Stef. Ramaka, 1874 - 1957"
+[#] composer="Stef. Ramaka, 1874 - 1957"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={80} | voices={S,A,T,B}
+
+---
+
+[S] : s-1 | m : r . m ! f : m . r ||
+[A] : s-1 | d : t-1 . ta-1 ! l-1 : l-1 . l-1 ||
+[T] : m | s : f . m ! d : f . f ||
+[B] : d | d : d . d ! f-1 : f-1 . f-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | d : d . r ! m : m ||
+[A] | s-1 : l-1 . t-1 ! d : d ||
+[T] | m : m . f ! m : m ||
+[B] | s-1 : l-1 . s-1 ! d : d ||
+
+--
+
+[S] | m : r . d ! t-1 : d . r ||
+[A] | d : s-1 . s-1 ! s-1 : s-1 . f-1 ||
+[T] | s : t-1 . d ! r : m . t-1 ||
+[B] | s-1 : s-1 . s-1 ! s-1 : s-1 . s-1 ||
+
+--
+
+[S] | d : - ! - : s-1 ||
+[A] | m-1 : - ! - : s-1 ||
+[T] | d : - ! - : m ||
+[B] | d-1 : - ! - : d ||
+
+--
+
+[S] | m : m . m ! r : r . m ||
+[A] | s-1 : s-1 . s-1 ! t-1 : t-1 . ta-1 ||
+[T] | d : m . m ! f : f . s ||
+[B] | d : d . d ! r : r . di ||
+
+--
+
+[$] barline={double:3}
+
+[S] | f : f . f ! m . : m ||
+[A] | l-1 : r . r ! d . : d ||
+[T] | l : s . s ! s . : s ||
+[B] | r : t-1 . t-1 ! d . : d ||
+
+--
+
+[S] | m : r . d ! t-1 : d . r ||
+[A] | d : s-1 . s-1 ! s-1 : s-1 . f-1 ||
+[T] | s : t-1 . d ! r : m . t-1 ||
+[B] | s-1 : s-1 . s-1 ! s-1 : s-1 . s-1 ||
+
+--
+
+[S] | d : - ! - : m ||
+[A] | m-1 : - ! - : d ||
+[T] | d : - ! - : s ||
+[B] | d-1 : - ! - : d ||
+
+--
+
+[$] barline={double:3}
+
+[S] | r : r . m ! f : s . f ||
+[A] | t-1 : t-1 . d ! r : t-1 . t-1 ||
+[T] | s : s . s ! s : r . r ||
+[B] | s-1 : s-1 . s-1 ! s , : s-1 . s-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | m : d . r ! m : m . f ||
+[A] | d : l-1 . s-1 ! s , : d . r ||
+[T] | d : d . t-1 ! d : s . s ||
+[B] | l-1 : f-1 . r-1 ! d , : d . d ||
+
+--
+
+[S] | s : m . r ! d : t-1 . d ||
+[A] | m : s-1 . si-1 ! l-1 : fi-1 . fi-1 ||
+[T] | s : m . m ! m : r . d ||
+[B] | d : d-1 . m-1 ! l-1 : r-1 . r-1 ||
+
+--
+
+[S] | r : - ! - : m . f ||
+[A] | s-1 : - ! - : s-1 . s-1 ||
+[T] | t-1 : - ! - : d . r ||
+[B] | s-1 : - ! - : s-1 . s-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : fi . s ! l : m . s ||
+[A] | d : d . d ! d : l-1 . l-1 ||
+[T] | m : ri . m ! m : d . di ||
+[B] | ` s-1 . d ` : d . d ! d : l-1 . l-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] | f : d . r ! m : m ||
+[A] | l-1 : l-1 . l-1 ! si-1 : si-1 ||
+[T] | r : d . t-1 ! t-1 : t-1 ||
+[B] | r-1 : f-1 . f-1 ! m-1 : m-1 ||
+
+--
+
+[S] | r : m . f ! m : m . r ||
+[A] | l-1 : l-1 . si-1 ! s-1 : s-1 . f-1 ||
+[T] | ` l-1 . r ` : di . r ! d : d . t-1 ||
+[B] | f-1 : m-1 . r-1 ! s-1 : s-1 . s-1 ||
+
+--
+
+[$] touches={fermata:0}
+
+[S] | d : - ! - ||
+[A] | m-1 : - ! - ||
+[T] | d : - ! - ||
+[B] | d-1 : - ! - ||

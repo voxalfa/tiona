@@ -1,0 +1,127 @@
+[#] title="HALELOIA! MIDERA, ASANDRATO"
+[#] author="Dr. Lamouroux, 1794 - 1866 (Mpandika tsy fantatra)"
+[#] composer="S. Webbe, 1740 - 1816"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] | d : d ! d : d ||
+[A] | s-1 : s-1 ! l-1 : s-1 ||
+[T] | m : m ! m : s ||
+[B] | d : t-1 ! l-1 : ` m-1 . f-1 ` ||
+
+--
+
+[S] | m : - . r ! d : - ||
+[A] | d : t-1 ! s-1 : - ||
+[T] | s : f ! m : - ||
+[B] | s-1 : s-1 ! d : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | r : r ! r : r ||
+[A] | t-1 : t-1 ! t-1 : t-1 ||
+[T] | s : s ! s : s ||
+[B] | s : ` f . m ` ! r : d ||
+
+--
+
+[S] | f : - . m ! r : - ||
+[A] | r : d ! t-1 : - ||
+[T] | s : s ! s : - ||
+[B] | t-1 : d ! s-1 : - ||
+
+--
+
+[S] | m : m ! m : r ||
+[A] | s-1 : d ! t-1 : ` l-1 . t-1 ` ||
+[T] | d : ` m . f ` ! s : l ||
+[B] | d : l-1 ! s-1 : f ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : s ! s : l . t ||
+[A] | d : f ! m : m . m ||
+[T] | s : l . t ! d+1 : d+1 . r+1 ||
+[B] | m : r ! ` d . t ` , : l-1 . si-1 ||
+
+--
+
+[S] | d+1 : m ! m : f ||
+[A] | m : d ! d : d ||
+[T] | d+1 : ` t . l ` ! s : l ||
+[B] | l-1 : ` s-1 . f-1 ` ! m-1 : r-1 ||
+
+--
+
+[S] | r : - ! d : ||
+[A] | ` d : t-1 ` ! d : ||
+[T] | ` l : s . f ` ! m : ||
+[B] | s-1 : - ! d : ||
+
+--
+
+[S] | s : s ! s : s ||
+[A] | t-1 : d ! r : m ||
+[T] | s : s ! s : s ||
+[B] | s-1 : l-1 ! t-1 : d ||
+
+--
+
+[S] | t : - . l ! s : - ||
+[A] | r : d ! t-1 : - ||
+[T] | ` s . m ` : fi ! s : - ||
+[B] | r : r ! s-1 : - ||
+
+--
+
+[$] barline={double:0}
+
+[S] | r : r ! r : r ||
+[A] | t-1 : t-1 ! t-1 : t-1 ||
+[T] | s : s ! s : s ||
+[B] | s : ` f . m ` ! r : d ||
+
+--
+
+[S] | f : - . m ! r : - ||
+[A] | r : d ! t-1 : - ||
+[T] | s : s ! s : - ||
+[B] | t-1 : d ! s-1 : - ||
+
+--
+
+[S] | m : m ! m : r ||
+[A] | s-1 : d ! t-1 : ` l-1 . t-1 ` ||
+[T] | d : ` m . f ` ! s : l ||
+[B] | d : l-1 ! s-1 : f ||
+
+--
+
+[$] barline={double:3}
+
+[S] | s : s ! s : l . t ||
+[A] | d : f ! m : r . f ||
+[T] | s : l . t ! d+1 : d+1 . r+1 ||
+[B] | m : r ! ` d . t ` , : l-1 . si-1 ||
+
+--
+
+[S] | d+1 : m ! m : f ||
+[A] | m : d ! d : d ||
+[T] | d+1 : ` t . l ` ! s : l ||
+[B] | l-1 : ` s-1 . f-1 ` ! m-1 : r-1 ||
+
+--
+
+[S] | r : - ! d : ||
+[A] | ` d : t-1 ` ! d : ||
+[T] | ` l : s . f ` ! m : ||
+[B] | s-1 : - ! d : ||

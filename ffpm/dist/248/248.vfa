@@ -1,0 +1,119 @@
+[#] title="NITONDRA NY ZAZA NY RENY TAO SALEMA"
+[#] author="R. Baron, 1847 - 1907"
+[#] composer="(Scottish Psater, 375)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :s        |d+1      :-        !t        :l        ||
+[A] :m        |m        :-        !s        :f        ||
+[T] :s        |s        :-        !m        :f        ||
+[B] :d        |d        :-        !d        :d        ||
+
+--
+
+[S] |s        :-        !s        :s        ||
+[A] |m        :-        !m        :d        ||
+[T] |s        :-        !s        :s        ||
+[B] |d        :-        !d        :m        ||
+
+--
+
+[S] |l        :s        !l        :t        ||
+[A] |f        :s        !f        :f        ||
+[T] |d+1      :d+1      !d+1      :r+1      ||
+[B] |f        :m        !f        :r        ||
+
+--
+
+[S] |d+1      :-        !s        :s        ||
+[A] |s        :-        !m        :s        ||
+[T] |d+1      :-        !d+1      :d+1      ||
+[B] |m        :-        !d        :m        ||
+
+--
+
+[S] |l        :s        !f        :m        ||
+[A] |f        :d        !t-1      :d        ||
+[T] |d+1      :s        !s        :s        ||
+[B] |f        :m        !r        :d        ||
+
+--
+
+[S] |l        :s        !f        :m        ||
+[A] |d        :d        !t-1      :d        ||
+[T] |f        :s        !s        :s        ||
+[B] |f        :m        !r        :d        ||
+
+--
+
+[S] |r        :-        !s        :-   .s   ||
+[A] |t-1      :-        !m        :-   .m   ||
+[T] |s        :-        !s        :-   .d+1 ||
+[B] |s-1      :-        !s-1      :-   .d   ||
+
+--
+
+[S] |s        :-        !-        :s        ||
+[A] |r        :-        !-        :m        ||
+[T] |t        :-        !-        :s        ||
+[B] |s-1      :-        !-        :d        ||
+
+--
+
+[S] |m        :s        !s        :s        ||
+[A] |d        :d        !d        :d        ||
+[T] |s        :s        !s        :s        ||
+[B] |d        :m        !m        :m        ||
+
+--
+
+[S] |l        :s        !s        :s        ||
+[A] |f        :d        !d        :d        ||
+[T] |d+1      :s        !s        :s        ||
+[B] |f        :m        !m        :m        ||
+
+--
+
+[S] |m        :s        !s        :s        ||
+[A] |d        :d        !d        :d        ||
+[T] |s        :s        !s        :s        ||
+[B] |d        :m        !m        :m        ||
+
+--
+
+[S] |l        :s        !s        :-        ||
+[A] |f        :d        !d        :-        ||
+[T] |d+1      :s        !s        :-        ||
+[B] |f        :m        !m        :-        ||
+
+--
+
+[S] |d+1      :d+1      !r+1      :r+1      ||
+[A] |m        :m        !s        :s        ||
+[T] |s        :s        !t        :t        ||
+[B] |d        :d        !s        :s        ||
+
+--
+
+[S] |m+1      :-        !d+1      :d+1      ||
+[A] |s        :-        !f        :m        ||
+[T] |d+1      :-        !d+1      :d+1      ||
+[B] |d+1      :-        !l        :l        ||
+
+--
+
+[S] |r+1      :-        !d+1      :t        ||
+[A] |l        :-        !s        :f        ||
+[T] |`d+1     :r+1`     !m+1      :r+1      ||
+[B] |f        :-        !s        :s        ||
+
+--
+
+[S] |d+1      :-        !-        ||
+[A] |m        :-        !-        ||
+[T] |d+1      :-        !-        ||
+[B] |d        :-        !-        ||

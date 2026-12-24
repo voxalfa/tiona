@@ -1,0 +1,183 @@
+[#] title="TSY MBA HISY TONGA ARY AN-DANITRA"
+[#] author={"L. Linderot, 1761 - 1811","Nad. C. Borchgrevink, 1841 - 1919"}
+[#] composer="(Feon-kira suédois)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={D} | time={2,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] |d   .d   :m   .s   ||
+[A] |d   .d   :d   .m   ||
+[T] |m   .m   :s   .s   ||
+[B] |d   .d   :d   .d   ||
+
+--
+
+[S] |d+1      :s   .s   ||
+[A] |m        :m   .m   ||
+[T] |s        :d+1 .d+1 ||
+[B] |d        :d   .d   ||
+
+--
+
+[S] |l   .t   :d+1 .l   ||
+[A] |f   .s   :l   .f   ||
+[T] |d+1 .t   :l   .d+1 ||
+[B] |f   .f   :f   .f   ||
+
+--
+
+[S] |s        :-        ||
+[A] |m        :-        ||
+[T] |d+1      :-        ||
+[B] |d        :-        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |s   .f   :r   .m   ||
+[A] |m   .r   :t-1 .d   ||
+[T] |t   .t   :s   .s   ||
+[B] |s-1 .s-1 :s-1 .s-1 ||
+
+--
+
+[S] |f   .m   :d   .m   ||
+[A] |r   .d   :d   .d   ||
+[T] |s   .s   :m   .s   ||
+[B] |t-1 .d   :d   .d   ||
+
+--
+
+[S] |r        :-        ||
+[A] |t-1      :-        ||
+[T] |f        :-        ||
+[B] |s-1      :-        ||
+
+--
+
+[$] jump={DC:0}
+
+[S] |d        :-        ||
+[A] |d        :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+--
+
+[S] |r   .d   :t-1 .d   ||
+[A] |t-1 .l-1 :s-1 .l-1 ||
+[T] |s   .s   :r   .r   ||
+[B] |s-1 .s-1 :s-1 .s-1 ||
+
+--
+
+[S] |r        :r   .m   ||
+[A] |t-1      :t-1 .d   ||
+[T] |s        :s   .s   ||
+[B] |s-1      :s-1 .s-1 ||
+
+--
+
+[S] |f   .l   :s   .f   ||
+[A] |r   .f   :m   .r   ||
+[T] |s   .s   :s   .s   ||
+[B] |s-1 .s-1 :s-1 .s-1 ||
+
+--
+
+[S] |m        :-        ||
+[A] |d        :-        ||
+[T] |s        :-        ||
+[B] |d        :-        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |r   .d   :t-1 .d   ||
+[A] |t-1 .l-1 :s-1 .l-1 ||
+[T] |s   .s   :s   .s   ||
+[B] |s-1 .s-1 :s-1 .s-1 ||
+
+--
+
+[S] |r        :r   .m   ||
+[A] |t-1      :t-1 .d   ||
+[T] |s        :s   .s   ||
+[B] |s-1      :f   .m   ||
+
+--
+
+[S] |f   .l   :s   .f   ||
+[A] |r   .d   :t-1 .r   ||
+[T] |f   .f   :r   .s   ||
+[B] |r   .r   :s-1 .s-1 ||
+
+--
+
+[S] |m        :-        ||
+[A] |d        :-        ||
+[T] |s        :-        ||
+[B] |d        :-        ||
+
+--
+
+[S] |d   .d   :m   .s   ||
+[A] |d   .d   :d   .m   ||
+[T] |m   .m   :s   .s   ||
+[B] |d   .d   :d   .d   ||
+
+--
+
+[S] |d+1      :s   .s   ||
+[A] |m        :m   .m   ||
+[T] |s        :d+1 .d+1 ||
+[B] |d        :d   .d   ||
+
+--
+
+[S] |l   .t   :d+1 .l   ||
+[A] |f   .s   :l   .f   ||
+[T] |d+1 .t   :l   .d+1 ||
+[B] |f   .f   :f   .f   ||
+
+--
+
+[S] |s        :-        ||
+[A] |m        :-        ||
+[T] |d+1      :-        ||
+[B] |d        :-        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |s   .f   :r   .m   ||
+[A] |m   .r   :t-1 .d   ||
+[T] |t   .t   :s   .s   ||
+[B] |s-1 .s-1 :s-1 .s-1 ||
+
+--
+
+[S] |f   .m   :d   .m   ||
+[A] |r   .d   :d   .d   ||
+[T] |s   .s   :m   .s   ||
+[B] |s-1 .s-1 :s-1 .s-1 ||
+
+--
+
+[S] |r        :-        ||
+[A] |t-1      :-        ||
+[T] |f        :-        ||
+[B] |s-1      :-        ||
+
+--
+
+[S] |d        :-        ||
+[A] |d        :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||

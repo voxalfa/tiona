@@ -1,0 +1,139 @@
+[#] title="HE, NY FIANTSOANA"
+[#] meter="7.7.7.7"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m        :s        !l        :f        ||
+[A] |d        :d        !d        :`r  .d`  ||
+[T] |s        :s        !f        :l        ||
+[B] |d        :m        !f        :r        ||
+
+--
+
+[S] |r        :r        !m        :-        ||
+[A] |d        :t-1      !d        :-        ||
+[T] |s        :s        !s        :-        ||
+[B] |s-1      :s-1      !d        :-        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |s        :s        !fi       :s        ||
+[A] |d        :m        !r        :r        ||
+[T] |s        :s        !l        :s        ||
+[B] |m        :d        !d        :t-1      ||
+
+--
+
+[S] |t        :l        !s        :-        ||
+[A] |r        :d        !t-1      :-        ||
+[T] |s        :fi       !s        :-        ||
+[B] |r        :r        !s-1      :-        ||
+
+--
+
+[S] |s        :s        !l        :s        ||
+[A] |r        :d        !d        :d        ||
+[T] |s        :m        !f        :s        ||
+[B] |t-1      :d        !f        :m        ||
+
+--
+
+[S] |d        :r        !m        :-        ||
+[A] |l-1      :l-1      !t-1      :-        ||
+[T] |l        :l        !si       :-        ||
+[B] |f        :f        !m        :-        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |m        :m        !r        :s        ||
+[A] |d        :d        !d        :t-1      ||
+[T] |s        :s        !fi       :s        ||
+[B] |d        :d        !r        :m        ||
+
+--
+
+[S] |s        :fi       !s        :-        ||
+[A] |m        :d        !t-1      :-        ||
+[T] |d        :l        !s        :-        ||
+[B] |d        :r        !s-1      :-        ||
+
+--
+
+[S] |s        :f        !f        :m        ||
+[A] |r        :r        !t-1      :d        ||
+[T] |s        :s        !s        :s        ||
+[B] |t-1      :t-1      !r        :m        ||
+
+--
+
+[S] |l        :d+1      !t        :-        ||
+[A] |d        :r        !r        :-        ||
+[T] |l        :l        !s        :-        ||
+[B] |f        :fi       !s        :-        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |t        :s        !d+1      :m        ||
+[A] |r        :r        !d        :d        ||
+[T] |s        :s        !s        :s        ||
+[B] |s        :f        !m        :d        ||
+
+--
+
+[S] |r        :m        !f        :-        ||
+[A] |l-1      :di       !r        :-        ||
+[T] |l        :l        !l        :-        ||
+[B] |f        :m        !r        :-        ||
+
+--
+
+[S] |l        :s        !s        :d+1      ||
+[A] |r        :r        !d        :d        ||
+[T] |f        :f        !m        :s        ||
+[B] |t-1      :t-1      !d        :t        ||
+
+--
+
+[S] |f        :s        !l        :-        ||
+[A] |d        :d        !d        :-        ||
+[T] |f        :m        !f        :-        ||
+[B] |l-1      :d        !f        :-        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |l        :r+1      !t        :d+1      ||
+[A] |r        :r        !r        :d        ||
+[T] |l        :l        !s        :s        ||
+[B] |f        :fi       !s        :`m  .f`  ||
+
+--
+
+[S] |m        :r        !d        :-        ||
+[A] |d        :t-1      !d        :-        ||
+[T] |s        :f        !m        :-        ||
+[B] |s        :s-1      !d        :-        ||
+
+--
+
+[S] |`m       :-        !f`       :-        ||
+[A] |d        :-        !-        :-        ||
+[T] |`s       :-        !f        :m`       ||
+[B] |`d       :t-1      !l-1`     :-        ||
+
+--
+
+[S] |s        :-        !-        :-        ||
+[A] |`d       :t-1 .l-1 !t-1`     :-        ||
+[T] |r        :-        !-        :-        ||
+[B] |s-1      :-        !-        :-        ||

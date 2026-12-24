@@ -1,0 +1,135 @@
+[#] title="MISAOTRA ANAO IZAHAY JEHOVAH TOMPO"
+[#] author="J. Rakotonirainy (Sal. 34, 1 - 30)"
+[#] composer="Feon-kira hebreo tranainy (Siekla faha-17)"
+[#] meter="6.6.6.6.D"
+[#] language="mg"
+
+[$] key={A} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[$] dynamics={f:0}
+
+[S] :m-1      |l-1      :t-1      !d        :r        ||
+[A] :m-1      |m-1      :m-1      !m-1      :l-1      ||
+[T] :d        |l-1      :si-1     !l-1      :l-1      ||
+[B] :l-1      |d-1      :m-1      !l-1      :f-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |m        :-        !-        :d        ||
+[A] |si-1     :-        !-        :m-1      ||
+[T] |t-1      :-        !-        :d        ||
+[B] |m-1      :-        !-        :l-1      ||
+
+--
+
+[S] |r        :m        !f        :s        ||
+[A] |l-1      :s-1      !l-1      :s-1      ||
+[T] |d        :d        !d        :t-1      ||
+[B] |f-1      :m-1      !r-1      :s-1      ||
+
+--
+
+[S] |m        :-        !-        :t-1      ||
+[A] |s-1      :-        !-        :s-1      ||
+[T] |d        :-        !-        :r        ||
+[B] |d-1      :-        !-        :`s-1.f-1`||
+
+--
+
+[$] dynamics={decresc:0..11}
+
+[S] |d        :r        !m        :f        ||
+[A] |s-1      :s-1      !s-1      :d        ||
+[T] |d        :t-1      !d        :d        ||
+[B] |m-1      :s-1      !d        :l-1      ||
+
+--
+
+[$] barline={double:1}
+
+[S] |s        :t-1      !d        :f        ||
+[A] |t-1      :s-1      !s-1      :f-1      ||
+[T] |r        :r        !d        :l-1      ||
+[B] |s-1      :f-1      !m-1      :l-1      ||
+
+--
+
+[S] |m        :-        !r        :-        ||
+[A] |s-1      :-        !`s-1     :f-1`     ||
+[T] |d        :-        !t-1      :-        ||
+[B] |s-1      :-        !s-1      :-        ||
+
+--
+
+[S] |d        :-        !-        :d        ||
+[A] |m-1      :-        !-        :m-1      ||
+[T] |d        :-        !-        :s-1      ||
+[B] |d-1      :-        !-        :d-1      ||
+
+--
+
+[$] dynamics={mf:0}
+
+[S] |m        :m        !m        :m        ||
+[A] |s-1      :s-1      !s-1      :s-1      ||
+[T] |d        :d        !d        :d        ||
+[B] |d-1      :d-1      !m-1      :d-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |r        :-        !-        :`d  .t-1`||
+[A] |`s-1     :-        !f-1`     :m-1      ||
+[T] |t-1      :-        !-        :`m  .r`  ||
+[B] |s-1      :-        !-        :si-1     ||
+
+--
+
+[S] |`l-1.t-1`:`d  .r`  !m        :l-1      ||
+[A] |m-1      :l-1      !l-1      :f-1      ||
+[T] |`d  .r`  :`m  .r`  !d        :d        ||
+[B] |l-1      :l-1      !d-1      :r-1      ||
+
+--
+
+[S] |`l-1     :-        !si-1`    :m-1      ||
+[A] |m-1      :-        !-        :m-1      ||
+[T] |`d       :-        !t-1`     :si-1     ||
+[B] |m-1      :-        !-        :`m-1.r-1`||
+
+--
+
+[$] dynamics={cresc:0..7}
+
+[S] |l-1      :t-1      !d        :r        ||
+[A] |m-1      :m-1      !m-1      :s-1      ||
+[T] |l-1      :si-1     !l-1      :t-1      ||
+[B] |d-1      :m-1      !l-1      :s-1      ||
+
+--
+
+[$] barline={double:1} | dynamics={decresc:3.5..8}
+
+[S] |m        :`r  .m`  !f        :`m  .r`  ||
+[A] |s   .    :`si-1.l-1`!l-1      :l-1      ||
+[T] |d        :`f  .m`  !r        :`d  .r`  ||
+[B] |d   .    :`t  .d-1`!r-1      :`m-1.f-1`||
+
+--
+
+[S] |d        :-        !t-1      :-        ||
+[A] |l-1      :-        !si-1     :-        ||
+[T] |m        :-        !-        :r        ||
+[B] |m-1      :-        !m-1      :-        ||
+
+--
+
+[S] |l-1      :-        !-        ||
+[A] |m-1      :-        !-        ||
+[T] |d        :-        !-        ||
+[B] |l-1      :-        !-        ||

@@ -1,0 +1,67 @@
+[#] title="NY HAZO FIJALIANA"
+[#] author="H. Rabarivelo"
+[#] composer="J. Foster"
+[#] meter="C.M"
+[#] language="mg"
+
+[$] key={Eb} | time={6,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :d   |m   :-   :s   !d+1 :-   :d+1 ||
+[A] :d   |d   :-   :d   !d   :-   :r   ||
+[T] :m   |`s  :d+1`:ta  !l   :-   :l   ||
+[B] :d   |d   :-   :m   !l   :-   :fi  ||
+
+--
+
+[$] barline={double:5}
+
+[S] |t   :-   :t   !l   :-   :l   ||
+[A] |r   :-   :m   !d   :-   :t-1 ||
+[T] |s   :-   :si  !l   :-   :f   ||
+[B] |s   :-   :m   !f   :-   :r   ||
+
+--
+
+[S] |s   :-   :m   !`s  :f`  :r   ||
+[A] |d   :-   :d   !t-1 :-   :t-1 ||
+[T] |s   :-   :s   !s   :-   :s   ||
+[B] |m   :-   :d   !s-1 :-   :s-1 ||
+
+--
+
+[$] barline={double:5}
+
+[S] |`f  :-   :-   !m`  :-   :s   ||
+[A] |`r  :-   :-   !d`  :-   :d   ||
+[T] |`s  :l   :s`  !-   :-   :m   ||
+[B] |d   :-   :-   !-   :-   :m   ||
+
+--
+
+[S] |d+1 :-   :d+1 !t   :-   :t   ||
+[A] |`d  :r`  :ri  !r   :-   :r   ||
+[T] |l   :-   :l   !s   :-   :si  ||
+[B] |l   :-   :fi  !s   :-   :m   ||
+
+--
+
+[S] |l   :-   :l   !s   :-   :m   ||
+[A] |`d  :r`  :d   !d   :-   :d   ||
+[T] |f   :-   :f   !s   :-   :s   ||
+[B] |f   :-   :f   !m   :-   :d   ||
+
+--
+
+[S] |s   :-   :m   !`s  :f`  :r   ||
+[A] |t-1 :-   :d   !r   :-   :t-1 ||
+[T] |s   :-   :s   !l   :-   :f   ||
+[B] |r   :-   :d   !f-1 :-   :s-1 ||
+
+--
+
+[S] |d   :-   :-   !-   :-   ||
+[A] |`d  :s-1 :l-1 !s-1`:-   ||
+[T] |`m  :-   :f   !m`  :-   ||
+[B] |d   :-   :-   !-   :-   ||

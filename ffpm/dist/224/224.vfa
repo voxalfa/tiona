@@ -1,0 +1,67 @@
+[#] title="TAFAVORY IZAHAY KA MANATONA ANAO"
+[#] author="O. Eilersen 1860 - 1894"
+[#] composer="(Feon-kira Soedoa)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :l-1 .t-1 |d        :d   .d   !r        :r   .f   ||
+[A] :l-1 .l-1 |l-1      :l-1 .l-1 !l-1      :l-1 .l-1 ||
+[T] :d   .r   |m        :f   .m   !r   .d   :t-1 .t-1 ||
+[B] :l-1 .l-1 |`l-1.s-1`:f-1 .f-1 !f-1      :f-1 .r-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] |m        :m   .d   !l   .    :l-1 .t-1 ||
+[A] |si-1     :si-1.si-1!l   .    :l-1 .si-1||
+[T] |t-1 .d   :r   .m   !d        :m   .r   ||
+[B] |m-1      :m-1 .m-1 !f   .    :d   .t-1 ||
+
+--
+
+[S] |d        :d   .d   !r        :r   .f   ||
+[A] |l-1      :l-1 .l-1 !l-1      :s-1 .s-1 ||
+[T] |m        :f   .m   !`r  .d`  :t-1 .t-1 ||
+[B] |`l-1.s-1`:f-1 .f-1 !f-1      :s-1 .s-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] |m        :-        !-        :m   .f   ||
+[A] |s-1      :-        !-        :d   .d   ||
+[T] |d        :-        !-        :s   .s   ||
+[B] |d-1      :-        !-        :d   .r   ||
+
+--
+
+[S] |s        :f   .m   !f        :m   .r   ||
+[A] |d        :t-1 .d   !r        :d   .t-1 ||
+[T] |s        :s   .s   !s        :s   .f   ||
+[B] |m        :r   .d   !t-1      :d   .s-1 ||
+
+--
+
+[S] |m        :m   .d   !l-1      :l-1 .t-1 ||
+[A] |t-1      :l-1 .l-1 !l-1      :l-1 .l-1 ||
+[T] |`m  .r`  :d   .m   !m        :f   .f   ||
+[B] |si-1     :l-1 .l-1 !d        :r   .r   ||
+
+--
+
+[S] |d        :d   .d   !t-1      :t-1 .t-1 ||
+[A] |l-1      :l-1 .l-1 !l-1      :si-1.si-1||
+[T] |m        :f   .m   !r        :m   .r   ||
+[B] |`l-1.s-1`:f-1 .f-1 !f-1      :m-1 .m-1 ||
+
+--
+
+[S] |l-1      :-        !-        ||
+[A] |l-1      :-        !-        ||
+[T] |d        :-        !-        ||
+[B] |l-1      :-        !-        ||

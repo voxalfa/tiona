@@ -1,0 +1,106 @@
+[#] title="AO AN-DAPAN'I JESOSY"
+[#] author={"Rabanus Maurus 780(?) - 856 eo ho eo","Nad. i. O. Eilertsen 1860 -1894"}
+[#] composer="L.M. Lindeman 1812 - 1887"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={E} | time={4,4} | tempo={120} | voices={S,A,T,B}
+
+---
+
+[S] |d        :d        !t-1      :d        ||
+[A] |s-1      :f-1      !f-1      :m-1      ||
+[T] |m        :d        !r        :d        ||
+[B] |d        :l-1      !s-1      :l-1      ||
+
+--
+
+[S] |m        :-   .m   !d        :m   .    ||
+[A] |s-1      :-   .s-1 !m-1      :d   .    ||
+[T] |d        :-   .t-1 !d        :d   .    ||
+[B] |m-1      :-   .s-1 !l-1      :l-1 .    ||
+
+--
+
+[$] barline={double:0}
+
+[S] |s        :s        !d+1      :t        ||
+[A] |t-1      :d        !d        :r        ||
+[T] |r        :s        !l        :s        ||
+[B] |s-1      :m-1      !l-1      :t-1      ||
+
+--
+
+[S] |l        :s        !l        :-        ||
+[A] |m        :t-1      !d        :-        ||
+[T] |s        :s        !`s       :fi`      ||
+[B] |d        :m        !r        :-        ||
+
+--
+
+[S] |s        :-        !m        :m        ||
+[A] |t-1      :-        !d        :d        ||
+[T] |s        :-        !s        :s        ||
+[B] |s-1      :-        !d        :d        ||
+
+--
+
+[S] |l        :-   .l   !s        :f        ||
+[A] |d        :-   .d   !d        :r        ||
+[T] |m        :-   .m   !s        :l        ||
+[B] |d        :-   .d   !m-1      :`f-1.s-1`||
+
+--
+
+[$] barline={double:2}
+
+[S] |m        :r   .    !m        :s        ||
+[A] |d        :r   .    !d        :d        ||
+[T] |l        :f   .    !s        :m        ||
+[B] |l-1      :r   .    !d        :d        ||
+
+--
+
+[S] |f        :-   .m   !f        :r        ||
+[A] |d        :-   .d   !-   .l-1 :l-1      ||
+[T] |f        :-   .s   !f        :f        ||
+[B] |l-1      :-   .d   !r        :d        ||
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :f   .    !m        :r        ||
+[A] |r        :t-1 .    !d        :t-1      ||
+[T] |r        :r   .    !m        :f        ||
+[B] |t-1      :s-1 .    !d        :r        ||
+
+--
+
+[S] |d        :r        !m        :f        ||
+[A] |s-1      :t-1      !d        :d        ||
+[T] |s        :s        !s        :l        ||
+[B] |m        :s        !d        :l-1      ||
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-   .    !s        :-   .f   ||
+[A] |d        :-   .    !d        :-   .d   ||
+[T] |s        :-   .    !l        :-   .l   ||
+[B] |m-1      :-   .    !f-1      :-   .f-1 ||
+
+--
+
+[S] |m        :d        !r        :m        ||
+[A] |d        :d        !d        :t-1      ||
+[T] |s        :m        !f        :s        ||
+[B] |s-1      :l-1      !s-1      :s-1      ||
+
+--
+
+[S] |d        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||

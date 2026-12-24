@@ -1,0 +1,71 @@
+[#] title="DERAO ANDRIAMANITRA"
+[#] author={"T h. Ken, 1637 - 1711","Nad. W.E. Cousins, 1840 - 1939"}
+[#] composer="L. Bourgeois, 1510 eo - 1561 eo"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={A} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :d        |d        :t-1      !l-1      :s-1      ||
+[A] :s-1      |s-1      :s-1      !m-1      :m-1      ||
+[T] :m        |m        :r        !d        :t-1      ||
+[B] :d        |d        :s-1      !l-1      :m-1      ||
+
+--
+
+[$] jump={DS2:2, DS1:2} | barline={double:3}
+
+[S] |d        :r        !m        :m        ||
+[A] |m-1      :s-1      !s-1      :s-1      ||
+[T] |d        :t-1      !d        :d        ||
+[B] |l-1      :s-1      !d-1      :d-1      ||
+
+--
+
+[S] |m        :m        !r        :d        ||
+[A] |s-1      :s-1      !s-1      :m-1      ||
+[T] |d        :d        !t-1      :d        ||
+[B] |m-1      :d-1      !s-1      :l-1      ||
+
+--
+
+[$] mark={S2:2, S1:2}
+
+[S] |f        :m        !r        :d        ||
+[A] |l-1      :s-1      !s-1      :s-1      ||
+[T] |d        :d        !t-1      :m        ||
+[B] |f-1      :d-1      !s-1      :d        ||
+
+--
+
+[S] |r        :m        !r        :d        ||
+[A] |s-1      :s-1      !s-1      :m-1      ||
+[T] |r        :d        !t-1      :d        ||
+[B] |t-1      :d        !s-1      :l-1      ||
+
+--
+
+[$] jump={DS3:2, DS4:2} | barline={double:3}
+
+[S] |l-1      :t-1      !d        :s        ||
+[A] |l-1      :s-1      !s-1      :s-1      ||
+[T] |d        :f        !m        :r        ||
+[B] |f-1      :s-1      !d-1      :t-1      ||
+
+--
+
+[S] |m        :d        !r        :f        ||
+[A] |s-1      :m-1      !s-1      :f-1      ||
+[T] |d        :d        !t-1      :`l-1.t-1`||
+[B] |d        :l-1      !s-1      :r-1      ||
+
+--
+
+[$] mark={S3:2, S4:2}
+
+[S] |m        :r        !d        ||
+[A] |s-1      :-   .f-1 !m-1      ||
+[T] |d        :t-1      !d        ||
+[B] |`m-1.f-1`:s-1      !d-1      ||

@@ -1,0 +1,133 @@
+[#] title="EO AN-KAVANAN-DRAY HIANAO"
+[#] author={"H.A. Brorson, 1694 - 1764","Nad. G. T orvik, 1871 - 1954"}
+[#] composer="(Feon-kira danoà)"
+[#] meter="C.M.D"
+[#] language="mg"
+
+[$] key={Eb} | time={3,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] :s        |l   .s   :m        :s        ||
+[A] :d        |d   .d   :d        :d        ||
+[T] :m        |f   .m   :s        :m        ||
+[B] :d        |d   .d   :d        :d        ||
+
+--
+
+[$] barline={double:2}
+
+[S] |s   .f   :r        :m        ||
+[A] |m   .r   :t-1      :t-1      ||
+[T] |s   .s   :s        :m        ||
+[B] |s-1 .s-1 :s-1      :si-1     ||
+
+--
+
+[S] |d   .d   :r        :s        ||
+[A] |d   .d   :t-1      :r        ||
+[T] |m   .m   :s        :s        ||
+[B] |l-1 .l-1 :s-1      :t-1      ||
+
+--
+
+[$] barline={double:2}
+
+[S] |m        :-        :s        ||
+[A] |d        :-        :d        ||
+[T] |s        :-        :m        ||
+[B] |d        :-        :d        ||
+
+--
+
+[S] |l   .s   :m        :s        ||
+[A] |d   .d   :d        :d        ||
+[T] |f   .m   :s        :m        ||
+[B] |d   .d   :d        :d        ||
+
+--
+
+[$] barline={double:2}
+
+[S] |s   .f   :r        :s        ||
+[A] |m   .r   :t-1      :d        ||
+[T] |s   .s   :s        :s        ||
+[B] |s-1 .s-1 :s-1      :m-1      ||
+
+--
+
+[S] |d   .f   :m        :r        ||
+[A] |l   .d   :d        :t-1      ||
+[T] |m   .l   :s        :f        ||
+[B] |l-1 .f-1 :s-1      :s-1      ||
+
+--
+
+[$] barline={double:2}
+
+[S] |d        :-        :m        ||
+[A] |s-1      :-        :d        ||
+[T] |m        :-        :s        ||
+[B] |d        :-        :d        ||
+
+--
+
+[S] |r   .m   :f        :s        ||
+[A] |t-1 .d   :d        :d        ||
+[T] |s   .s   :f        :m        ||
+[B] |s-1 .d   :l-1      :d        ||
+
+--
+
+[$] barline={double:2}
+
+[S] |l   .l   :s        :d+1      ||
+[A] |d   .d   :d        :m        ||
+[T] |f   .f   :m        :l        ||
+[B] |f-1 .l-1 :d        :l-1      ||
+
+--
+
+[S] |t   .l   :s        :fi       ||
+[A] |r   .m   :r        :d        ||
+[T] |s   .d+1 :t        :l        ||
+[B] |t-1 .d   :r        :r        ||
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-        :s        ||
+[A] |t-1      :-        :d        ||
+[T] |s        :-        :m        ||
+[B] |s-1      :-        :d        ||
+
+--
+
+[S] |l   .s   :m        :s        ||
+[A] |d   .d   :d        :d        ||
+[T] |f   .m   :s        :m        ||
+[B] |d   .d   :d        :d        ||
+
+--
+
+[$] barline={double:2}
+
+[S] |s   .f   :r        :s        ||
+[A] |m   .r   :t-1      :d        ||
+[T] |s   .s   :s        :s        ||
+[B] |s-1 .s-1 :s-1      :m-1      ||
+
+--
+
+[S] |d   .f   :m        :r        ||
+[A] |d   .d   :d        :t-1      ||
+[T] |m   .l   :s        :f        ||
+[B] |l-1 .f-1 :s-1      :s-1      ||
+
+--
+
+[S] |d        :-        :-        ||
+[A] |d        :-        :-        ||
+[T] |m        :-        :-        ||
+[B] |d        :-        :-        ||

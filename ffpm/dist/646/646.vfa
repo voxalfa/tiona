@@ -1,0 +1,96 @@
+[#] title="NA AIZA NO ALEHAKO"
+[#] author={"H.A. Brorson, 1694 - 1764","Nad. D. Egenaes, 1838 - 1921"}
+[#] composer="(Freylinghausen Gesangbuch, 1704)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :s-1      |d        :m        !r        :f        ||
+[A] :s-1      |l-1      :d        !t-1      :`l-1.t-1`||
+[T] :m        |m        :s        !s        :f        ||
+[B] :d        |l-1      :m-1      !s-1      :r-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |m        :-   .d   !t-1 .    :s        ||
+[A] |d        :-   .l-1 !s-1 .    :s-1      ||
+[T] |s        :-   .f   !r   .    :d        ||
+[B] |m-1      :-   .f-1 !s-1 .    :m-1      ||
+
+--
+
+[S] |f        :m        !f        :s        ||
+[A] |l-1      :s-1      !l-1      :s-1      ||
+[T] |d        :t-1      !d        :r        ||
+[B] |f-1      :s-1      !l-1      :t-1      ||
+
+--
+
+[$] touches={fermata:2} | jump={DC:1}
+
+[S] |m        :-        !r        :r        ||
+[A] |s-1      :-        !s-1      :l-1      ||
+[T] |`r       :d`       !t-1      :d        ||
+[B] |`d       :d-1`     !s-1      :f-1      ||
+
+--
+
+[S] |r        :m        !r        :m        ||
+[A] |s-1      :s-1      !s-1      :s-1      ||
+[T] |t-1      :d        !r        :d        ||
+[B] |s-1      :d        !t-1      :d        ||
+
+--
+
+[$] touches={fermata:0} | barline={double:1}
+
+[S] |r        :s        !s        :l        ||
+[A] |s-1      :r        !d        :d        ||
+[T] |t-1      :t-1      !d        :f        ||
+[B] |s-1      :f-1      !m-1      :f-1      ||
+
+--
+
+[$] touches={fermata:2} | barline={double:3}
+
+[S] |s        :f        !m        :m        ||
+[A] |t-1      :d        !d        :t-1      ||
+[T] |r        :l        !s        :s        ||
+[B] |s-1      :`l-1.t-1`!d        :r        ||
+
+--
+
+[S] |l-1      :l-1      !r        :d        ||
+[A] |l-1      :fi-1     !s-1      :l-1      ||
+[T] |m        :r        !r        :m        ||
+[B] |d        :d        !t-1      :d        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |t-1      :-   .l-1 !s-1      :s        ||
+[A] |s-1      :-   .fi-1!s-1      :s-1      ||
+[T] |r        :-   .d   !t-1      :t-1      ||
+[B] |r-1      :r-1      !s-1      :m-1      ||
+
+--
+
+[S] |s        :f        !f        :m        ||
+[A] |l-1      :l-1      !s-1      :s-1      ||
+[T] |d        :d        !r        :d        ||
+[B] |l-1      :r-1      !s-1      :d-1      ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] |r        :r        !d        ||
+[A] |l-1      :`s-1.f-1`!m-1      ||
+[T] |d        :t-1      !d        ||
+[B] |f-1      :s-1      !d-1      ||

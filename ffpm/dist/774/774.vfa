@@ -1,0 +1,135 @@
+[#] title="FONY JESO NIVAHINY"
+[#] author="Rajaonary, 1850 - 1903"
+[#] composer="(Major, 147)"
+[#] meter="8.7.8.7.4.7"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] |m        :-   .r   !d        :`r  .m`  ||
+[A] |d        :-   .t-1 !d        :`t-1.d`  ||
+[T] |s        :-   .f   !m        :s        ||
+[B] |d        :-   .d   !d        :`f  .m`  ||
+
+--
+
+[S] |f        :m        !m        :r        ||
+[A] |r        :d        !d        :t-1      ||
+[T] |s        :s        !s        :s        ||
+[B] |t-1      :d        !s-1      :s-1      ||
+
+--
+
+[$] barline={double:0}
+
+[S] |s        :-   .l   !s        :m        ||
+[A] |d        :-   .d   !d        :d        ||
+[T] |s        :-   .f   !m        :d        ||
+[B] |m-1      :-   .f-1 !s-1      :l-1      ||
+
+--
+
+[S] |f        :r        !m        :-        ||
+[A] |r        :t-1      !d        :-        ||
+[T] |l        :s        !s        :-        ||
+[B] |f-1      :s-1      !d        :-        ||
+
+--
+
+[S] |m        :r        !d        :`r  .m`  ||
+[A] |d        :t-1      !d        :`t-1.d`  ||
+[T] |s        :s        !s        :s        ||
+[B] |d        :r        !m        :`r  .d`  ||
+
+--
+
+[S] |f        :m        !m        :r        ||
+[A] |r        :d        !d        :t-1      ||
+[T] |s        :s        !s        :s        ||
+[B] |t-1      :d        !s-1      :s-1      ||
+
+--
+
+[$] barline={double:0}
+
+[S] |s        :l        !t        :d+1      ||
+[A] |d        :d        !f        :m        ||
+[T] |s        :f        !s        :s        ||
+[B] |m        :f        !r        :d        ||
+
+--
+
+[S] |m        :r        !d        :-        ||
+[A] |d        :t-1      !d        :-        ||
+[T] |s        :f        !m        :-        ||
+[B] |s-1      :s-1      !d        :-        ||
+
+--
+
+[S] |s        :-   .l   !s        :`f  .m`  ||
+[A] |m        :-   .f   !m        :`r  .d`  ||
+[T] |s        :-   .f   !s        :l        ||
+[B] |d        :-   .d   !d        :d        ||
+
+--
+
+[$] mark={S1:0} | barline={double:0}
+
+[S] |f        :`m  .r`  !m        :s        ||
+[A] |r        :`d  .t-1`!d        :d        ||
+[T] |s        :s        !s        :m        ||
+[B] |s-1      :s-1      !d        :d        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |s        :-   .l   !s        :`f  .m`  ||
+[A] |m        :-   .f   !m        :`r  .d`  ||
+[T] |s        :-   .f   !s        :s        ||
+[B] |d        :-   .d   !d        :`t-1.d`  ||
+
+--
+
+[S] |f        :`m  .r`  !m        :-        ||
+[A] |r        :`d  .t-1`!d        :-        ||
+[T] |l        :s        !s        :-        ||
+[B] |f-1      :s-1      !d        :-        ||
+
+--
+
+[$] jump={DS1:0}
+
+[S] |m        :r        !d        :`r  .m`  ||
+[A] |d        :t-1      !d        :`t-1.d`  ||
+[T] |s        :s        !s        :s        ||
+[B] |d        :r        !m        :`r  .d`  ||
+
+--
+
+[$] mark={S2:0} | barline={double:0}
+
+[S] |f        :m        !m        :r        ||
+[A] |r        :d        !d        :t-1      ||
+[T] |s        :s        !s        :s        ||
+[B] |t-1      :d        !s-1      :s-1      ||
+
+--
+
+[$] barline={double:0}
+
+[S] |s        :l        !t        :d+1      ||
+[A] |d        :d        !f        :m        ||
+[T] |s        :f        !s        :s        ||
+[B] |m        :f        !r        :d        ||
+
+--
+
+[$] jump={DS2}
+
+[S] |m        :r        !d        :-        ||
+[A] |d        :t-1      !d        :-        ||
+[T] |s        :f        !m        :-        ||
+[B] |s        :s-1      !d        :-        ||

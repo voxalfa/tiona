@@ -1,0 +1,71 @@
+[#] title="RY OLO-MATORY O! MBA MIFOHAZA"
+[#] author={"M.B. Landstad, 1802 - 1880","Nad. G. T ovik, 1871 - 1954"}
+[#] composer="L.M. Lindeman, 1812 - 1887"
+[#] meter="12.5.12.5.6.6.5.8"
+[#] language="mg"
+
+[$] key={C} | time={6,4} | tempo={108} | voices={S,A,T,B}
+
+---
+
+[S] :m        |s        :m        :r        !d        :m        :s        ||
+[A] :d        |r        :d        :t-1      !d        :d        :d        ||
+[T] :s        |s        :s        :s        !s        :s        :d+1      ||
+[B] :d        |t-1      :d        :f        !m        :d        :m        ||
+
+--
+
+[$] barline={double:5}
+
+[S] |l        :-   .d+1 :t        !l        :d+1 .    :m+1      ||
+[A] |d        :-   .m   :s        !m        :m   .    :s        ||
+[T] |l        :-   .l   :s        !l        :l   .    :l        ||
+[B] |f        :-   .m   :r        !d        :l-1 .    :d        ||
+
+--
+
+[$] jump={DC:4}
+
+[S] |r+1      :t        :l        !s        :-        :s        ||
+[A] |s        :s        :fi       !r        :-        :d+1      ||
+[T] |r+1      :r+1      :d+1      !t        :-        :s        ||
+[B] |t-1      :r        :r        !s        :-        :m        ||
+
+--
+
+[$] barline={double:5}
+
+[S] |l        :l        :s        !f        :m   .    :r        ||
+[A] |d        :di       :m        !r        :di  .    :r        ||
+[T] |f        :s        :l        !l        :l   .    :l        ||
+[B] |f        :m        :di       !r        :l-1 .    :f        ||
+
+--
+
+[$] barline={double:5}
+
+[S] |f        :-   .l   :r+1      !d+1      :t   .    :s        ||
+[A] |r        :-   .r   :f        !m        :r   .    :r        ||
+[T] |l        :-   .l   :l        !s        :s   .    :t        ||
+[B] |r        :-   .f   :r        !s        :s   .    :f        ||
+
+--
+
+[S] |d+1      :d+1      :r+1      !m+1      :-        :r+1      ||
+[A] |s        :m        :l        !si       :-        :m        ||
+[T] |s        :d+1      :l        !t        :-        :t        ||
+[B] |m        :l        :f        !m        :-        :si-1     ||
+
+--
+
+[S] |d+1      :t        :l        !s        :d+1      :r+1      ||
+[A] |m        :s        :f        !m        :m        :f        ||
+[T] |d+1      :r+1      :r+1      !m+1      :d+1      :t        ||
+[B] |l-1      :t-1      :t-1      !d        :l-1      :s-1      ||
+
+--
+
+[S] |d+1      :-        :-        !-        :         ||
+[A] |m        :-        :-        !-        :         ||
+[T] |s        :-        :-        !-        :         ||
+[B] |d        :-        :-        !-        :         ||

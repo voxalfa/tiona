@@ -1,0 +1,99 @@
+[#] title="RY BETLEHEMA KELY O"
+[#] author={"Phillips Brooks, 1835 - 1893","Karoly anglikana"}
+[#] composer="(English T raditional Melody)"
+[#] meter="8.6.8.6.D"
+[#] language="mg"
+
+[$] key={Ab} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s-1      |d        :d        !d        :r        ||
+[A] :s-1      |s-1      :l-1      !s-1      :`l-1.t-1`||
+[T] :r        |m        :f        !s        :f        ||
+[B] :t-1      |d        :f        !m        :r        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |`m  .r`  :`m  .f`  !s        :m        ||
+[A] |d        :d        !t-1      :l-1      ||
+[T] |s        :d        !r        :d        ||
+[B] |d        :l-1      !s-1      :l-1      ||
+
+--
+
+[S] |f        :`m  .d`  !r        :r        ||
+[A] |l-1      :d        !d        :t-1      ||
+[T] |f        :s        !l        :`s  .f`  ||
+[B] |r-1      :m-1      !f-1      :s-1      ||
+
+--
+
+[$] jump={DC:0}
+
+[S] |d        :-        !-        :`d  .m`  ||
+[A] |d        :-        !-        :d        ||
+[T] |m        :-        !-        :m        ||
+[B] |d        :-        !-        :l-1      ||
+
+--
+
+[S] |s        :-   .l   !`s  .f`  :`m  .r`  ||
+[A] |t-1      :-   .l-1 !t-1      :s-1      ||
+[T] |m        :d        !s        :`s  .f`  ||
+[B] |m-1      :f-1      !s-1      :`l-1.t-1`||
+
+--
+
+[$] barline={double:3}
+
+[S] |`d  .r`  :`m  .f`  !s        :s-1      ||
+[A] |s-1      :d        !t-1      :s-1      ||
+[T] |m        :d        !r        :t-1      ||
+[B] |d        :l-1      !s   .    :`s-1.f-1`||
+
+--
+
+[S] |d        :m        !r        :d        ||
+[A] |s-1      :s-1      !f-1      :`m-1.f-1`||
+[T] |d        :d        !`l-1.t-1`:d        ||
+[B] |m-1      :d-1      !f-1      :l-1      ||
+
+--
+
+[S] |s-1      :-   .s-1 !-        ||
+[A] |s-1      :-   .s-1 !-        ||
+[T] |t-1      :-   .`d` !`r`      ||
+[B] |s-1      :-   .`l-1`!`t-1`    ||
+
+--
+
+[S] :d        |d        :d        !r        ||
+[A] :s-1      |l-1      :s-1      !`l-1.t-1`||
+[T] :m        |f        :s        !f        ||
+[B] :d        |f        :m        !r        ||
+
+--
+
+[$] barline={double:3}
+
+[S] :`m  .r`  |`m  .f`  :s        !m        ||
+[A] :d        |d        :t-1      !l-1      ||
+[T] :s        |d        :r        !d        ||
+[B] :d        |l-1      :s-1      !l-1      ||
+
+--
+
+[S] :f        |`m  .d`  :r        !r        ||
+[A] :l-1      |d        :d        !t-1      ||
+[T] :f        |`s  .m`  :s        !`s  .f`  ||
+[B] :r-1      |`m-1.l-1`:s-1      !s-1      ||
+
+--
+
+[S] :d        |-        :-        ||
+[A] :d        |-        :-        ||
+[T] :m        |-        :-        ||
+[B] :d        |-        :-        ||

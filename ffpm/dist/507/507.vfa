@@ -1,0 +1,131 @@
+[#] title="RANOMASI-MAMPAHORY"
+[#] author="J. Andrianaivoravelona, 1835 - 1897"
+[#] composer="(Cent. M.H. p. 126)"
+[#] meter="8.7.8.7.D"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :s            .,f   |m                  :s                  !s                  :s                  ||
+[A] :m            .,r   |d                  :m                  !s                  :m                  ||
+[T] :s            .,s   |s                  :d+1                !d+1                :d+1                ||
+[B] :d            .,d   |d                  :d                  !m                  :d                  ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l                  :d+1                !-                  :t            .,l   ||
+[A] |f                  :l                  !-                  :s            .,f   ||
+[T] |d+1                :d+1                !-                  :d+1          .,d+1 ||
+[B] |f                  :f                  !-                  :f            .,f   ||
+
+--
+
+[S] |s                  :m                  !m                  :s                  ||
+[A] |m                  :d                  !d                  :d                  ||
+[T] |d+1                :s                  !s                  :s                  ||
+[B] |d                  :d                  !d                  :m                  ||
+
+--
+
+[S] |r                  :-                  !-                  :s            .,f   ||
+[A] |t-1                :-                  !-                  :t-1          .,r   ||
+[T] |s                  :-                  !-                  :s            .,s   ||
+[B] |s                  :-                  !-                  :s-1          .,s-1 ||
+
+--
+
+[S] |m                  :s                  !s                  :s                  ||
+[A] |d                  :m                  !s                  :m                  ||
+[T] |s                  :d+1                !d+1                :d+1                ||
+[B] |d                  :d                  !m                  :d                  ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l                  :d+1                !-                  :t            .,l   ||
+[A] |f                  :l                  !-                  :s            .,f   ||
+[T] |d+1                :d+1                !-                  :d+1          .,d+1 ||
+[B] |f                  :f                  !-                  :f            .,f   ||
+
+--
+
+[S] |s                  :d+1                !m+1                :r+1                ||
+[A] |m                  :m                  !s                  :f                  ||
+[T] |d+1                :d+1                !d+1                :t                  ||
+[B] |s                  :l                  !s                  :s                  ||
+
+--
+
+[S] |d+1                :-                  !-                  :d+1          .,r+1 ||
+[A] |m                  :-                  !-                  :m            .,f   ||
+[T] |d+1                :-                  !-                  :d+1          .,d+1 ||
+[B] |d                  :-                  !-                  :d            .,d   ||
+
+--
+
+[S] |m+1                :d+1                !s                  :m                  ||
+[A] |s                  :s                  !m                  :d                  ||
+[T] |d+1                :d+1                !d+1                :s                  ||
+[B] |d                  :m                  !m                  :d                  ||
+
+--
+
+[$] barline={double:3}
+
+[S] |s                  :s                  !-                  :d+1          .,r+1 ||
+[A] |m                  :m                  !-                  :m            .,f   ||
+[T] |d+1                :d+1                !-                  :d+1          .,d+1 ||
+[B] |d                  :d                  !-                  :d            .,d   ||
+
+--
+
+[S] |m+1                :d+1                !s                  :d+1                ||
+[A] |s                  :s                  !m                  :m                  ||
+[T] |d+1                :d+1                !d+1                :d+1                ||
+[B] |d                  :m                  !d                  :l                  ||
+
+--
+
+[S] |r+1                :-                  !-                  :d+1          .,r+1 ||
+[A] |s                  :-                  !-                  :m            .,f   ||
+[T] |t                  :-                  !-                  :d+1          .,d+1 ||
+[B] |s                  :-                  !-                  :d            .,d   ||
+
+--
+
+[$] mark={S:0}
+
+[S] |m+1                :d+1                !s                  :d+1                ||
+[A] |s                  :s                  !s                  :m                  ||
+[T] |d+1                :m+1                !d+1                :d+1                ||
+[B] |d                  :d                  !m                  :d                  ||
+
+--
+
+[$] barline={double:3}
+
+[S] |`l                 :t`                 !d+1                :t            .,l   ||
+[A] |`f                 :s`                 !l                  :s            .,f   ||
+[T] |d+1                :-                  !d+1                :d+1          .,d+1 ||
+[B] |f                  :-                  !f                  :f            .,f   ||
+
+--
+
+[S] |s                  :d+1                !m+1                :r+1                ||
+[A] |m                  :m                  !s                  :f                  ||
+[T] |d+1                :d+1                !d+1                :t                  ||
+[B] |s                  :l                  !s                  :s                  ||
+
+--
+
+[$] jump={DS}
+
+[S] |d+1                :-                  !-                  ||
+[A] |m                  :-                  !-                  ||
+[T] |d+1                :-                  !-                  ||
+[B] |d                  :-                  !-                  ||

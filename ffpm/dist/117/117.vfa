@@ -1,0 +1,170 @@
+[#] title="O, RY ZANAK'ONDRY"
+[#] author={"Nic. Decius, 1485 - 1546 eo ho eo","Nad. Borchgrevink, 1841 - 1919"}
+[#] composer="Nic. Decius, 1485 - 1546 eo ho eo"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={E} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] |d        :m        !s        :s        ||
+[A] |d        :d        !r        :d        ||
+[T] |m        :d        !r        :r        ||
+[B] |d        :d        !t-1      :d        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l        :-        !s   .    :s        ||
+[A] |d        :-        !d   .    :s-1      ||
+[T] |f        :-        !m   .    :r        ||
+[B] |f        :-        !d   .    :t-1      ||
+
+--
+
+[S] |d        :r        !m        :f        ||
+[A] |l-1      :d        !d        :d        ||
+[T] |m        :f        !s        :l        ||
+[B] |l-1      :l-1      !s-1      :f-1      ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] |r        :-        !d        :-        ||
+[A] |`d       :t-1`     !d        :-        ||
+[T] |f        :-        !m        :-        ||
+[B] |s-1      :-        !d        :-        ||
+
+--
+
+[S] |d        :m        !s        :s        ||
+[A] |l-1      :d        !d        :t-1      ||
+[T] |m        :d        !r        :r        ||
+[B] |l-1      :l-1      !s-1      :s-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l        :-        !s   .    :s        ||
+[A] |d        :-        !d   .    :s-1      ||
+[T] |f        :-        !m   .    :r        ||
+[B] |f-1      :-        !d   .    :t-1      ||
+
+--
+
+[S] |d        :r        !m        :f        ||
+[A] |l-1      :d        !d        :d        ||
+[T] |m        :f        !s        :l        ||
+[B] |l-1      :l-1      !s-1      :f-1      ||
+
+--
+
+[$] touches={fermata:2} | barline={double:3}
+
+[S] |r        :-        !d   .    :d+1      ||
+[A] |`d       :t-1`     !d   .    :d        ||
+[T] |f        :-        !m   .    :l        ||
+[B] |s-1      :-        !d   .    :l-1      ||
+
+--
+
+[S] |l        :t        !d+1      :l        ||
+[A] |d        :r        !d        :m        ||
+[T] |l        :si       !l        :l        ||
+[B] |f        :m        !l-1      :d        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |`s       :fi`      !s   .    :s        ||
+[A] |`r       :d`       !t-1 .    :r        ||
+[T] |`t       :l`       !s   .    :s        ||
+[B] |r        :-        !s-1 .    :t-1      ||
+
+--
+
+[S] |s        :f        !m        :l        ||
+[A] |d        :d        !d        :d        ||
+[T] |m        :l        !s        :f        ||
+[B] |l-1      :`l-1.t-1`!d        :f-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |s        :-        !m   .    :l        ||
+[A] |`d       :t-1`     !d   .    :d        ||
+[T] |r        :-        !d   .    :f        ||
+[B] |s-1      :-        !l-1 .    :l-1      ||
+
+--
+
+[S] |l        :s        !f        :r        ||
+[A] |r        :m        !d        :t-1      ||
+[T] |f        :m        !f        :s        ||
+[B] |t-1      :d        !r        :`s-1.f-1`||
+
+--
+
+[S] |s        :d        !r        :-        ||
+[A] |d        :d        !`d       :t-1`     ||
+[T] |s        :m        !f        :-        ||
+[B] |m-1      :l-1      !s-1      :-        ||
+
+--
+
+[$] jump={DC:1} | barline={double:3}
+
+[S] |d        :-        !-        :l        ||
+[A] |d        :-        !-        :d        ||
+[T] |m        :-        !-        :f        ||
+[B] |d        :-        !-        :l-1      ||
+
+--
+
+[S] |l        :s        !f        :r        ||
+[A] |r        :m        !d        :t-1      ||
+[T] |f        :m        !f        :s        ||
+[B] |t-1      :d        !r        :`s-1.f-1`||
+
+--
+
+[S] |s        :d        !r        :-        ||
+[A] |d        :d        !`d       :t-1`     ||
+[T] |s        :m        !f        :-        ||
+[B] |m-1      :l-1      !s-1      :-        ||
+
+--
+
+[$] jump={DC:1} | barline={double:3}
+
+[S] |d        :-        !-        :l        ||
+[A] |d        :-        !-        :d        ||
+[T] |m        :-        !-        :f        ||
+[B] |d        :-        !-        :l-1      ||
+
+--
+
+[S] |l        :s        !f        :r        ||
+[A] |r        :m        !d        :t-1      ||
+[T] |f        :m        !f        :s        ||
+[B] |t-1      :d        !r        :`s-1.f-1`||
+
+--
+
+[S] |s        :d        !r        :-        ||
+[A] |d        :d        !`d       :t-1`     ||
+[T] |s        :m        !f        :-        ||
+[B] |m-1      :l-1      !s-1      :-        ||
+
+--
+
+[S] |d        :-        !-        :         ||
+[A] |d        :-        !-        :         ||
+[T] |m        :-        !-        :         ||
+[B] |d        :-        !-        :         ||

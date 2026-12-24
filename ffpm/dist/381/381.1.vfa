@@ -1,0 +1,67 @@
+[#] title="HE, NY FIANTSOANA"
+[#] author="Andriamapihantona, 1868 - 1928"
+[#] composer="Nar. H. Rung, 1807 - 1871"
+[#] meter="7.7.7.7"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s-1 .s-1 |d        :d        !m        :r   .d   ||
+[A] :s-1 .s-1 |s-1      :s-1      !s-1      :s-1      ||
+[T] :s-1 .s-1 |m        :m        !s        :`f  .m`  ||
+[B] :s-1 .s-1 |d        :d        !d        :d        ||
+
+--
+
+[$] touches={fermata:2} | barline={double:3}
+
+[S] |`d       :-        !t`  .    :s-1 .t-1 ||
+[A] |`l-1     :-        !s`  .    :s-1 .s-1 ||
+[T] |r        :-        !-        :t-1 .r   ||
+[B] |`f-1     :fi-1     !s`  .    :s-1 .s-1 ||
+
+--
+
+[S] |r        :r        !f        :`m  .r`  ||
+[A] |s-1      :s-1      !s-1      :s-1      ||
+[T] |t-1      :t-1      !`t-1.r`  :s   .f   ||
+[B] |s-1      :s-1      !s-1      :s-1      ||
+
+--
+
+[S] |d        :-        !         :d   .d   ||
+[A] |s-1      :-        !         :d   .d   ||
+[T] |m        :-        !         :d   .d   ||
+[B] |d        :-        !         :d   .d   ||
+
+--
+
+[S] |l        :-        !f        :m   .r   ||
+[A] |d        :-        !l-1      :l-1 .l-1 ||
+[T] |f        :-        !l-1      :s   .f   ||
+[B] |`f-1     :l-1`     !r        :r   .r   ||
+
+--
+
+[$] barline={double:3}
+
+[S] |s        :-        !-        :m   .m   ||
+[A] |`s-1     :-   .l-1 !t`  .    :d   .d   ||
+[T] |`r       :m        !r`       :d   .d   ||
+[B] |`t-1     :d        !s`  .    :l-1 .l-1 ||
+
+--
+
+[S] |f        :f        !t-1      :t-1      ||
+[A] |l-1      :l-1      !s-1      :s-1      ||
+[T] |r        :r        !r        :r        ||
+[B] |r-1      :r-1      !s-1      :s-1      ||
+
+--
+
+[S] |d        :-        !-        ||
+[A] |s-1      :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d-1      :-        !-        ||

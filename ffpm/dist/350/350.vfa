@@ -1,0 +1,135 @@
+[#] title="HIANAO, RY RAY, NO MIBAIKO"
+[#] author="Ramarolahy M.N., 1947 -"
+[#] composer="P. Ramilison"
+[#] meter="9.8.9.8.D"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={84} | voices={S,A,T,B}
+
+---
+
+[S] :m                  |s                  :-        .m        !d        .s-1      :d        .m        ||
+[A] :s-1                |d                  :-        .d        !s-1      .m-1      :s-1      .d        ||
+[T] :m                  |s                  :-        .s        !m        .d        :m        .s        ||
+[B] :d                  |d                  :-        .d        !s-1      .m-1      :s-1      .d        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |s                  :-                  !m                  :m                  ||
+[A] |`s-1               :l-1      .t-1`     !d        .t   ,    :`s-1     .si-1`    ||
+[T] |`m                 :f`                 !s                  :d                  ||
+[B] |`m                 :r`                 !d                  :m-1                ||
+
+--
+
+[S] |r                  :-        .m        !f        .t-1      :m        .r        ||
+[A] |l-1                :-        .s-1      !l-1      .t-1      :d        .t-1      ||
+[T] |f                  :di                 !r        .r        :s        .f        ||
+[B] |f-1                :m-1                !r-1      .r-1      :s-1      .s-1      ||
+
+--
+
+[$] barline={double:3} | dynamics={f:3}
+
+[S] |d                  :-                  !-                  :d                  ||
+[A] |`s-1               :l-1                !s-1      .l`  ,    :ta-1               ||
+[T] |`m                 :f                  !m`                 :m                  ||
+[B] |d                  :-                  !-                  :d                  ||
+
+--
+
+[S] |l                  :-        .f        !d        .l-1      :d        .l        ||
+[A] |l-1                :-        .l-1      !l-1      .f-1      :l-1      .t-1      ||
+[T] |f                  :-        .f        !d        .d        :f        .f        ||
+[B] |f-1                :-        .f-1      !f-1      .s-1      :l-1      .t-1      ||
+
+--
+
+[$] barline={double:2.5}
+
+[S] |s                  :-                  !m        .s        :fi       .m        ||
+[A] |d                  :-                  !d        .m        :r        .d        ||
+[T] |`m                 :r`                 !m        .d        :r        .m        ||
+[B] |`d                 :t-1`               !l-1      .l-1      :t-1      .d        ||
+
+--
+
+[S] |r                  :-        .s        !`fi      .m`       :r        .l        ||
+[A] |t-1                :-        .t-1      !d                  :d                  ||
+[T] |s                  :-        .r        !l        .s        :fi       .r        ||
+[B] |r                  :-        .r        !r                  :r                  ||
+
+--
+
+[$] barline={double:3} | dynamics={p:3}
+
+[S] |s                  :-                  !-                  :f                  ||
+[A] |`t-1               :d                  !r`       .         :t-1                ||
+[T] |`r                 :m                  !f`       .         :r                  ||
+[B] |`s-1               :l-1                !t-1`               :s-1                ||
+
+--
+
+[S] |m                  :-        .m        !m        .r        :d        .t-1      ||
+[A] |d                  :-        .s-1      !si-1     .si-1     :si-1     .si-1     ||
+[T] |m                  :-        .m        !t-1      .t-1      :m        .r        ||
+[B] |d                  :-        .d        !m-1      .m-1      :m-1      .m-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |r                  :-                  !d                  :l-1                ||
+[A] |`l-1               :si-1`              !l-1                :s-1                ||
+[T] |`l-1               :t-1`               !d                  :di                 ||
+[B] |f-1                :-                  !l-1      .s   ,    :`f-1     .m-1`     ||
+
+--
+
+[S] |f                  :-        .f        !f        .m        :r        .d        ||
+[A] |f-1                :l-1                !r        .d        :t-1      .l-1      ||
+[T] |r                  :di                 !r        .l-1      :f        .m        ||
+[B] |r-1                :l-1                !r-1      .m-1      :f-1      .fi-1     ||
+
+--
+
+[$] barline={double:3}
+
+[S] |t-1                :-                  !-                  :s-1                ||
+[A] |s-1                :-                  !-                  :s-1                ||
+[T] |`r                 :-        .m        !f`                 :f                  ||
+[B] |`s-1               :-        .l-1      !t-1      .l`  ,    :`s-1     .f-1`     ||
+
+--
+
+[S] |s                  :-        .s        !f        .m        :r        .d        ||
+[A] |d                  :-        .s-1      !t-1      .d        :l-1      .s-1      ||
+[T] |m                  :-        .m        !f        .s        :f        .m        ||
+[B] |`m-1     .s-1      :d`           .,m   !r        .d        :l-1      .s-1      ||
+
+--
+
+[$] barline={double:3} | dynamics={f:3}
+
+[S] |`r                 :m`                 !f                  :l                  ||
+[A] |`l-1               :si-1`              !l-1      .t   ,    :d        .r        ||
+[T] |`f       .l-1      :r        .di`      !r                  :ri                 ||
+[B] |`f-1               :m-1`               !r-1                :f-1                ||
+
+--
+
+[$] tempo={rit:1..3.5}
+
+[S] |s                  :d                  !t-1      .d        :m        .r        ||
+[A] |m                  :d                  !s-1      .l-1      :t-1      .t-1      ||
+[T] |m                  :m                  !r        .m        :s        .f        ||
+[B] |s-1                :s-1                !s-1      .s-1      :s-1      .s-1      ||
+
+--
+
+[S] |d                  :-                  !-                  ||
+[A] |s-1                :-                  !-                  ||
+[T] |m                  :-                  !-                  ||
+[B] |d-1                :-                  !-                  ||

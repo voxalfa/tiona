@@ -1,0 +1,183 @@
+[#] title="O, RY TANY REHETRA, AVIA IZAO"
+[#] author="Stef. Ramaka, 1874 -1957"
+[#] composer="(Pilgrimssonger 1859)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={D} | time={3,4} | tempo={96} | voices={S,A,T,B}
+
+---
+
+[S] :s            .,s   |s                  :m                  :f                  ||
+[A] :m            .,m   |m                  :d                  :r                  ||
+[T] :s            .,s   |s                  :s                  :s                  ||
+[B] :d            .,d   |d                  :d                  :d                  ||
+
+--
+
+[S] |s                  :m                  :d                  ||
+[A] |m                  :d                  :d                  ||
+[T] |s                  :s                  :m                  ||
+[B] |d                  :d                  :d                  ||
+
+--
+
+[S] |r                  :d                  :r                  ||
+[A] |t-1                :l-1                :t-1                ||
+[T] |f                  :m                  :s                  ||
+[B] |s-1                :s-1                :s-1                ||
+
+--
+
+[$] barline={double:2}
+
+[S] |m                  :-                  :m                  ||
+[A] |d                  :-                  :d                  ||
+[T] |s                  :-                  :s                  ||
+[B] |d                  :-                  :d                  ||
+
+--
+
+[S] |f                  :f                  :l                  ||
+[A] |d                  :d                  :f                  ||
+[T] |l                  :l                  :d+1                ||
+[B] |f-1                :f-1                :f-1                ||
+
+--
+
+[S] |s                  :s                  :m                  ||
+[A] |m                  :m                  :d                  ||
+[T] |d+1                :d+1                :s                  ||
+[B] |d                  :d                  :d                  ||
+
+--
+
+[S] |r                  :f                  :m                  ||
+[A] |t-1                :r                  :d                  ||
+[T] |s                  :s                  :s                  ||
+[B] |s-1                :t-1                :d                  ||
+
+--
+
+[$] barline={double:2}
+
+[S] |r                  :-                  :`m           .,f`  ||
+[A] |t-1                :-                  :`d           .,r`  ||
+[T] |s                  :-                  :`s           .,s`  ||
+[B] |s-1                :-                  :`d           .,d`  ||
+
+--
+
+[S] |s                  :m                  :f                  ||
+[A] |m                  :d                  :r                  ||
+[T] |s                  :s                  :s                  ||
+[B] |d                  :d                  :d                  ||
+
+--
+
+[S] |s                  :d+1                :s                  ||
+[A] |m                  :m                  :m                  ||
+[T] |s                  :s                  :d+1                ||
+[B] |d                  :d                  :d                  ||
+
+--
+
+[S] |l                  :f                  :l                  ||
+[A] |f                  :f                  :f                  ||
+[T] |d+1                :d+1                :d+1                ||
+[B] |f                  :l                  :f                  ||
+
+--
+
+[S] |s                  :-                  :m            .,m   ||
+[A] |m                  :-                  :d            .,d   ||
+[T] |d+1                :-                  :s            .,s   ||
+[B] |d                  :-                  :d            .,d   ||
+
+--
+
+[S] |`r       .m`       :f        .s        :l        .t        ||
+[A] |`t-1     .d`       :`r       .m`       :f        .r        ||
+[T] |s                  :s                  :s                  ||
+[B] |s-1                :s-1                :s-1                ||
+
+--
+
+[S] |d+1                :d                  :s        .f        ||
+[A] |d                  :d                  :`d       .r`       ||
+[T] |m                  :m                  :l                  ||
+[B] |l-1                :l-1                :f-1                ||
+
+--
+
+[S] |m                  :m                  :r                  ||
+[A] |d                  :d                  :t-1                ||
+[T] |s                  :s                  :f                  ||
+[B] |s-1                :s-1                :s-1                ||
+
+--
+
+[$] barline={double:2}
+
+[S] |d                  :-                  :s            .,s   ||
+[A] |d                  :-                  :m            .,m   ||
+[T] |m                  :-                  :s            .,s   ||
+[B] |d                  :-                  :d            .,d   ||
+
+--
+
+[S] |s                  :m                  :m            .,m   ||
+[A] |m                  :d                  :d            .,d   ||
+[T] |s                  :s                  :s            .,s   ||
+[B] |d                  :d                  :d            .,d   ||
+
+--
+
+[$] barline={double:2}
+
+[S] |f                  :-        .         :f            .,f   ||
+[A] |r                  :-        .         :r            .,r   ||
+[T] |s                  :-        .         :s            .,s   ||
+[B] |t-1                :-        .         :t-1          .,l-1 ||
+
+--
+
+[S] |f                  :r                  :r            .,r   ||
+[A] |r                  :t-1                :t-1          .,t-1 ||
+[T] |s                  :s                  :s            .,s   ||
+[B] |s-1                :s-1                :s-1          .,s-1 ||
+
+--
+
+[S] |m                  :-                  :s            .,d   ||
+[A] |d                  :-                  :m            .,m   ||
+[T] |s                  :-                  :d+1          .,d+1 ||
+[B] |d                  :-                  :d            .,d   ||
+
+--
+
+[S] |t                  :l                  :f            .,l   ||
+[A] |f                  :f                  :d            .,f   ||
+[T] |r+1                :d+1                :d+1          .,d+1 ||
+[B] |f                  :f                  :l            .,f   ||
+
+--
+
+[S] |s                  :m                  :d            .,r   ||
+[A] |m                  :d                  :d            .,d   ||
+[T] |d+1                :s                  :m            .,l   ||
+[B] |d                  :d                  :d            .,f   ||
+
+--
+
+[S] |m                  :-                  :r                  ||
+[A] |d                  :-                  :t-1                ||
+[T] |s                  :-                  :f                  ||
+[B] |s                  :-                  :s-1                ||
+
+--
+
+[S] |d                  :-                  ||
+[A] |d                  :-                  ||
+[T] |m                  :-                  ||
+[B] |d-1                :-                  ||

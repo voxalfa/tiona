@@ -1,0 +1,87 @@
+[#] title="MANATONA, RY MALALA"
+[#] author="Dr. Ramanana"
+[#] composer="Ch. - F. Voigtländer 1827 - 1858"
+[#] meter="8.7.8.7"
+[#] language="mg"
+
+[$] key={C} | time={3,4} | tempo={76} | voices={S,A,T,B}
+
+---
+
+[S] |s            .,f   :f                  :m                  ||
+[A] |m            .,r   :r                  :d                  ||
+[T] |s            .,s   :s                  :s                  ||
+[B] |d            .,d   :d                  :d                  ||
+
+--
+
+[S] |d+1          .,l   :l                  :s                  ||
+[A] |f            .,f   :f                  :m                  ||
+[T] |d+1          .,d+1 :d+1                :d+1                ||
+[B] |l            .,f   :d                  :d                  ||
+
+--
+
+[$] barline={double:0}
+
+[S] |m        .s        :s                  :f                  ||
+[A] |d        .m        :m                  :r                  ||
+[T] |s        .s        :s                  :s                  ||
+[B] |d        .d        :s-1                :s-1                ||
+
+--
+
+[S] |r        .f        :`f                 :m`                 ||
+[A] |t-1      .r        :`r                 :d`                 ||
+[T] |s        .s        :s                  :-                  ||
+[B] |s-1      .t-1      :d                  :-                  ||
+
+--
+
+[$] barline={double:0}
+
+[S] |d+1          .,t   :t                  :l                  ||
+[A] |m            .,s   :s                  :f                  ||
+[T] |s            .,s   :d+1                :d+1                ||
+[B] |d            .,m   :f                  :f                  ||
+
+--
+
+[S] |d+1          .,l   :l                  :s                  ||
+[A] |f            .,f   :f                  :m                  ||
+[T] |d+1          .,d+1 :d+1                :d+1                ||
+[B] |l            .,f   :d+1                :d                  ||
+
+--
+
+[$] barline={double:0}
+
+[S] |m+1          .,d+1 :t                  :-        .l        ||
+[A] |s            .,s   :s                  :-        .f        ||
+[T] |d+1          .,d+1 :d+1                :-        .d+1      ||
+[B] |d            .,m   :f                  :-        .f-1      ||
+
+--
+
+[S] |s            .,f   :`f                 :m`                 ||
+[A] |m            .,r   :`r                 :d`                 ||
+[T] |s            .,s   :s                  :-                  ||
+[B] |s-1          .,t-1 :d                  :-                  ||
+
+--
+
+[$] mark={S:0.5} | tempo={rit:2..2.75} | barline={double:0}
+
+[S] |m        .s        :d+1      .s        :m+1          .,r+1 ||
+[A] |d        .m        :s        .s        :s            .,f   ||
+[T] |s        .d+1      :d+1      .d+1      :s            .,s   ||
+[B] |d        .d        :m        .m        :s            .,s-1 ||
+
+--
+
+[$] jump={DS}
+
+[S] |d+1                :-                  :-                  ||
+[A] |m                  :-                  :-                  ||
+[T] |s                  :-                  :-                  ||
+[B] |d                  :-                  :-                  ||

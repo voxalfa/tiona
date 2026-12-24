@@ -1,0 +1,69 @@
+[#] title="RAHA MAFY NY MANJO."
+[#] author="G. Cousins, 1842 - 1926"
+[#] composer="(Christian Psalmist, 261)"
+[#] meter="7.7.7.7"
+[#] language="mg"
+
+[$] key={G} | time={3,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :d   .r   |m        :-   .m   :m   .r   ||
+[A] :d   .t-1 |d        :-   .d   :d   .t-1 ||
+[T] :s   .s   |s        :-   .s   :s   .s   ||
+[B] :m   .r   |d        :-   .d   :d   .s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] |m        :-   .    :m   .r   ||
+[A] |d        :-   .    :d   .t-1 ||
+[T] |s        :-   .    :s   .s   ||
+[B] |d        :-   .    :d   .s-1 ||
+
+--
+
+[S] |m        :-   .m   :r   .d   ||
+[A] |d        :-   .d   :t-1 .d   ||
+[T] |s        :-   .s   :s   .m   ||
+[B] |d        :-   .d   :s-1 .l-1 ||
+
+--
+
+[S] |r        :-        :d   .r   ||
+[A] |t-1      :-        :d   .t-1 ||
+[T] |s        :-        :s   .s   ||
+[B] |s-1      :-        :m   .r   ||
+
+--
+
+[S] |m        :-   .m   :s   .r   ||
+[A] |d        :-   .d   :d   .t-1 ||
+[T] |s        :-   .d   :r   .s   ||
+[B] |d        :-   .d   :s-1 .s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] |m        :-   .    :m   .r   ||
+[A] |d        :-   .    :d   .t-1 ||
+[T] |s        :-   .    :s   .s   ||
+[B] |d        :-   .    :d   .s-1 ||
+
+--
+
+[S] |d        :-   .d   :r   .m   ||
+[A] |d        :-   .l-1 :t-1 .d   ||
+[T] |m        :-   .m   :s   .s   ||
+[B] |l-1      :-   .l-1 :s-1 .d   ||
+
+--
+
+[$] touches={fermata:1}
+
+[S] |`r       :d`       ||
+[A] |`t-1     :d`       ||
+[T] |`f       :m`       ||
+[B] |`s-1     :d-1`     ||

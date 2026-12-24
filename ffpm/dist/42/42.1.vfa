@@ -1,0 +1,67 @@
+[#] title="VOHAY NY VARAVARAM-PO"
+[#] author={"G. Weissel, 1590 - 1635","Nad. O. Strand, 1887 - 1941"}
+[#] composer="C. Ramangalahy, 1925 -"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :    .s   |s        :-   .m   !d        :`r  .m`  ||
+[A] :    .s   |s        :-   .m   !d        :`t-1.r`  ||
+[T] :    .s   |s        :-   .m   !d        :s        ||
+[B] :    .s   |s        :-   .m   !d        :`s-1.d`  ||
+
+--
+
+[$] barline={double:3}
+
+[S] |f        :f        !m        :    .s-1 ||
+[A] |d        :d        !d        :    .m-1 ||
+[T] |l        :l        !s        :    .d   ||
+[B] |f-1      :f-1      !d        :    .d   ||
+
+--
+
+[S] |l-1      :t-1      !d        :s   .f   ||
+[A] |f-1      :s-1      !s-1      :s-1      ||
+[T] |d        :r        !d        :r        ||
+[B] |f-1      :f-1      !m-1      :t-1      ||
+
+--
+
+[S] |m        :s        !r        :    .r   ||
+[A] |s-1      :s-1      !s-1      :    .t-1 ||
+[T] |d        :d        !t-1      :    .s   ||
+[B] |d        :m-1      !s-1      :    .s-1 ||
+
+--
+
+[S] |m        :-   .m   !f        :`m  .r`  ||
+[A] |d        :-   .d   !d        :t-1      ||
+[T] |s        :-   .s   !f        :s        ||
+[B] |d        :-   .d   !l-1      :`s-1.f-1`||
+
+--
+
+[$] barline={double:3}
+
+[S] |s        :m        !d        :s-1      ||
+[A] |d        :d        !s-1      :m-1      ||
+[T] |s        :s        !d        :d        ||
+[B] |m-1      :m-1      !m-1      :d-1      ||
+
+--
+
+[S] |l-1 .t-1 :d   .m   !r        :r        ||
+[A] |f-1 .s-1 :s-1 .s-1 !d        :t-1      ||
+[T] |d   .r   :d   .d   !`r  .m`  :f        ||
+[B] |f-1 .f-1 :m-1 .d-1 !s-1      :s-1      ||
+
+--
+
+[S] |d        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||

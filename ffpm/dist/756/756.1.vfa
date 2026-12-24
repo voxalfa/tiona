@@ -1,0 +1,129 @@
+[#] title="AVIA, RY SAKAIZA Ô!"
+[#] author={"Mpamorona: tsy fantatra","Nad. S. Vohanson, 1886 - 1977"}
+[#] composer="H. Buvarp, 1909 - 1970"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={112} | voices={S,A,T,B}
+
+---
+
+[S] :s-1      |d        :m        !r        :f        ||
+[A] :s-1      |s-1      :d        !t-1      :r        ||
+[T] :s        |s        :s        !s        :s        ||
+[B] :s   .f   |m        :d        !s-1      :t-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |m        :-   .r   !d        :m        ||
+[A] |d        :t-1      !s-1      :d        ||
+[T] |s        :-   .f   !m        :m        ||
+[B] |d        :s-1      !d        :l-1      ||
+
+--
+
+[S] |s   .s   :r   .d   !t-1      :l-1      ||
+[A] |t-1 .t-1 :s-1 .s-1 !s-1      :fi-1     ||
+[T] |m   .m   :r   .m   !r        :r   .d   ||
+[B] |m-1 .m-1 :t-1 .d   !r        :r-1      ||
+
+--
+
+[S] |s-1      :-        !-        :s-1      ||
+[A] |s-1      :-        !-        :s-1      ||
+[T] |t-1      :-        !-        :s        ||
+[B] |s-1      :-        !-        :s   .f   ||
+
+--
+
+[S] |d        :m        !r        :f        ||
+[A] |s-1      :d        !t-1      :r        ||
+[T] |s        :s        !s        :s        ||
+[B] |m        :d        !s-1      :t-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |m        :-   .r   !d        :m        ||
+[A] |d        :t-1      !s-1      :d        ||
+[T] |s        :-   .f   !m        :s        ||
+[B] |d        :s-1      !d        :d        ||
+
+--
+
+[S] |r   .f   :m   .s   !f        :r        ||
+[A] |r   .r   :d   .m   !l-1      :t-1      ||
+[T] |l   .l   :s   .s   !f        :f        ||
+[B] |f   .r   :m   .d   !f        :s        ||
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |s-1      :-        !-        :-        ||
+[T] |m        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+--
+
+[S] |m        :-   .m   !m        :r        ||
+[A] |d        :-   .d   !d        :t-1      ||
+[T] |s        :-   .s   !s        :s        ||
+[B] |d        :-   .d   !d        :s-1      ||
+
+--
+
+[S] |d        :l-1      !s-1      :-        ||
+[A] |l-1      :f-1      !m-1      :-        ||
+[T] |m        :r        !d        :-        ||
+[B] |l-1      :t-1      !d        :-        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |f        :-   .m   !r        :f        ||
+[A] |r        :-   .d   !t-1      :r        ||
+[T] |s        :-   .s   !s        :s        ||
+[B] |t-1      :-   .d   !s-1      :t-1      ||
+
+--
+
+[S] |m        :d        !r        :-        ||
+[A] |d        :d        !t-1      :-        ||
+[T] |s        :s        !s        :-        ||
+[B] |d        :m        !s-1      :-        ||
+
+--
+
+[S] |m        :-   .d   !r        :m        ||
+[A] |d        :-   .d   !l-1      :d        ||
+[T] |s        :-   .m   !f        :s        ||
+[B] |d        :-   .d   !d        :ta-1     ||
+
+--
+
+[$] barline={double:3}
+
+[S] |f        :s        !l        :t   .d+1 ||
+[A] |d        :d        !d        :f   .m   ||
+[T] |f        :m        !f        :s   .s   ||
+[B] |l-1      :d        !f        :r   .m   ||
+
+--
+
+[S] |s        :`f  .m`  !r        :m        ||
+[A] |m        :`r  .d`  !t-1      :d        ||
+[T] |s        :l   .l   !s        :s        ||
+[B] |d        :`f  .f`  !s        :m        ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] |r        :-        !d        ||
+[A] |`l-1     :t-1`     !s-1      ||
+[T] |f        :-        !m        ||
+[B] |s-1      :-        !d        ||

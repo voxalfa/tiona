@@ -1,0 +1,127 @@
+[#] title="RY ZANAKO MANIA"
+[#] author="Nad. E. Andrianjafitrimo, 1884 - 1972"
+[#] composer="I.D. Sankey, 1840 - 1908 (Dikany malalaka)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :m        |m        :-   .m   !m        :m        ||
+[A] :d        |d        :-   .d   !d        :d        ||
+[T] :s        |s        :-   .s   !s        :s        ||
+[B] :d        |d        :-   .d   !d        :d        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |s        :-        !s        :s        ||
+[A] |t-1      :-        !t-1      :t-1      ||
+[T] |s        :-        !f        :f        ||
+[B] |s-1      :-        !s-1      :s-1      ||
+
+--
+
+[S] |d        :-   .d   !d        :d        ||
+[A] |l-1      :-   .l-1 !l-1      :l-1      ||
+[T] |m        :-   .m   !m        :m        ||
+[B] |l-1      :-   .l-1 !l-1      :l-1      ||
+
+--
+
+[S] |m        :-        !-        :m        ||
+[A] |si-1     :-        !-        :l-1      ||
+[T] |m        :-        !-        :d        ||
+[B] |m-1      :-        !-        :l-1      ||
+
+--
+
+[S] |l-1      :d        !t-1      :l-1      ||
+[A] |f-1      :l-1      !s-1      :f-1      ||
+[T] |d        :d        !d        :d        ||
+[B] |f-1      :f-1      !f-1      :f-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |s-1      :-        !d        :m        ||
+[A] |m-1      :-        !m-1      :d        ||
+[T] |d        :-        !d        :d        ||
+[B] |d-1      :-        !d-1      :d        ||
+
+--
+
+[S] |s        :-   .s   !s        :s        ||
+[A] |t-1      :-   .t-1 !t-1      :t-1      ||
+[T] |r        :-   .r   !f        :f        ||
+[B] |s-1      :-   .t-1 !r        :s-1      ||
+
+--
+
+[S] |s        :-        !-        :s        ||
+[A] |d        :-        !-        :d        ||
+[T] |m        :-        !-        :m        ||
+[B] |d        :-        !-        :d        ||
+
+--
+
+[S] |m        :m        !m        :m        ||
+[A] |d        :d        !d        :d        ||
+[T] |s        :s        !s        :s        ||
+[B] |d        :d        !d        :d        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |`s       :f`       !m        :m        ||
+[A] |d        :-        !d        :d        ||
+[T] |`t       :l`       !s        :l        ||
+[B] |d        :-        !d        :l-1      ||
+
+--
+
+[S] |l        :s        !f        :m        ||
+[A] |di       :m        !r        :di       ||
+[T] |l        :l        !l        :l        ||
+[B] |l-1      :l-1      !l-1      :l-1      ||
+
+--
+
+[S] |f        :-        !-        :f        ||
+[A] |r        :-        !-        :r        ||
+[T] |l        :-        !-        :l        ||
+[B] |r        :-        !-        :r        ||
+
+--
+
+[S] |f        :r        !m        :f        ||
+[A] |t-1      :t-1      !d        :r        ||
+[T] |s        :s        !s        :s        ||
+[B] |s        :f        !m        :r        ||
+
+--
+
+[$] touches={fermata:2} | barline={double:3}
+
+[S] |`s       :d+1`     !d+1      :d        ||
+[A] |`m       :s`       !f        :d        ||
+[T] |ta       :-        !l        :l        ||
+[B] |`d       :m`       !f-1      :f-1      ||
+
+--
+
+[S] |m        :-        !-        :r        ||
+[A] |d        :-        !-        :t-1      ||
+[T] |s        :-        !-        :f        ||
+[B] |s-1      :-        !-        :s-1      ||
+
+--
+
+[S] |d        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||

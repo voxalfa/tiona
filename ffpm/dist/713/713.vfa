@@ -1,0 +1,106 @@
+[#] title="MIPOSAKA INDRAY NY MASOANDRO"
+[#] author={"T . Kingo, 1634 - 1703","Nad. L. Dahle, 1843 - 1925"}
+[#] composer="H.O.C. Zinck, 1776 - 1832"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :d        |s        :f        !m        :r        ||
+[A] :d        |d        :d        !d        :t-1      ||
+[T] :d        |m        :l        !s        :s        ||
+[B] :d        |d        :f        !s        :s-1      ||
+
+--
+
+[S] |m        :-        !-        :s        ||
+[A] |d        :-        !-        :r        ||
+[T] |s        :-        !-        :s        ||
+[B] |d        :-        !-        :t-1      ||
+
+--
+
+[S] |d+1      :t        !l        :-        ||
+[A] |m        :r        !`m       :r   .d`  ||
+[T] |s        :s        !`s       :fi`      ||
+[B] |l-1      :t-1      !`d       :r`       ||
+
+--
+
+[$] jump={DC:2} | barline={double:3}
+
+[S] |s        :-        !-        :s        ||
+[A] |t-1      :-        !-        :r        ||
+[T] |s        :-        !-        :s        ||
+[B] |s-1      :-        !-        :t-1      ||
+
+--
+
+[S] |m        :s        !l        :t        ||
+[A] |r        :d        !d        :r        ||
+[T] |s        :s        !f        :f        ||
+[B] |d        :m        !f        :r        ||
+
+--
+
+[S] |d+1      :t        !l        :t        ||
+[A] |d        :m        !m        :s        ||
+[T] |m        :s        !d+1      :r+1      ||
+[B] |l-1      :m        !d        :`t-1.d`  ||
+
+--
+
+[$] touches={fermata:2} | barline={double:3}
+
+[S] |l        :-        !s        :s        ||
+[A] |`s       :fi`      !r        :m        ||
+[T] |d+1      :-        !t        :d+1      ||
+[B] |r        :-        !s-1      :d        ||
+
+--
+
+[S] |l        :l        !s        :s        ||
+[A] |f        :f        !m        :m        ||
+[T] |d+1      :r+1      !r+1      :d+1      ||
+[B] |f        :f        !s        :s        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |f        :-        !-        :l        ||
+[A] |f        :-        !-        :f        ||
+[T] |d+1      :-        !-        :d+1      ||
+[B] |l        :-        !-        :f        ||
+
+--
+
+[S] |ta       :l        !s        :s        ||
+[A] |m        :f        !f        :m        ||
+[T] |d+1      :d+1      !r+1      :d+1      ||
+[B] |d        :d        !t-1      :d        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |f        :-        !-        :m        ||
+[A] |d        :-        !-        :d        ||
+[T] |l        :-        !-        :s        ||
+[B] |f        :-        !-        :d        ||
+
+--
+
+[S] |s        :m        !r        :-        ||
+[A] |t-1      :d        !`d       :t-1`     ||
+[T] |s        :s        !`s       :f`       ||
+[B] |r        :d        !s-1      :-        ||
+
+--
+
+[S] |d        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||

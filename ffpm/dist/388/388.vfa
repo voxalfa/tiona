@@ -1,0 +1,64 @@
+[#] title="TSY MAINTSY HATERAKA INDRAY"
+[#] author="P. Nilsen-Lund, 1842 - 1914"
+[#] composer="P. Nilsen-Lund, 1842 - 1914"
+[#] meter="11.6.11.6.9.9"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :         .s        |d+1                :t        .d+1      !l                  :r        .m        ||
+[A] :         .m        |m                  :f        .s        !f                  :r        .di       ||
+[T] :         .s        |s                  :s        .d+1      !d+1                :l        .l        ||
+[B] :         .d        |d                  :r        .m        !f                  :f        .m        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |f                  :l        .s        !m                  :         .r        ||
+[A] |r                  :r        .r        !d                  :         .t-1      ||
+[T] |l                  :r        .s        !s                  :         .s        ||
+[B] |r                  :t-1      .t-1      !d                  :         .f        ||
+
+--
+
+[$] touches={fermata:3} | jump={DC:2}
+
+[S] |s                  :d        .r        !m                  :r        .m        ||
+[A] |d                  :d        .t-1      !d                  :t-1      .d        ||
+[T] |s                  :s        .f        !s                  :s        .s        ||
+[B] |m                  :m        .r        !d                  :s-1      .d        ||
+
+--
+
+[S] |m                  :d        .r        !m                  :d+1      .t        ||
+[A] |d                  :d        .t-1      !d                  :m        .r        ||
+[T] |s                  :s        .f        !m                  :l        .s        ||
+[B] |d                  :m        .r        !r                  :l-1      .l-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l                  :-                  !s                  :         .s        ||
+[A] |d                  :-                  !t-1                :         .d        ||
+[T] |fi                 :-                  !s                  :         .s        ||
+[B] |r                  :-                  !s-1                :         .m        ||
+
+--
+
+[S] |l                  :s        .s        !s   ,t-1 .d        ||
+[A] |d                  :d        .d        !d   ,s-1 .s-1      ||
+[T] |f                  :s        .s        !s   ,f   .m        ||
+[B] |f                  :m        .m        !m   ,r   .d        ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] :r                  |-                  :d                  ||
+[A] :t-1                |-                  :d                  ||
+[T] :f                  |-                  :m                  ||
+[B] :s-1                |-                  :d                  ||

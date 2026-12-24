@@ -1,0 +1,195 @@
+[#] title="IZA NO HITANTARA"
+[#] author={"Karthrine Hankey, 1834 - 1911","Nad. Mrs Rowlands, 1853 - 1916"}
+[#] composer="W.H. Doane, 1832 - 1915"
+[#] meter="7.6.7.6.7.6.D"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m                  :m            .,f   !s                  :s                  ||
+[A] |d                  :d            .,r   !m                  :m                  ||
+[T] |s                  :s            .,s   !s                  :d+1                ||
+[B] |d                  :d            .,d   !d                  :d                  ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l                  :-                  !s                  :s                  ||
+[A] |f                  :-                  !m                  :m                  ||
+[T] |d+1                :-                  !d+1                :d+1                ||
+[B] |f                  :-                  !d                  :d                  ||
+
+--
+
+[S] |d+1                :d+1                !d+1                :`m           .,fi` ||
+[A] |m                  :m                  !m                  :d                  ||
+[T] |d+1                :d+1                !d+1                :d+1                ||
+[B] |l                  :m                  !l                  :r                  ||
+
+--
+
+[$] barline={double:3}
+
+[S] |s                  :-                  !-                  :s                  ||
+[A] |r                  :-                  !-                  :s                  ||
+[T] |`d+1               :-                  !t`                 :t                  ||
+[B] |s                  :-                  !-                  :s                  ||
+
+--
+
+[S] |d+1                :d+1                !`d+1     .t`       :`l       .s`       ||
+[A] |m                  :f                  !s                  :m                  ||
+[T] |d+1                :l                  !s                  :d+1                ||
+[B] |l                  :f                  !m                  :d                  ||
+
+--
+
+[$] touches={fermata:2} | barline={double:3}
+
+[S] |`l                 :t`                 !d+1                :l                  ||
+[A] |f                  :-                  !s                  :f                  ||
+[T] |`d+1               :r+1`               !d+1                :d+1                ||
+[B] |`f                 :r`                 !m                  :f                  ||
+
+--
+
+[S] |s                  :`f       .m`       !r                  :`s       .f`       ||
+[A] |m                  :`r       .d`       !d                  :t-1                ||
+[T] |d+1                :s                  !s                  :s                  ||
+[B] |s                  :s                  !s-1                :s-1                ||
+
+--
+
+[S] |m                  :-                  !-                  :-                  ||
+[A] |d                  :-                  !-                  :-                  ||
+[T] |s                  :-                  !-                  :-                  ||
+[B] |d                  :-                  !-                  :-                  ||
+
+--
+
+[S] |`r       .d`       :r            .,m   !f                  :f                  ||
+[A] |`t-1     .l-1`     :t-1          .,d   !r                  :r                  ||
+[T] |s                  :s            .,s   !s                  :s                  ||
+[B] |s                  :f            .,m   !r                  :t-1                ||
+
+--
+
+[$] barline={double:3}
+
+[S] |`m           .,f`  :s                  !-                  :s                  ||
+[A] |`d           .,r`  :m                  !-                  :m                  ||
+[T] |s                  :d+1                !-                  :d+1                ||
+[B] |d                  :d                  !-                  :d                  ||
+
+--
+
+[S] |`fi      .s`       :`l       .t`       !d+1                :fi                 ||
+[A] |r                  :`fi      .s`       !l                  :r                  ||
+[T] |`d+1     .t`       :l        .s        !fi                 :d+1                ||
+[B] |r                  :r                  !r                  :r                  ||
+
+--
+
+[$] barline={double:3}
+
+[S] |s                  :-                  !-                  :s                  ||
+[A] |`r                 :-                  !d`                 :f                  ||
+[T] |`t                 :-                  !d+1`               :r+1                ||
+[B] |`s                 :-                  !l`                 :t                  ||
+
+--
+
+[S] |d+1                :d+1                !`d+1     .t`       :`l       .s`       ||
+[A] |m                  :f                  !m                  :d                  ||
+[T] |d+1                :l                  !s                  :d+1                ||
+[B] |d+1                :f                  !d                  :m                  ||
+
+--
+
+[$] touches={fermata:2} | barline={double:3}
+
+[S] |`l                 :t`                 !d+1                :l                  ||
+[A] |`d                 :m`                 !m                  :f                  ||
+[T] |`l                 :si`                !l                  :d+1                ||
+[B] |`f                 :m`                 !l                  :f                  ||
+
+--
+
+[S] |s                  :`f       .m`       !r                  :`s       .f`       ||
+[A] |m                  :d                  !r                  :r                  ||
+[T] |d+1                :d+1                !d+1                :t                  ||
+[B] |s                  :l                  !f                  :s                  ||
+
+--
+
+[S] |m                  :-                  !-                  :-                  ||
+[A] |d                  :-                  !-                  :-                  ||
+[T] |d+1                :-                  !-                  :-                  ||
+[B] |d                  :-                  !-                  :-                  ||
+
+--
+
+[S] |m                  :m            .,f   !s                  :s                  ||
+[A] |d                  :d            .,r   !m                  :m                  ||
+[T] |s                  :s            .,s   !d+1                :d+1                ||
+[B] |d                  :d            .,d   !d                  :d                  ||
+
+--
+
+[S] |l                  :-                  !s                  :-                  ||
+[A] |f                  :-                  !m                  :-                  ||
+[T] |d+1                :-                  !d+1                :-                  ||
+[B] |f                  :-                  !d                  :-                  ||
+
+--
+
+[$] mark={S:0} | barline={double:0}
+
+[S] |t                  :t            .,d+1 !r+1                :r+1                ||
+[A] |f                  :f            .,f   !f                  :f                  ||
+[T] |r+1                :r+1          .,d+1 !t                  :t                  ||
+[B] |s                  :s            .,s   !s                  :s                  ||
+
+--
+
+[S] |r+1                :-                  !d+1                :                   ||
+[A] |f                  :-                  !m                  :                   ||
+[T] |t                  :-                  !d+1                :                   ||
+[B] |s                  :-                  !d                  :                   ||
+
+--
+
+[$] jump={DS:0}
+
+[S] |m+1                :m+1      .r+1      !d+1                :d+1                ||
+[A] |s                  :s            .,f   !m                  :s                  ||
+[T] |d+1                :d+1          .,s   !s                  :ta                 ||
+[B] |d                  :d            .,d   !d                  :m                  ||
+
+--
+
+[$] barline={double:3}
+
+[S] |d+1                :-                  !l                  :l                  ||
+[A] |f                  :-                  !f                  :r                  ||
+[T] |l                  :-                  !d+1                :d+1                ||
+[B] |f                  :-                  !f                  :f                  ||
+
+--
+
+[$] touches={fermata:3}
+
+[S] |s                  :d+1                !`t       .d+1`     :r+1                ||
+[A] |m                  :s                  !f                  :f                  ||
+[T] |d+1                :m+1                !`r+1     .d+1`     :t                  ||
+[B] |s                  :s                  !s-1                :s-1                ||
+
+--
+
+[S] |d+1                :-                  !-                  :-                  ||
+[A] |m                  :-                  !-                  :-                  ||
+[T] |d+1                :-                  !-                  :-                  ||
+[B] |d                  :-                  !-                  :-                  ||

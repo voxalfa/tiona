@@ -1,0 +1,75 @@
+[#] title="JESO AMPIO IZAHAY MBA HANDRESY"
+[#] author={"J.H. Schröder, 1684 - 1737","Nad. Pedersen, 1839 - 1880"}
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={76} | voices={S,A,T,B}
+
+---
+
+[S] |s        :s   .s   !d+1      :t   .l   ||
+[A] |m        :m   .m   !s        :s   .f   ||
+[T] |s        :d+1 .d+1 !d+1      :d+1 .d+1 ||
+[B] |d        :d   .d   !m        :f   .f   ||
+
+--
+
+[S] |r+1      :d+1 .t   !d+1      :s        ||
+[A] |f        :f   .f   !m        :m        ||
+[T] |r+1      :r+1 .r+1 !d+1      :d+1      ||
+[B] |r        :s   .s   !d        :d        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |l        :s   .s   !s        :d   .r   ||
+[A] |f        :s   .s   !d        :d   .t-1 ||
+[T] |d+1      :d+1 .d+1 !d+1      :s   .s   ||
+[B] |f        :m   .m   !m        :m   .r   ||
+
+--
+
+[$] jump={DC:2}
+
+[S] |m        :f   .m   !r        :-        ||
+[A] |d        :r   .d   !t-1      :-        ||
+[T] |s        :s   .s   !s        :-        ||
+[B] |d        :t-1 .d   !s-1      :-        ||
+
+--
+
+[S] |s        :s   .s   !s        :r   .m   ||
+[A] |d        :d   .d   !t-1      :t-1 .d   ||
+[T] |s        :s   .s   !s        :s   .s   ||
+[B] |m        :m   .m   !f        :f   .m   ||
+
+--
+
+[S] |f        :d+1 .t   !l        :s        ||
+[A] |r        :r   .r   !r        :r        ||
+[T] |s        :l   .s   !fi       :t        ||
+[B] |r        :r   .r   !r        :s        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |m+1      :r+1 .d+1 !l        :l   .l   ||
+[A] |s        :s   .s   !s        :f   .f   ||
+[T] |d+1      :t   .d+1 !d+1      :r+1 .r+1 ||
+[B] |d        :r   .m   !f        :r   .r   ||
+
+--
+
+[S] |t        :d+1 .r+1 !r+1      :-        ||
+[A] |f        :m   .f   !f        :-        ||
+[T] |r+1      :d+1 .t   !t        :-        ||
+[B] |s        :s   .s   !s        :-        ||
+
+--
+
+[S] |d+1      :-        !-        :-        ||
+[A] |m        :-        !-        :-        ||
+[T] |d+1      :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||

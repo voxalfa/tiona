@@ -1,0 +1,97 @@
+[#] title="AROVY AHO, TOMPO"
+[#] author={"N. Selnecker, 1530 - 1592","Nad. L. Dahle, 1843 - 1925"}
+[#] composer="(Sunday School Union, 12)"
+[#] meter="7.6.7.6.D"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :d        |m        :-   .r   !m        :f        ||
+[A] :d        |d        :-   .t-1 !d        :r        ||
+[T] :m        |s        :-   .s   !s        :f        ||
+[B] :d        |d        :-   .s-1 !d        :d        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |s        :-        !s        :s        ||
+[A] |m        :-        !m        :m        ||
+[T] |m        :-        !s        :s        ||
+[B] |d        :-        !d        :d        ||
+
+--
+
+[S] |f        :-   .m   !f        :s        ||
+[A] |r        :-   .d   !r        :t-1      ||
+[T] |s        :-   .s   !s        :s        ||
+[B] |s-1      :-   .s-1 !s-1      :s-1      ||
+
+--
+
+[$] jump={DC:2}
+
+[S] |m        :-        !-        :d        ||
+[A] |d        :-        !-        :d        ||
+[T] |s        :-        !-        :s        ||
+[B] |d        :-        !-        :m        ||
+
+--
+
+[S] |d        :l        !l        :l        ||
+[A] |d        :d        !d        :d        ||
+[T] |l        :l        !l        :f        ||
+[B] |m        :f        !f        :f        ||
+
+--
+
+[S] |l        :-        !l        :l        ||
+[A] |d        :-        !d        :d        ||
+[T] |f        :-        !f        :f        ||
+[B] |f        :-        !f        :f        ||
+
+--
+
+[S] |l        :d+1      !t        :l        ||
+[A] |f        :l        !s        :f        ||
+[T] |d+1      :l        !t        :d+1      ||
+[B] |f        :f        !f        :f        ||
+
+--
+
+[S] |s        :-        !-        :s        ||
+[A] |m        :-        !-        :m        ||
+[T] |d+1      :-        !-        :d+1      ||
+[B] |d        :-        !-        :d        ||
+
+--
+
+[S] |d+1      :-   .m   !m        :f        ||
+[A] |m        :-   .d   !d        :r        ||
+[T] |s        :-   .s   !s        :f        ||
+[B] |d        :-   .d   !d        :d        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |s        :-        !s        :s        ||
+[A] |m        :-        !m        :m        ||
+[T] |m        :-        !m        :s        ||
+[B] |d        :-        !d        :d        ||
+
+--
+
+[S] |f        :-   .m   !f        :r        ||
+[A] |r        :-   .d   !r        :t-1      ||
+[T] |s        :-   .s   !s        :f        ||
+[B] |s-1      :-   .s-1 !s-1      :s-1      ||
+
+--
+
+[S] |d        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||

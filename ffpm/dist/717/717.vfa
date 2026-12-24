@@ -1,0 +1,127 @@
+[#] title="ANDEHA RAHA MARAINA"
+[#] author="G. Cousins, 1842 - 1926"
+[#] composer="(J. Hermann, 1620)"
+[#] meter="7.6.7.6.D"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :`d  .r`  |m        :l        !s        :f        ||
+[A] :d        |d        :d        !t-1      :r        ||
+[T] :`m  .f`  |s        :`f  .m`  !r        :s        ||
+[B] :d        |d        :f-1      !s-1      :t-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |m        :-        !m        :m        ||
+[A] |d        :-        !d        :d        ||
+[T] |s        :-        !s        :s        ||
+[B] |d        :-        !d        :d        ||
+
+--
+
+[S] |s        :`f  .m`  !r        :r        ||
+[A] |d        :d        !d        :t-1      ||
+[T] |s        :l        !`r  .m`  :f        ||
+[B] |m-1      :f-1      !s-1      :s-1      ||
+
+--
+
+[S] |d        :-        !-        :`d  .r`  ||
+[A] |s-1      :-        !-        :`s-1.t-1`||
+[T] |m        :-        !-        :`m  .f`  ||
+[B] |d        :-        !-        :`m  .r`  ||
+
+--
+
+[S] |m        :l        !s        :f        ||
+[A] |d        :m        !r        :`r  .d`  ||
+[T] |s        :d+1      !t        :l        ||
+[B] |d        :l-1      !`t-1.d`  :r        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |m        :-        !m        :m        ||
+[A] |t-1      :-        !t-1      :d        ||
+[T] |si       :-        !si       :l        ||
+[B] |m        :-        !m        :l-1      ||
+
+--
+
+[S] |s        :`f  .m`  !r        :r        ||
+[A] |t-1      :`l-1.d`  !d        :t-1      ||
+[T] |s        :l        !`r  .m`  :f        ||
+[B] |m-1      :l-1      !s-1      :s-1      ||
+
+--
+
+[S] |d        :-        !-        :r        ||
+[A] |s-1      :-        !-        :t-1      ||
+[T] |m        :-        !-        :s        ||
+[B] |d        :-        !-        :s        ||
+
+--
+
+[S] |r        :m        !f        :f        ||
+[A] |t-1      :di       !r        :r        ||
+[T] |s        :s        !l        :l        ||
+[B] |f        :m        !r        :r        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |m        :-        !m        :l        ||
+[A] |d        :-        !d        :`m  .r`  ||
+[T] |l        :-        !l        :m        ||
+[B] |l-1      :-        !l   .    :`d  .t-1`||
+
+--
+
+[S] |d+1      :l        !m        :fi       ||
+[A] |d        :m        !m        :`r  .d`  ||
+[T] |m        :`d+1.t`  !l        :l        ||
+[B] |l-1      :`l-1.m`  !d        :r        ||
+
+--
+
+[S] |s        :-        !-        :s        ||
+[A] |t-1      :-        !-        :r        ||
+[T] |s        :-        !-        :f        ||
+[B] |s-1      :-        !-        :t-1      ||
+
+--
+
+[S] |s        :m        !f        :s        ||
+[A] |d        :d        !d        :`r  .m`  ||
+[T] |m        :s        !d+1      :ta       ||
+[B] |d        :ta-1     !l-1      :s        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l        :-        !l        :s        ||
+[A] |f        :-        !f        :d        ||
+[T] |l        :-        !d+1      :d+1      ||
+[B] |f        :-        !f        :m        ||
+
+--
+
+[S] |f        :m        !r        :r        ||
+[A] |d        :d        !d        :t-1      ||
+[T] |f        :l        !r        :f        ||
+[B] |l-1      :f-1      !s-1      :s-1      ||
+
+--
+
+[S] |d        :-        !-        ||
+[A] |s-1      :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||

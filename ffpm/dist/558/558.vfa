@@ -1,0 +1,62 @@
+[#] title="ITY FONENANA ITY"
+[#] author="P. Nilsen-Lund 1842 - 1914"
+[#] composer="P. Nilsen-Lund 1842 - 1914"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :    .s   |s        :-   .m   !d   .m   :s   .d+1 ||
+[A] :    .m   |m        :-   .d   !d   .d   :d   .m   ||
+[T] :    .s   |s        :-   .s   !s   .s   :m   .s   ||
+[B] :    .d   |d        :-   .d   !m   .d   :d   .d   ||
+
+--
+
+[$] barline={double:1}
+
+[S] |l        :    .f   !l        :-   .l   ||
+[A] |d        :    .d   !d        :-   .d   ||
+[T] |f        :    .l   !f        :-   .f   ||
+[B] |f        :    .f   !f        :-   .f-1 ||
+
+--
+
+[$] touches={fermata:2} | jump={DC:1} | barline={double:3}
+
+[S] |s   .s   :f   .s   !m        :    .s   ||
+[A] |d   .d   :r   .r   !d        :    .r   ||
+[T] |m   .m   :s   .s   !s        :    .t   ||
+[B] |s-1 .s-1 :s-1 .t-1 !d        :    .s   ||
+
+--
+
+[S] |s        :-   .l   !t   .d+1 :r+1 .m+1 ||
+[A] |r        :-   .f   !s   .l   :s   .s   ||
+[T] |t        :-   .d+1 !r+1 .d+1 :t   .d+1 ||
+[B] |s        :-   .s   !f   .m   :r   .d   ||
+
+--
+
+[$] touches={fermata:1} | barline={double:2}
+
+[S] |d+1 .l   :f        !    .f   :l   .l   ||
+[A] |f   .f   :d        !    .f   :f   .f   ||
+[T] |l   .d+1 :l        !    .l   :d+1 .d+1 ||
+[B] |f   .f   :f        !    .d   :d   .d   ||
+
+--
+
+[S] |s        :-   .s   !t        :-   .s   ||
+[A] |m        :-   .m   !f        :-   .f   ||
+[T] |d+1      :-   .d+1 !s        :-   .s   ||
+[B] |s        :-   .s   !s-1      :-   .s-1 ||
+
+--
+
+[S] |d+1      :-        !-        :-        ||
+[A] |m        :-        !-        :-        ||
+[T] |s        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||

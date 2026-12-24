@@ -20,7 +20,7 @@ def main():
         destination.mkdir(parents=True)
 
         valid = []
-        skipped = 0
+        skipped = []
 
         for file in sorted(source.rglob("*.vfa")):
             result = subprocess.run(
@@ -30,7 +30,7 @@ def main():
             )
 
             if result.returncode != 0:
-                skipped += 1
+                skipped.append(file.relative_to(source))
                 continue
 
             target = destination / file.relative_to(source)
@@ -40,9 +40,15 @@ def main():
 
         if valid:
             paths = [str(path) for path in valid]
-            subprocess.run([VOXALFA, "format", *paths], check=True)
+            result = subprocess.run([VOXALFA, "format", *paths])
 
-        print(f"{dataset.name}: {len(valid)} valid, {skipped} skipped")
+            if result.returncode != 0:
+                raise SystemExit(f"error: could not format {dataset.name}")
+
+        print(f"{dataset.name}: {len(valid)} valid, {len(skipped)} skipped")
+
+        for path in skipped:
+            print(f"  skipped {path}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,152 @@
+[#] title="HE! TIANAY NY MONINA ETO"
+[#] author="Ph. Rajohanesa 1879 - 1976"
+[#] meter="9.8.9.8.D"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] !    .m   :ri  .m   |f        :t-1      !m        :r        ||
+[A] !    .d   :d   .d   |t-1      :s-1      !t-1      :t-1      ||
+[T] !    .s   :fi  .s   |s        :f        !s        :f        ||
+[B] !    .d   :d   .d   |r        :r        !s-1      :s-1      ||
+
+--
+
+[S] |s-1      :-        !s-1 .m   :ri  .m   ||
+[A] |s-1      :-        !s-1 .d   :d   .d   ||
+[T] |m        :-        !m   .s   :fi  .s   ||
+[B] |d        :-        !d   .d   :d   .d   ||
+
+--
+
+[S] |f        :t-1      !d        :r        ||
+[A] |t-1      :s-1      !s-1      :t-1      ||
+[T] |s        :f        !s        :s        ||
+[B] |r        :f        !m        :s        ||
+
+--
+
+[S] |m        :-        !    .s   :fi  .s   ||
+[A] |d        :-        !    .d   :d   .d   ||
+[T] |s        :-        !    .m   :ri  .m   ||
+[B] |d        :-        !    .d   :d   .d   ||
+
+--
+
+[S] |t        :l        !l        :f        ||
+[A] |r        :t-1      !f        :r        ||
+[T] |f        :f        !t        :s        ||
+[B] |s-1      :s-1      !s-1      :t-1      ||
+
+--
+
+[S] |m        :-        !m   .s   :fi  .s   ||
+[A] |d        :-        !d   .d   :d   .d   ||
+[T] |s        :-        !s   .m   :ri  .m   ||
+[B] |d        :-        !d   .d   :d   .d   ||
+
+--
+
+[S] |r        :s        !fi       :l        ||
+[A] |t-1      :r        !d        :d        ||
+[T] |s        :t        !l        :fi       ||
+[B] |r        :r        !r        :r        ||
+
+--
+
+[S] |s        :-        !    .s   :fi  .s   ||
+[A] |t-1      :-        !    .m   :ri  .m   ||
+[T] |s        :-        !         :         ||
+[B] |s-1      :-        !         :         ||
+
+--
+
+[S] |t        :-        !-   .l   :f   .l   ||
+[A] |f        :-        !-   .f   :r   .f   ||
+
+++
+
+[T] |    .s   :t   .l   !s        :-        ||
+[B] |    .s-1 :s-1 .s-1 !s-1      :-        ||
+
+--
+
+[S] |s        :-        !s   .m   :r   .m   ||
+[A] |m        :-        !m   .d   :t-1 .d   ||
+
+++
+
+[T] |    .d+1 :t   .l   !s        :s        ||
+[B] |    .d   :d   .d   !d        :d        ||
+
+--
+
+[S] |f        :-        !-   .t-1 :d   .r   ||
+[A] |r        :-        !-   .s-1 :s-1 .t-1 ||
+
+++
+
+[T] |    .s   :t   .l   !s   .s   :s   .s   ||
+[B] |    .s-1 :s-1 .s-1 !s-1 .f   :m   .r   ||
+
+--
+
+[S] |m        :-        !    .s   :fi  .f   ||
+[A] |d        :-        !    .m   :ri  .r   ||
+
+++
+
+[T] |s        :-        !    .s   :s   .s   ||
+[B] |d   .l-1 :s-1 .m-1 !d-1 .s-1 :l-1 .t-1 ||
+
+--
+
+[S] |m        :s        !d+1      :s        ||
+[A] |d        :d        !m        :d        ||
+
+++
+
+[T] |s        :m        !s        :s        ||
+[B] |d        :d        !d        :m        ||
+
+--
+
+[$] dynamics={f:0}
+
+[S] |l        :-        !l   .d+1 :t   .l   ||
+[A] |d        :-        !d   .l   :s   .f   ||
+
+++
+
+[$] dynamics={f:0}
+
+[T] |f        :-        !f        :         ||
+[B] |f   .r   :d   .l-1 !f-1      :f-1      ||
+
+--
+
+[$] tempo={rit:3.5..3.5} | dynamics={p:3}
+
+[S] |s        :-        !-   .m   :f   .t-1 ||
+[A] |m        :-        !-   .d   :t-1 .s-1 ||
+
+++
+
+[$] dynamics={p:3}
+
+[T] |    .d+1 :t   .l   !s   .s   :s   .f   ||
+[B] |    .s-1 :s-1 .s-1 !s-1 .s-1 :s-1 .s-1 ||
+
+--
+
+[$] touches={fermata:3}
+
+[S] |d        :-        !-        :         ||
+[A] |s-1 .s-1 :l-1 .si-1!s-1      :         ||
+
+++
+
+[T] |m   .m   :f   .f   !m        :         ||
+[B] |d   .d   :d   .d   !d        :         ||

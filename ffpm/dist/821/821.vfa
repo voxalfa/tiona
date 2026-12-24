@@ -1,0 +1,67 @@
+[#] title="RAINAY O, MPAMORONA"
+[#] author={"T .B. Pollock, 1836 - 1896","nad. W. Huckett, 1862 - 1947"}
+[#] composer="J.W. Elliott, 1816 - ?"
+[#] meter="7.7.7.7"
+[#] language="mg"
+
+[$] key={Db} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m        :s        !s        :f        ||
+[A] |d        :s-1      !d        :r        ||
+[T] |s        :s        !l        :s        ||
+[B] |d        :t-1      !l-1      :t-1      ||
+
+--
+
+[S] |m        :s        !r        :-        ||
+[A] |d        :d        !t-1      :-        ||
+[T] |s        :s        !s        :-        ||
+[B] |d        :m-1      !s-1      :-        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |m        :s        !d+1      :t        ||
+[A] |d        :r        !d        :r        ||
+[T] |s        :r        !`m  .fi` :s        ||
+[B] |d        :t-1      !l-1      :t-1      ||
+
+--
+
+[S] |l        :`s  .fi` !s        :-        ||
+[A] |m        :r        !r        :-        ||
+[T] |d+1      :t   .l   !t        :-        ||
+[B] |d        :r        !s-1      :-        ||
+
+--
+
+[S] |l        :l        !t        :l   .s   ||
+[A] |fi       :fi       !f        :f        ||
+[T] |d+1      :d+1      !r+1      :`d+1.t`  ||
+[B] |r        :r        !s        :s        ||
+
+--
+
+[S] |d+1      :l        !f        :-        ||
+[A] |m        :f        !r        :-        ||
+[T] |d+1      :d+1      !s        :-        ||
+[B] |l        :l-1      !t-1      :-        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |m        :m        !m        :`s  .f`  ||
+[A] |m        :r        !d        :d        ||
+[T] |s        :si       !l        :l        ||
+[B] |d        :t-1      !l-1      :r        ||
+
+--
+
+[S] |`m       :-   .r`  !d        :-        ||
+[A] |`d       :t-1`     !d        :-        ||
+[T] |`s       :f`       !m        :-        ||
+[B] |s-1      :-        !d        :-        ||

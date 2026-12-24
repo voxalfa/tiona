@@ -1,0 +1,88 @@
+[#] title="RY ANDRIANANAHARINAY"
+[#] author={"T . Binney, 1798 - 1874","Nad. R. Baron, 1847 - 1907 (dikany malalaka)"}
+[#] composer="H.L. Morley"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :d        |d        :-   .t-1 !t-1      :r        ||
+[A] :s-1      |s-1      :-   .s-1 !s-1      :s-1      ||
+[T] :m        |f        :-   .f   !f        :f        ||
+[B] :d        |r        :-   .r   !r        :t-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |r        :-   .d   !d        :m        ||
+[A] |s-1      :-   .s-1 !s-1      :s-1      ||
+[T] |f        :-   .m   !m        :d        ||
+[B] |d        :-   .d   !d        :d        ||
+
+--
+
+[S] |s        :f        !d        :r        ||
+[A] |`d  .ta-1`:l-1      !l-1      :si-1     ||
+[T] |d        :d        !d        :t-1      ||
+[B] |m-1      :f-1      !f-1      :f-1      ||
+
+--
+
+[S] |m        :-        !-        :m        ||
+[A] |s-1      :-        !-        :s-1      ||
+[T] |d        :-        !-        :d        ||
+[B] |d-1      :-        !-        :d-1      ||
+
+--
+
+[S] |m        :-   .t-1 !d        :d        ||
+[A] |si-1     :-   .si-1!l-1      :l-1      ||
+[T] |t-1      :-   .m   !m        :m        ||
+[B] |m-1      :-   .m-1 !l-1      :s-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |r        :-   .l-1 !t-1      :t-1      ||
+[A] |l-1      :-   .fi-1!s-1      :s-1      ||
+[T] |r        :-   .r   !r        :s        ||
+[B] |fi-1     :-   .r-1 !s-1      :f        ||
+
+--
+
+[S] |d        :r        !m        :m        ||
+[A] |d        :t-1      !d        :d        ||
+[T] |s        :s        !s        :s        ||
+[B] |m        :r        !d        :ta-1     ||
+
+--
+
+[S] |f        :s        !l        :r        ||
+[A] |d        :d        !d        :t-1      ||
+[T] |f        :m        !r        :s        ||
+[B] |l-1      :s-1      !fi-1     :f-1      ||
+
+--
+
+[S] |s        :-        !`d       :f`       ||
+[A] |d        :-        !`d       :f-1`     ||
+[T] |s        :-        !`m       :r`       ||
+[B] |m-1      :-        !`l-1     :r-1`     ||
+
+--
+
+[S] |m        :-        !-        :r        ||
+[A] |s-1      :-        !-        :f-1      ||
+[T] |d        :-        !-        :t-1      ||
+[B] |s-1      :-        !-        :s-1      ||
+
+--
+
+[S] |d        :-        !-        ||
+[A] |m-1      :-        !-        ||
+[T] |d        :-        !-        ||
+[B] |d-1      :-        !-        ||

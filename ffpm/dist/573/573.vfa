@@ -1,0 +1,119 @@
+[#] title="MAHEREZA, RY SAKAIZA"
+[#] author="R. T oy, 1834 - 1879"
+[#] composer="(Crystal Spring 67)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={A} | time={3,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :m   .s   |m        :d        :r   .m   ||
+[A] :s-1 .d   |d        :s-1      :t-1 .t-1 ||
+[T] :d   .m   |s        :m        :s   .s   ||
+[B] :d   .d   |d        :d        :s-1 .s-1 ||
+
+--
+
+[S] |r        :s-1      :-        ||
+[A] |t-1      :s-1      :-        ||
+[T] |f   .r   :t-1      :-        ||
+[B] |s-1      :s-1      :-        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |d   .d   :r   .r   :m   .s   ||
+[A] |s-1 .s-1 :s-1 .t-1 :d   .d   ||
+[T] |d   .d   :t-1 .r   :d   .d   ||
+[B] |m-1 .m-1 :s-1 .s-1 :d-1 .m-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] |r        :-        :m   .s   ||
+[A] |s-1      :-        :s-1 .d   ||
+[T] |t-1      :-        :d   .m   ||
+[B] |s-1      :-        :d   .d   ||
+
+--
+
+[S] |m        :d        :m   .d   ||
+[A] |d        :s-1      :d   .s-1 ||
+[T] |s        :m        :d   .d   ||
+[B] |d        :d        :d-1 .m-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] |l-1      :d        :t-1 .l-1 ||
+[A] |f-1      :l   .    :f-1 .f-1 ||
+[T] |d        :d        :d   .d   ||
+[B] |f-1      :f   .    :f-1 .f-1 ||
+
+--
+
+[S] |s-1 .d   :m        :r        ||
+[A] |m-1 .s-1 :d        :s-1      ||
+[T] |d   .m   :s        :f        ||
+[B] |s-1 .s-1 :s-1      :s-1      ||
+
+--
+
+[$] barline={double:2}
+
+[S] |d        :-        :r   .r   ||
+[A] |s-1      :-        :f-1 .f-1 ||
+[T] |m        :-        :         ||
+[B] |d-1      :-        :         ||
+
+--
+
+[S] |r        :-        :         ||
+[A] |f-1      :-        :         ||
+[T] |         :         :t-1 .t-1 ||
+[B] |         :         :s-1 .s-1 ||
+
+--
+
+[S] |         :m   .m   :         ||
+[A] |         :s-1 .s-1 :         ||
+[T] |t-1      :-        :         ||
+[B] |s-1      :-        :         ||
+
+--
+
+[$] mark={S2:1}
+
+[S] |m        :-        :         ||
+[A] |s-1      :-        :         ||
+[T] |         :         :m   .m   ||
+[B] |         :         :d   .d   ||
+
+--
+
+[$] barline={double:2}
+
+[S] |         :         :m   .s-1 ||
+[A] |         :         :s-1 .m-1 ||
+[T] |m        :-        :d   .d   ||
+[B] |d        :-        :d-1 .d-1 ||
+
+--
+
+[S] |d   .r   :m   .r   ||
+[A] |s-1 .l-1 :s-1 .t-1 ||
+[T] |d   .d   :d   .f   ||
+[B] |m-1 .f-1 :s-1 .s-1 ||
+
+--
+
+[$] mark={S1:1} | jump={DS1:1, DS2}
+
+[S] :d        |-        ||
+[A] :d        |-        ||
+[T] :m        |-        ||
+[B] :d-1      |-        ||

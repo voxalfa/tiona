@@ -1,0 +1,69 @@
+[#] title="MISAORA AN'I ZANAHARY"
+[#] author="Maintimolaly"
+[#] composer={"(Union, 66)","Nar. i Ch. Rasoanaivo, 1876-1966"}
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s-1           |d             :r             !`m    .d`     :`m    .s`     ||
+[A] :s-1           |s-1           :s-1           !s-1           :`d    .ta-1`  ||
+[T] :s-1           |d             :t-1           !`d    .m`     :d             ||
+[B] :s-1           |m-1           :s-1           !d             :d             ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] |`f    .m`     :r             !d             :m             ||
+[A] |`l-1  .s-1`   :`s-1  .f-1`   !m-1           :s-1           ||
+[T] |d             :t-1           !d             :d             ||
+[B] |`f-1  .d`     :s-1           !d-1           :d             ||
+
+--
+
+[S] |r             :d             !`r  ,d   ,r`  :`s-1,t-1 ,r`  ||
+[A] |s-1           :fi-1          !s-1           :s-1           ||
+[T] |r             :r             !t-1           :r             ||
+[B] |t-1           :l-1           !s-1           :t-1           ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] |d     .t-1    :l-1           !s-1           :s             ||
+[A] |l-1   .s-1    :fi-1          !s-1           :m             ||
+[T] |m     .r      :d             !t-1           :              ||
+[B] |d     .r      :r-1           !s-1           :              ||
+
+--
+
+[S] |`s    .m`     :s     .l      !f     .r      :`m    .s`     ||
+[A] |`m    .d`     :m     .f      !r     .t-1    :`d    .m`     ||
+[T] |              :              !              :              ||
+[B] |              :              !              :              ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] |m     .d      :`s    .m`     !m     .r      :s-1           ||
+[A] |d             :`m    .d`     !d     .t-1    :s-1           ||
+[T] |              :              !              :s-1           ||
+[B] |              :              !              :s-1   .f-1    ||
+
+--
+
+[S] |d             :r             !m     .d      :`m    .s`     ||
+[A] |d             :t-1           !d             :d             ||
+[T] |s             :s             !s             :`s    .m`     ||
+[B] |m-1           :s-1           !d             :d-1           ||
+
+--
+
+[S] |`f    .m`     :r             !d             :              ||
+[A] |l-1   .d      :t-1           !d             :              ||
+[T] |d     .l      :`s    .f`     !m             :              ||
+[B] |f-1           :s-1           !d             :              ||

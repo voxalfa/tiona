@@ -1,0 +1,97 @@
+[#] title="HE, SAROTRA NY LALAM-PAMONJENA"
+[#] author={"H.A. Brorson, 1694 - 1764","Nad. R.C. Cartford, 1881 - 1974"}
+[#] composer="H.O.C. Zinck, 1746 - 1832"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={108} | voices={S,A,T,B}
+
+---
+
+[S] :s        |m        :f        !s        :s        ||
+[A] :d        |d        :d        !r        :s        ||
+[T] :s        |s        :l        !t        :d+1      ||
+[B] :m        |d        :l-1      !s-1      :m        ||
+
+--
+
+[S] |l        :t        !d+1      :t        ||
+[A] |s        :f        !m        :s        ||
+[T] |d+1      :r+1      !d+1      :r+1      ||
+[B] |f        :r        !l        :s        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l        :-        !s   .    :s        ||
+[A] |`s       :fi`      !s   .    :m        ||
+[T] |d+1      :-        !t   .    :d+1      ||
+[B] |r        :-        !m   .    :d        ||
+
+--
+
+[S] |l        :t        !d+1      :t        ||
+[A] |fi       :s        !s        :s        ||
+[T] |d+1      :r+1      !d+1      :r+1      ||
+[B] |l-1      :s-1      !m        :r        ||
+
+--
+
+[S] |r+1      :r+1      !d+1      :t        ||
+[A] |fi       :s        !s        :s        ||
+[T] |l        :r+1      !m+1      :-   .r+1 ||
+[B] |d        :t-1      !d        :d        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l        :-        !s   .    :m        ||
+[A] |`s       :fi`      !r   .    :d        ||
+[T] |d+1      :-        !t   .    :s        ||
+[B] |r        :-        !s-1 .    :d        ||
+
+--
+
+[S] |f        :s        !l        :s        ||
+[A] |d        :t-1      !d        :d        ||
+[T] |f        :f        !m        :m        ||
+[B] |r        :r        !d        :ta-1     ||
+
+--
+
+[S] |l        :t        !d+1      :d+1      ||
+[A] |d        :r        !d        :r        ||
+[T] |f        :f        !m        :fi       ||
+[B] |l-1      :si-1     !l-1      :l-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |t        :-        !-        :d+1      ||
+[A] |r        :-        !-        :d        ||
+[T] |s        :-        !-        :s        ||
+[B] |s-1      :-        !-        :m        ||
+
+--
+
+[S] |t        :l        !s        :m        ||
+[A] |r        :r        !r        :d        ||
+[T] |f        :f        !s        :s        ||
+[B] |r        :d        !t-1      :t        ||
+
+--
+
+[S] |l        :f        !m        :r        ||
+[A] |d        :d        !t-1      :t-1      ||
+[T] |f        :f        !s        :f        ||
+[B] |l-1      :r        !s-1      :s-1      ||
+
+--
+
+[S] |d        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||

@@ -1,0 +1,69 @@
+[#] title="RY TOMPO, IZAY NANANGONA ANAY"
+[#] author="Andriamapihantona, 1868 - 1928"
+[#] composer="E. Hoff, 1832 - 1894"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={A} | time={4,4} | tempo={90} | voices={S,A,T,B}
+
+---
+
+[S] :s-1      |m-1      :f-1      !s-1      :s-1      ||
+[A] :m-1      |d-1      :r-1      !m-1      :m-1      ||
+[T] :s-1      |s-1      :s-1      !d        :d        ||
+[B] :d-1      |d-1      :d-1      !d-1      :d-1      ||
+
+--
+
+[$] touches={fermata:2} | barline={double:3}
+
+[S] |`l-1.s-1`:l-1 .t-1 !d        :t-1      ||
+[A] |f-1      :f-1      !m-1      :s-1      ||
+[T] |d        :f   .r   !d        :r        ||
+[B] |f-1      :r-1      !l   .    :`s-1.f-1`||
+
+--
+
+[S] |r   .d   :t-1 .s-1 !t-1      :l-1      ||
+[A] |s-1 .s-1 :s-1 .s-1 !s-1      :fi-1     ||
+[T] |s-1 .l-1 :t-1 .d   !r        :d        ||
+[B] |m-1 .m-1 :m-1 .m-1 !r-1      :r-1      ||
+
+--
+
+[$] jump={DC:1}
+
+[S] |s-1      :-        !-        :s-1      ||
+[A] |r-1      :-        !-        :s-1      ||
+[T] |t-1      :-        !-        :t-1      ||
+[B] |s-1      :-        !-        :s-1      ||
+
+--
+
+[S] |f        :r        !d   .t-1 :d   .m   ||
+[A] |s-1      :s-1      !s-1 .s-1 :s-1 .s-1 ||
+[T] |r        :t-1      !d   .r   :m   .d   ||
+[B] |s-1      :f-1      !m-1 .r-1 :d-1 .d-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] |r        :-        !-        :m        ||
+[A] |s-1      :-        !-        :s-1      ||
+[T] |t-1      :-        !-        :d        ||
+[B] |s-1      :-        !-        :d-1      ||
+
+--
+
+[S] |`s       :-        !f`       :r        ||
+[A] |`s-1     :-        !l-1`     :f-1      ||
+[T] |d        :-        !-        :t-1      ||
+[B] |`m-1     :-        !f-1`     :s-1      ||
+
+--
+
+[S] |d        :-        !-        ||
+[A] |m-1      :-        !-        ||
+[T] |s-1      :-        !-        ||
+[B] |d-1      :-        !-        ||

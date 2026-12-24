@@ -1,0 +1,113 @@
+[#] title="JESO NO MPIAMBINA ANTSIKA"
+[#] author="Maintimolaly"
+[#] composer="W. Mather - 1808"
+[#] meter="C.M"
+[#] language="mg"
+
+[$] key={G} | time={2,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s-1      |d        :m        ||
+[A] :s-1      |s-1      :s-1      ||
+[T] :m        |m        :d        ||
+[B] :d        |d        :d        ||
+
+--
+
+[S] |r        :f        ||
+[A] |s-1      :s-1      ||
+[T] |r        :t-1      ||
+[B] |t-1      :s-1      ||
+
+--
+
+[S] |m        :r        ||
+[A] |s-1      :s-1      ||
+[T] |d        :t-1      ||
+[B] |d        :s-1      ||
+
+--
+
+[$] barline={double:1}
+
+[S] |d        :`t-1.d`  ||
+[A] |m-1      :s-1      ||
+[T] |d        :r        ||
+[B] |d        :`s-1.l-1`||
+
+--
+
+[S] |`r  .t-1`:`l-1.d`  ||
+[A] |s-1      :s-1      ||
+[T] |r        :m        ||
+[B] |t-1      :d        ||
+
+--
+
+[S] |t-1      :l-1      ||
+[A] |s-1      :fi-1     ||
+[T] |r        :`r  .d`  ||
+[B] |r        :r-1      ||
+
+--
+
+[$] touches={fermata:0}
+
+[S] |s-1      :`m  .f`  ||
+[A] |s-1      :`m  .r`  ||
+[T] |t-1      :`s  .f`  ||
+[B] |s-1      :`d  .r`  ||
+
+--
+
+[S] |s        :`r  .m`  ||
+[A] |d        :`r  .d`  ||
+[T] |m        :`f  .m`  ||
+[B] |m        :`t-1.d`  ||
+
+--
+
+[S] |f        :`d  .r`  ||
+[A] |t-1      :`d  .t-1`||
+[T] |r        :`s  .f`  ||
+[B] |r        :`m  .r`  ||
+
+--
+
+[S] |m        :`r  .d`  ||
+[A] |d        :`s-1.l-1`||
+[T] |m   .d   :`r  .fi` ||
+[B] |d        :`t-1.l-1`||
+
+--
+
+[$] barline={double:1}
+
+[S] |r        :`m  .f`  ||
+[A] |t-1      :d        ||
+[T] |s        :`d  .r`  ||
+[B] |s        :d        ||
+
+--
+
+[S] |`s  .m`  :`r  .f`  ||
+[A] |d        :d        ||
+[T] |`m  .s`  :l        ||
+[B] |d        :f-1      ||
+
+--
+
+[S] |m        :r        ||
+[A] |d        :t-1      ||
+[T] |s        :`s  .f`  ||
+[B] |s-1      :s-1      ||
+
+--
+
+[$] touches={fermata:0}
+
+[S] |d        ||
+[A] |d        ||
+[T] |m        ||
+[B] |d-1      ||

@@ -1,0 +1,124 @@
+[#] title="MIDINA RY FANAHY O"
+[#] author={"M. Schirmer, 1606 - 1673","Nad. L. Dahle, 1843 - 1925"}
+[#] composer="Ph. Nicolai, 1556 - 1608"
+[#] meter="8.8.7.8.8.7.4.8.4.8"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :d        |s        :m        !d        :s        ||
+[A] :s-1      |s-1      :t-1      !d        :t-1      ||
+[T] :m        |r        :m        !m        :r        ||
+[B] :d        |t-1      :s-1      !l-1      :t-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l        :l        !s        :s        ||
+[A] |l-1      :t-1      !d        :d        ||
+[T] |m        :f        !s        :s        ||
+[B] |d        :r        !m        :m        ||
+
+--
+
+[S] |l        :t        !d+1      :t        ||
+[A] |d        :r        !d        :m        ||
+[T] |f        :f        !s        :s        ||
+[B] |f        :r        !m        :r        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l        :l        !s        :m        ||
+[A] |`m  .r`  :d        !t-1      :d        ||
+[T] |s        :fi       !r        :l   .t   ||
+[B] |d        :r        !s   .    :`l-1.s-1`||
+
+--
+
+[S] |l        :s        !f        :m        ||
+[A] |f        :r        !d        :d        ||
+[T] |d+1      :t        !l        :`l  .s`  ||
+[B] |f-1      :s-1      !l-1      :f-1      ||
+
+--
+
+[$] jump={DC:3} | barline={double:3}
+
+[S] |r        :-        !d        :         ||
+[A] |`d       :t-1`     !s-1      :         ||
+[T] |f        :-        !m        :         ||
+[B] |s-1      :-        !d        :         ||
+
+--
+
+[S] |r        :-        !d        :-        ||
+[A] |`d       :t-1`     !s-1      :-        ||
+[T] |f        :-        !m        :-        ||
+[B] |s-1      :-        !d        :-        ||
+
+--
+
+[S] |s        :-        !m        :-        ||
+[A] |t-1      :-        !d        :-        ||
+[T] |r        :-        !d        :-        ||
+[B] |s-1      :-        !l-1      :-        ||
+
+--
+
+[S] |s        :-        !m        :-   .    ||
+[A] |s-1      :-        !s-1      :-   .    ||
+[T] |r        :-        !m        :-   .    ||
+[B] |t-1      :-        !d        :-   .    ||
+
+--
+
+[$] barline={double:0}
+
+[S] |f        :m        !r        :m        ||
+[A] |r        :d        !`l-1.t-1`:d        ||
+[T] |l        :s        !f        :s        ||
+[B] |r        :m        !f        :m        ||
+
+--
+
+[S] |f        :m        !r        :m        ||
+[A] |r        :d        !t-1      :d        ||
+[T] |l        :s        !s        :s        ||
+[B] |r        :`m  .f`  !s        :d        ||
+
+--
+
+[S] |f        :m        !r        :-        ||
+[A] |d        :d        !`d       :t-1`     ||
+[T] |l        :s        !f        :-        ||
+[B] |`l-1.t-1`:d        !`s-1     :si-1`    ||
+
+--
+
+[$] barline={double:2}
+
+[S] |d        :-   .    !d+1      :t        ||
+[A] |l-1      :-   .    !m        :r        ||
+[T] |m        :-   .    !l        :s        ||
+[B] |l-1      :-   .    !l        :m        ||
+
+--
+
+[S] |l        :s        !f        :m        ||
+[A] |`d  .r`  :m        !`l-1.t-1`:d        ||
+[T] |`l  .t`  :d+1      !`f  .s`  :l        ||
+[B] |f        :d        !r        :`m  .f`  ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] |r        :-        !d        ||
+[A] |`d       :t-1`     !s-1      ||
+[T] |`r  .m   :f`       !m        ||
+[B] |s-1      :-        !d        ||

@@ -1,0 +1,158 @@
+[#] title="DERAO NY TOMPO LEHIBE"
+[#] author={"François d'Assise, 1182 - 1226","Nad. H. Randzavola, 1873 - 1953"}
+[#] composer={"(Geistlishe Kirchengesang","Költ, 1623)"}
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={108} | voices={S,A,T,B}
+
+---
+
+[S] |d        :-        !d        :r        ||
+[A] |s-1      :-        !d        :d        ||
+[T] |m        :-        !m        :f        ||
+[B] |d        :-        !d        :d        ||
+
+--
+
+[S] |m        :d        !m        :f        ||
+[A] |d        :d        !d        :d        ||
+[T] |s        :m        !l        :l        ||
+[B] |d        :`d  .t-1`!l-1      :r        ||
+
+--
+
+[S] |s        :-        !-        :-        ||
+[A] |`d       :-        !t-1`     :-        ||
+[T] |s        :-        !-        :-        ||
+[B] |`s-1     :-        !s        :f`       ||
+
+--
+
+[$] barline={double:0}
+
+[S] |d        :-        !d        :r        ||
+[A] |d        :-        !s-1      :t-1      ||
+[T] |`s       :l`       !s        :f        ||
+[B] |`m       :f`       !m        :r        ||
+
+--
+
+[S] |m        :d        !m        :f        ||
+[A] |d        :d        !d        :d        ||
+[T] |s        :s        !l        :l        ||
+[B] |d        :t-1      !l-1      :r        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |s        :-        !-        :d+1 .t   ||
+[A] |`d       :-        !t`  .    :s   .s   ||
+[T] |s        :-        !-        :d+1 .d+1 ||
+[B] |`s-1     :s        !f`       :m   .m   ||
+
+--
+
+[$] mark={S:3.5} | barline={double:3}
+
+[S] |l        :-        !s        :d+1 .t   ||
+[A] |`s       :f`       !m        :d   .r   ||
+[T] |d+1      :-        !d+1      :m   .s   ||
+[B] |f        :-        !d        :l-1 .t-1 ||
+
+--
+
+[S] |l        :-        !s        :-        ||
+[A] |`m       :r`       !t-1      :-        ||
+[T] |`s       :fi`      !s        :-        ||
+[B] |`d       :r`       !s-1      :-        ||
+
+--
+
+[S] |d+1      :-        !d+1      :s        ||
+[A] |`s       :f`       !m        :m        ||
+[T] |d+1      :-        !d+1      :d+1      ||
+[B] |`m       :r`       !d        :t-1      ||
+
+--
+
+[S] |s        :f        !m        :f        ||
+[A] |m        :r        !d        :d        ||
+[T] |d+1      :s        !s        :f        ||
+[B] |l-1      :t-1      !d        :l-1      ||
+
+--
+
+[S] |s        :-        !-        :-        ||
+[A] |`d       :-        !t-1`     :-        ||
+[T] |`r       :-        !s`       :-        ||
+[B] |`s-1     :-        !s        :f`       ||
+
+--
+
+[$] barline={double:0}
+
+[S] |d+1      :-        !d+1      :s        ||
+[A] |`d       :r`       !m        :f        ||
+[T] |s        :-        !s        :s        ||
+[B] |`m       :f`       !m        :r        ||
+
+--
+
+[S] |s        :f        !m        :f        ||
+[A] |m        :d        !d        :d        ||
+[T] |s        :d+1      !t        :l        ||
+[B] |d        :l        !s        :f        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |s        :-        !-        :f   .m   ||
+[A] |`d       :t-1 .m   !r`       :d   .d   ||
+[T] |s        :-        !-        :l   .l   ||
+[B] |`m       :r   .d   !t`  .    :l-1 .s-1 ||
+
+--
+
+[S] |r        :-        !d        :f   .m   ||
+[A] |`d       :t-1`     !d        :d   .d   ||
+[T] |`l       :s`       !s        :l   .s   ||
+[B] |f-1      :-        !m-1      :r-1 .m-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] |r        :-        !d        :d+1 .t   ||
+[A] |`d       :t-1`     !l   .    :m   .r   ||
+[T] |`l       :f`       !m        :m   .s   ||
+[B] |`f-1     :s-1`     !l   .    :l-1 .t-1 ||
+
+--
+
+[$] jump={DS:3} | barline={double:3}
+
+[S] |l        :-        !s        :d+1 .t   ||
+[A] |`m       :r`       !t   .    :m   .m   ||
+[T] |`s       :fi`      !s        :s   .s   ||
+[B] |`d       :r`       !s   .    :l-1 .t-1 ||
+
+--
+
+[$] tempo={rit:3..3.5} | barline={double:3}
+
+[S] |l        :-        !s        :f   .m   ||
+[A] |`m       :r`       !l   .    :l-1 .d   ||
+[T] |`s       :f`       !m        :f   .s   ||
+[B] |`d       :r   .t-1`!di       :r   .m   ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] |r        :-        !d        :-   .d   |-        :d        !-        ||
+[A] |`d       :t-1`     !s-1      :-   .l-1 |-        :s-1      !-        ||
+[T] |`l       :s   .f`  !m        :-   .f   |-        :m        !-        ||
+[B] |`f       :s   .s-1`!d        :-   .f-1 |-        :f        !-        ||

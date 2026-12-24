@@ -1,0 +1,110 @@
+[#] title="NAHOANA NO VOAGEJA ATY"
+[#] author="Ph. Rajohanesa, 1879 - 1976"
+[#] composer="P.M.  F. Mendelssohn-Bartholdy, 1809 - 1847"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :s        |f        :-   .m   !m        :d+1      ||
+[A] :d        |t-1      :-   .d   !d        :d        ||
+[T] :s        |s        :-   .s   !s        :f        ||
+[B] :m        |r        :-   .d   !d        :l-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |t        :-   .l   !l        :l        ||
+[A] |d        :-   .d   !d        :d        ||
+[T] |f        :-   .f   !f        :f        ||
+[B] |s-1      :-   .f-1 !f-1      :f-1      ||
+
+--
+
+[S] |r        :m        !f        :l        ||
+[A] |t-1      :d        !d        :r        ||
+[T] |f        :m        !l        :f        ||
+[B] |s-1      :d        !r        :d        ||
+
+--
+
+[S] |s        :-   .f   !m        :s        ||
+[A] |r        :t-1      !d        :d        ||
+[T] |r        :s        !s        :s        ||
+[B] |t-1      :s-1      !d        :m-1      ||
+
+--
+
+[S] |r        :-   .f   !m        :s        ||
+[A] |d        :t-1      !d        :d        ||
+[T] |l        :s        !s        :s        ||
+[B] |f-1      :s-1      !d        :m-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |r        :-   .f   !m        :m        ||
+[A] |d        :t-1      !d        :d        ||
+[T] |l        :s        !s        :s        ||
+[B] |f-1      :s-1      !d        :d        ||
+
+--
+
+[S] |d+1      :t        !l        :-   .s   ||
+[A] |m        :r        !m        :d        ||
+[T] |l        :s        !d+1      :d+1      ||
+[B] |l-1      :t-1      !d        :l-1      ||
+
+--
+
+[S] |s        :-   .fi  !fi       :r        ||
+[A] |r        :-   .d   !d        :r        ||
+[T] |t        :-   .l   !l        :r        ||
+[B] |r        :-   .r   !r        :r        ||
+
+--
+
+[S] |t        :l        !s        :-   .fi  ||
+[A] |r        :r        !r        :ri       ||
+[T] |s        :fi       !s        :l        ||
+[B] |s-1      :l-1      !t-1      :t-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |fi       :-   .m   !m        :s        ||
+[A] |ri       :m        !m        :d        ||
+[T] |l        :s        !s        :s        ||
+[B] |d        :d        !d        :m-1      ||
+
+--
+
+[S] |r        :-   .f   !m        :s        ||
+[A] |d        :t-1      !d        :d        ||
+[T] |l        :s        !s        :s        ||
+[B] |f-1      :s-1      !d        :m-1      ||
+
+--
+
+[S] |r        :-   .f   !m        :s        ||
+[A] |d        :t-1      !d        :d        ||
+[T] |l        :s        !s        :s        ||
+[B] |f-1      :s-1      !d        :m-1      ||
+
+--
+
+[S] |r        :-        !-        :f        ||
+[A] |d        :-        !t-1      :-        ||
+[T] |l        :-        !s        :-        ||
+[B] |f-1      :-        !s-1      :-        ||
+
+--
+
+[S] |m        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |s        :-        !-        ||
+[B] |d        :-        !-        ||

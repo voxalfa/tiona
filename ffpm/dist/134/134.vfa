@@ -1,0 +1,93 @@
+[#] title="MIFALY TOKOA NY FOKO IZAO."
+[#] author={"Anna J. Borrebye 1708 - 1762","Nad. Valborg Anderssen 1851 - 1935 (dikany malalaka)"}
+[#] composer="L.M. Lindeman, 1812 - 1887"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={3,4} | tempo={112} | voices={S,A,T,B}
+
+---
+
+[S] :d        |m        :m        :s        ||
+[A] :d        |d        :d        :d        ||
+[T] :m        |s        :l        :s        ||
+[B] :d        |d        :l-1      :m-1      ||
+
+--
+
+[S] |f        :m        :r        ||
+[A] |d        :d        :t-1      ||
+[T] |l        :s        :f        ||
+[B] |f-1      :s-1      :si-1     ||
+
+--
+
+[S] |d        :-   .m   :s        ||
+[A] |l-1      :-   .d   :d        ||
+[T] |m        :-   .l   :ta       ||
+[B] |l-1      :-   .l-1 :m        ||
+
+--
+
+[S] |l        :-        :t        ||
+[A] |d        :-        :r        ||
+[T] |l        :-        :s        ||
+[B] |f        :-        :f        ||
+
+--
+
+[S] |d+1      :t        :l        ||
+[A] |d        :m        :m        ||
+[T] |s        :si       :l        ||
+[B] |m        :r        :d        ||
+
+--
+
+[S] |si       :l        :m        ||
+[A] |r        :d        :di       ||
+[T] |t        :m        :l        ||
+[B] |t-1      :l-1      :s-1      ||
+
+--
+
+[S] |f        :l        :s        ||
+[A] |r        :r        :di       ||
+[T] |l        :f        :s        ||
+[B] |f-1      :r-1      :m-1      ||
+
+--
+
+[S] |f        :m        :r        ||
+[A] |r        :d        :t-1      ||
+[T] |l        :s        :f        ||
+[B] |f-1      :s-1      :si-1     ||
+
+--
+
+[S] |d        :-   .r   :m        ||
+[A] |l-1      :-   .s-1 :s-1      ||
+[T] |m        :-   .f   :m        ||
+[B] |l-1      :-   .t-1 :d        ||
+
+--
+
+[$] barline={double:2}
+
+[S] |f        :-        :l        ||
+[A] |d        :-        :d        ||
+[T] |d        :-        :f        ||
+[B] |l-1      :-        :f-1      ||
+
+--
+
+[S] |s        :m        :r        ||
+[A] |d        :d        :t-1      ||
+[T] |m        :`s  .l`  :f        ||
+[B] |s-1      :`s-1.f-1`:s-1      ||
+
+--
+
+[S] |d        :-        ||
+[A] |s-1      :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||

@@ -1,0 +1,67 @@
+[#] title="EFA HARIVA, JESO TIA"
+[#] author="R.G. Hartley, 1836 - 1870"
+[#] composer="(Feon-kira \"Marching\")"
+[#] meter="8.7.8.7"
+[#] language="mg"
+
+[$] key={Bb} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m-1      :f-1      !s-1      :-   .s-1 ||
+[A] |d-1      :d-1      !r-1      :m-1      ||
+[T] |s-1      :l-1      !t-1      :s-1      ||
+[B] |d-1      :l-1      !s-1      :s-1      ||
+
+--
+
+[S] |l-1      :t-1      !d        :t-1      ||
+[A] |f-1      :f-1      !s-1      :s-1      ||
+[T] |d        :r        !m        :r        ||
+[B] |f-1      :r-1      !d-1      :s-1      ||
+
+--
+
+[$] barline={double:0}
+
+[S] |d        :r        !m        :-   .r   ||
+[A] |l-1      :t-1      !d        :si-1     ||
+[T] |f        :f        !m        :t-1      ||
+[B] |f-1      :r-1      !l        :t        ||
+
+--
+
+[S] |d        :l-1      !s-1      :-        ||
+[A] |l-1      :fi-1     !s-1      :-        ||
+[T] |m        :r        !t-1      :-        ||
+[B] |d-1      :r-1      !s-1      :-        ||
+
+--
+
+[S] |r        :f        !m        :-   .r   ||
+[A] |s-1      :s-1      !s-1      :s-1      ||
+[T] |r        :t-1      !d        :r        ||
+[B] |t-1      :s-1      !d        :t-1      ||
+
+--
+
+[S] |d        :r        !t-1      :s-1      ||
+[A] |l-1      :fi-1     !s-1      :s-1      ||
+[T] |m        :r        !r        :t-1      ||
+[B] |l-1      :r-1      !s-1      :s-1      ||
+
+--
+
+[$] barline={double:0}
+
+[S] |s        :-   .m   !d        :r        ||
+[A] |d        :t-1      !l-1      :d        ||
+[T] |d        :m        !m        :fi       ||
+[B] |m-1      :s-1      !l-1      :r-1      ||
+
+--
+
+[S] |m        :r        !d        :-        ||
+[A] |d        :t-1      !s-1      :-        ||
+[T] |s        :r        !m        :-        ||
+[B] |s-1      :s-1      !d-1      :-        ||

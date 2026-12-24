@@ -1,0 +1,67 @@
+[#] title="TSY NY HAHAZO ZAVATRA"
+[#] author="J. Stainer, 1840 - 1901"
+[#] composer={"E. Caswall, 1814 - 1878 (avy tamin'i","St. Francis Xavier, 1506 - 1552","Nad. C.T . Price, 1847 - 1933"}
+[#] meter="C.M"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :d        |r        :m        !l        :s        ||
+[A] :d        |d        :d        !d        :d        ||
+[T] :m        |f        :s        !f        :s        ||
+[B] :d        |d        :d        !f        :m        ||
+
+--
+
+[$] touches={fermata:2} | barline={double:3}
+
+[S] |f        :-   .s   !m        :r        ||
+[A] |r        :r        !d        :r        ||
+[T] |l        :s        !s        :s        ||
+[B] |r        :t-1      !d        :t-1      ||
+
+--
+
+[S] |f        :m        !r        :d        ||
+[A] |d        :t-1      !l-1      :d        ||
+[T] |d        :m        !l        :m        ||
+[B] |l-1      :s-1      !f-1      :l-1      ||
+
+--
+
+[S] |r        :-        !-        :r        ||
+[A] |t-1      :-        !-        :t-1      ||
+[T] |s        :-        !-        :s        ||
+[B] |s-1      :-        !-        :s-1      ||
+
+--
+
+[S] |m        :f        !s        :d+1      ||
+[A] |d        :t-1      !d        :m        ||
+[T] |s        :s        !s        :s        ||
+[B] |d        :r        !m        :m        ||
+
+--
+
+[$] touches={fermata:2} | barline={double:3}
+
+[S] |d+1      :t        !t        :l        ||
+[A] |m        :r        !r        :d        ||
+[T] |si       :si       !si       :l        ||
+[B] |m        :m        !f        :f        ||
+
+--
+
+[S] |s        :d        !f        :f        ||
+[A] |r        :d        !d        :t-1      ||
+[T] |f        :m        !r        :s        ||
+[B] |t-1      :d        !s-1      :s-1      ||
+
+--
+
+[S] |m        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |s        :-        !-        ||
+[B] |d        :-        !-        ||

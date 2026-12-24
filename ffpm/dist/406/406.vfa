@@ -1,0 +1,127 @@
+[#] title="MANENINA AHO, RAY MASINA O."
+[#] author="M. Lono, 1866 - 1917"
+[#] composer="J. Ramala, 1876 - 1916"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={F} | time={3,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :s-1 |s-1 :d   :m   ||
+[A] :s-1 |s-1 :s-1 :d   ||
+[T] :m   |m   :m   :s   ||
+[B] :d   |d   :d   :d   ||
+
+--
+
+[S] |s   :m   :l   ||
+[A] |d   :d   :d   ||
+[T] |m   :d   :f   ||
+[B] |d   :d   :d   ||
+
+--
+
+[S] |s   :r   :f   ||
+[A] |d   :t-1 :r   ||
+[T] |m   :s   :s   ||
+[B] |d   :s-1 :t-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] |m   :-   :s   ||
+[A] |d   :-   :d   ||
+[T] |s   :-   :m   ||
+[B] |d   :-   :d   ||
+
+--
+
+[S] |s   :r   :m   ||
+[A] |t-1 :t-1 :d   ||
+[T] |r   :s   :s   ||
+[B] |s-1 :s-1 :s-1 ||
+
+--
+
+[S] |f   :s   :l   ||
+[A] |r   :m   :d   ||
+[T] |s   :s   :f   ||
+[B] |t-1 :d   :f   ||
+
+--
+
+[S] |`s  :-   :m`  ||
+[A] |d   :-   :-   ||
+[T] |s   :-   :-   ||
+[B] |`m  :-   :d`  ||
+
+--
+
+[$] touches={fermata:0} | barline={double:2}
+
+[S] |r   :-   :s   ||
+[A] |t-1 :-   :d   ||
+[T] |s   :-   :m   ||
+[B] |s-1 :-   :d   ||
+
+--
+
+[S] |s   :m   :s   ||
+[A] |d   :d   :d   ||
+[T] |m   :s   :m   ||
+[B] |d   :d   :d   ||
+
+--
+
+[S] |l   :s   :m   ||
+[A] |d   :d   :d   ||
+[T] |f   :m   :s   ||
+[B] |d   :d   :d   ||
+
+--
+
+[S] |d   :r   :m   ||
+[A] |s-1 :t-1 :d   ||
+[T] |s   :s   :s   ||
+[B] |m   :r   :d   ||
+
+--
+
+[$] touches={fermata:0} | barline={double:2}
+
+[S] |f   :-   :l   ||
+[A] |d   :-   :d   ||
+[T] |l   :-   :f   ||
+[B] |f-1 :-   :f   ||
+
+--
+
+[S] |s   :m   :s   ||
+[A] |d   :d   :d   ||
+[T] |s   :s   :m   ||
+[B] |m   :d   :d   ||
+
+--
+
+[S] |s   :f   :r   ||
+[A] |t-1 :t-1 :t-1 ||
+[T] |r   :r   :s   ||
+[B] |s-1 :s-1 :s-1 ||
+
+--
+
+[S] |`f  :m   :r`  ||
+[A] |`t-1:d   :s-1`||
+[T] |`r  :s   :f`  ||
+[B] |s-1 :-   :-   ||
+
+--
+
+[$] touches={fermata:1}
+
+[S] |d   :-   ||
+[A] |s-1 :-   ||
+[T] |m   :-   ||
+[B] |d   :-   ||

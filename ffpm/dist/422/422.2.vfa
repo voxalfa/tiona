@@ -1,0 +1,114 @@
+[#] title="RY ANDRIANANAHARINAY"
+[#] author="Nad. R. Baron, 1847 - 1907 (dikany malalaka)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] !         .m        :d        .r        |m                  :-        .m        !f                  :r                  ||
+[A] !         .d        :d        .d        |d                  :-        .d        !t-1                :t-1                ||
+[T] !         .s        :m        .f        |s                  :-        .s        !s                  :f                  ||
+[B] !         .d        :d        .d        |d                  :-        .d        !s-1                :s-1                ||
+
+--
+
+[$] barline={double:3}
+
+[S] |d                  :-                  !-                  :s                  ||
+[A] |d                  :-                  !-                  :d                  ||
+[T] |m                  :-                  !-                  :m                  ||
+[B] |d                  :-                  !-                  :d                  ||
+
+--
+
+[S] |l                  :-        .s        !f                  :d+1                ||
+[A] |d                  :-        .d        !d                  :f                  ||
+[T] |f                  :-        .f        !l                  :d+1                ||
+[B] |f-1                :-        .f-1      !f-1                :l-1                ||
+
+--
+
+[S] |s                  :-                  !-   ,`s  .f`       ||
+[A] |m                  :-                  !-   ,`m  .r`       ||
+[T] |d+1                :-                  !-   ,`d+1.s`       ||
+[B] |d                  :-                  !-        .d        ||
+
+--
+
+[$] mark={S:0}
+
+[S] :m                  |-        .m        :m                  !r                  ||
+[A] :d                  |-        .d        :t-1                !t-1                ||
+[T] :s                  |-        .s        :s                  !f                  ||
+[B] :d                  |-        .d        :s-1                !s-1                ||
+
+--
+
+[$] barline={double:3}
+
+[S] :d                  |-                  :-                  !         .d        ||
+[A] :d                  |-                  :-                  !         .d        ||
+[T] :m                  |-                  :-                  !m                  ||
+[B] :d                  |-                  :-                  !d                  ||
+
+--
+
+[S] :d                  |-        .d        :d+1                !-        .t        ||
+[A] :d                  |-        .d        :m                  !-        .s        ||
+[T] :m                  |-        .m        :s                  !-        .d+1      ||
+[B] :d                  |-        .d        :d                  !-        .m        ||
+
+--
+
+[S] :t                  |l                  :l        .r        ||
+[A] :s                  |f                  :f        .d        ||
+[T] :d+1                |d+1                :d+1      .l        ||
+[B] :f                  |f                  :f        .f        ||
+
+--
+
+[S] !r                  :-        .r        |fi                 :-        .fi       ||
+[A] !d                  :-        .d        |d                  :-        .d        ||
+[T] !l                  :-        .l        |l                  :-        .l        ||
+[B] !fi                 :-        .fi       |r                  :-        .r        ||
+
+--
+
+[$] barline={double:3}
+
+[S] !l                  :l                  |s                  :s                  ||
+[A] !r                  :r                  |r                  :f                  ||
+[T] !d+1                :d+1                |t                  :s                  ||
+[B] !r                  :fi                 |s                  :s                  ||
+
+--
+
+[S] !d+1                :-        .s        |m                  :d                  ||
+[A] !m                  :-        .m        |d                  :d                  ||
+[T] !s                  :-        .s        |s                  :m                  ||
+[B] !d                  :-        .d        |d                  :d                  ||
+
+--
+
+[$] jump={DS:2.5}
+
+[S] !`s                 :f`                 |-   ,`m  .r`       ||
+[A] !`t-1               :l-1`               |-        .l-1      ||
+[T] !f                  :-                  |-   ,`s  .f`       ||
+[B] !f-1                :-                  |-        .f-1      ||
+
+--
+
+[S] :d                  !-        .d        :m                  |-        .r        ||
+[A] :s-1                !-        .s-1      :t-1                |-        .t-1      ||
+[T] :m                  !-        .m        :s                  |-        .s        ||
+[B] :s-1                !-        .s-1      :s-1                |-        .s-1      ||
+
+--
+
+[S] :d                  !-                  :-                  ||
+[A] :d                  !-                  :-                  ||
+[T] :m                  !-                  :-                  ||
+[B] :d                  !-                  :-                  ||

@@ -1,0 +1,129 @@
+[#] title="RY JESO MASOANDRONAY O!"
+[#] author="G. Ravelo 1886 - 1961"
+[#] composer="L.E. Jones 1865 - 1936"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={112} | voices={S,A,T,B}
+
+---
+
+[S] :s-1      |m        :-   .m   !m   .ri  :m   .f   ||
+[A] :m-1      |s-1      :-   .s-1 !s-1 .fi-1:s-1 .l-1 ||
+[T] :d        |d        :-   .d   !d   .d   :d   .d   ||
+[B] :d        |d        :-   .d   !d   .d   :d   .d   ||
+
+--
+
+[$] barline={double:3}
+
+[S] |`m       :-   .r`  !d        :s-1      ||
+[A] |`s-1     :-   .f-1`!m-1      :s-1      ||
+[T] |d        :-        !d        :m        ||
+[B] |d        :-        !d        :d        ||
+
+--
+
+[S] |r   .r   :-   .di  !`r       :f`       ||
+[A] |t-1 .t-1 :-   .ta-1!t-1      :         ||
+[T] |f   .f   :-   .m   !`f       :r`       ||
+[B] |s-1 .s-1 :-   .s-1 !s-1      :         ||
+
+--
+
+[$] barline={double:3}
+
+[S] |m   .m   :-   .r   !d        :s-1      ||
+[A] |d   .d   :-   .t-1 !d        :s-1      ||
+[T] |d   .s   :-   .f   !m        :m        ||
+[B] |d   .d   :-   .s-1 !d        :d        ||
+
+--
+
+[S] |m        :-   .m   !m   .ri  :m   .f   ||
+[A] |d        :-   .d   !d   .d   :d   .d   ||
+[T] |s        :-   .s   !s   .fi  :s   .l   ||
+[B] |d        :-   .d   !d   .d   :d   .d   ||
+
+--
+
+[$] barline={double:3}
+
+[S] |m        :-   .r   !d        :m        ||
+[A] |d        :-   .d   !d        :d        ||
+[T] |s        :-   .f   !m        :s        ||
+[B] |d        :-   .d   !d        :d        ||
+
+--
+
+[S] |s        :-   .f   !m        :r        ||
+[A] |d        :-   .t-1 !d        :s-1      ||
+[T] |m        :-   .r   !s        :f        ||
+[B] |s-1      :-   .s-1 !s-1      :s-1      ||
+
+--
+
+[S] |d        :-        !-        :         ||
+[A] |s-1      :-        !-        :         ||
+[T] |m        :-        !-        :         ||
+[B] |d        :-        !-        :         ||
+
+--
+
+[S] |m   .m   :-   .ri  !m        :-        ||
+[A] |d   .d   :-   .d   !d        :d   .d   ||
+[T] |s   .s   :-   .fi  !s        :-        ||
+[B] |d   .d   :-   .d   !d        :d   .d   ||
+
+--
+
+[S] |f   .m   :r   .d   !r        :-        ||
+[A] |t-1 .d   :s-1 .fi-1!s-1      :-        ||
+[T] |s   .s   :s   .r   !t-1      :-        ||
+[B] |r   .d   :t-1 .l-1 !s-1      :-        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |f   .f   :-   .m   !f        :-        ||
+[A] |t-1 .t-1 :-   .li-1!t-1      :t-1      ||
+[T] |r   .r   :-   .di  !r        :-        ||
+[B] |s-1 .s-1 :-   .s-1 !s-1      :s-1      ||
+
+--
+
+[S] |s   .f   :m   .r   !m        :-        ||
+[A] |d   .t-1 :d   .s-1 !s-1      :-        ||
+[T] |m   .r   :d   .t-1 !d        :-        ||
+[B] |s-1 .s-1 :s-1 .s-1 !d        :-        ||
+
+--
+
+[S] |s   .s   :-   .fi  !s        :-        ||
+[A] |d   .d   :-   .d   !d        :d   .d   ||
+[T] |m   .m   :-   .ri  !m        :-        ||
+[B] |d   .d   :-   .d   !d        :d   .d   ||
+
+--
+
+[S] |l   .s   :f   .m   !`r       :f`       ||
+[A] |d   .d   :t-1 .d   !l-1      :-        ||
+[T] |f   .s   :s   .s   !`f       :l`       ||
+[B] |f   .m   :r   .d   !`f-1     :r`  .    ||
+
+--
+
+[$] barline={double:0}
+
+[S] |m   .m   :-   .d   !r        :t-1      ||
+[A] |d   .d   :-   .s-1 !s-1      :s-1      ||
+[T] |s   .s   :-   .m   !f        :r        ||
+[B] |s-1 .s-1 :-   .s-1 !s-1      :s-1      ||
+
+--
+
+[S] |d        :-        !-        ||
+[A] |s-1      :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d-1      :-        !-        ||

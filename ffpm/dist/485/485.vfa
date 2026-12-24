@@ -1,0 +1,127 @@
+[#] title="MOA JESOSY VE TSY AHY"
+[#] author="Ramanantsalama"
+[#] composer="Ramanantsalama"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={Eb} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :m   .s   |d+1      :-   .t   :d+1 .l   ||
+[A] :d   .m   |m        :-   .m   :f   .f   ||
+[T] :s   .s   |s        :-   .s   :l   .t   ||
+[B] :d   .d   |d        :-   .d   :d   .d   ||
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :m        :s   .s   ||
+[A] |m        :d        :m   .m   ||
+[T] |d+1      :s        :d+1 .d+1 ||
+[B] |d        :d        :m   .m   ||
+
+--
+
+[S] |s   .l   :m   .f   :r        ||
+[A] |m   .f   :d   .d   :t-1      ||
+[T] |d+1 .d+1 :s   .l   :f        ||
+[B] |m   .f   :s   .s   :s-1      ||
+
+--
+
+[S] |d        :-        :m   .s   ||
+[A] |d        :-        :d   .m   ||
+[T] |m        :-        :s   .s   ||
+[B] |d        :-        :d   .d   ||
+
+--
+
+[S] |d+1      :-   .t   :d+1 .l   ||
+[A] |m        :-   .m   :f   .f   ||
+[T] |s        :-   .s   :l   .t   ||
+[B] |d        :-   .d   :d   .d   ||
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :m        :t   .t   ||
+[A] |m        :d        :r   .r   ||
+[T] |d+1      :s        :s   .s   ||
+[B] |d        :d        :r   .r   ||
+
+--
+
+[S] |t   .d+1 :l   .t   :s        ||
+[A] |r   .m   :d   .r   :t-1      ||
+[T] |s   .s   :fi  .fi  :s        ||
+[B] |r   .r   :r   .r   :s-1      ||
+
+--
+
+[S] |s        :-        :f   .m   ||
+[A] |t-1      :-        :r   .d   ||
+[T] |s        :-        :s   .s   ||
+[B] |s-1      :-        :s-1 .s-1 ||
+
+--
+
+[S] |r        :-   .d   :r   .m   ||
+[A] |t-1      :-   .l-1 :t-1 .d   ||
+[T] |s        :-   .s   :s   .s   ||
+[B] |s-1      :-   .s-1 :s-1 .s-1 ||
+
+--
+
+[$] barline={double:2}
+
+[S] |`f  .m`  :f        :s   .f   ||
+[A] |`r  .d`  :r        :m   .r   ||
+[T] |s        :s        :s   .s   ||
+[B] |s-1      :s   .    :l-1 .t-1 ||
+
+--
+
+[S] |m        :-   .r   :m   .f   ||
+[A] |d        :-   .t-1 :d   .r   ||
+[T] |s        :-   .s   :s   .s   ||
+[B] |d        :-   .d   :d   .d   ||
+
+--
+
+[S] |`s  .f`  :s        :d   .d   ||
+[A] |`m  .r`  :m        :d   .d   ||
+[T] |d+1      :d+1      :s   .s   ||
+[B] |d        :d        :r   .m   ||
+
+--
+
+[S] |l        :-   .s   :l   .t   ||
+[A] |f        :-   .s   :f   .f   ||
+[T] |d+1      :-   .d+1 :d+1 .s   ||
+[B] |f        :-   .m   :f   .r   ||
+
+--
+
+[$] barline={double:2}
+
+[S] |`d+1.l`  :s        :f   .f   ||
+[A] |`m  .f`  :m        :d   .d   ||
+[T] |`s  .t`  :d+1      :l   .l   ||
+[B] |`d  .r`  :m        :f   .f   ||
+
+--
+
+[S] |m   .s   :m   .d   :r        ||
+[A] |d   .d   :d   .d   :t-1      ||
+[T] |s   .m   :s   .m   :f        ||
+[B] |s-1 .s-1 :s-1 .s-1 :s-1      ||
+
+--
+
+[S] |d        :-        ||
+[A] |d        :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||

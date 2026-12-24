@@ -1,0 +1,65 @@
+[#] title="JEHOVAH RAY AN-DANITRA"
+[#] author="R.G. Hartley, 1836 - 1870"
+[#] composer="A.R. Reinagle, 1799 - 1877"
+[#] meter="C.M"
+[#] language="mg"
+
+[$] key={E} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :s        |d+1      :t        !l        :s        ||
+[A] :d        |m        :m        !d        :d        ||
+[T] :m        |s        :s        !f        :s        ||
+[B] :d        |d        :m        !f        :m        ||
+
+--
+
+[S] |s        :f        !m        :m        ||
+[A] |r        :t-1      !d        :d        ||
+[T] |s        :s        !s        :s        ||
+[B] |t-1      :s-1      !d        :d        ||
+
+--
+
+[S] |r        :d        !f        :m        ||
+[A] |l-1      :s-1      !t-1      :d        ||
+[T] |f        :s        !s        :s        ||
+[B] |f        :m        !r        :d        ||
+
+--
+
+[S] |r        :-        !-        ||
+[A] |t-1      :-        !-        ||
+[T] |s        :-        !-        ||
+[B] |s-1      :-        !-        ||
+
+--
+
+[$] touches={fermata:4}
+
+[S] :m        |f        :m        !l        :s        ||
+[A] :d        |d        :d        !d        :d        ||
+[T] :s        |f        :s        !d        :d        ||
+[B] :`d  .ta-1`|l-1      :s-1      !f-1      :m-1      ||
+
+--
+
+[S] |s        :f        !m        :d        ||
+[A] |l-1      :t-1      !d        :l-1      ||
+[T] |r        :r        !d        :m        ||
+[B] |r-1      :s-1      !l-1      :l-1      ||
+
+--
+
+[S] |m        :r        !d        :t-1      ||
+[A] |d        :l-1      !s-1      :s-1 .f-1 ||
+[T] |s        :f        !m        :r        ||
+[B] |m-1      :f-1      !s-1      :s-1      ||
+
+--
+
+[S] |d        :-        !-        ||
+[A] |m-1      :-        !-        ||
+[T] |d        :-        !-        ||
+[B] |d        :-        !-        ||

@@ -1,0 +1,108 @@
+[#] title="HE, ZAZA MAROBE TOKOA"
+[#] author={"Anne Shepherd, 1809 - 1857","Nad. Rainizafimanga, 1842 - 1912"}
+[#] composer="(Feon-kira\"Glory\")"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :d        |d        :`m  .f`  !s        :s        ||
+[A] :d        |d        :d        !r        :d        ||
+[T] :m        |m        :s        !s        :m        ||
+[B] :d        |d        :d        !t-1      :d        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l        :l        !s        :d+1      ||
+[A] |d        :d        !d        :d        ||
+[T] |f        :f        !m        :s        ||
+[B] |f-1      :f-1      !d        :m        ||
+
+--
+
+[S] |l        :r+1      !s        :l   .t   ||
+[A] |d        :f        !m        :f        ||
+[T] |l        :l        !s        :s        ||
+[B] |f        :r        !s        :s-1      ||
+
+--
+
+[S] |d+1      :-        !-        :d+1      ||
+[A] |m        :-        !-        :d        ||
+[T] |s        :-        !-        :m        ||
+[B] |d        :-        !-        :d        ||
+
+--
+
+[S] |l        :f        !s        :m        ||
+[A] |d        :d        !d        :d        ||
+[T] |f        :l        !s        :s        ||
+[B] |f        :f        !m        :d        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |`l  .s`  :l   .t   !d+1      :l        ||
+[A] |d        :f        !m        :d        ||
+[T] |f        :f        !s        :f        ||
+[B] |f        :r        !d        :f        ||
+
+--
+
+[S] |`s  .l`  :`s  .f`  !m        :r        ||
+[A] |`d  .t-1`:d   .r   !d        :t-1      ||
+[T] |s   .f   :`s  .l`  !s        :f        ||
+[B] |`m  .r`  :`m  .f`  !s        :s-1      ||
+
+--
+
+[S] |d        :-        !-        :m   .f   ||
+[A] |d        :-        !-        :d   .r   ||
+[T] |m        :-        !-        :d+1 .d+1 ||
+[B] |d        :-        !-        :d   .d   ||
+
+--
+
+[S] |s        :s        !l        :l        ||
+[A] |m        :m        !f        :f        ||
+[T] |d+1      :d+1      !d+1      :d+1      ||
+[B] |d        :d        !f        :f        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |s        :-        !s        :d+1 .r+1 ||
+[A] |m        :-        !m        :s   .s   ||
+[T] |d+1      :-        !d+1      :d   .t   ||
+[B] |d        :-        !d        :m   .s   ||
+
+--
+
+[S] |m+1      :d+1      !r+1      :t        ||
+[A] |s        :s        !f        :r        ||
+[T] |d+1      :d+1      !l        :s        ||
+[B] |d+1      :m        !f        :s        ||
+
+--
+
+[$] touches={fermata:2}
+
+[S] |d+1      :-        !d+1      :         ||
+[A] |m        :-        !m        :         ||
+[T] |s        :-        !s        :         ||
+[B] |d        :-        !d        :         ||
+
+--
+
+[$] touches={fermata:0, fermata:2} | barline={double:0}
+
+[S] |d+1      :-        !d+1      :         ||
+[A] |f        :-        !m        :         ||
+[T] |l        :-        !s        :         ||
+[B] |f-1      :-        !d        :         ||

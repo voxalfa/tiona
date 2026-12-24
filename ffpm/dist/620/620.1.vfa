@@ -1,0 +1,157 @@
+[#] title="ZANAHARY RAY MAHERY"
+[#] author="H. Randzavola, 1873 - 1953"
+[#] composer="(Union, 236)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={E} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] |d                  :m                  !s                  :m                  ||
+[A] |s-1                :d                  !d                  :d                  ||
+[T] |m                  :s                  !d+1                :s                  ||
+[B] |d                  :d                  !m                  :d                  ||
+
+--
+
+[S] |l                  :`l  ,t   .d+1 ,l`  !s        .f        :`m       .r`       ||
+[A] |d                  :r                  !`m       .r`       :`d       .t`  ,    ||
+[T] |f                  :f                  !s                  :s        .f        ||
+[B] |f                  :r                  !s                  :s-1                ||
+
+--
+
+[$] barline={double:0}
+
+[S] |d                  :-        .r        !m        .r        :m        .l        ||
+[A] |d        .s-1      :-        .t-1      !d        .r        :d        .m        ||
+[T] |m                  :-        .s        !s        .s        :d+1      .d+1      ||
+[B] |d                  :-        .s-1      !d        .t-1      :l-1      .d        ||
+
+--
+
+[S] |`s                 :fi`                !s                  :-                  ||
+[A] |r                  :-                  !r                  :-                  ||
+[T] |`t                 :l`                 !t                  :-                  ||
+[B] |r                  :-                  !s-1                :-                  ||
+
+--
+
+[S] |`s           .,l   :s`       .f        !`m           .,f   :m        .r`       ||
+[A] |`m           .,f   :m        .r`       !d                  :-        .t-1      ||
+[T] |d+1                :-        .s        !`s           .,l   :s`       .f        ||
+[B] |d                  :-        .t-1      !d                  :-        .s-1      ||
+
+--
+
+[S] |d        .r        :`m       .f`       !s                  :s                  ||
+[A] |d        .s-1      :d                  !t-1                :d                  ||
+[T] |m        .s        :`d       .f`       !`r       .s`       :m                  ||
+[B] |d        .t-1      :l-1                !s-1                :d                  ||
+
+--
+
+[$] barline={double:0}
+
+[S] |`s           .,l   :s`       .f        !`m           .,f   :m`       .r        ||
+[A] |`m           .,r   :m        .r`       !d                  :-        .t-1      ||
+[T] |d+1                :-        .s        !`s           .,l   :s`       .f        ||
+[B] |d                  :-        .t-1      !d                  :-        .s-1      ||
+
+--
+
+[S] |`d       .r`       :`m       .f`       !s                  :m                  ||
+[A] |`d       .s-1`     :d                  !t-1                :d                  ||
+[T] |`m       .s`       :`d       .f`       !`r       .s`       :m                  ||
+[B] |`d       .t-1`     :l-1                !s-1                :d                  ||
+
+--
+
+[S] |l                  :-        .t        !d+1      .l        :s        .f        ||
+[A] |d                  :-        .r        !d        .t-1      :m        .r        ||
+[T] |f                  :-        .f        !s        .f        :s        .l        ||
+[B] |f                  :-        .r        !m        .r        :m        .f        ||
+
+--
+
+[S] |m                  :r                  !d                  :-                  ||
+[A] |d                  :t-1                !d                  :-                  ||
+[T] |s                  :f                  !m                  :-                  ||
+[B] |s                  :s-1                !d                  :-                  ||
+
+--
+
+[$] barline={double:0}
+
+[S] |m                  :m                  !m        .r        :m        .f        ||
+[A] |d                  :d                  !d        .t-1      :d        .r        ||
+[T] |                   :                   !                   :                   ||
+[B] |                   :                   !                   :                   ||
+
+--
+
+[S] |s                  :s        .l        !s                  :f                  ||
+[A] |m                  :m        .f        !m                  :r                  ||
+[T] |                   :                   !                   :                   ||
+[B] |                   :                   !                   :                   ||
+
+--
+
+[S] |m                  :-        .r        !d        .r        :m        .f        ||
+[A] |d                  :-        .t-1      !l-1      .t-1      :d        .r        ||
+[T] |                   :                   !                   :                   ||
+[B] |                   :                   !                   :                   ||
+
+--
+
+[S] |s                  :f        .m        !m                  :r                  ||
+[A] |m                  :r        .d        !d                  :t-1                ||
+[T] |                   :                   !                   :                   ||
+[B] |                   :                   !                   :                   ||
+
+--
+
+[$] barline={double:0}
+
+[S] |s        .m        :r        .m        !f                  :-        .s        ||
+[A] |d                  :t-1      .d        !d                  :-        .d        ||
+[T] |m        .s        :s                  !f                  :-        .m        ||
+[B] |d                  :s-1                !l-1                :-        .d        ||
+
+--
+
+[S] |l                  :s                  !`d+1               :t        .l`       ||
+[A] |d                  :d        .r        !`m                 :r        .t-1`     ||
+[T] |f                  :s        .t        !`s                 :f`                 ||
+[B] |f                  :`m       .r`       !`d                 :r`                 ||
+
+--
+
+[S] |`s       .m`       :`r       .m`       !f                  :-        .s        ||
+[A] |d                  :`t-1     .d`       !d                  :-        .d        ||
+[T] |`m       .s`       :s                  !f                  :-        .m        ||
+[B] |`m       .d`       :s-1                !l-1                :-        .d        ||
+
+--
+
+[S] |l                  :s                  !d+1                :t        .l        ||
+[A] |d                  :d        .r        !m                  :r        .t   ,    ||
+[T] |f                  :s        .t        !s                  :f                  ||
+[B] |f                  :`m       .r`       !d                  :r                  ||
+
+--
+
+[$] barline={double:0}
+
+[S] |s                  :-        .f        !`m  ,r   .d   ,r`  :m        .f        ||
+[A] |d                  :-        .t-1      !d                  :-        .r        ||
+[T] |s                  :-        .s        !s                  :-        .l        ||
+[B] |m                  :-        .r        !d                  :-        .f-1      ||
+
+--
+
+[S] |m                  :r                  !d                  :-                  ||
+[A] |d                  :t-1                !d                  :-                  ||
+[T] |s                  :f                  !m                  :-                  ||
+[B] |s-1                :s-1                !d                  :-                  ||

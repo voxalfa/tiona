@@ -1,0 +1,41 @@
+[#] title="JESO DIA TOKIKO"
+[#] author={"Luise H. Brandenburg, 1627 - 1667","Nad. L. Stueland, 1843 - 1930"}
+[#] composer="P. Nilsen-Lund, 1842 - 1914"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={6,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[$] barline={double:6}
+
+[S] :d   .m   |s        :-   .r   :f   .s   !m        :-        :m   .s   ||
+[A] :d   .d   |d        :-   .t-1 :r   .t-1 !d        :-        :d   .m   ||
+[T] :m   .s   |s        :-   .s   :s   .s   !s        :-        :s   .s   ||
+[B] :d   .d   |m        :-   .s   :s-1 .s-1 !d        :-        :d   .d   ||
+
+--
+
+[$] touches={fermata:4} | jump={DC:4}
+
+[S] |d+1      :-   .t   :r+1 .t   !l        :s        :s   .d+1 ||
+[A] |m        :-   .s   :s   .s   !fi       :s        :s   .s   ||
+[T] |s        :-   .s   :t   .r+1 !d+1      :t        :s   .s   ||
+[B] |m        :-   .r   :r   .r   !r        :s        :s   .m   ||
+
+--
+
+[$] barline={double:5}
+
+[S] |m+1      :-   .r+1 :d+1 .m   !s        :-        :m   .s   ||
+[A] |s        :-   .f   :s   .d   !t        :-        :t-1 .t-1 ||
+[T] |d+1      :-   .t   :d+1 .s   !f        :-        :f   .f   ||
+[B] |d        :-   .r   :m   .d   !r        :-        :r   .r   ||
+
+--
+
+[S] |s        :-   .d   :m   .r   !d        :-        ||
+[A] |d        :-   .d   :d   .t-1 !d        :-        ||
+[T] |s        :-   .m   :s   .f   !m        :-        ||
+[B] |m        :-   .d   :s-1 .s-1 !d        :-        ||

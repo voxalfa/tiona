@@ -1,0 +1,127 @@
+[#] title="RY JESO O! MIDINA"
+[#] author="M.D. Rakotondranisa 1890 - 1938"
+[#] composer="R.L de Pearsall (St. Gall Katholische Gesangbuch)"
+[#] meter="7.6.7.6.D"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s        |d+1      :t        !d+1      :m        ||
+[A] :m        |d        :f        !m        :m        ||
+[T] :d+1      |s        :f        !l        :t        ||
+[B] :d        |m        :r        !l        :s        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l        :-        !s        :s        ||
+[A] |f        :-        !m        :m        ||
+[T] |d+1      :-        !d+1      :`d+1.t`  ||
+[B] |f        :-        !d        :d        ||
+
+--
+
+[S] |f        :m        !r        :r        ||
+[A] |r        :d        !d        :t-1      ||
+[T] |l        :s        !l        :s        ||
+[B] |r        :m        !f        :s        ||
+
+--
+
+[S] |m        :-        !-        :d        ||
+[A] |d        :-        !-        :s-1      ||
+[T] |s        :-        !-        :s        ||
+[B] |d        :-        !-        :m        ||
+
+--
+
+[S] |m        :f        !s        :s        ||
+[A] |d        :d        !r        :m        ||
+[T] |s        :l        !t        :d+1      ||
+[B] |d        :l-1      !s-1      :d        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l        :-        !s        :s        ||
+[A] |f        :-        !m        :m        ||
+[T] |d+1      :-        !d+1      :d+1      ||
+[B] |f-1      :-        !d        :d        ||
+
+--
+
+[S] |l        :t        !d+1      :`r+1.d+1`||
+[A] |f        :f        !m        :fi       ||
+[T] |d+1      :r+1      !d+1      :d+1      ||
+[B] |f        :r        !l        :l        ||
+
+--
+
+[S] |t        :-        !-        ||
+[A] |s        :-        !-        ||
+[T] |r+1      :-        !-        ||
+[B] |s        :-        !-        ||
+
+--
+
+[S] :d+1      |l        :s        !f        :m        ||
+[A] :s        |f        :m        !r        :di       ||
+[T] :d+1      |d+1      :d+1      !l        :l        ||
+[B] :m        |f        :d        !r        :l-1      ||
+
+--
+
+[$] barline={double:3}
+
+[S] |f        :-        !r        :l        ||
+[A] |r        :-        !r        :m        ||
+[T] |l        :-        !l        :`m  .f`  ||
+[B] |r        :-        !f        :d        ||
+
+--
+
+[S] |s        :f        !m        :r        ||
+[A] |r        :`t-1.l-1`!d        :r        ||
+[T] |s        :`l  .f`  !s        :l        ||
+[B] |t-1      :r        !d        :f        ||
+
+--
+
+[S] |s        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |s        :-        !-        ||
+[B] |m        :-        !-        ||
+
+--
+
+[S] :`l  .t`  |d+1      :t        !d+1      :m        ||
+[A] :f        |m        :f        !m        :m        ||
+[T] :f        |s        :r+1      !d+1      :t        ||
+[B] :r        |d        :r        !l        :s        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l        :-        !s        :s        ||
+[A] |f        :-        !m        :d        ||
+[T] |d+1      :-        !d+1      :d+1      ||
+[B] |f        :-        !d        :m        ||
+
+--
+
+[S] |f        :m        !r        :r        ||
+[A] |d        :d        !d        :t-1      ||
+[T] |l        :s        !l        :s   .f   ||
+[B] |f        :d        !f-1      :s-1      ||
+
+--
+
+[S] |d        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||

@@ -1,0 +1,129 @@
+[#] title="FITIAVANA TOKOA"
+[#] author="Valborg Andersen 1851 - 1935"
+[#] composer="C.E.F. Weyse 1774 - 1842"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={96} | voices={S,A,T,B}
+
+---
+
+[S] |d+1      :s        !d        :m        ||
+[A] |d        :t-1      !d        :d        ||
+[T] |m        :f        !s        :s        ||
+[B] |d        :r        !m        :d        ||
+
+--
+
+[S] |l        :`s  .f`  !m        :r   .    ||
+[A] |d        :r        !d        :t-1 .    ||
+[T] |l        :l        !s        :s   .    ||
+[B] |f-1      :f-1      !s-1      :s-1 .    ||
+
+--
+
+[$] barline={double:0}
+
+[S] |s        :-   .s   !l   .t   :d+1      ||
+[A] |r        :-   .d   !`d  .r`  :m        ||
+[T] |t        :-   .d+1 !l        :s        ||
+[B] |f        :-   .m   !f        :d        ||
+
+--
+
+[$] jump={DC:2}
+
+[S] |f        :r        !d        :-        ||
+[A] |l-1      :t-1      !d        :-        ||
+[T] |f        :s        !m        :-        ||
+[B] |r        :s-1      !l-1      :-        ||
+
+--
+
+[S] |m        :m        !l        :t        ||
+[A] |d        :t-1      !m        :r        ||
+[T] |l        :si       !m        :si       ||
+[B] |l-1      :m        !d        :t-1      ||
+
+--
+
+[S] |d+1      :t   .l   !si       :m   .    ||
+[A] |d        :r        !m        :m   .    ||
+[T] |l        :l        !t        :si  .    ||
+[B] |l-1      :f        !m        :m   .    ||
+
+--
+
+[$] barline={double:0}
+
+[S] |l        :-   .l   !t        :d+1      ||
+[A] |d        :-   .m   !f        :m        ||
+[T] |l        :-   .l   !l        :l        ||
+[B] |f        :-   .d   !r        :m        ||
+
+--
+
+[S] |r+1      :t        !l        :-        ||
+[A] |r        :r        !d        :-        ||
+[T] |l        :si       !l        :-        ||
+[B] |f        :m        !l        :-        ||
+
+--
+
+[S] |d+1      :d+1      !s        :`l  .s`  ||
+[A] |s        :f        !f        :m        ||
+[T] |ta       :l        !t        :d+1      ||
+[B] |m        :f        !s        :d        ||
+
+--
+
+[S] |f        :f        !m        :-   .    ||
+[A] |f        :r        !d        :-   .    ||
+[T] |d+1      :s        !s        :-   .    ||
+[B] |l-1      :t-1      !d        :-   .    ||
+
+--
+
+[$] barline={double:0}
+
+[S] |d        :d        !s        :s        ||
+[A] |d        :d        !r        :m        ||
+[T] |s        :l        !t        :s        ||
+[B] |m        :l-1      !s-1      :d        ||
+
+--
+
+[S] |`l  .t`  :d+1      !r+1      :s        ||
+[A] |m        :m        !r        :r        ||
+[T] |d+1      :d+1      !l        :t        ||
+[B] |d        :`l  .s`  !fi       :s        ||
+
+--
+
+[S] |m+1      :-   .r+1 !d+1      :t        ||
+[A] |m        :-   .m   !m        :s        ||
+[T] |s        :-   .si  !l        :r+1      ||
+[B] |d        :-   .t-1 !l-1      :`t-1.d`  ||
+
+--
+
+[S] |l        :l        !s        :-   .    ||
+[A] |s        :fi       !r        :-   .    ||
+[T] |r+1      :d+1      !t        :-   .    ||
+[B] |r        :r        !s        :-   .    ||
+
+--
+
+[$] barline={double:0}
+
+[S] |m        :s        !d+1      :f        ||
+[A] |d        :r        !d        :-   .t-1 ||
+[T] |s        :s        !l        :l        ||
+[B] |d        :t-1      !l-1      :r        ||
+
+--
+
+[S] |m        :r        !d        :-        ||
+[A] |d        :-   .t-1 !d        :-        ||
+[T] |s        :-   .f   !m        :-        ||
+[B] |`m  .d`  :s-1      !d        :-        ||

@@ -1,0 +1,135 @@
+[#] title="MISY MARO AO AN-TSAHA MITARAINA"
+[#] author={"F. J. Crosby, 1820 - 1915","Nad. Ramboatiana, 1850 - 1944 (dikany malalaka)"}
+[#] composer="W.B. Bradbury, 1816 - 1868"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :d            .,r   |m            .,m   :m            .,m   !m            .,r   :d            .,m   ||
+[A] :d            .,r   |d            .,d   :d            .,d   !d            .,d   :d            .,d   ||
+[T] :m            .,f   |s            .,s   :s            .,s   !s            .,f   :m            .,s   ||
+[B] :d            .,d   |d            .,d   :d            .,d   !d            .,d   :d            .,d   ||
+
+--
+
+[S] |s                  :-                  !l                  :-        .l        ||
+[A] |m                  :-                  !f                  :-        .f        ||
+[T] |d+1                :-                  !d+1                :-        .d+1      ||
+[B] |d                  :-                  !f-1                :-        .f-1      ||
+
+--
+
+[S] |s                  :m            .,r   !d                  :m                  ||
+[A] |m                  :d            .,t-1 !d                  :d                  ||
+[T] |d+1                :s            .,f   !m                  :s                  ||
+[B] |d                  :d            .,d   !d                  :d                  ||
+
+--
+
+[$] barline={double:3}
+
+[S] |r                  :s                  !s                  :d            .,r   ||
+[A] |t-1                :t-1                !t-1                :d            .,r   ||
+[T] |s                  :r                  !s                  :m            .,f   ||
+[B] |s-1                :s-1                !s-1                :d            .,d   ||
+
+--
+
+[S] |m            .,m   :m            .,m   !m            .,r   :d            .,m   ||
+[A] |d            .,d   :d            .,d   !d            .,d   :d            .,d   ||
+[T] |s            .,s   :s            .,s   !s            .,f   :m            .,s   ||
+[B] |d            .,d   :d            .,d   !d            .,d   :d            .,d   ||
+
+--
+
+[S] |s                  :-                  !l                  :-        .l        ||
+[A] |m                  :-                  !f                  :-        .f        ||
+[T] |d+1                :-                  !d+1                :-        .d+1      ||
+[B] |d                  :-                  !f-1                :-        .f-1      ||
+
+--
+
+[S] |s                  :d            .,r   !m                  :r                  ||
+[A] |m                  :d            .,d   !d                  :t-1                ||
+[T] |d+1                :m            .,f   !s                  :f                  ||
+[B] |d                  :l-1          .,l-1 !s-1                :s-1                ||
+
+--
+
+[$] barline={double:3}
+
+[S] |d                  :-                  !-                  :s            .,s   ||
+[A] |d                  :-                  !-                  :d            .,d   ||
+[T] |m                  :-                  !-                  :m            .,m   ||
+[B] |d                  :-                  !-                  :d            .,d   ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l            .,l   :l            .,l   !l                  :d+1          .,l   ||
+[A] |d            .,d   :d            .,d   !d                  :d            .,d   ||
+[T] |f            .,f   :f            .,f   !f                  :l            .,f   ||
+[B] |f            .,f   :f            .,f   !f                  :f            .,f   ||
+
+--
+
+[$] barline={double:3}
+
+[S] |s            .,s   :s            .,s   !s                  :l            .,s   ||
+[A] |d            .,d   :d            .,d   !d                  :d            .,d   ||
+[T] |m            .,m   :m            .,m   !m                  :f            .,m   ||
+[B] |d            .,d   :d            .,d   !d                  :d            .,d   ||
+
+--
+
+[S] |f                  :r                  !m                  :d                  ||
+[A] |t-1                :r                  !d                  :d                  ||
+[T] |r                  :s                  !s                  :s                  ||
+[B] |r                  :t-1                !d                  :m                  ||
+
+--
+
+[$] barline={double:3}
+
+[S] |r                  :-                  !-                  :s            .,s   ||
+[A] |t-1                :-                  !-                  :d            .,d   ||
+[T] |s                  :-                  !-                  :m            .,m   ||
+[B] |s                  :-                  !-                  :d            .,d   ||
+
+--
+
+[$] barline={double:3}
+
+[S] |l            .,l   :l            .,l   !l                  :d+1          .,l   ||
+[A] |d            .,d   :d            .,d   !d                  :d            .,d   ||
+[T] |f            .,f   :f            .,f   !f                  :l            .,f   ||
+[B] |f            .,f   :f            .,f   !f                  :f            .,f   ||
+
+--
+
+[$] barline={double:3}
+
+[S] |s            .,s   :s            .,s   !s                  :l            .,s   ||
+[A] |d            .,d   :d            .,d   !d                  :d            .,d   ||
+[T] |m            .,m   :m            .,m   !m                  :f            .,m   ||
+[B] |d            .,d   :d            .,d   !d                  :d            .,d   ||
+
+--
+
+[S] |s                  :r                  !m                  :fi                 ||
+[A] |t-1                :r                  !d                  :d                  ||
+[T] |r                  :t                  !l                  :l                  ||
+[B] |r                  :r                  !r                  :r                  ||
+
+--
+
+[$] jump={DC:0}
+
+[S] |s                  :-                  !-                  ||
+[A] |t-1                :-                  !-                  ||
+[T] |s                  :-                  !-                  ||
+[B] |s-1                :-                  !-                  ||

@@ -1,0 +1,123 @@
+[#] title="JESOSY O, HIANAO NO FALEHA"
+[#] author="Rajaonary 1850 - 1903"
+[#] composer="J.F. T hrupp 1848"
+[#] meter="11.10.11.10"
+[#] language="mg"
+
+[$] key={E} | time={2,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m        :r   .d   ||
+[A] |d        :d   .d   ||
+[T] |s        :f   .m   ||
+[B] |d        :d   .d   ||
+
+--
+
+[S] |s        :l   .t   ||
+[A] |r        :r   .r   ||
+[T] |s        :s   .s   ||
+[B] |t-1      :t-1 .t-1 ||
+
+--
+
+[S] |d+1      :t   .l   ||
+[A] |d        :d   .d   ||
+[T] |m        :m   .m   ||
+[B] |l-1      :l-1 .l-1 ||
+
+--
+
+[S] |`s  .f`  :m        ||
+[A] |r        :d        ||
+[T] |s        :s        ||
+[B] |t-1      :d        ||
+
+--
+
+[$] barline={double:0}
+
+[S] |r        :d   .d   ||
+[A] |t-1      :d   .d   ||
+[T] |s        :s   .s   ||
+[B] |f        :m   .m   ||
+
+--
+
+[S] |f        :m   .m   ||
+[A] |t-1      :d   .d   ||
+[T] |s        :s   .s   ||
+[B] |r        :d   .d   ||
+
+--
+
+[S] |l        :f   .m   ||
+[A] |d        :r   .l-1 ||
+[T] |f        :f   .f   ||
+[B] |f        :r   .r   ||
+
+--
+
+[S] |r        :-        ||
+[A] |t-1      :-        ||
+[T] |s        :-        ||
+[B] |s-1      :-        ||
+
+--
+
+[S] |s        :d+1 .d+1 ||
+[A] |d        :d   .d   ||
+[T] |s        :m   .m   ||
+[B] |m        :d   .d   ||
+
+--
+
+[S] |`t  .s`  :f   .f   ||
+[A] |r        :t-1 .t-1 ||
+[T] |f        :r   .r   ||
+[B] |s-1      :s-1 .s-1 ||
+
+--
+
+[S] |m        :l   .l   ||
+[A] |d        :d   .d   ||
+[T] |d        :r   .r   ||
+[B] |l-1      :fi-1.fi-1||
+
+--
+
+[S] |s        :t        ||
+[A] |t-1      :r        ||
+[T] |s        :s        ||
+[B] |s-1      :`s  .f`  ||
+
+--
+
+[$] barline={double:0}
+
+[S] |d+1      :d+1 .d+1 ||
+[A] |d        :d   .d   ||
+[T] |`s  .m`  :f   .s   ||
+[B] |`m  .d`  :r   .m   ||
+
+--
+
+[S] |d+1      :t   .l   ||
+[A] |r        :r   .r   ||
+[T] |l        :t   .d+1 ||
+[B] |f        :f   .f   ||
+
+--
+
+[S] |s        :r   .m   ||
+[A] |m        :t-1 .t-1 ||
+[T] |d+1      :f   .f   ||
+[B] |s-1      :s-1 .s-1 ||
+
+--
+
+[S] |d        :-        ||
+[A] |d        :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||

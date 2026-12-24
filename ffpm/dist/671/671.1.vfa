@@ -1,0 +1,118 @@
+[#] title="AO AN-DANITRA DIA HO SAMBATRA"
+[#] author={"A. Nilson, 1849 - 1912","Nad. Valborg Anderssen, 1851 - 1935"}
+[#] composer="G. Ruud, 1920 - 1970"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={3,4} | tempo={84} | voices={S,A,T,B}
+
+---
+
+[S] :m   .f   |`s       :d+1`     :d+1      ||
+[A] :d   .r   |m        :-        :m        ||
+[T] :s   .s   |s        :-        :s        ||
+[B] :d   .d   |d        :-        :d        ||
+
+--
+
+[S] |d+1      :-        :m   .f   ||
+[A] |m        :-        :d   .r   ||
+[T] |s        :-        :s   .s   ||
+[B] |d        :-        :d   .d   ||
+
+--
+
+[S] |`s       :d+1`     :l        ||
+[A] |m        :-        :m        ||
+[T] |d+1      :-        :s        ||
+[B] |d        :-        :m        ||
+
+--
+
+[$] barline={double:2}
+
+[S] |t        :-        :r   .m   ||
+[A] |f        :-        :t-1 .d   ||
+[T] |s        :-        :s   .s   ||
+[B] |r        :-        :s-1 .s-1 ||
+
+--
+
+[S] |f        :l        :l        ||
+[A] |r        :f        :f        ||
+[T] |s        :s        :s        ||
+[B] |s-1      :s-1      :s-1      ||
+
+--
+
+[S] |l        :s        :f        ||
+[A] |f        :m        :r        ||
+[T] |s        :s        :s        ||
+[B] |s-1      :s-1      :t-1      ||
+
+--
+
+[S] |m        :-        :-        ||
+[A] |d        :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |d        :-        :-        ||
+
+--
+
+[$] barline={double:2}
+
+[S] |-        :         :m   .f   ||
+[A] |-        :         :d   .r   ||
+[T] |-        :         :s   .s   ||
+[B] |-        :         :d   .d   ||
+
+--
+
+[S] |s        :m        :f        ||
+[A] |m        :d        :r        ||
+[T] |d+1      :s        :s        ||
+[B] |d        :d        :d        ||
+
+--
+
+[S] |s        :-        :d+1 .d+1 ||
+[A] |m        :-        :s   .s   ||
+[T] |d+1      :-        :d+1 .d+1 ||
+[B] |d        :-        :m   .m   ||
+
+--
+
+[S] |r+1      :d+1      :l        ||
+[A] |l        :l        :f        ||
+[T] |l        :d+1      :d+1      ||
+[B] |f        :f        :f        ||
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-        :s   .s   ||
+[A] |m        :-        :s   .s   ||
+[T] |d+1      :-        :d+1 .d+1 ||
+[B] |d        :-        :m   .m   ||
+
+--
+
+[S] |l        :r+1      :d+1      ||
+[A] |f        :f        :f        ||
+[T] |d+1      :r+1      :l        ||
+[B] |f        :r        :f        ||
+
+--
+
+[S] |t        :l        :t        ||
+[A] |r        :f        :f        ||
+[T] |s        :s        :s        ||
+[B] |s        :s        :s-1      ||
+
+--
+
+[S] |d+1      :-        ||
+[A] |m        :-        ||
+[T] |s        :-        ||
+[B] |d        :-        ||

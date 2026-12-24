@@ -1,0 +1,67 @@
+[#] title="RY JESO TOMPON'AINA"
+[#] author="H. Rabarivelo"
+[#] composer="H. Lahee, 1826 - 1912"
+[#] meter="7.6.7.6"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :m   |f   :m   !r   :d   ||
+[A] :d   |d   :d   !s-1 :s-1 ||
+[T] :s   |l   :s   !f   :m   ||
+[B] :d   |d   :d   !d   :d   ||
+
+--
+
+[$] barline={double:3}
+
+[S] |d   :-   !t-1 :d   ||
+[A] |s-1 :-   !s-1 :d   ||
+[T] |m   :-   !r   :s   ||
+[B] |s-1 :-   !s-1 :m-1 ||
+
+--
+
+[S] |r   :m   !f   :f   ||
+[A] |d   :d   !d   :r   ||
+[T] |l   :s   !s   :s   ||
+[B] |f-1 :s-1 !l-1 :t-1 ||
+
+--
+
+[S] |m   :-   !-   :s   ||
+[A] |d   :-   !-   :r   ||
+[T] |s   :-   !-   :s   ||
+[B] |d   :-   !-   :t-1 ||
+
+--
+
+[S] |d+1 :m   !m   :m   ||
+[A] |d   :d   !d   :d   ||
+[T] |m   :m   !m   :m   ||
+[B] |l-1 :l-1 !s-1 :s-1 ||
+
+--
+
+[$] barline={double:3}
+
+[S] |m   :-   !r   :r   ||
+[A] |d   :-   !d   :d   ||
+[T] |l   :-   !l   :l   ||
+[B] |f-1 :-   !f-1 :f-1 ||
+
+--
+
+[S] |r   :r   !m   :r   ||
+[A] |d   :d   !t-1 :t-1 ||
+[T] |f   :f   !s   :f   ||
+[B] |s-1 :s-1 !s-1 :s-1 ||
+
+--
+
+[S] |d   :-   !-   ||
+[A] |d   :-   !-   ||
+[T] |m   :-   !-   ||
+[B] |d   :-   !-   ||

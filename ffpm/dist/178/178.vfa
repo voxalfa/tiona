@@ -1,0 +1,67 @@
+[#] title="AVIA, FANAHY O, MIDINA"
+[#] author="W.E. Cousins, 1840 - 1939"
+[#] composer="H.J. Gauntlett, 1805 - 1876"
+[#] meter="S.M"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :m        |f        :l        !s        :f        ||
+[A] :d        |d        :d        !d        :t-1      ||
+[T] :s        |l        :f        !s        :s        ||
+[B] :d        |f        :f        !m        :r        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |m        :-        !-        :m+1      ||
+[A] |d        :-        !-        :s        ||
+[T] |s        :-        !-        :d+1      ||
+[B] |d        :-        !-        :d+1      ||
+
+--
+
+[S] |r+1      :d+1      !d+1      :t        ||
+[A] |s        :m        !s        :s        ||
+[T] |t        :d+1      !r+1      :r+1      ||
+[B] |s        :l        !s        :s        ||
+
+--
+
+[S] |d+1      :-        !-        :s        ||
+[A] |m        :-        !-        :m        ||
+[T] |d+1      :-        !-        :t        ||
+[B] |d        :-        !-        :m        ||
+
+--
+
+[S] |l        :fi       !s        :t        ||
+[A] |m        :r        !r        :s        ||
+[T] |d+1      :l        !t        :r+1      ||
+[B] |d        :r        !s        :s        ||
+
+--
+
+[$] barline={double:3}
+
+[S] |r+1      :-   .r+1 !d+1      :l        ||
+[A] |s        :-   .s   !s        :d        ||
+[T] |t        :-   .t   !d+1      :f        ||
+[B] |f        :-   .f   !m        :f        ||
+
+--
+
+[S] |s        :m        !r        :`m  .f`  ||
+[A] |d        :d        !d        :t-1      ||
+[T] |s        :s        !s        :s        ||
+[B] |m        :d        !s-1      :s-1      ||
+
+--
+
+[S] |m        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |s        :-        !-        ||
+[B] |d        :-        !-        ||

@@ -29,14 +29,14 @@
 
 --
 
+[$] barline={double}
+
 [S] |`s  .f`  :m        ||
 [A] |r        :d        ||
 [T] |s        :s        ||
 [B] |t-1      :d        ||
 
 --
-
-[$] barline={double:0}
 
 [S] |r        :d   .d   ||
 [A] |t-1      :d   .d   ||
@@ -87,14 +87,14 @@
 
 --
 
+[$] barline={double}
+
 [S] |s        :t        ||
 [A] |t-1      :r        ||
 [T] |s        :s        ||
 [B] |s-1      :`s  .f`  ||
 
 --
-
-[$] barline={double:0}
 
 [S] |d+1      :d+1 .d+1 ||
 [A] |d        :d   .d   ||

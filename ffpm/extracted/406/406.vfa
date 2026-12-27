@@ -29,7 +29,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] | m : - : s ||
 [A] | d : - : d ||
@@ -59,7 +59,7 @@
 
 --
 
-[$] barline={double:2} | touches={fermata:0}
+[$] barline={double:1} | touches={fermata:0}
 
 [S] | r : - : s ||
 [A] | t-1 : - : d ||
@@ -89,7 +89,7 @@
 
 --
 
-[$] barline={double:2} | touches={fermata:0}
+[$] barline={double:1} | touches={fermata:0}
 
 [S] | f : - : l ||
 [A] | d : - : d ||

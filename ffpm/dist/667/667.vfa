@@ -14,14 +14,14 @@
 
 --
 
+[$] barline={double}
+
 [S] |d                  :l-1                ||
 [A] |l-1                :f-1                ||
 [T] |d                  :d                  ||
 [B] |f-1                :f-1                ||
 
 --
-
-[$] barline={double:0}
 
 [S] :l-1          .,l-1 ||
 [A] :f-1          .,f-1 ||
@@ -37,7 +37,7 @@
 
 --
 
-[$] jump={DC:1}
+[$] jump={DC:1} | barline={double}
 
 [S] |m-1                :-                  ||
 [A] |d-1                :-                  ||
@@ -45,8 +45,6 @@
 [B] |d-1                :-                  ||
 
 --
-
-[$] barline={double:0}
 
 [S] :         .s-1      ||
 [A] :         .m-1      ||
@@ -64,7 +62,7 @@
 
 --
 
-[$] tempo={86} | barline={double:2}
+[$] tempo={86} | barline={double:1}
 
 [S] |l-1                :s-1                :         .s-1      ||
 [A] |f-1                :m-1                :         .s-1      ||
@@ -82,7 +80,7 @@
 
 --
 
-[$] tempo={86} | barline={double:2}
+[$] tempo={86} | barline={double:1}
 
 [S] |m                  :r                  :         .d        ||
 [A] |s-1                :s-1                :         .m-1      ||
@@ -100,7 +98,7 @@
 
 --
 
-[$] tempo={86} | barline={double:2}
+[$] tempo={86} | barline={double:1}
 
 [S] |r                  :-                  :         .r        ||
 [A] |s-1                :-                  :         .s-1      ||

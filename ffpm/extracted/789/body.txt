@@ -19,14 +19,14 @@
 
 --
 
+[$] barline={double}
+
 [S] | m : - : - ||
 [A] | d : - : - ||
 [T] | s : - : - ||
 [B] | d : - : - ||
 
 --
-
-[$] barline={double:0}
 
 [S] | m : d : m ||
 [A] | d : d : d ||
@@ -58,6 +58,8 @@
 
 --
 
+[$] barline={double}
+
 [S] | r : - : - ||
 
 ++
@@ -74,7 +76,7 @@
 
 --
 
-[$] key={C} | barline={double:0}
+[$] key={C}
 
 [S] | s : l : s ||
 
@@ -188,7 +190,7 @@
 
 --
 
-[$] key={F}
+[$] key={F} | barline={double}
 
 [S] | s : - : - ||
 
@@ -205,8 +207,6 @@
 [B] | s-1 : - : - ||
 
 --
-
-[$] barline={double:0}
 
 [S] | s : l : s ||
 

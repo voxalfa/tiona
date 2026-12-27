@@ -15,14 +15,14 @@
 
 --
 
+[$] barline={double}
+
 [S] | ` m : - . r ` ! d : - ||
 [A] | ` d : - . s-1 ` ! s-1 : - ||
 [T] | ` s : - . f ` ! m : - ||
 [B] | d : - ! d : - ||
 
 --
-
-[$] barline={double:0}
 
 [S] | d : - . d ! d . d : d . m ||
 [A] | l-1 : - . l-1 ! l-1 . l-1 : s-1 . d ||
@@ -45,7 +45,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] | ` m : - . r ` ! d : t-1 . l-1 ||
 [A] | ` d : - . s-1 ` ! s , : s-1 . f-1 ||
@@ -77,14 +77,14 @@
 
 --
 
+[$] barline={double}
+
 [S] | ` m : - . r ` ! d : - ||
 [A] | s-1 : - ! s-1 : - ||
 [T] | ` s : - . f ` ! m : - ||
 [B] | d : - ! d : - ||
 
 --
-
-[$] barline={double:0}
 
 [S] | r : - . r ! m . r : m . fi ||
 [A] | t-1 : - . t-1 ! d . t-1 : d . d ||
@@ -109,7 +109,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] | ` m : - . r ` ! d : t-1 . l-1 ||
 [A] | ` d : - . s-1 ` ! s , : s-1 . f-1 ||

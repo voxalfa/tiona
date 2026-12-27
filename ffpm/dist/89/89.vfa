@@ -15,7 +15,7 @@
 
 --
 
-[$] touches={fermata:1} | barline={double:2}
+[$] touches={fermata:1} | barline={double:1}
 
 [S] |m        :m        !l        :t        ||
 [A] |t-1      :t-1      !m        :r        ||
@@ -45,7 +45,7 @@
 
 --
 
-[$] touches={fermata:1} | barline={double:2}
+[$] touches={fermata:1} | barline={double:1}
 
 [S] |m        :m        !l        :t        ||
 [A] |t-1      :t-1      !m        :r        ||
@@ -75,7 +75,7 @@
 
 --
 
-[$] touches={fermata:1} | barline={double:2}
+[$] touches={fermata:1} | barline={double:1}
 
 [S] |`s       :m`       !d        :r        ||
 [A] |t-1      :-        !l-1      :t-1      ||

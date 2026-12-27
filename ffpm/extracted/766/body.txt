@@ -5,14 +5,14 @@
 
 --
 
+[$] barline={double}
+
 [S] | s-1 : l-1 . , t-1 ! d : - ||
 [A] | m-1 : f-1 . , f-1 ! m-1 : - ||
 [T] | d : d . , r ! m : - ||
 [B] | d-1 : f-1 . , r-1 ! d-1 : - ||
 
 --
-
-[$] barline={double:0}
 
 [S] | d : r . , m ! r : l-1 ||
 [A] | s-1 : s-1 . , d-1 ! l-1 : l-1 ||
@@ -21,14 +21,14 @@
 
 --
 
+[$] barline={double}
+
 [S] | r . , d : t-1 . , l-1 ! s-1 : - ||
 [A] | fi-1 . , fi-1 : fi-1 . , fi-1 ! s-1 : - ||
 [T] | r . , l-1 : r . , d ! t-1 : - ||
 [B] | r-1 . , r-1 : r-1 . , r-1 ! s-1 : - ||
 
 --
-
-[$] barline={double:0}
 
 [S] | s-1 : d . , m ! s : l ||
 [A] | m-1 : s-1 . , d ! d : d ||
@@ -51,14 +51,14 @@
 
 --
 
+[$] barline={double}
+
 [S] | m . , r : d . , t-1 ! d : - ||
 [A] | d . , l-1 : s-1 . , s-1 ! s-1 : - ||
 [T] | d . , f : m . , r ! m : - ||
 [B] | s-1 . , s-1 : s-1 . , s-1 ! d-1 : - ||
 
 --
-
-[$] barline={double:0}
 
 [S] | ` t-1 . , d ` : r . , m ! r : s ||
 [A] | ` s-1 . , l-1 ` : t-1 . , d ! t-1 : t-1 ||
@@ -67,14 +67,14 @@
 
 --
 
+[$] barline={double}
+
 [S] | r . , d : t-1 . , l-1 ! s-1 : - ||
 [A] | t-1 . , s-1 : s-1 . , fi-1 ! s-1 : - ||
 [T] | s . , m : r . , d ! t-1 : - ||
 [B] | t-1 . , d : r . , r ! s-1 : - ||
 
 --
-
-[$] barline={double:0}
 
 [S] | s-1 : d . , m ! s : l ||
 [A] | m-1 : s-1 . , d ! d : d ||
@@ -97,14 +97,14 @@
 
 --
 
+[$] barline={double}
+
 [S] | d : t-1 . , d ! ` r . , m ` : d ||
 [A] | s-1 : s-1 . , s-1 ! ` l-1 . , t-1 ` : s-1 ||
 [T] | m : f . , m ! ` r . , f ` : m ||
 [B] | s-1 : s-1 . , s-1 ! s-1 : d ||
 
 --
-
-[$] barline={double:0}
 
 [S] | l-1 : r . , f ! m : r ||
 [A] | f-1 : l-1 . , t-1 ! d : l-1 ||

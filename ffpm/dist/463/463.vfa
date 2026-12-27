@@ -15,7 +15,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] |r        :d        !         :m        ||
 [A] |s-1      :s-1      !         :d   .t-1 ||
@@ -45,7 +45,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] |f        :l        !         :l        ||
 [A] |d        :d        !         :d        ||

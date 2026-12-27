@@ -1,4 +1,4 @@
-[$] barline={double:6}
+[$] barline={double:5}
 
 [S] : d . m | s : - . r : f . s ! m : - : m . s ||
 [A] : d . d | d : - . t-1 : r . t-1 ! d : - : d . m ||
@@ -16,7 +16,7 @@
 
 --
 
-[$] barline={double:5}
+[$] barline={double:4}
 
 [S] | m+1 : - . r+1 : d+1 . m ! s : - : m . s ||
 [A] | s : - . f : s . d ! t : - : t-1 . t-1 ||

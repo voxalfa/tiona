@@ -99,7 +99,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] |d        :-        !s-1      :m        ||
 [A] |-        :-        !-        :s-1      ||
@@ -129,7 +129,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] |t-1      :-        !d        :f        ||
 [A] |s-1      :-        !s-1      :l-1      ||

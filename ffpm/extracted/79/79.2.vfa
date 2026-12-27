@@ -112,7 +112,7 @@
 
 --
 
-[$] barline={double:2} | mark={S:2}
+[$] barline={double:1} | mark={S:2}
 
 [S] | m : - : m+1 ||
 [A] | d : - : d+1 ||

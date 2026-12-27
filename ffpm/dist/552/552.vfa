@@ -8,7 +8,7 @@
 
 ---
 
-[$] barline={double:7}
+[$] barline={double:6}
 
 [S] !s-1      |l-1 .s-1 :r        !f-1      :l-1 .s-1 !s-1      :m-1      !d        ||
 [A] !m-1      |f-1 .f-1 :f-1      !r-1      :f-1 .f-1 !m-1      :d-1      !s-1      ||
@@ -26,7 +26,7 @@
 
 --
 
-[$] barline={double:6}
+[$] barline={double:5}
 
 [S] |m   .r   :d        !l-1      :r   .d   !t-1      :-        !t-1      ||
 [A] |s-1 .s-1 :s-1      !f-1      :l-1 .l-1 !s-1      :-        !s-1      ||

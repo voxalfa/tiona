@@ -36,7 +36,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] | s : - ! d+1 : - ||
 [A] | m : - ! d : - ||
@@ -73,7 +73,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] | s : - ! m : - ||
 [A] | r : - ! d : - ||
@@ -103,7 +103,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] | m : - ! s : s ||
 [A] | d : - ! d : m ||

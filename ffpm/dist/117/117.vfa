@@ -15,7 +15,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2.5}
 
 [S] |l        :-        !s   .    :s        ||
 [A] |d        :-        !d   .    :s-1      ||
@@ -47,7 +47,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2.5}
 
 [S] |l        :-        !s   .    :s        ||
 [A] |d        :-        !d   .    :s-1      ||
@@ -63,7 +63,7 @@
 
 --
 
-[$] touches={fermata:2} | barline={double:3}
+[$] touches={fermata:2} | barline={double:2.5}
 
 [S] |r        :-        !d   .    :d+1      ||
 [A] |`d       :t-1`     !d   .    :d        ||
@@ -79,7 +79,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2.5}
 
 [S] |`s       :fi`      !s   .    :s        ||
 [A] |`r       :d`       !t-1 .    :r        ||
@@ -95,7 +95,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2.5}
 
 [S] |s        :-        !m   .    :l        ||
 [A] |`d       :t-1`     !d   .    :d        ||
@@ -118,7 +118,7 @@
 
 --
 
-[$] jump={DC:1} | barline={double:3}
+[$] jump={DC:1} | barline={double:2}
 
 [S] |d        :-        !-        :l        ||
 [A] |d        :-        !-        :d        ||
@@ -141,7 +141,7 @@
 
 --
 
-[$] jump={DC:1} | barline={double:3}
+[$] jump={DC:1} | barline={double:2}
 
 [S] |d        :-        !-        :l        ||
 [A] |d        :-        !-        :d        ||

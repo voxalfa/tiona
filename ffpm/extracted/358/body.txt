@@ -5,7 +5,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] | s-1 : d : d . m ||
 [A] | m-1 : m , : m-1 . s-1 ||
@@ -35,7 +35,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] | m : r : r . r ||
 [A] | s-1 : s , : s-1 . s-1 ||
@@ -65,7 +65,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] | s-1 : d : d . r ||
 [A] | m-1 : m , : s-1 . s-1 ||
@@ -95,7 +95,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] | r : d : t-1 . l-1 ||
 [A] | f-1 : l , : s-1 . f-1 ||
@@ -127,7 +127,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] | r : d : t-1 . l-1 ||
 [A] | l-1 : l , : s-1 . f-1 ||

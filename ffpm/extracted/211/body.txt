@@ -7,7 +7,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] | s : - ! - : d . , d ||
 [A] | ` d : t-1 ! d ` : d . , d ||
@@ -23,7 +23,7 @@
 
 --
 
-[$] barline={double:4} | dynamics={decresc:3..4, pp:4}
+[$] barline={double:3} | dynamics={decresc:3..4, pp:4}
 
 [S] : f . , l | s : - ! - : s-1 . , s-1 ||
 [A] : d . , d | ` d : m . , r ! d ` : s-1 . , s-1 ||
@@ -57,7 +57,7 @@
 
 --
 
-[$] barline={double:3} | dynamics={cresc:2..3, mf:3}
+[$] barline={double:2} | dynamics={cresc:2..3, mf:3}
 
 [S] | d : - ! - : s-1 . , s-1 ||
 [A] | ` s-1 : m-1 . , f-1 ! s-1 ` : s-1 . , s-1 ||
@@ -73,7 +73,7 @@
 
 --
 
-[$] barline={double:4} | dynamics={cresc:3..4, f:4}
+[$] barline={double:3} | dynamics={cresc:3..4, f:4}
 
 [S] : d . , d | r : - ! - : s-1 . , s-1 ||
 [A] : s-1 . , s-1 | ` s-1 : t-1 . , l-1 ! s-1 ` : s-1 . , s-1 ||
@@ -107,7 +107,7 @@
 
 --
 
-[$] barline={double:3} | dynamics={cresc:2..3, ff:3}
+[$] barline={double:2} | dynamics={cresc:2..3, ff:3}
 
 [S] | f : - ! - : s-1 . , s-1 ||
 [A] | ` l-1 : d ! t-1 ` : s-1 . , s-1 ||
@@ -123,7 +123,7 @@
 
 --
 
-[$] barline={double:4} | dynamics={decresc:0.75..1, f:2, f:4}
+[$] barline={double:3} | dynamics={decresc:0.75..1, f:2, f:4}
 
 [S] : m . , f | s : - ! - : s . , s ||
 [A] : d . , d | t-1 : - ! - : s-1 . , s-1 ||
@@ -153,7 +153,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] | d : - ! - : s . , s ||
 [A] | m-1 . , m-1 : f-1 . , f-1 ! m-1 : t-1 . , t-1 ||
@@ -169,7 +169,7 @@
 
 --
 
-[$] barline={double:4}
+[$] barline={double:3}
 
 [S] : m . , m | r : - ! - : t-1 . , t-1 ||
 [A] : t-1 . , t-1 | t-1 : d . , d ! t-1 . , t , : s-1 . f-1 ||
@@ -210,7 +210,7 @@
 
 --
 
-[$] barline={double:3} | dynamics={cresc:0..0, ff:3}
+[$] barline={double:2} | dynamics={cresc:0..0, ff:3}
 
 [S] | m : - ! f : f . , f ||
 [A] | s-1 : - ! f-1 : l-1 . , l-1 ||

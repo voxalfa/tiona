@@ -21,14 +21,14 @@
 
 --
 
+[$] barline={double}
+
 [S] |s        :-        :-        ||
 [A] |m        :-        :-        ||
 [T] |s        :-        :-        ||
 [B] |d        :-        :-        ||
 
 --
-
-[$] barline={double:0}
 
 [S] |m+1      :-        :-        ||
 [A] |s        :-        :-        ||
@@ -93,6 +93,8 @@
 
 --
 
+[$] barline={double}
+
 [S] |s        :-        :-        ||
 [A] |m        :-        :-        ||
 [T] |s        :-        :-        ||
@@ -100,7 +102,7 @@
 
 --
 
-[$] tempo={rit:0..2.5} | barline={double:0}
+[$] tempo={rit:0..2.5}
 
 [S] |s        :d+1 .t   :l   .s   ||
 [A] |m        :m   .s   :f   .m   ||

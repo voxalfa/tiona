@@ -29,14 +29,14 @@
 
 --
 
+[$] barline={double}
+
 [S] | m : - : - ||
 [A] | d : - : - ||
 [T] | s : - : - ||
 [B] | d : - : - ||
 
 --
-
-[$] barline={double:0}
 
 [S] | s : - : m ||
 [A] | d : - : d ||
@@ -59,14 +59,14 @@
 
 --
 
+[$] barline={double}
+
 [S] | r : - : - ||
 [A] | t-1 : - : - ||
 [T] | s : - : - ||
 [B] | s-1 : - : - ||
 
 --
-
-[$] barline={double:0}
 
 [S] | d : - : d ||
 [A] | d : - : d ||
@@ -89,14 +89,14 @@
 
 --
 
+[$] barline={double}
+
 [S] | m : - : - ||
 [A] | d : - : - ||
 [T] | s : - : - ||
 [B] | d : - : - ||
 
 --
-
-[$] barline={double:0}
 
 [S] | s : - : m ||
 [A] | ` s-1 : d ` : ta-1 ||

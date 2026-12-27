@@ -21,7 +21,7 @@
 
 --
 
-[$] touches={fermata:2}
+[$] barline={double} | touches={fermata:2}
 
 [S] | m : - : m ||
 [A] | d : - : d ||
@@ -30,7 +30,7 @@
 
 --
 
-[$] barline={double:0} | dynamics={mf:0, cresc:1..5}
+[$] dynamics={mf:0, cresc:1..5}
 
 [S] | s : - : s ||
 [A] | r : - : r ||
@@ -53,7 +53,7 @@
 
 --
 
-[$] touches={fermata:2}
+[$] barline={double} | touches={fermata:2}
 
 [S] | s : - : s ||
 [A] | t-1 : - : t-1 ||
@@ -62,7 +62,7 @@
 
 --
 
-[$] barline={double:0} | dynamics={decresc:0..8}
+[$] dynamics={decresc:0..8}
 
 [S] | s : : s ||
 [A] | d : : d ||

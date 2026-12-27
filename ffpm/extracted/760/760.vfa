@@ -29,7 +29,7 @@
 
 --
 
-[$] barline={double:5}
+[$] barline={double:4}
 
 [S] | r : - : - ! - : - : r ||
 [A] | s-1 : - : - ! - : - : s-1 ||
@@ -59,7 +59,7 @@
 
 --
 
-[$] barline={double:5}
+[$] barline={double:4}
 
 [S] | d : - : - ! - : - : d ||
 [A] | s-1 : - : - ! - : - : d ||
@@ -133,7 +133,7 @@
 
 --
 
-[$] dynamics={f:0}
+[$] barline={double} | dynamics={f:0}
 
 [S] | m : m : m ! m : - : ||
 [A] | s-1 : s-1 : s-1 ! s-1 : - : ||
@@ -142,7 +142,7 @@
 
 --
 
-[$] barline={double:0} | dynamics={ff:0}
+[$] dynamics={ff:0}
 
 [S] | f : f : f ! m : - : m ||
 [A] | d : d : d ! d : - : d ||

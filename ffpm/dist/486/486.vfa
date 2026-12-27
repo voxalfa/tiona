@@ -15,14 +15,14 @@
 
 --
 
+[$] barline={double}
+
 [S] |r        .d        :t-1      .l-1      !l-1                :s-1                ||
 [A] |l-1      .l-1      :s-1      .f-1      !f-1                :m-1                ||
 [T] |d        .d        :d        .d        !d                  :d                  ||
 [B] |f-1      .f-1      :f-1      .f-1      !d-1                :d-1                ||
 
 --
-
-[$] barline={double:0}
 
 [S] |f                  :f                  !f                  :-        .t-1      ||
 [A] |s-1                :s-1                !s-1                :-        .s-1      ||
@@ -45,14 +45,14 @@
 
 --
 
+[$] barline={double}
+
 [S] |r        .d        :t-1      .l-1      !l-1                :s        .         ||
 [A] |l-1      .l-1      :s-1      .f-1      !f-1                :m        .         ||
 [T] |d        .d        :d        .d        !d                  :d                  ||
 [B] |f-1      .f-1      :f-1      .f-1      !d-1                :d        .         ||
 
 --
-
-[$] barline={double:0}
 
 [S] |l-1      .t-1      :d        .r        !m        .d        :r            .,d   ||
 [A] |f-1      .s-1      :s-1      .l-1      !s-1      .m-1      :f-1      .m-1      ||
@@ -75,14 +75,14 @@
 
 --
 
+[$] barline={double}
+
 [S] |d        .d        :r        .r        !m                  :m                  ||
 [A] |s-1      .s-1      :s-1      .s-1      !s-1                :s-1                ||
 [T] |d        .d        :t-1      .t-1      !d                  :d                  ||
 [B] |m-1      .m-1      :s-1      .s-1      !d                  :d                  ||
 
 --
-
-[$] barline={double:0}
 
 [S] |f                  :f                  !f                  :-        .r        ||
 [A] |s-1                :s-1                !s-1                :-        .s-1      ||
@@ -105,14 +105,14 @@
 
 --
 
+[$] barline={double}
+
 [S] |r        .d        :t-1      .l-1      !l-1                :s        .         ||
 [A] |l-1      .l-1      :s-1      .f-1      !f-1                :m        .         ||
 [T] |d        .d        :d        .d        !d                  :d                  ||
 [B] |f-1      .f-1      :f-1      .f-1      !d-1                :d        .         ||
 
 --
-
-[$] barline={double:0}
 
 [S] |l-1      .t-1      :d        .f        !m        .d        :r            .,d   ||
 [A] |f-1      .s-1      :s-1      .l-1      !s-1      .m-1      :f-1      .m-1      ||

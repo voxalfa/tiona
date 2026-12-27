@@ -82,7 +82,7 @@
 
 --
 
-[$] time={1,4} | barline={double:2}
+[$] time={1,4} | barline={double:1}
 
 [S] |f                  |-                  |                   ||
 [A] |l-1                |-                  |                   ||
@@ -100,7 +100,7 @@
 
 --
 
-[$] time={3,4} | barline={double:2}
+[$] time={3,4} | barline={double:1}
 
 [S] |d                  :-                  :                   ||
 [A] |m-1                :-                  :                   ||

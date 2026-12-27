@@ -5,7 +5,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] | s : m : s . d ||
 [A] | d : d : m . d ||
@@ -37,7 +37,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] | s : s : d+1 . t ||
 [A] | m : m : m . f ||
@@ -67,7 +67,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] | s : m : s . d ||
 [A] | d : d : m . d ||

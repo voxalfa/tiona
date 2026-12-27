@@ -19,7 +19,7 @@
 
 --
 
-[$] barline={double:1}
+[$] barline={double:0}
 
 [S] | s : . l ||
 [A] | d : . l-1 ||

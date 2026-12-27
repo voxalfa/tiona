@@ -19,14 +19,14 @@
 
 --
 
+[$] barline={double}
+
 [S] | m : r ||
 [A] | s-1 : s-1 ||
 [T] | d : t-1 ||
 [B] | s-1 : s-1 ||
 
 --
-
-[$] barline={double:0}
 
 [S] | m : ` r . m ` ||
 [A] | s-1 : s-1 ||
@@ -77,14 +77,14 @@
 
 --
 
+[$] barline={double}
+
 [S] | r : d ||
 [A] | t-1 : d ||
 [T] | s . f : m ||
 [B] | s-1 : d ||
 
 --
-
-[$] barline={double:0}
 
 [S] | s : f ||
 [A] | ` d . s-1 ` : ` l-1 . t-1 ` ||

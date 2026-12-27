@@ -36,7 +36,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] |s        :-        :d+1      ||
 [A] |m        :-        :s        ||
@@ -66,7 +66,7 @@
 
 --
 
-[$] jump={DC:1} | barline={double:2}
+[$] jump={DC:1} | barline={double:1}
 
 [S] |r        :-        :r+1      ||
 [A] |t-1      :-        :f        ||
@@ -103,7 +103,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] |t        :-        :d+1      ||
 [A] |s        :-        :s        ||

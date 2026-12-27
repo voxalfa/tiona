@@ -29,7 +29,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] |m                  :-                  :m                  ||
 [A] |d                  :-                  :d                  ||
@@ -59,7 +59,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] |r                  :-                  :`m           .,f`  ||
 [A] |t-1                :-                  :`d           .,r`  ||
@@ -117,7 +117,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] |d                  :-                  :s            .,s   ||
 [A] |d                  :-                  :m            .,m   ||
@@ -133,7 +133,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1.5}
 
 [S] |f                  :-        .         :f            .,f   ||
 [A] |r                  :-        .         :r            .,r   ||

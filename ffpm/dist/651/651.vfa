@@ -14,14 +14,14 @@
 
 --
 
+[$] barline={double}
+
 [S] |r+1      :d+1 .t   !d+1      :s        ||
 [A] |f        :f   .f   !m        :m        ||
 [T] |r+1      :r+1 .r+1 !d+1      :d+1      ||
 [B] |r        :s   .s   !d        :d        ||
 
 --
-
-[$] barline={double:0}
 
 [S] |l        :s   .s   !s        :d   .r   ||
 [A] |f        :s   .s   !d        :d   .t-1 ||
@@ -46,14 +46,14 @@
 
 --
 
+[$] barline={double}
+
 [S] |f        :d+1 .t   !l        :s        ||
 [A] |r        :r   .r   !r        :r        ||
 [T] |s        :l   .s   !fi       :t        ||
 [B] |r        :r   .r   !r        :s        ||
 
 --
-
-[$] barline={double:0}
 
 [S] |m+1      :r+1 .d+1 !l        :l   .l   ||
 [A] |s        :s   .s   !s        :f   .f   ||

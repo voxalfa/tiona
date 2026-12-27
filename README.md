@@ -7,4 +7,4 @@ A collection of auto-generated [Voxalfa](https://github.com/voxalfa/voxalfa) fil
 
 ## Coverage
 
-- FFPM: 899/927 (96.97%) versions across 826 unique files.
+- FFPM: 948/972 (97.53%) versions across 827 unique files.

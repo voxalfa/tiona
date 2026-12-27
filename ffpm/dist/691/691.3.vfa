@@ -58,7 +58,7 @@
 
 --
 
-[$] jump={DS:11} | barline={double:11}
+[$] jump={DS:11} | barline={double:10}
 
 [S] |f   :-   :s   !`l  :s`  :f   !m   :-   :m   !`m  :s`  :f   ||
 [A] |r   :-   :m   !`f  :m`  :r   !d   :-   :d   !`d  :m`  :r   ||

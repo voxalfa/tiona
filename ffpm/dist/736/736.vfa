@@ -15,7 +15,7 @@
 
 --
 
-[$] barline={double:5}
+[$] barline={double:4}
 
 [S] |d        :-        :-        !d        :-        :r        ||
 [A] |d        :-        :-        !d        :-        :t-1      ||
@@ -45,7 +45,7 @@
 
 --
 
-[$] barline={double:5}
+[$] barline={double:4}
 
 [S] :d+1      |-        :-        :s        !-        :s        ||
 [A] :d        |-        :-        :d        !-        :d        ||
@@ -75,7 +75,7 @@
 
 --
 
-[$] barline={double:5}
+[$] barline={double:4}
 
 [S] :f        |-        :-        :f        !-        :d        ||
 [A] :r        |-        :-        :r        !-        :d        ||
@@ -105,7 +105,7 @@
 
 --
 
-[$] barline={double:5}
+[$] barline={double:4}
 
 [S] :l        |-        :-        :s        !-        :f        ||
 [A] :d        |-        :-        :d        !-        :t-1      ||

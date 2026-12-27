@@ -29,7 +29,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [S] | m : - : m ||
 [A] | s-1 : - : s-1 ||
@@ -59,7 +59,7 @@
 
 --
 
-[$] barline={double:2} | jump={DC:1}
+[$] barline={double:1} | jump={DC:1}
 
 [S] | s-1 : - : s ||
 [A] | s-1 : - : d ||

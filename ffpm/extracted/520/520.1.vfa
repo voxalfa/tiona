@@ -15,7 +15,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] | f : - ! - : m ||
 [A] | l-1 : - ! - : si-1 ||
@@ -56,7 +56,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] | m+1 : t ! d+1 : d+1 ||
 
@@ -124,7 +124,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] | r : - ! - : f ||
 
@@ -181,7 +181,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] | l : s ! d : f ||
 [A] | d : d ! d : d ||

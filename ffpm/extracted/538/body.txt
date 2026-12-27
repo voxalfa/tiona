@@ -47,7 +47,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1.5}
 
 [S] | d : - . : m . , f ||
 [A] | s-1 : - . : d . , d ||
@@ -105,7 +105,7 @@
 
 --
 
-[$] barline={double:2} | mark={S:1}
+[$] barline={double:1.5} | mark={S:1}
 
 [S] | m : - . : m . , f ||
 [A] | d : - . : d . , d ||

@@ -22,7 +22,7 @@
 
 --
 
-[$] barline={double:1}
+[$] barline={double:0}
 
 [S] |d        :r        ||
 [A] |m-1      :f-1      ||
@@ -45,7 +45,7 @@
 
 --
 
-[$] touches={fermata:0} | barline={double:1}
+[$] touches={fermata:0} | barline={double:0}
 
 [S] |r        :s-1      ||
 [A] |t-1      :s-1      ||
@@ -75,7 +75,7 @@
 
 --
 
-[$] barline={double:1}
+[$] barline={double:0}
 
 [S] |t-1      :s-1      ||
 [A] |s-1      :s-1      ||

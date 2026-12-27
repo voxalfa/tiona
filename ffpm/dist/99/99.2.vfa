@@ -7,7 +7,7 @@
 
 ---
 
-[$] dynamics={mf:0, cresc:1.333..5}
+[$] dynamics={mf:0, cresc:1.3..5}
 
 [S] |l-1                :`l-1 ,t-1  ,d`     !t-1                :l-1                ||
 [A] |m-1                :m-1                !si-1               :l-1                ||
@@ -32,7 +32,7 @@
 
 --
 
-[$] jump={DC:3} | dynamics={decresc:0..2}
+[$] jump={DC:3} | barline={double} | dynamics={decresc:0..2}
 
 [S] |`r           .,d`  :t-1                !l-1                :-                  ||
 [A] |l-1                :si-1               !l-1                :-                  ||
@@ -41,7 +41,7 @@
 
 --
 
-[$] barline={double:0} | dynamics={mf:0}
+[$] dynamics={mf:0}
 
 [S] |m                  :`d   ,r    ,m`     !r                  :r                  ||
 [A] |d                  :d                  !t-1                :t-1                ||

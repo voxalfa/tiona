@@ -85,7 +85,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] | r : l-1 ! t , : ` l-1 . s-1 ` ||
 [A] | l-1 : fi-1 ! s-1 : f-1 ||

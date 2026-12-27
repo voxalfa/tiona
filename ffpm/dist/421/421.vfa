@@ -15,14 +15,14 @@
 
 --
 
+[$] barline={double}
+
 [S] |d                  :r                  !m                  :-                  ||
 [A] |l-1                :t-1                !d                  :-                  ||
 [T] |m                  :s                  !s                  :-                  ||
 [B] |l-1                :s-1                !d                  :-                  ||
 
 --
-
-[$] barline={double:0}
 
 [S] |s            .,f   :m            .,r   !d                  :l-1          .,f-1 ||
 [A] |m            .,r   :d            .,t-1 !s-1                :f-1          .,f-1 ||
@@ -31,14 +31,14 @@
 
 --
 
+[$] barline={double}
+
 [S] |s            .,d   :t-1          .,r   !d                  :-                  ||
 [A] |m-1          .,s-1 :s-1          .,s-1 !s-1                :-                  ||
 [T] |d            .,m   :r            .,f   !m                  :-                  ||
 [B] |s-1          .,s-1 :s-1          .,s-1 !d                  :-                  ||
 
 --
-
-[$] barline={double:0}
 
 [S] |m            .,m   :r            .,r   !d            .,d   :t-1          .,t-1 ||
 [A] |d            .,d   :t-1          .,t-1 !l-1          .,l-1 :si-1         .,si-1||
@@ -67,6 +67,8 @@
 
 --
 
+[$] barline={double}
+
 [S] |r            .,f   :m            .,r   !d                  :-                  ||
 
 ++
@@ -79,8 +81,6 @@
 [B] |f-1          .,r-1 :s-1          .,s-1 !d                  :-                  ||
 
 --
-
-[$] barline={double:0}
 
 [S] |m                  :-                  !-                  :-                  ||
 
@@ -95,6 +95,8 @@
 
 --
 
+[$] barline={double}
+
 [S] |m            .,f   :m            .,r   !d                  :-                  ||
 
 ++
@@ -107,8 +109,6 @@
 [B] |d            .,d   :d            .,d   !d                  :-                  ||
 
 --
-
-[$] barline={double:0}
 
 [S] |s                  :-                  !-                  :-                  ||
 
@@ -152,6 +152,8 @@
 
 --
 
+[$] barline={double}
+
 [S] |r            .,di  :r            .,m   !f                  :-                  ||
 
 ++
@@ -168,7 +170,7 @@
 
 --
 
-[$] tempo={rall:0..3.75} | barline={double:0}
+[$] tempo={rall:0..3.75}
 
 [S] |l            .,l   :s            .,f   !m            .,s   :m            .,d   ||
 

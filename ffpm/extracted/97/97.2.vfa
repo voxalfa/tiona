@@ -15,6 +15,8 @@
 
 --
 
+[$] barline={double}
+
 [S] | s-1 : t-1 . r ! r : d ||
 [A] | s-1 : s-1 . s-1 ! s-1 : s-1 ||
 [T] | t-1 : r . f ! f : m ||
@@ -22,7 +24,7 @@
 
 --
 
-[$] barline={double:0} | dynamics={mf:0}
+[$] dynamics={mf:0}
 
 [S] | s-1 : m . , m ! r : d ||
 [A] | m-1 : s-1 . , s-1 ! s-1 : fi-1 ||
@@ -31,6 +33,8 @@
 
 --
 
+[$] barline={double}
+
 [S] | t-1 : l-1 . , l-1 ! s-1 : - ||
 [A] | s-1 : fi-1 . , fi-1 ! s-1 : - ||
 [T] | r : r . , d ! t-1 : - ||
@@ -38,7 +42,7 @@
 
 --
 
-[$] barline={double:0} | dynamics={p:0}
+[$] dynamics={p:0}
 
 [S] | m : s-1 . , s-1 ! l-1 : s-1 ||
 [A] | s-1 : m-1 . , m-1 ! f-1 : m-1 ||
@@ -78,6 +82,8 @@
 
 --
 
+[$] barline={double}
+
 [S] | f : t-1 . , t-1 ! d : - ||
 
 ++
@@ -94,7 +100,7 @@
 
 --
 
-[$] key={C} | barline={double:0} | dynamics={f:0}
+[$] key={C} | dynamics={f:0}
 
 [S] | m : m . , f ! s : - . s ||
 
@@ -118,14 +124,14 @@
 
 --
 
+[$] barline={double}
+
 [S] | d+1 : t . l ! s : m ||
 [A] | m : r . f ! m : d ||
 [T] | s : s . t ! d+1 : s ||
 [B] | d : d . d ! d : d ||
 
 --
-
-[$] barline={double:0}
 
 [S] | r : r . , m ! f : - . l ||
 [A] | t-1 : t-1 . , d ! r : - . f ||
@@ -154,6 +160,8 @@
 
 --
 
+[$] barline={double}
+
 [S] | r+1 : d+1 . r+1 ! m+1 : r+1 ||
 
 ++
@@ -167,7 +175,7 @@
 
 --
 
-[$] key={G} | tempo={rall:2..3} | barline={double:0}
+[$] key={G} | tempo={rall:2..3}
 
 [S] | f : m . , r ! d : r ||
 

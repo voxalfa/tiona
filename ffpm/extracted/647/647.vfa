@@ -22,7 +22,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2.5}
 
 [S] | l : - ! s . : s ||
 [A] | ` s : fi ` ! s . : m ||
@@ -45,7 +45,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2.5}
 
 [S] | l : - ! s . : m ||
 [A] | ` s : fi ` ! r . : d ||
@@ -68,7 +68,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] | t : - ! - : d+1 ||
 [A] | r : - ! - : d ||

@@ -8,8 +8,6 @@
 
 ---
 
-[$] barline={double:0}
-
 [D] :s-1      |`s       :-   .l`  :t        ||
 
 ++
@@ -43,7 +41,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [D] |m        :-        :s        ||
 
@@ -78,7 +76,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [D] |t        :-        :s        ||
 
@@ -124,7 +122,7 @@
 
 --
 
-[$] barline={double:2}
+[$] barline={double:1}
 
 [D] |s        :-        :s        ||
 

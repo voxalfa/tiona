@@ -5,7 +5,7 @@
 
 --
 
-[$] barline={double:3} | touches={fermata:2}
+[$] barline={double:2.5} | touches={fermata:2}
 
 [S] | l : t ! d+1 . : d+1 ||
 [A] | f : f ! m . : f ||
@@ -37,7 +37,7 @@
 
 --
 
-[$] barline={double:3} | touches={fermata:2}
+[$] barline={double:2.5} | touches={fermata:2}
 
 [S] | d+1 : l ! s . : d+1 ||
 [A] | s : fi ! s . : s ||

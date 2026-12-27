@@ -29,7 +29,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] |ri                 :m                  !-                  :m            .,m   ||
 [A] |d                  :d                  !-                  :d            .,d   ||
@@ -61,7 +61,7 @@
 
 --
 
-[$] barline={double:3}
+[$] barline={double:2}
 
 [S] |s                  :s                  !-                  :s-1          .,s-1 ||
 [A] |r                  :r                  !-                  :s-1          .,s-1 ||

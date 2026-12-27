@@ -15,7 +15,7 @@
 
 --
 
-[$] barline={double:6}
+[$] barline={double:5}
 
 [S] |s                  :-                  :-                  !-                  :-                  :-                  !s                  :m                  :s                  ||
 [A] |d                  :-                  :-                  !-                  :-                  :-                  !m                  :d                  :m                  ||
@@ -31,7 +31,7 @@
 
 --
 
-[$] barline={double:6}
+[$] barline={double:5}
 
 [S] |s                  :-                  :-                  !-                  :-                  :-                  !m                  :r                  :d                  ||
 [A] |r                  :-                  :-                  !-                  :-                  :-                  !d                  :d                  :d                  ||
@@ -61,7 +61,7 @@
 
 --
 
-[$] barline={double:6}
+[$] barline={double:5}
 
 [S] |d                  :-                  :-                  !-                  :-                  :-                  !s                  :s                  :s                  ||
 [A] |s-1                :-                  :-                  !-                  :-                  :-                  !m                  :m                  :m                  ||
@@ -77,7 +77,7 @@
 
 --
 
-[$] barline={double:6}
+[$] barline={double:5}
 
 [S] |s                  :-                  :-                  !-                  :-                  :-                  !s                  :s                  :s                  ||
 [A] |m                  :-                  :-                  !-                  :-                  :-                  !m                  :m                  :m                  ||
@@ -107,7 +107,7 @@
 
 --
 
-[$] barline={double:6}
+[$] barline={double:5}
 
 [S] |s                  :-                  :-                  !-                  :-                  :-                  !d                  :r                  :m                  ||
 [A] |m                  :-                  :-                  !-                  :-                  :-                  !d                  :t-1                :d                  ||

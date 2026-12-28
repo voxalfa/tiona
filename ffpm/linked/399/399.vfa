@@ -1,0 +1,192 @@
+[#] title="NY SENTO AJANONY"
+[#] author="Andriamampihantona 1868 - 1928"
+[#] composer="C. Urban 1790 - 1845"
+[#] meter="7.6.7.6.7.6.7.5"
+[#] language="mg"
+[#] verses={3}
+
+[$] key={F} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :m        |m        :m        !r        :-   .r   ||
+[A] :d        |d        :d        !t-1      :-   .t-1 ||
+[T] :s        |s        :s        !f        :-   .f   ||
+[B] :d        |d        :d        !s-1      :-   .s-1 ||
+
+[1] Ny        se_       nto       a@2_           ja_  @@
+[2] Je_       so_       sy        no@2           ni_  @@
+[3] Mi_       po_       sa_       ka@2           ny   @@
+
+--
+
+[$] barline={double:2.5}
+
+[S] |d        :-        !d   .    :d        ||
+[A] |l-1      :-        !l-1 .    :d        ||
+[T] |m        :-        !m   .    :m        ||
+[B] |l-1      :-        !l-1 .    :l-1      ||
+
+[1] nò@2_               ny\  ~    Ry        @@
+[2] to@2_               ry\  ~    Ny        @@
+[3] tao@2_              na\  ~    A_        @@
+
+--
+
+[S] |f        :-   .f   !m        :f        ||
+[A] |d        :-   .d   !d        :d        ||
+[T] |l        :-   .l   !s        :l        ||
+[B] |f-1      :-   .f-1 !d        :f-1      ||
+
+[1] ma@2_          la_  he_       lo        @@
+[2] te@2_          ny   so_       a         @@
+[3] nka@2_         si_  tra_      ha_       @@
+
+--
+
+[S] |r        :-        !-        :r        ||
+[A] |t-1      :-        !-        :t-1      ||
+[T] |s        :-        !-        :s        ||
+[B] |s-1      :-        !-        :f        ||
+
+[1] ô!@3\                         (Ka a)_   @@
+[2] re,@3\                        Ny        @@
+[3] na,@3\                        Ka        @@
+
+--
+
+[S] |s        :-   .s   !f        :f        ||
+[A] |d        :-   .d   !t-1      :t-1      ||
+[T] |s        :-   .s   !s        :s        ||
+[B] |m        :-   .m   !r        :r        ||
+
+[1] za@2           mi_  sy        i_        @@
+[2] re@2_          ra-_ po        sy        @@
+[3] be@2           ny   vo_       a_        @@
+
+--
+
+[$] barline={double:2.5}
+
+[S] |m        :-        !r   .    :r        ||
+[A] |d        :-        !l-1 .    :l-1      ||
+[T] |s        :-        !f   .    :f        ||
+[B] |d        :-        !f-1 .    :f-1      ||
+
+[1] ntso@2_             ny\  ~    I_        @@
+[2] o@2_                ry\  ~    A_        @@
+[3] tao@2_              na\  ~    Am-_      @@
+
+--
+
+[S] |d        :d        !`t-1.d`  :`r  .t-1`||
+[A] |s-1      :s-1      !s-1      :s-1      ||
+[T] |m        :m        !`r  .m`  :`f  .r`  ||
+[B] |s-1      :s-1      !s-1      :s-1      ||
+
+[1] za_       y         ha_       moy       @@
+[2] ntsoi_    ny        mba       ha_       @@
+[3] pi_       ti_       a_        va_       @@
+
+--
+
+[S] |d        :-        !-        :d        ||
+[A] |s-1      :-        !-        :s-1      ||
+[T] |m        :-        !-        :m        ||
+[B] |d        :-        !-        :d        ||
+
+[1] fo!@3\                        Fa        @@
+[2] ndre&scl@3\                   Mi_       @@
+[3] na.@3\                        He_       @@
+
+--
+
+[S] |d        :-   .d   !d        :r        ||
+[A] |l-1      :-   .l-1 !d        :t-1      ||
+[T] |l        :-   .l   !si       :si       ||
+[B] |f        :-   .f   !f        :f        ||
+
+[1] i@2_           ndro ny        Mpa_      @@
+[2] no@2_          a    fa        ny        @@
+[3] ve@2_          ro,  ry        ma_       @@
+
+--
+
+[$] barline={double:2.5}
+
+[S] |m        :-        !m   .    :d        ||
+[A] |d        :-        !d   .    :s-1      ||
+[T] |s        :-        !s   .    :m        ||
+[B] |d        :-        !d   .    :d        ||
+
+[1] mo@2_               njy\ ~    (Dia e)_  @@
+[2] o@2_                ta\  ~    Dia       @@
+[3] ha@2_              ntra,\~    I_        @@
+
+--
+
+[S] |d        :-   .d   !d        :r        ||
+[A] |l-1      :-   .l-1 !d        :t-1      ||
+[T] |l        :-   .l-1 !si       :si       ||
+[B] |f        :-   .f   !f        :f        ||
+
+[1] o@2            a_   ni_       la_       @@
+[2] vo@2_          a_   ve_       la_       @@
+[3] zay@2          a_   nja_      ra_       @@
+
+--
+
+[S] |m        :-        !-        :`m  .f`  ||
+[A] |d        :-        !-        :`d  .t-1`||
+[T] |s        :-        !-        :s        ||
+[B] |d        :-        !-        :d   .r   ||
+
+[1] nao,@3\                       Ka        @@
+[2] ny,@3\                        Sa_       @@
+[3] nao!@3\                       Je_       @@
+
+--
+
+[S] |s        :s        !l        :-   .s   ||
+[A] |d        :d        !d        :-   .d   ||
+[T] |s        :s        !f        :-   .s   ||
+[B] |m        :m        !f        :-   .m   ||
+
+[1] to_       nga       mba@2          ha_  @@
+[2] kai_      za_       n’ny@2         mpa_ @@
+[3] so_       sy        be@2           fi_  @@
+
+--
+
+[$] barline={double}
+
+[S] |s        :-        !f        :-        ||
+[A] |d        :-        !t-1      :-        ||
+[T] |s        :-        !s        :-        ||
+[B] |m        :-        !r        :-        ||
+
+[1] mo@2_               njy@2\              @@
+[2] no@2_               ta@2\               @@
+[3] a@2_                ntra@2\             @@
+
+--
+
+[S] |m        :m        !r        :-   .d   ||
+[A] |d        :d        !t-1      :-   .s-1 ||
+[T] |s        :s        !f        :-   .m   ||
+[B] |d        :d        !s-1      :-   .d-1 ||
+
+[1] Sy        hi_       to@2_      (ndra a)_@@
+[2] No        a_        na@2_          ra_  @@
+[3] No        Mpa_      mo@2_          nji_ @@
+
+--
+
+[S] |d        :-        !-        ||
+[A] |s-1      :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d-1      :-        !-        ||
+
+[1] nao.@3
+[2] ny.@3
+[3] nao.@3

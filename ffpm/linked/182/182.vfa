@@ -1,0 +1,136 @@
+[#] title="NY PENTEKOSTA TONGA IZAO"
+[#] author={"T h. Kingo, 1634 - 1703","Nad. C. Borchgrevink, 1841 - 1919"}
+[#] composer="Dr. Martin Luther, 1483 - 1546"
+[#] meter="L.M"
+[#] language="mg"
+[#] verses={7}
+
+[$] key={C} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :d+1      |t        :l        !t        :s        ||
+[A] :m        |r        :r        !r        :m        ||
+[T] :s        |s        :l        !s        :t        ||
+[B] :d        |s        :fi       !s        :s        ||
+
+[1] Ny        Pe_       nte_      ko_       sta       @@
+[2] A_        mpi_      se_       hoy,      Fa_       @@
+[3] Dia       mba       ta_       ri_       ho_       @@
+[4] Fa        Hi_       a_        nao,      Fa_       @@
+[5] Ny        ha_       zo-_      fi_       ja_       @@
+[6] Mba       a_        se_       hoy       ho        @@
+[7] O,        ry        Fa_       na_       hy        @@
+
+--
+
+[$] touches={fermata:2} | barline={double:2.5}
+
+[S] |l        :t        !d+1 .    :d+1      ||
+[A] |f        :f        !m   .    :f        ||
+[T] |d+1      :r+1      !d+1 .    :l        ||
+[B] |f        :r        !l   .    :f        ||
+
+[1] to_       (nga i)_  zao&scl\~ Fa_       @@
+[2] na_       hy        ô\   ~    Fa        @@
+[3] nao       ny        fo\  ~    To_       @@
+[4] na_       hy        ô!\  ~    Ha_       @@
+[5] li_       a_        na,\ ~    A_        @@
+[6] fa_       nta_      tra\ ~    Ny        @@
+[7] Ma_       si_    (na ô!)\~    A_        @@
+
+--
+
+[S] |d+1      :-   .s   !s        :m        ||
+[A] |m        :-   .r   !d        :d        ||
+[T] |s        :-   .t   !d+1      :s        ||
+[B] |d        :-   .f   !m        :d        ||
+
+[1] na@2_          hy   ô,        ny        @@
+[2] Je@2_          so   no        fia_      @@
+[3] ha@2_          no   ny        fa_       @@
+[4] no@2_          va   ny        fa_       @@
+[5] nja@2_         ra   hi_       ve_       @@
+[6] so@2_          a    tsy       ho        @@
+[7] mpa@2_         he_  re_       zo_       @@
+
+--
+
+[$] touches={fermata:2}
+
+[S] |s        :f        !m        :m        ||
+[A] |r        :r        !di       :di       ||
+[T] |t        :l        !l        :l        ||
+[B] |s-1      :r        !l-1      :l-1      ||
+
+[1] ji_       ro_       nao\      Ve_       @@
+[2] i_        na_       ko,\      Ka        @@
+[3] na_       hi_       ko&scl\   A_        @@
+[4] na_       hi_       ko,\      Ka        @@
+[5] sa_       ra_       na,\      Fa        @@
+[6] ta_       pi_       tra,\     Ny        @@
+[7] nao       ny        fo,\      Ka        @@
+
+--
+
+[S] |l        :l        !s        :t        ||
+[A] |r        :f        !s        :s        ||
+[T] |l        :f        !r+1      :r+1      ||
+[B] |f        :r        !t-1      :s-1      ||
+
+[1] lo_       my        ao        a_        @@
+[2] I_        zy        di_       a         @@
+[3] mpi_      o         ny        fi_       @@
+[4] rai_      so        sy        di_       @@
+[5] Hi_       a_        nao,      ry        @@
+[6] sa_       tro-_     bo_       ni_       @@
+[7] ha_       za_       vao       ny        @@
+
+--
+
+[$] touches={fermata:2} | barline={double:2.5}
+
+[S] |d+1      :l        !s   .    :d+1      ||
+[A] |s        :fi       !s   .    :s        ||
+[T] |d+1      :d+1      !t   .    :d+1      ||
+[B] |l-1      :r        !s   .    :m        ||
+
+[1] na_       ti_       ko\  ~    Ha_       @@
+[2] là_       la_       na\  ~    Ho        @@
+[3] no_       a_        ko\  ~    Ha_       @@
+[4] o_        vi_       nao\ ~    Ny        @@
+[5] He_       ri_       ko,\ ~    Mba       @@
+[6] na_       hi_       tra\ ~    Ho_       @@
+[7] la_       la_       ko,\ ~    Ra_       @@
+
+--
+
+[S] |t        :-   .l   !s        :l        ||
+[A] |f        :-   .f   !f        :m        ||
+[T] |r+1      :-   .r+1 !r+1      :d+1      ||
+[B] |r        :-   .d   !t-1      :d        ||
+
+[1] ha@2_          fa_  nta_      ra_       @@
+[2] a@2_           mi_  n’ny      fia_      @@
+[3] hi@2_          ta   ny        Mpa_      @@
+[4] fo@2_          ko   ho        fo_       @@
+[5] mi@2_          a_   ra_       ha        @@
+[6] me@2_          n’A_ ndri_     a_        @@
+[7] ha@2           a_   vy        ny        @@
+
+--
+
+[$] touches={fermata:2}
+
+[S] |f        :r        !d        ||
+[A] |`r  .d`  :t-1      !d        ||
+[T] |l        :`s  .f`  !m        ||
+[B] |r        :s-1      !d        ||
+
+[1] ko        ny        to.
+[2] i_        na_       na.
+[3] na_       vo_       tro.
+[4] ne_       na_       nao.
+[5] a_        mi_       ko.
+[6] ma_       ni_       tra.
+[7] ho_       dia_      ko.

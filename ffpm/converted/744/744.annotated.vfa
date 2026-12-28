@@ -1,0 +1,123 @@
+[#] title="HE! NY ANDRO MORA LASA"
+[#] author="O. Eilertsen, 1860 - 1894"
+[#] composer="(Bokin-kiran'i J.A. Freylinghausen 1670-1739)"
+[#] meter="8.7.8.7.D"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |d        :r        !m        :r        ||
+[A] |d        :t-1      !d        :r        ||
+[T] |m        :s        !s        :s        ||
+[B] |d        :s-1      !d        :t-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |m        :fi       !s        :s        ||
+[A] |d        :d        !d        :t-1      ||
+[T] |d        :r        !r        :r        ||
+[B] |l-1      :l-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d+1      :-   .d+1 !t        :t        ||
+[A] |d        :-   .r   !r        :m        ||
+[T] |s        :-   .l   !s        :s        ||
+[B] |m        :-   .fi  !s        :m        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] jump={DC:3}
+
+[S] |l        :l        !s        :-        ||
+[A] |m        :r   .d   !t-1      :-        ||
+[T] |s        :fi       !s        :-        ||
+[B] |d        :r        !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |d+1      :s        !l        :l        ||
+[A] |d        :d        !d        :r        ||
+[T] |s        :s        !f        :f        ||
+[B] |m        :m        !f        :r        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :f        !m        :d        ||
+[A] |r        :t-1      !d        :d        ||
+[T] |s        :s        !s        :m        ||
+[B] |t-1      :s-1      !d        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :f        !s        :s        ||
+[A] |d        :r        !r        :d        ||
+[T] |s        :l        !s        :m        ||
+[B] |d        :d        !t-1      :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |f        :m        !r        :-        ||
+[A] |`l-1.t-1`:d        !t-1      :-        ||
+[T] |f        :s        !s        :-        ||
+[B] |r        :d        !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |s        :s        !f        :m        ||
+[A] |t-1      :d        !t-1      :d        ||
+[T] |s        :s        !s        :s        ||
+[B] |m        :m        !r        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |f        :s        !m        :d        ||
+[A] |d        :r        !d        :d        ||
+[T] |l        :s        !s        :s        ||
+[B] |d        :t-1      !d        :m        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r        :m        !f        :m        ||
+[A] |d        :d        !t-1      :d        ||
+[T] |l        :s        !f        :s        ||
+[B] |f        :m        !r        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r        :r        !d        :-        ||
+[A] |d        :t-1      !d        :-        ||
+[T] |l        :`s  .f`  !m        :-        ||
+[B] |f-1      :s-1      !d        :-        ||
+
+;; @slots pattern="$$$+"

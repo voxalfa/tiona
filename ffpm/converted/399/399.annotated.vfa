@@ -1,0 +1,159 @@
+[#] title="NY SENTO AJANONY"
+[#] author="Andriamampihantona 1868 - 1928"
+[#] composer="C. Urban 1790 - 1845"
+[#] meter="7.6.7.6.7.6.7.5"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :m        |m        :m        !r        :-   .r   ||
+[A] :d        |d        :d        !t-1      :-   .t-1 ||
+[T] :s        |s        :s        !f        :-   .f   ||
+[B] :d        |d        :d        !s-1      :-   .s-1 ||
+
+;; @slots pattern="$$$$+$"
+
+--
+
+[$] barline={double:2.5}
+
+[S] |d        :-        !d   .    :d        ||
+[A] |l-1      :-        !l-1 .    :d        ||
+[T] |m        :-        !m   .    :m        ||
+[B] |l-1      :-        !l-1 .    :l-1      ||
+
+;; @slots pattern="$+$~$"
+
+--
+
+[S] |f        :-   .f   !m        :f        ||
+[A] |d        :-   .d   !d        :d        ||
+[T] |l        :-   .l   !s        :l        ||
+[B] |f-1      :-   .f-1 !d        :f-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |r        :-        !-        :r        ||
+[A] |t-1      :-        !-        :t-1      ||
+[T] |s        :-        !-        :s        ||
+[B] |s-1      :-        !-        :f        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |s        :-   .s   !f        :f        ||
+[A] |d        :-   .d   !t-1      :t-1      ||
+[T] |s        :-   .s   !s        :s        ||
+[B] |m        :-   .m   !r        :r        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:2.5}
+
+[S] |m        :-        !r   .    :r        ||
+[A] |d        :-        !l-1 .    :l-1      ||
+[T] |s        :-        !f   .    :f        ||
+[B] |d        :-        !f-1 .    :f-1      ||
+
+;; @slots pattern="$+$~$"
+
+--
+
+[S] |d        :d        !`t-1.d`  :`r  .t-1`||
+[A] |s-1      :s-1      !s-1      :s-1      ||
+[T] |m        :m        !`r  .m`  :`f  .r`  ||
+[B] |s-1      :s-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :-        !-        :d        ||
+[A] |s-1      :-        !-        :s-1      ||
+[T] |m        :-        !-        :m        ||
+[B] |d        :-        !-        :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |d        :-   .d   !d        :r        ||
+[A] |l-1      :-   .l-1 !d        :t-1      ||
+[T] |l        :-   .l   !si       :si       ||
+[B] |f        :-   .f   !f        :f        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:2.5}
+
+[S] |m        :-        !m   .    :d        ||
+[A] |d        :-        !d   .    :s-1      ||
+[T] |s        :-        !s   .    :m        ||
+[B] |d        :-        !d   .    :d        ||
+
+;; @slots pattern="$+$~$"
+
+--
+
+[S] |d        :-   .d   !d        :r        ||
+[A] |l-1      :-   .l-1 !d        :t-1      ||
+[T] |l        :-   .l-1 !si       :si       ||
+[B] |f        :-   .f   !f        :f        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |m        :-        !-        :`m  .f`  ||
+[A] |d        :-        !-        :`d  .t-1`||
+[T] |s        :-        !-        :s        ||
+[B] |d        :-        !-        :d   .r   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |s        :s        !l        :-   .s   ||
+[A] |d        :d        !d        :-   .d   ||
+[T] |s        :s        !f        :-   .s   ||
+[B] |m        :m        !f        :-   .m   ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :-        !f        :-        ||
+[A] |d        :-        !t-1      :-        ||
+[T] |s        :-        !s        :-        ||
+[B] |m        :-        !r        :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |m        :m        !r        :-   .d   ||
+[A] |d        :d        !t-1      :-   .s-1 ||
+[T] |s        :s        !f        :-   .m   ||
+[B] |d        :d        !s-1      :-   .d-1 ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[S] |d        :-        !-        ||
+[A] |s-1      :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d-1      :-        !-        ||
+
+;; @slots pattern="$++"

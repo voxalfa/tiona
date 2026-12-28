@@ -1,0 +1,146 @@
+[#] title="HODY, TOMPO, IZAHAY"
+[#] author="P. Nilsen-Lund, 1842 - 1914"
+[#] composer="J.P.E. Hartmann, 1805 -1900"
+[#] meter="7.7.7.7.7.7"
+[#] language="mg"
+[#] verses={3}
+
+[$] key={G} | time={6,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] |m   :-   :m   !s   :-   :l   ||
+[A] |d   :-   :d   !d   :-   :d   ||
+[T] |m   :-   :m   !m   :-   :f   ||
+[B] |d   :-   :l-1 !s-1 :-   :f-1 ||
+
+[1] Ho@2_     dy   To@2_     mpo, @@
+[2] Ma@2_     ro_  be@2      ny   @@
+[3] E@2_      fa   re@2_     nay  @@
+
+--
+
+[$] barline={double}
+
+[S] |d   :-   :r   !m   :-   :-   ||
+[A] |d   :-   :s-1 !s-1 :-   :-   ||
+[T] |f   :-   :f   !m   :-   :-   ||
+[B] |l-1 :-   :t-1 !d   :-   :-   ||
+
+[1] i@2_      za_  hay@3\         @@
+[2] ra@2_     fi_  nay@3\         @@
+[3] ta@2_     mi_  nao@3\         @@
+
+--
+
+[S] |s   :-   :m   !`d  :t-1`:d   ||
+[A] |t-1 :-   :t-1 !l-1 :-   :s-1 ||
+[T] |r   :-   :m   !m   :-   :d   ||
+[B] |s-1 :-   :s-1 !l-1 :-   :m-1 ||
+
+[1] Mi@2_     a_   ra@2_     ha   @@
+[2] Ta-@2_    ha_  ma@2_     ndri_@@
+[3] Fa@2      a_   nay@2     ny   @@
+
+--
+
+[S] |f   :-   :m   !r   :-   :-   ||
+[A] |t-1 :-   :d   !t-1 :-   :-   ||
+[T] |s   :-   :s   !s   :-   :-   ||
+[B] |r-1 :-   :d-1 !s-1 :-   :-   ||
+
+[1] a@2_      mi_  nay,@3\        @@
+[2] ka@2      a_   nay&scl@3\     @@
+[3] la@2_     ni_  trao,@3\       @@
+
+--
+
+[S] |`t-1:d`  :r   !m   :-   :r   ||
+[A] |s-1 :-   :t-1 !d   :-   :d   ||
+[T] |r   :-   :s   !s   :-   :l   ||
+[B] |s-1 :-   :f-1 !m-1 :-   :fi-1||
+
+[1] Ka@2      ta_  hio@2     ny   @@
+[2] To@2_     mpo, mia@2_    ro_  @@
+[3] E@2_      fa   na@2_     mbo_ @@
+
+--
+
+[$] barline={double}
+
+[S] |`r  :m`  :fi  !s   :-   :-   ||
+[A] |t-1 :-   :d   !t-1 :-   :-   ||
+[T] |s   :-   :l   !s   :-   :-   ||
+[B] |s-1 :-   :r-1 !m-1 :-   :-   ||
+
+[1] te@2_     ni_  nao@3\         @@
+[2] va@2      a_   nay,@3\        @@
+[3] a@2_      ri_  nao@3\         @@
+
+--
+
+[S] |`s  :fi` :m   !r   :-   :d   ||
+[A] |r   :-   :d   !t-1 :-   :s-1 ||
+[T] |s   :-   :s   !s   :-   :d   ||
+[B] |t-1 :-   :d   !s-1 :-   :m-1 ||
+
+[1] Mba@2     ha_  mo@2_     ro_  @@
+[2] Sao@2     dia  ve@2_     ry   @@
+[3] Mba@2     ho   a@2_      n’ny @@
+
+--
+
+[S] |`t-1:d`  :l-1 !s-1 :-   :-   ||
+[A] |s-1 :-   :fi-1!s-1 :-   :-   ||
+[T] |`r  :m`  :d   !t-1 :-   :-   ||
+[B] |`r-1:d-1`:r-1 !s-1 :-   :-   ||
+
+[1] (na aim-)@2_bao_vao,@3\       @@
+[2] i@2_      za_  hay&scl@3\     @@
+[3] o@2_      lo_  nao&scl@3\     @@
+
+--
+
+[S] |r   :-   :t-1 !s-1 :-   :s-1 ||
+[A] |l-1 :-   :s-1 !s-1 :-   :s-1 ||
+[T] |r   :-   :r   !m   :-   :r   ||
+[B] |fi-1:-   :s-1 !d   :-   :t-1 ||
+
+[1] Sao@2     mi_  vo@2_     ry   @@
+[2] Mi@2_     to_  e@2_      ra   @@
+[3] Ka@2      ta_  ri@2_     ho,  @@
+
+--
+
+[$] barline={double}
+
+[S] |f   :-   :m   !r   :-   :-   ||
+[A] |d   :-   :d   !t-1 :-   :-   ||
+[T] |`d  :l`  :s   !s   :-   :-   ||
+[B] |l-1 :-   :s-1 !f-1 :-   :-   ||
+
+[1] fo@2_     a_   na@3\          @@
+[2] a@2_      mi_  nay@3\         @@
+[3] To@2_     mpo  ô,@3\          @@
+
+--
+
+[S] |`s  :f`  :m   !`r  :m`  :f   ||
+[A] |`d  :t-1`:d   !`l-1:di` :r-1 ||
+[T] |s   :-   :s   !`l  :s`  :f   ||
+[B] |`m-1:r-1`:d-1 !`f-1:m-1`:r-1 ||
+
+[1] I@2_      za_  ha@2_     y    @@
+[2] Ao@2      an-_ to@2_     ka_  @@
+[3] Ho@2_     dy   ao@2      ny   @@
+
+--
+
+[S] |d   :-   :t-1 !d   :-   :-   ||
+[A] |s-1 :-   :s-1 !s-1 :-   :-   ||
+[T] |m   :-   :r   !m   :-   :-   ||
+[B] |s-1 :-   :s-1 !d-1 :-   :-   ||
+
+[1] mpia@2_   ngo_ na.@3
+[2] ntra@2_   no_  nay.@3
+[3] Za@2_     na_  kao!@3

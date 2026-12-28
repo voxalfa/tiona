@@ -1,0 +1,194 @@
+[#] title="JEHOVAH, RAY MAHARI-PO."
+[#] author="J.A. Houlder, 1844 - 1932"
+[#] composer="H.C. Zeuner, 1795 - 1857"
+[#] meter="L.M"
+[#] language="mg"
+[#] verses={7}
+
+[$] key={C} | time={2,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :s        |l   .t   :d+1 .l   ||
+[A] :m        |f   .s   :s   .f   ||
+[T] :d+1      |d+1 .r+1 :d+1 .d+1 ||
+[B] :d        |f   .r   :m   .f   ||
+
+[1] Je_       ho_  vah, Ray  ma_  @@
+[2] I_        za_(ho i)_zay  ma_  @@
+[3] Tsy       ta_  mbo_ ko   i_   @@
+[4] He!       mi_  sy   ha_  na_  @@
+[5] Fa        Je_  so   no   A_   @@
+[6] Tsi_      njo_ vy   re   ny   @@
+[7] O!        mba  je_  re_  o    @@
+
+--
+
+[S] |s        :f        ||
+[A] |m        :r        ||
+[T] |d+1      :t        ||
+[B] |s        :s-1      ||
+
+[1] ha_       ri-_      @@
+[2] nga_      ta_       @@
+[3] sai_      na        @@
+[4] to_       na_       @@
+[5] na_       ra_       @@
+[6] za_       na_       @@
+[7] ka        ia_       @@
+
+--
+
+[$] touches={fermata:0} | barline={double:0}
+
+[S] |m        :m+1      ||
+[A] |d        :s        ||
+[T] |s        :d+1      ||
+[B] |d        :d+1      ||
+
+[1] po,\      I_        @@
+[2] ka\       Tsy       @@
+[3] re\       Ny        @@
+[4] ko\       A_        @@
+[5] na\       I_        @@
+[6] kao\      Mi_       @@
+[7] ntrao\    I_        @@
+
+--
+
+[S] |r+1 .t   :d+1 .r+1 ||
+[A] |s   .s   :fi  .s   ||
+[T] |r+1 .r+1 :r+1 .r+1 ||
+[B] |t   .s   :l   .t   ||
+
+[1] zay  tia  sy   ma_  @@
+[2] a_   zo   ha_  ma_  @@
+[3] fa_  ho_  ta_  ko   @@
+[4] nao, Mpa_ndray mpi_ @@
+[5] (zay e)_nti_ko ma_  @@
+[6] ve_  ri_(na A)_mi_  @@
+[7] za_  ho   mia_ ndra_@@
+
+--
+
+[S] |d+1      :l        ||
+[A] |l        :fi       ||
+[T] |m+1      :r+1      ||
+[B] |l        :r        ||
+
+[1] mi_       ndra      @@
+[2] ri_       ni_       @@
+[3] ma_       ro_       @@
+[4] be_       ba_       @@
+[5] nga_      ta_       @@
+[6] nao       i_        @@
+[7] ndra      A_        @@
+
+--
+
+[S] |t        :-   .t   ||
+[A] |s        :-   .s   ||
+[T] |r+1      :-   .r+1 ||
+[B] |s        :-   .s   ||
+
+[1] fo@2\          O,   @@
+[2] na&scl@2\      I_   @@
+[3] be,@2\         Ka   @@
+[4] ka:@2\         I_   @@
+[5] ka@2\          Ny   @@
+[6] zao@2\         Fa   @@
+[7] nao&scl@2\     Ny   @@
+
+--
+
+[S] |d+1      :l        ||
+[A] |m        :f        ||
+[T] |d+1      :d+1      ||
+[B] |l        :f        ||
+
+[1] mi_       hai_      @@
+[2] ndri_     sy!       @@
+[3] be        to_       @@
+[4] za_       ho        @@
+[5] ha_       me_       @@
+[6] mi_       ta_       @@
+[7] he_       lo_       @@
+
+--
+
+[S] |s   .m   :f   .s   ||
+[A] |m   .d   :r   .m   ||
+[T] |d+1 .d+1 :d+1 .d+1 ||
+[B] |d   .d   :d   .d   ||
+
+[1] noa  ny   ha_  ta_  @@
+[2] be   ny   tsi_ ni_  @@
+[3] koa  ny   ta_  ho_  @@
+[4] di_  so   fa_  tra_ @@
+[5] la_  nao  he_  lo_  @@
+[6] rai_ na   A_   mi_  @@
+[7] ko   vo_  no_  i_   @@
+
+--
+
+[$] touches={fermata:0} | barline={double:0}
+
+[S] |l        :r+1      ||
+[A] |f        :l        ||
+[T] |d+1      :f+1      ||
+[B] |f        :r        ||
+
+[1] ko:\      Mba       @@
+[2] ko&scl\   Mba       @@
+[3] tro&scl\  Mba       @@
+[4] tra&scl\  Mba       @@
+[5] ka:\      Mba       @@
+[6] nao:\     Mba       @@
+[7] nao,\     Fa        @@
+
+--
+
+[S] |t   .t   :d+1 .l   ||
+[A] |s   .s   :s   .f   ||
+[T] |r+1 .r+1 :d+1 .d+1 ||
+[B] |s   .f   :m   .f   ||
+
+[1] ma_  mi_  ndrà fo   @@
+[2] ma_  mi_  ndrà fo   @@
+[3] ma_  mi_  ndrà fo   @@
+[4] ma_  mi_  ndrà fo   @@
+[5] ma_  mi_  ndrà fo   @@
+[6] ma_  mi_  ndrà fo   @@
+[7] ma_  mpi_ sa_  ra_  @@
+
+--
+
+[S] |s        :s        ||
+[A] |m        :r        ||
+[T] |d+1      :t        ||
+[B] |s        :s-1      ||
+
+[1] a_        mi_       @@
+[2] a_        mi_       @@
+[3] a_        mi_       @@
+[4] a_        mi_       @@
+[5] a_        mi_       @@
+[6] a_        mi_       @@
+[7] (ka A)_   mi_       @@
+
+--
+
+[$] touches={fermata:0}
+
+[S] |s        ||
+[A] |m        ||
+[T] |d+1      ||
+[B] |d        ||
+
+[1] ko!
+[2] ko!
+[3] ko!
+[4] ko!
+[5] ko!
+[6] ko!
+[7] nao.

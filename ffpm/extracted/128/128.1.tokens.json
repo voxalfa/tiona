@@ -1,0 +1,820 @@
+{
+  "verses": [
+    {
+      "tokens": [
+        {
+          "parts": [
+            "E"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "fa"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "ve"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "lo"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "na"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "ny"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "To"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "mpo"
+          ],
+          "operator": "newline"
+        },
+        {
+          "parts": [
+            "Fa"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "ni"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "tsa"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "nga"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "na"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "to"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "koa;"
+          ],
+          "operator": "newline"
+        },
+        {
+          "parts": [
+            "Re"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "si"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ny"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "ny"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "fa"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ha"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "va"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "lo"
+          ],
+          "operator": "newline"
+        },
+        {
+          "parts": [
+            "I"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "lay"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "mpi"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ha"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "za",
+            "ai"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "na"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "soa;"
+          ],
+          "operator": "newline"
+        },
+        {
+          "parts": [
+            "Ve"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "lo"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "na"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "ny"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "To"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "mpo"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "nao,"
+          ],
+          "operator": "newline"
+        },
+        {
+          "parts": [
+            "Re"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "si"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ny"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "ny"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "ra"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "fi"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "nao."
+          ],
+          "operator": null
+        }
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "parts": [
+            "Ma"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "to"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ki"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "a,"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "ry"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "mpa"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "no"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ta,"
+          ],
+          "operator": "newline"
+        },
+        {
+          "parts": [
+            "A"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "n’i"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "Je"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "so"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "A"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "vo"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "trao,"
+          ],
+          "operator": "newline"
+        },
+        {
+          "parts": [
+            "Fa"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "ny"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "o"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ta"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "na"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ha"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "di"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "so"
+          ],
+          "operator": "newline"
+        },
+        {
+          "parts": [
+            "A"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "fa"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ka"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "to"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ko"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "a",
+            "i"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "zao;"
+          ],
+          "operator": "newline"
+        },
+        {
+          "parts": [
+            "Ve"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "lo"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "na"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "ny"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "To"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "mpo"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "nao,"
+          ],
+          "operator": "newline"
+        },
+        {
+          "parts": [
+            "A"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "fa"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ny"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "ny"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "he"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "lo"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "kao."
+          ],
+          "operator": null
+        }
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "parts": [
+            "E"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ny,"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "fa"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "ni"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "tsa"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "nga"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "na",
+            "e"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "la"
+          ],
+          "operator": "newline"
+        },
+        {
+          "parts": [
+            "Je"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "so"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "Kri"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "sty"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "To"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "mpo"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "nao,"
+          ],
+          "operator": "newline"
+        },
+        {
+          "parts": [
+            "Ka"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "ma"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "mo"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ha"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "va"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "va"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ha"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "dy"
+          ],
+          "operator": "newline"
+        },
+        {
+          "parts": [
+            "A"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ny"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "mba"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "hi"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "di"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ra"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "nao,"
+          ],
+          "operator": "newline"
+        },
+        {
+          "parts": [
+            "Ve"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "lo"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "na"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "ny"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "To"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "mpo"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "nao,"
+          ],
+          "operator": "newline"
+        },
+        {
+          "parts": [
+            "Ka"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "e"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "fa"
+          ],
+          "operator": "space"
+        },
+        {
+          "parts": [
+            "nia"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "lo"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "ha",
+            "a"
+          ],
+          "operator": "concat"
+        },
+        {
+          "parts": [
+            "nao."
+          ],
+          "operator": null
+        }
+      ]
+    }
+  ],
+  "meter": [
+    8,
+    7,
+    8,
+    7,
+    7,
+    7
+  ]
+}

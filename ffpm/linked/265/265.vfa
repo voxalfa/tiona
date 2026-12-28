@@ -1,0 +1,124 @@
+[#] title="NY FITIAVANAO NO MAHAGAGA ANAY"
+[#] author="R. Baron, 1847 - 1907"
+[#] composer="(Day's Psalter,  - 1563)"
+[#] meter="S.M"
+[#] language="mg"
+[#] verses={6}
+
+[$] key={Ab} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s-1 |d   :m   !r   :r   ||
+[A] :s-1 |l-1 :d   !d   :t-1 ||
+[T] :m   |m   :s   !l   :s   ||
+[B] :d   |l-1 :m-1 !f-1 :s-1 ||
+
+[1] Ny   fi_  ti_  a_   va_  @@
+[2] Ha_  na_  vo_  (tra ai)_(na a)_@@
+[3] Ny   mo_  fo   sy   di_  @@
+[4] A_   vi_  a,   Je_  so   @@
+[5] Ma_  mpa_ ne_  ke   a_   @@
+[6] Mo_  ne_  na   a_   mi_  @@
+
+--
+
+[$] barline={double:2}
+
+[S] |m   :-   !-   :s   ||
+[A] |d   :-   !-   :t-1 ||
+[T] |s   :-   !-   :m   ||
+[B] |d-1 :-   !-   :m-1 ||
+
+[1] nao@3\         No   @@
+[2] nay@3\         No   @@
+[3] vay,@3\        I_   @@
+[4] ô!@3\          A_   @@
+[5] nay@3\         Ha_  @@
+[6] nay,@3\        Ry   @@
+
+--
+
+[S] |f   :m   !r   :r   ||
+[A] |l-1 :s-1 !s-1 :s-1 ||
+[T] |d   :d   !d   :t-1 ||
+[B] |f-1 :d-1 !s-1 :s-1 ||
+
+[1] ma_  ha_  ga_(ga a)_@@
+[2] ni_  ja_  li_  a_   @@
+[3] zay  ha_  ni_  (nay i)_@@
+[4] (via a)_nke_hi_tri_ @@
+[5] nao  ny   si_  tra_ @@
+[6] To_  mpo  be   fi_  @@
+
+--
+
+[S] |d   :-   !-   :d   ||
+[A] |m-1 :-   !-   :l-1 ||
+[T] |d   :-   !-   :m   ||
+[B] |d-1 :-   !-   :l-1 ||
+
+[1] nay,@3\        Ry   @@
+[2] nao,@3\        Ka   @@
+[3] zao,@3\        Dia  @@
+[4] o,@3\          Ka   @@
+[5] kao,@3\        Ka   @@
+[6] tia!@3\      (Ka a)_@@
+
+--
+
+[S] |t-1 :l-1 !s-1 :d   ||
+[A] |s-1 :f-1 !m-1 :s-1 ||
+[T] |m   :d   !d   :d   ||
+[B] |m-1 :f-1 !d-1 :m-1 ||
+
+[1] Za_  na_  k’A_ndria_@@
+[2] fa_  mo_  nje_ na   @@
+[3] ma_  mpi_ se_  ho   @@
+[4] ny   fa_  na_  hi_  @@
+[5] a_   o_   ka   tsy  @@
+[6] (za i)_lao_za_ nao  @@
+
+--
+
+[$] barline={double:2}
+
+[S] |d   :r   !m   :m   ||
+[A] |m-1 :l-1 !si-1:s-1 ||
+[T] |d   :l-1 !t-1 :d   ||
+[B] |l-1 :f-1 !m-1 :m-1 ||
+
+[1] ma_  ni_  (tra ô!)\Ry @@
+[2] le_  hi_  be\  No   @@
+[3] a_   mi_  nay\ Ny   @@
+[4] nay  sa_  sao\ Ho   @@
+[5] ho   tia_ nay\ I_   @@
+[6] i_   za_  hay\ Ma_  @@
+
+--
+
+[S] |r   :d   !d   :t-1 ||
+[A] |l-1 :s-1 !s-1 :s-1 ||
+[T] |f   :m   !r   :r   ||
+[B] |f-1 :d-1 !s-1 :s-1 ||
+
+[1] Je_  so   To_  mpo_ @@
+[2] a_   zo_  nay  i_   @@
+[3] fi_  ti_  a_   va_  @@
+[4] tsa_ ra   sy   ma_  @@
+[5] za_  y    tsy  tia_ @@
+[6] ndra_ki_  zay  do_  @@
+
+--
+
+[S] |d   :-   !-   ||
+[A] |s-1 :-   !-   ||
+[T] |m   :-   !-   ||
+[B] |d-1 :-   !-   ||
+
+[1] nay!@3
+[2] zao.@3
+[3] nao.@3
+[4] dio.@3
+[5] nao.@3
+[6] ria.@3

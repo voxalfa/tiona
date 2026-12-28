@@ -1,0 +1,159 @@
+[#] title="ARY AN-KOATRA ARY"
+[#] author={"H.W. Baker, 1821 - 1877","Nad. Rakotondranisa, 1890 - 1938"}
+[#] composer="J. Crüger, 1598 - 1662"
+[#] meter="6.6.6.6.D"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s        |l        :s        !f        :m        ||
+[A] :d        |d        :d        !d        :d        ||
+[T] :m        |f        :s        !l        :s        ||
+[B] :d        |f-1      :m-1      !f-1      :d        ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |`r       :-        !m`       :m        ||
+[A] |`d       :t-1      !d`       :d        ||
+[T] |s        :-        !-        :s        ||
+[B] |`s-1     :-        !d`       :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |d        :d        !r        :s        ||
+[A] |s-1      :d        !d        :t-1      ||
+[T] |m        :m        !s        :s        ||
+[B] |m-1      :l-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :-        !-        :s        ||
+[A] |d        :-        !-        :d        ||
+[T] |s        :-        !-        :m        ||
+[B] |d        :-        !-        :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |l        :s        !f        :m        ||
+[A] |d        :d        !d        :d        ||
+[T] |f        :s        !l        :s        ||
+[B] |f-1      :m-1      !f-1      :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |`r       :-        !m`       :m        ||
+[A] |`d       :t-1      !d`       :d        ||
+[T] |s        :-        !-        :s        ||
+[B] |`s-1     :-        !d`       :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |d        :d        !r        :s        ||
+[A] |s-1      :d        !d        :t-1      ||
+[T] |m        :m        !s        :s        ||
+[B] |m-1      :l-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :-        !-        :m        ||
+[A] |d        :-        !-        :d        ||
+[T] |s        :-        !-        :s        ||
+[B] |d        :-        !-        :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |f        :m        !r        :d        ||
+[A] |d        :d        !t-1      :l-1      ||
+[T] |f        :s        !`s  .f`  :m        ||
+[B] |l-1      :d        !s-1      :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |`t-1     :-        !d`       :m        ||
+[A] |`l-1     :si-1     !l-1`     :d        ||
+[T] |m        :-        !-        :s        ||
+[B] |`m-1     :-        !l-1`     :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |r        :r        !m        :d        ||
+[A] |t-1      :l-1      !si-1     :l-1      ||
+[T] |s        :r        !t-1      :`d  .r`  ||
+[B] |s-1      :f-1      !m-1      :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |t-1      :-        !-        :m        ||
+[A] |si-1     :-        !-        :s-1      ||
+[T] |m        :-        !-        :m        ||
+[B] |m-1      :-        !-        :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m        :r        !m        :l        ||
+[A] |d        :t-1      !d        :d        ||
+[T] |s        :s        !s        :`f  .m`  ||
+[B] |d        :s-1      !d        :f-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |`s       :-        !m`       :s        ||
+[A] |`t-1     :-        !d`       :d        ||
+[T] |`r       :s        !s`       :s        ||
+[B] |`s-1     :-        !d`       :m-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |f        :m        !r        :r        ||
+[A] |d        :d        !d        :t-1      ||
+[T] |l        :s        !s        :`s  .f`  ||
+[B] |f-1      :d        !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :-        !-        ||
+[A] |s-1      :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||
+
+;; @slots pattern="$++"

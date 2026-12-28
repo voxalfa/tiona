@@ -1,0 +1,83 @@
+[#] title="HE, VETIVETY NY ETY AN-TANY"
+[#] author={"J.F. Crewdson 1809 - 1863","Nad. Valborg Anderssen 1851 - 1935"}
+[#] composer="I.D. Sankey 1840 - 1908"
+[#] meter="11.10.11.10"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={84} | voices={S,A,T,B}
+
+---
+
+[S] !    .s-1 :m-1 .s-1 |m        :-   .m   !r   .d   :l-1 .d   ||
+[A] !    .s-1 :m-1 .s-1 |s-1      :-   .s-1 !s-1 .s-1 :f-1 .s-1 ||
+[T] !    .s-1 :m-1 .s-1 |d        :-   .d   !t-1 .d   :d   .d   ||
+[B] !    .s-1 :m-1 .s-1 |d-1      :-   .d-1 !r-1 .m-1 :f-1 .m-1 ||
+
+;; @slots pattern="~$$$$+$$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |l-1      :s-1      !    .s-1 :t-1 .r   ||
+[A] |f-1      :m-1      !    .s-1 :s-1 .s-1 ||
+[T] |d        :d        !    .t-1 :r   .f   ||
+[B] |f-1      :d-1      !    .s-1 :s-1 .s-1 ||
+
+;; @slots pattern="$$~$$$"
+
+--
+
+[S] |f        :-   .f   !f   .fi  :s   .r   ||
+[A] |t-1      :-   .l-1 !s-1 .l-1 :s-1 .t-1 ||
+[T] |r        :-   .r   !r   .r   :r   .s   ||
+[B] |s-1      :-   .l-1 !t-1 .d   :t-1 .s-1 ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |m        :-        !    .s-1 :m-1 .s-1 ||
+[A] |d        :-        !    .s-1 :m-1 .s-1 ||
+[T] |s        :-        !    .s-1 :m-1 .s-1 ||
+[B] |d        :-        !    .s-1 :m-1 .s-1 ||
+
+;; @slots pattern="$+~$$$"
+
+--
+
+[S] |m        :-   .m   !r   .d   :l-1 .d   ||
+[A] |s-1      :-   .s-1 !s-1 .s-1 :f-1 .s-1 ||
+[T] |d        :-   .d   !t-1 .d   :d   .d   ||
+[B] |d-1      :-   .d-1 !r-1 .m-1 :f-1 .m-1 ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |l-1      :s-1      !    .s-1 :d   .m   ||
+[A] |f-1      :m-1      !    .s-1 :s-1 .s-1 ||
+[T] |d        :d        !    .s-1 :m   .m   ||
+[B] |f-1      :d-1      !    .s-1 :m   .d   ||
+
+;; @slots pattern="$$~$$$"
+
+--
+
+[S] |s   .m   :d   .r   !`m  .d`  :r        ||
+[A] |s-1 .s-1 :fi-1.fi-1!s-1      :f-1      ||
+[T] |r   .d   :d   .d   !`d  .l-1`:t-1      ||
+[B] |t-1 .d   :l-1 .l-1 !s-1      :s-1      ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[S] |d        :-        !-        ||
+[A] |m-1      :-        !-        ||
+[T] |d        :-        !-        ||
+[B] |d-1      :-        !-        ||
+
+;; @slots pattern="$++"

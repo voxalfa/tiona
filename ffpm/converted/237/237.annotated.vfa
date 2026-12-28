@@ -1,0 +1,85 @@
+[#] title="RY JEHOVAH TOMPONAY! TAFAVORY"
+[#] author="J. Richardson, 1844 - 1922"
+[#] composer="J.D. Farrer, 1829 - ?"
+[#] meter="7.7.7.7"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m        :-   .r   !d        :t-1      ||
+[A] |s-1      :-   .t-1 !d        :s-1      ||
+[T] |m        :-   .f   !m        :d        ||
+[B] |d        :-   .d   !d        :m-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |t-1      :l-1      !s-1      :-        ||
+[A] |s-1      :f-1      !m-1      :-        ||
+[T] |d        :d        !d        :-        ||
+[B] |f-1      :l-1      !d        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |d        :`r  .m`  !f        :m        ||
+[A] |s-1      :s-1      !f-1      :s-1      ||
+[T] |m        :r        !d        :d        ||
+[B] |d-1      :t-1      !l-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r        :d        !r        :-        ||
+[A] |l-1      :l-1      !t-1      :-        ||
+[T] |f        :m        !s        :-        ||
+[B] |f-1      :l-1      !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |s        :-   .f   !m        :d        ||
+[A] |s-1      :-   .s-1 !s-1      :m-1      ||
+[T] |d        :-   .t-1 !d        :d        ||
+[B] |m-1      :-   .r-1 !d-1      :l-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] touches={fermata:3} | barline={double}
+
+[S] |r        :m        !f        :-        ||
+[A] |f-1      :ta-1     !l-1      :-        ||
+[T] |d        :d        !d        :-        ||
+[B] |l-1      :s-1      !f-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[$] touches={fermata:0}
+
+[S] |r        :`m  .f`  !s        :m        ||
+[A] |s-1      :s-1      !s-1      :s-1      ||
+[T] |t-1      :t-1      !d        :d        ||
+[B] |s-1      :`s-1.f-1`!m-1      :m-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |r        :r        !d        :-        ||
+[A] |l-1      :`s-1.f-1`!m-1      :-        ||
+[T] |d        :t-1      !d        :-        ||
+[B] |f-1      :s-1      !d-1      :-        ||
+
+;; @slots pattern="$$$+"

@@ -1,0 +1,141 @@
+[#] title="JESOSY KRISTY TOMPO O"
+[#] author={"C. Wesley, 1707 - 1788","Nad. O. Eilertsen, 1860 - 1894"}
+[#] composer="(Feon-kira anglais)"
+[#] meter="C.M"
+[#] language="mg"
+
+[$] key={C} | time={3,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :s   .f   |m        :-        :s        ||
+[A] :r        |d        :-        :t-1      ||
+[T] :t        |s        :-        :f        ||
+[B] :s-1      |d        :-        :r        ||
+
+;; @slots pattern="$$+$"
+
+--
+
+[S] |d+1      :-        :s        ||
+[A] |d        :-        :s        ||
+[T] |s        :-        :d+1      ||
+[B] |m        :-        :m        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`r+1     :-   .t`  :s   .f   ||
+[A] |f        :-        :`m  .r`  ||
+[T] |t        :-        :t        ||
+[B] |s        :-        :s        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |m        :-        :s        ||
+[A] |d        :-        :m        ||
+[T] |s        :-        :d+1      ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s       :d+1`     :m        ||
+[A] |d        :-        :d        ||
+[T] |s        :-        :s        ||
+[B] |m        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`r       :t`       :l        ||
+[A] |`t-1     :r`       :d        ||
+[T] |s        :-        :fi       ||
+[B] |r        :-        :r        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |s        :-        :s        ||
+[A] |t-1      :-        :s        ||
+[T] |r        :-        :s        ||
+[B] |s-1      :-        :s        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d+1      :-        :s        ||
+[A] |d        :-        :m        ||
+[T] |s        :-        :s        ||
+[B] |m        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r+1      :-        :s        ||
+[A] |f        :-        :f        ||
+[T] |s        :-        :t        ||
+[B] |t-1      :-        :r        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`m+1     :-   .r+1`:d+1 .t   ||
+[A] |m        :-        :s        ||
+[T] |s        :-        :d+1      ||
+[B] |d        :-        :m        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |l        :-        :l        ||
+[A] |f        :-        :r        ||
+[T] |d+1      :-        :t        ||
+[B] |f        :-        :f        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s       :d+1`     :m        ||
+[A] |m        :-        :d        ||
+[T] |d+1      :-        :s        ||
+[B] |d        :-        :m        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s       :f`       :r        ||
+[A] |d        :-        :t-1      ||
+[T] |l        :-        :f        ||
+[B] |r        :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] touches={fermata:1}
+
+[S] |d        :-        ||
+[A] |d        :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+;; @slots pattern="$+"

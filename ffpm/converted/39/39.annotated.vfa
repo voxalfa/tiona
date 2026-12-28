@@ -1,0 +1,159 @@
+[#] title="FAINGANA RY MPANJAKA"
+[#] author="J. Richardson, 1844 - 1922"
+[#] composer={"Congregational Churh Hymnal","C.C.H. 570 (2)"}
+[#] meter="7.6.7.6.D"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :d   |m   :s   !s   :l   ||
+[A] :s-1 |d   :d   !d   :d   ||
+[T] :m   |s   :m   !m   :f   ||
+[B] :d   |d   :d   !d   :d   ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s   :-   !m   :d   ||
+[A] |d   :-   !d   :s-1 ||
+[T] |m   :-   !s   :s   ||
+[B] |d   :-   !d   :m   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |t-1 :d   !f   :m   ||
+[A] |s-1 :d   !t-1 :d   ||
+[T] |s   :s   !s   :s   ||
+[B] |f   :m   !r   :d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r   :-   !-   :d   ||
+[A] |t-1 :-   !-   :s-1 ||
+[T] |s   :-   !-   :m   ||
+[B] |s-1 :-   !-   :d   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m   :s   !s   :l   ||
+[A] |d   :d   !d   :d   ||
+[T] |s   :m   !m   :f   ||
+[B] |d   :d   !d   :d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s   :-   !m   :r   ||
+[A] |d   :-   !d   :t-1 ||
+[T] |m   :-   !s   :s   ||
+[B] |d   :-   !d   :s-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m   :l   !s   :fi  ||
+[A] |d   :m   !r   :d   ||
+[T] |s   :d+1 !t   :l   ||
+[B] |d   :l-1 !r   :r   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s   :-   !-   :s   ||
+[A] |t-1 :-   !-   :d   ||
+[T] |s   :-   !-   :m   ||
+[B] |s-1 :-   !-   :d   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |d+1 :s   !f   :m   ||
+[A] |d   :d   !t-1 :d   ||
+[T] |m   :s   !s   :s   ||
+[B] |d   :m   !r   :d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |l   :-   !s   :t   ||
+[A] |d   :-   !d   :f   ||
+[T] |f   :-   !s   :s   ||
+[B] |f   :-   !m   :r   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d+1 :s   !f   :m   ||
+[A] |m   :m   !r   :d   ||
+[T] |s   :m   !s   :s   ||
+[B] |d   :d   !t-1 :d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r   :-   !-   :d   ||
+[A] |t-1 :-   !-   :d   ||
+[T] |s   :-   !-   :m   ||
+[B] |s-1 :-   !-   :d   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m   :s   !s   :l   ||
+[A] |d   :d   !d   :d   ||
+[T] |s   :m   !m   :f   ||
+[B] |d   :d   !d   :d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s   :-   !m   :d   ||
+[A] |d   :-   !d   :d   ||
+[T] |m   :-   !s   :s   ||
+[B] |d   :-   !d   :m   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |r   :f   !m   :r   ||
+[A] |d   :d   !d   :t-1 ||
+[T] |l   :l   !s   :f   ||
+[B] |f   :r   !s   :s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d   :-   !-   ||
+[A] |d   :-   !-   ||
+[T] |m   :-   !-   ||
+[B] |d   :-   !-   ||
+
+;; @slots pattern="$++"

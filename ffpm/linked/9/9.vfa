@@ -1,0 +1,158 @@
+[#] title="RY TOMPO ZANAHARINAY"
+[#] author="T h. Ken, 1637 - 1711"
+[#] composer={"L. Bourgeois 1510 - 1561 eo ho eo","Nad. Anglikana"}
+[#] meter="L.M"
+[#] language="mg"
+[#] verses={4}
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] !d        :-        |d        :t-1      !l-1      :s-1      ||
+[A] !s-1      :-        |s-1      :s-1      !m-1      :m-1      ||
+[T] !m        :-        |m        :r        !d        :t-1      ||
+[B] !d        :-        |d        :s-1      !l-1      :m-1      ||
+
+[1] Ry@2                To_       mpo       Za_       na_       @@
+[2] (Ny ai)@2_          zi_       (na e)_   fa        la_       @@
+[3] (Ny a)@2_           sa_       nay       ha_       tao       @@
+[4] De@2_               ra_       i_        nay       Hia_      @@
+
+--
+
+[S] |d        :-        !r        :-        ||
+[A] |m-1      :-        !s-1      :-        ||
+[T] |d        :-        !t-1      :-        ||
+[B] |l-1      :-        !s-1      :-        ||
+
+[1] ha@2_               ri@2_               @@
+[2] sa@2                i@2_                @@
+[3] a@2_                ni@2_               @@
+[4] nao,@2              ry@2                @@
+
+--
+
+[$] barline={double:1}
+
+[S] |m        :-        !m        :-        ||
+[A] |s-1      :-        !s-1      :-        ||
+[T] |d        :-        !d        :-        ||
+[B] |d-1      :-        !d-1      :-        ||
+
+[1] nay!@2\             Ma@2_               @@
+[2] zao,@2\             ma@2_               @@
+[3] o@2\                A@2_                @@
+[4] Ray!@2\             De@2_               @@
+
+--
+
+[S] |m        :m        !r        :d        ||
+[A] |s-1      :s-1      !s-1      :m-1      ||
+[T] |d        :d        !t-1      :d        ||
+[B] |m-1      :d-1      !s-1      :l-1      ||
+
+[1] na_       ti-_      tsao_     tra       @@
+[2] za_       va        no        na_       @@
+[3] tre_      ho_       nao       ka        @@
+[4] rai_      nay       Je_       so        @@
+
+--
+
+[S] |f        :-        !m        :-        ||
+[A] |l-1      :-        !s-1      :-        ||
+[T] |d        :-        !d        :-        ||
+[B] |f-1      :-        !d-1      :-        ||
+
+[1] i@2_                za@2_               @@
+[2] po@2_               sa@2_               @@
+[3] mba@2               ta@2_               @@
+[4] To@2_               mpo@2_              @@
+
+--
+
+[$] barline={double:1}
+
+[S] |r        :-        !d        :-        ||
+[A] |s-1      :-        !s-1      :-        ||
+[T] |t-1      :-        !m        :-        ||
+[B] |s-1      :-        !d        :-        ||
+
+[1] hay,@2\             F'e@2_              @@
+[2] kao&scl@2\          Le@2_               @@
+[3] hio,@2\             Ha@2_               @@
+[4] nay,@2\             De@2_               @@
+
+--
+
+[S] |r        :m        !r        :d        ||
+[A] |s-1      :s-1      !s-1      :m-1      ||
+[T] |r        :d        !t-1      :d        ||
+[B] |t-1      :d        !s-1      :l-1      ||
+
+[1] fa        no_       ve_       lo_       @@
+[2] vo_       ny        ko_       a         @@
+[3] tao       ho        vo_       ni_       @@
+[4] rai_      nay       ny        Fa_       @@
+
+--
+
+[S] |l-1      :-        !t-1      :-        ||
+[A] |f-1      :-        !f-1      :-        ||
+[T] |d        :-        !r        :-        ||
+[B] |f-1      :-        !s-1      :-        ||
+
+[1] mi@2_               na@2_               @@
+[2] (ny o)@2_           ta@2_               @@
+[3] na@2_               hi@2_               @@
+[4] na@2_               hy@2                @@
+
+--
+
+[$] barline={double:1}
+
+[S] |d        :-        !s        :-        ||
+[A] |m-1      :-        !s-1      :-        ||
+[T] |s-1      :-        !r        :-        ||
+[B] |d-1      :-        !t-1      :-        ||
+
+[1] o,@2\               Ka@2                @@
+[2] nay,@2\             Ka@2                @@
+[3] trao,@2\            Ha@2_               @@
+[4] koa,@2\             De@2_               @@
+
+--
+
+[S] |m        :d        !r        :f        ||
+[A] |s-1      :-   .fi-1!s-1      :f-1      ||
+[T] |d        :d        !t-1      :`l-1.t-1`||
+[B] |d        :l-1      !s-1      :r-1      ||
+
+[1] tra_      tr'i_     zao       ma_       @@
+[2] ha_       za_       vao       ny        @@
+[3] ndra_     sa_       nay       ny        @@
+[4] rai_      nay       fa        mpa_      @@
+
+--
+
+[S] |m        :-        !r        :-        ||
+[A] |s-1      :-        !`s-1     :f-1`     ||
+[T] |d        :-        !t-1      :-        ||
+[B] |`m-1     :f-1`     !s-1      :-        ||
+
+[1] rai@2_              (na i)@2_           @@
+[2] he@2_               vi@2_               @@
+[3] a@2_                ntra@2_             @@
+[4] ni@2_               sy@2                @@
+
+--
+
+[S] |d        :-        ||
+[A] |m-1      :-        ||
+[T] |d        :-        ||
+[B] |d-1      :-        ||
+
+[1] zao.@2
+[2] tray.@2
+[3] nao@2
+[4] soa@2

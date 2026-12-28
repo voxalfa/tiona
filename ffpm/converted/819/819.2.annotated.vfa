@@ -1,0 +1,82 @@
+[#] title="ANDRIAMANITRA TOMPO Ô !"
+[#] composer={"FizaranaII","F.A.J. Hervey"}
+[#] meter="7.7.7.7"
+[#] language="mg"
+
+[$] key={D} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :m        .m        |m            .,r   :m                  :s                  ||
+[A] :d        .d        |d            .,r   :d                  :d                  ||
+[T] :s        .s        |s            .,s   :s                  :s                  ||
+[B] :d        .d        |d            .,t-1 :d                  :m                  ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |f                  :-                  :f        .f        ||
+[A] |t-1                :-                  :t-1      .t-1      ||
+[T] |s                  :-                  :s        .s        ||
+[B] |r                  :-                  :r        .r        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |f            .,m   :f                  :l                  ||
+[A] |t-1          .,t-1 :t-1                :t-1                ||
+[T] |s            .,s   :s                  :s                  ||
+[B] |r            .,di  :r                  :f                  ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s                  :-                  :s        .s        ||
+[A] |`d                 :t-1`               :m        .m        ||
+[T] |s                  :-                  :s        .s        ||
+[B] |`m                 :r`                 :d        .d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s            .,fi  :s                  :t                  ||
+[A] |r            .,r   :r                  :r                  ||
+[T] |s            .,l   :s                  :f                  ||
+[B] |t-1          .,d   :t-1                :s-1                ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:0} | dynamics={f:1}
+
+[S] |l                  :d+1                :`t       .l`       ||
+[A] |m                  :d                  :`r       .m`       ||
+[T] |m                  :l                  :`si      .l`       ||
+[B] |d                  :l-1                :`t-1     .d`       ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |s                  :-                  :`l           .,t`  ||
+[A] |r                  :-                  :`d           .,r`  ||
+[T] |t                  :-                  :fi                 ||
+[B] |r                  :-                  :r                  ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |l                  :s                  ||
+[A] |d                  :t-1                ||
+[T] |fi                 :s                  ||
+[B] |r                  :s-1                ||
+
+;; @slots pattern="$$"

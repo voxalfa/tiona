@@ -1,0 +1,123 @@
+[#] title="HIANAO RY TOMPON'AIKO"
+[#] author={"E.C. Homburg, 1905 - 1681","Nad. P. Pedersen, 1839 - 1880"}
+[#] composer="L.M. Linderman, 1812 - 1887"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Ab} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] |d        :-   .s-1 !l-1      :s-1      ||
+[A] |m-1      :-   .s-1 !f-1      :f-1      ||
+[T] |d        :-   .d   !d        :t-1      ||
+[B] |d        :-   .m-1 !f-1      :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d        :m        !s        :r        ||
+[A] |m-1      :l-1      !s-1      :s-1      ||
+[T] |d        :d        !r        :t-1      ||
+[B] |l-1      :l-1      !t-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :-   .m   !r        :s-1      ||
+[A] |s-1      :-   .fi-1!s-1      :s-1      ||
+[T] |d        :-   .l-1 !t-1      :t-1      ||
+[B] |d-1      :-   .d-1 !t        :`m-1.r-1`||
+
+;; @slots pattern="$+$$+"
+
+--
+
+[$] jump={DC:3}
+
+[S] |l-1      :t-1      !s-1      :-        ||
+[A] |s-1      :fi-1     !s-1      :-        ||
+[T] |m        :r   .d   !t-1      :-        ||
+[B] |d-1      :r-1      !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |t-1      :t-1      !s-1      :m-1      ||
+[A] |s-1      :fi-1     !m-1      :m-1      ||
+[T] |s-1      :t-1      !t-1      :t-1      ||
+[B] |m-1      :ri-1     !m-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |m        :m        !d        :l-1      ||
+[A] |m-1      :si-1     !l-1      :l-1      ||
+[T] |t-1      :t-1      !d        :m        ||
+[B] |si-1     :m-1      !l-1      :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |f        :-   .m   !f        :m        ||
+[A] |l-1      :-   .l-1 !si-1     :l-1      ||
+[T] |r        :-   .m   !r        :m        ||
+[B] |r        :-   .d   !t-1      :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |r        :d        !d        :t-1      ||
+[A] |si-1     :l-1      !l-1      :si-1     ||
+[T] |m        :m        !m        :m        ||
+[B] |t-1      :l-1      !m-1      :m-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :r        !m        :d        ||
+[A] |l-1      :s-1      !s-1      :s-1      ||
+[T] |m        :r        !d        :m        ||
+[B] |l-1      :t-1      !d        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |m        :f        !s        :-        ||
+[A] |d        :d        !ta-1     :-        ||
+[T] |s        :f        !d        :-        ||
+[B] |t        :l-1      !m-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |f        :m        !r        :d        ||
+[A] |l-1      :s-1      !f-1      :m-1      ||
+[T] |d        :d        !t-1      :d        ||
+[B] |f-1      :s-1      !si-1     :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :t-1      !d        :-        ||
+[A] |s-1      :s-1      !s-1      :-        ||
+[T] |r        :r        !m        :-        ||
+[B] |s-1      :s-1      !d-1      :-        ||
+
+;; @slots pattern="$$$+"

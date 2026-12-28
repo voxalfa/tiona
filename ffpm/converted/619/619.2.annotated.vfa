@@ -1,0 +1,197 @@
+[#] title="RY RAIKO O, TARIHO NY ZANAKAO"
+[#] author={"J.H. Hewman, 1801 - 1890","Nad. T . Rowlands, 1852 - 1924"}
+[#] composer="C.H. Purday, 1799 - 1885"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] |m   :-   !m   :m   ||
+[A] |s-1 :-   !l-1 :l-1 ||
+[T] |d   :-   !d   :d   ||
+[B] |d+1 :-   !l-1 :s-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |f   :-   !-   :m   ||
+[A] |l-1 :-   !-   :l-1 ||
+[T] |d   :-   !-   :d   ||
+[B] |f-1 :-   !-   :fi-1||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m   :r   !d   :r   ||
+[A] |s-1 :s-1 !l-1 :t-1 ||
+[T] |d   :f   !m   :r   ||
+[B] |s-1 :s-1 !l-1 :s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |m   :-   !-   :d   ||
+[A] |s-1 :-   !-   :m-1 ||
+[T] |d   :-   !-   :d   ||
+[B] |d-1 :-   !-   :l-1 ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |r   :-   !t-1 :-   ||
+[A] |l-1 :-   !s-1 :-   ||
+[T] |f   :-   !f   :-   ||
+[B] |f-1 :-   !s-1 :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[$] barline={double}
+
+[S] |d   :-   !-   :-   ||
+[A] |s-1 :-   !-   :-   ||
+[T] |m   :-   !-   :-   ||
+[B] |d   :-   !-   :-   ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |m   :-   !m   :m   ||
+[A] |s-1 :-   !si-1:l-1 ||
+[T] |d   :-   !r   :d   ||
+[B] |d   :-   !t-1 :l-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |f   :-   !-   :m   ||
+[A] |l-1 :-   !-   :s-1 ||
+[T] |d   :-   !-   :d   ||
+[B] |r-1 :-   !-   :m-1 ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m   :r   !d   :r   ||
+[A] |l-1 :f-1 !m-1 :l-1 ||
+[T] |d   :t-1 !d   :l-1 ||
+[B] |f-1 :s-1 !l-1 :f-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |m   :-   !-   :d   ||
+[A] |si-1:-   !-   :m-1 ||
+[T] |t-1 :-   !-   :d   ||
+[B] |m-1 :-   !-   :l-1 ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |r   :-   !t-1 :-   ||
+[A] |l-1 :-   !s-1 :-   ||
+[T] |f   :-   !f   :-   ||
+[B] |f-1 :-   !s-1 :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[$] barline={double}
+
+[S] |d   :-   !-   :-   ||
+[A] |s-1 :-   !-   :-   ||
+[T] |m   :-   !-   :-   ||
+[B] |d   :-   !-   :-   ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |r   :-   !r   :m   ||
+[A] |t-1 :-   !t-1 :t-1 ||
+[T] |s   :-   !f   :m   ||
+[B] |s-1 :-   !s-1 :s-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |f   :-   !-   :r   ||
+[A] |t-1 :-   !-   :t-1 ||
+[T] |r   :-   !-   :s   ||
+[B] |s-1 :-   !-   :f-1 ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |s   :f   !m   :r   ||
+[A] |d   :r   !d   :t-1 ||
+[T] |s   :l   !s   :s   ||
+[B] |m-1 :r-1 !s-1 :s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |m   :-   !-   :s   ||
+[A] |d   :-   !-   :d   ||
+[T] |s   :-   !-   :m   ||
+[B] |d   :-   !-   :d   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |l   :-   !s   :-   ||
+[A] |d   :-   !d   :-   ||
+[T] |f   :-   !s   :-   ||
+[B] |f-1 :-   !m-1 :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |f   :-   !-   :m   ||
+[A] |t-1 :-   !-   :d   ||
+[T] |s   :-   !-   :s   ||
+[B] |r-1 :-   !-   :d-1 ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |s   :f   !m   :r   ||
+[A] |d   :r   !d   :t-1 ||
+[T] |s   :l   !s   :f   ||
+[B] |m-1 :f-1 !s-1 :s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d   :-   !-   :-   ||
+[A] |s-1 :-   !-   :-   ||
+[T] |m   :-   !-   :-   ||
+[B] |d-1 :-   !-   :-   ||
+
+;; @slots pattern="$+++"

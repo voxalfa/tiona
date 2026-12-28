@@ -7,4 +7,19 @@ A collection of auto-generated [Voxalfa](https://github.com/voxalfa/voxalfa) fil
 
 ## Coverage
 
-- FFPM: 948/972 (97.53%) versions across 827 unique files.
+### FFPM
+
+- **Scores:** 948/972 (97.53%) versions; 827 unique files.
+- **Lyrics source:** [Fihirana FFPM JSON](https://github.com/Rohan29-AN/Fihirana-FFPM/blob/master/01_fihirana_ffpm.json).
+- **Token files:** 914/948 (96.41%) versions.
+  - Clean: 571
+  - With warnings: 343
+  - Metered clean: 271/614
+  - Metered lines: 14,001/15,016 (93.24%)
+  - Overflow/underflow: 640
+  - Unmapped: 375
+- **Linked:** 109/948 (11.50%) versions; 97/814 songs.
+  - Partial: 119
+  - Underfit: 374
+  - Overfit: 308
+  - Validation failed: 4

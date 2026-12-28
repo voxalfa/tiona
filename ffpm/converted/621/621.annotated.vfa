@@ -1,0 +1,159 @@
+[#] title="RY JESO BE FITIA"
+[#] author="Raoelijaona"
+[#] composer="J. Hullah, 1812 - 1882"
+[#] meter="7.6.7.6.D"
+[#] language="mg"
+
+[$] key={Db} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :m   |r   :m   !f   :l   ||
+[A] :d   |d   :d   !d   :f   ||
+[T] :s   |f   :s   !l   :t   ||
+[B] :d   |d   :d   !d   :d   ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |l   :-   !s   :d+1 ||
+[A] |f   :-   !m   :m   ||
+[T] |d+1 :-   !d+1 :l   ||
+[B] |d   :-   !d   :l   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |t   :s   !f   :l   ||
+[A] |m   :m   !f   :f   ||
+[T] |t   :t   !d+1 :t   ||
+[B] |s   :m   !r   :f   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s   :-   !-   :m   ||
+[A] |m   :-   !-   :d   ||
+[T] |d+1 :-   !-   :s   ||
+[B] |m   :-   !-   :m   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m   :r   !d   :s   ||
+[A] |t-1 :t-1 !d   :d   ||
+[T] |s   :s   !s   :s   ||
+[B] |f   :f   !m   :m   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s   :-   !f   :m   ||
+[A] |d   :-   !d   :d   ||
+[T] |l   :-   !l   :ta  ||
+[B] |r   :-   !r   :d   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m   :f   !d   :r   ||
+[A] |d   :d   !d   :d   ||
+[T] |l   :l   !l   :l   ||
+[B] |f   :f   !f   :f   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m   :-   !-   :m   ||
+[A] |t-1 :-   !-   :d   ||
+[T] |si  :-   !-   :s   ||
+[B] |m   :-   !-   :d   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m   :r   !f   :l   ||
+[A] |d   :d   !d   :f   ||
+[T] |s   :f   !l   :t   ||
+[B] |d   :d   !d   :d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |l   :-   !s   :d+1 ||
+[A] |f   :-   !m   :m   ||
+[T] |d+1 :-   !d+1 :l   ||
+[B] |d   :-   !d   :l   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |t   :s   !l   :t   ||
+[A] |m   :s   !s   :fi  ||
+[T] |t   :t   !d+1 :d+1 ||
+[B] |s   :m   !r   :r   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s   :-   !-   :s   ||
+[A] |r   :-   !-   :f   ||
+[T] |t   :-   !-   :t   ||
+[B] |s   :-   !-   :s   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m+1 :d+1 !t   :s   ||
+[A] |s   :m   !f   :f   ||
+[T] |d+1 :s   !s   :s   ||
+[B] |d   :d   !r   :r   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |d+1 :-   !d+1 :s   ||
+[A] |m   :-   !d   :m   ||
+[T] |l   :-   !m   :t-1 ||
+[B] |l-1 :-   !l-1 :m-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s   :f   !m   :r   ||
+[A] |l-1 :r   !t-1 :t-1 ||
+[T] |r   :l   !f   :f   ||
+[B] |f-1 :f-1 !s-1 :s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d   :-   !-   ||
+[A] |s-1 :-   !-   ||
+[T] |m   :-   !-   ||
+[B] |d   :-   !-   ||
+
+;; @slots pattern="$++"

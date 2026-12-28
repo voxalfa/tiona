@@ -1,0 +1,259 @@
+[#] title="ANKEHITRIO NO ISEHOANAO"
+[#] author="W. Huckett, 1862 - 1947"
+[#] composer="J. Langran, 1835 - 1909"
+[#] meter="10.10.10.10"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m        :-        !d        :r        ||
+[A] |d        :-        !d        :d        ||
+[T] |s        :-        !m        :f        ||
+[B] |d        :-        !d        :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :-        !s        :-        ||
+[A] |d        :-        !d        :-        ||
+[T] |s        :-        !s        :-        ||
+[B] |d        :-        !m-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |f        :m        !m        :r        ||
+[A] |d        :d        !d        :t-1      ||
+[T] |l        :s        !s        :f        ||
+[B] |f-1      :d        !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |d        :-        !-        :-        ||
+[T] |m        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[$] key={C}
+
+[S] |l        :-        !l        :s        ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[A] |f        :-        !r        :r        ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[T] |d+1      :-        !t        :t        ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[B] |f        :-        !f        :f        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d+1      :-        !s        :-        ||
+
+;; @slots pattern="$+$+"
+
+++
+
+[A] |s        :-        !d        :-        ||
+
+;; @slots pattern="$+$+"
+
+++
+
+[T] |d+1      :-        !d+1      :-        ||
+
+;; @slots pattern="$+$+"
+
+++
+
+[B] |m        :-        !m        :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |l        :s        !s        :f        ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[A] |d        :d        !d        :r        ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[T] |f        :s        !l        :t        ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[B] |f        :m        !r        :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+++
+
+[A] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+++
+
+[T] |d+1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+++
+
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[$] key={F} | dynamics={f:0}
+
+[S] |d        :-        !d        :d        ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[$] dynamics={f:0}
+
+[A] |d        :-        !d        :d        ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[$] dynamics={f:0}
+
+[T] |s        :-        !l        :s        ||
+[B] |m        :-        !f        :m        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |f        :-        !m        :-        ||
+
+;; @slots pattern="$+$+"
+
+++
+
+[A] |t-1      :-        !d        :-        ||
+
+;; @slots pattern="$+$+"
+
+++
+
+[T] |s        :-        !s        :-        ||
+[B] |r        :-        !d        :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |s        :-   .m   !r        :d        ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[A] |d        :-   .d   !l-1      :l-1      ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[T] |m        :-   .s   !f        :m        ||
+[B] |d        :-   .d   !f-1      :f-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |t-1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+++
+
+[A] |s-1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+++
+
+[T] |r        :-        !-        :-        ||
+[B] |s-1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |d        :-        !r        :d        ||
+[A] |s-1      :-        !s-1      :s-1      ||
+[T] |s        :-        !ta       :ta       ||
+[B] |m        :-        !m        :m        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :r        !m        :f        ||
+[A] |l-1      :t-1      !d        :d        ||
+[T] |l        :si       !s        :l        ||
+[B] |f        :f        !m        :r        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :-        !r        :-        ||
+[A] |d        :-        !t-1      :-        ||
+[T] |s        :-        !f        :-        ||
+[B] |s        :-        !s-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |d        :-        !-        :-        ||
+[T] |m        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"

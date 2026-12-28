@@ -1,0 +1,208 @@
+[#] title="HE, MIANDRANDRA ANAO."
+[#] author="L. Street, - 1892"
+[#] composer="F. Giardini, 1716 - 1796"
+[#] meter="6.6.4.6.6.6.4"
+[#] language="mg"
+[#] verses={4}
+
+[$] key={F} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |s        :m        :d        ||
+[A] |d        :t-1      :d        ||
+[T] |m        :s        :m        ||
+[B] |d-1      :m-1      :l-1      ||
+
+[1] He        mia_      ndra_     @@
+[2] Ra_       ha        ho_       @@
+[3] Mba       ma_       no_       @@
+[4] To_       ha_       no_       @@
+
+--
+
+[S] |r        :-        :t-1      ||
+[A] |l-1      :-        :s-1      ||
+[T] |f        :-        :r        ||
+[B] |f-1      :-        :s-1      ||
+
+[1] ndra@2              A_        @@
+[2] dia@2_              vi_       @@
+[3] me@2_               (za a)_   @@
+[4] (nao I)@2_          za_       @@
+
+--
+
+[$] barline={double}
+
+[S] |d        :-        :-        ||
+[A] |s-1      :-        :-        ||
+[T] |m        :-        :-        ||
+[B] |d-1      :-        :-        ||
+
+[1] nao,@3\                       @@
+[2] nay@3\                        @@
+[3] nay@3\                        @@
+[4] hay,@3\                       @@
+
+--
+
+[S] |d        :r        :m        ||
+[A] |s-1      :t-1      :d        ||
+[T] |s        :f        :s        ||
+[B] |m        :r        :d        ||
+
+[1] Je_       ho_       vah       @@
+[2] Ny        ta_       ny        @@
+[3] Ny        ha_       so_       @@
+[4] Re_       he_       fa        @@
+
+--
+
+[S] |f        :-        :m        ||
+[A] |d        :-        :d        ||
+[T] |l        :-        :s        ||
+[B] |f-1      :-        :d-1      ||
+
+[1] To@2_               mpo       @@
+[2] mai@2_              zi_       @@
+[3] a@2_                va_       @@
+[4] ta@2_               pi_       @@
+
+--
+
+[$] barline={double}
+
+[S] |r        :-        :-        ||
+[A] |d        :`t-1.l-1 :t-1`     ||
+[T] |s        :-        :-        ||
+[B] |s-1      :-        :-        ||
+
+[1] ô!@3\                         @@
+[2] na,@3\                        @@
+[3] nao,@3\                       @@
+[4] tra@3\                        @@
+
+--
+
+[S] |s        :m        :d        ||
+[A] |s-1      :s-1      :s-1      ||
+[T] |r        :d        :d        ||
+[B] |t-1      :d        :m-1      ||
+
+[1] Ny        o_        lo_       @@
+[2] Ta_       ri_       ho_       @@
+[3] Ry        To_       mpo       @@
+[4] Ny        a_        ndro_     @@
+
+--
+
+[S] |s-1      :-        :-        ||
+[A] |`m-1     :-        :r-1`     ||
+[T] |`d       :-        :t-1`     ||
+[B] |s-1      :-        :-        ||
+
+[1] nao&scl@3\                    @@
+[2] nao&scl@3\                    @@
+[3] ô!@3\                         @@
+[4] nay,@3\                       @@
+
+--
+
+[S] |r        :m        :f        ||
+[A] |t-1      :d        :d        ||
+[T] |r        :d        :r        ||
+[B] |t-1      :d        :l-1      ||
+
+[1] He_       noy       ny        @@
+[2] Fa_       fao       ry        @@
+[3] Mba       ha_       ha_       @@
+[4] Ray       ô!        mba       @@
+
+--
+
+[S] |m        :-   .r   :d        ||
+[A] |d        :-   .s-1 :s-1      ||
+[T] |m        :-   .f   :m        ||
+[B] |d        :-   .d   :d        ||
+
+[1] va@2_          va_  kay,\     @@
+[2] Je@2_          so_  sy\       @@
+[3] zo@2_          a_   nay\      @@
+[4] ha@2_          mo_  ray\      @@
+
+--
+
+[S] |r        :m        :f        ||
+[A] |t-1      :d        :d        ||
+[T] |s        :s        :l        ||
+[B] |s-1      :d        :f-1      ||
+
+[1] Vo_       noy       ny        @@
+[2] Ny        ra_       no_       @@
+[3] Ny        ha_       sa_       @@
+[4] Ny        ha_       na_       @@
+
+--
+
+[$] barline={double}
+
+[S] |m        :-   .r   :d        ||
+[A] |d        :-   .s-1 :s-1      ||
+[T] |s        :-   .f   :m        ||
+[B] |d        :-   .d-1 :d        ||
+
+[1] he@2_          lo_  kay,\     @@
+[2] ma@2_          so_  nay!\     @@
+[3] mba@2_         ra_  na\       @@
+[4] la@2_        (na a)_nay\      @@
+
+--
+
+[S] |d        :d        :d        ||
+[A] |d        :t-1      :l-1      ||
+[T] |m        :m        :f        ||
+[B] |l-1      :s-1      :f-1      ||
+
+[1] Ha_       ha_       fa_       @@
+[2] Ka        mba       e_        @@
+[3] Tsy       me_       ty        @@
+[4] Ho        a_        ny        @@
+
+--
+
+[$] barline={double}
+
+[S] |s        :-   .f   :m        ||
+[A] |d        :-   .t-1 :d        ||
+[T] |s        :-   .s   :s        ||
+[B] |m-1      :-   .r-1 :d-1      ||
+
+[1] nta@2_         ra_  nay\      @@
+[2] so@2_          ri_  nao\      @@
+[3] le@2_          vo_  na,\      @@
+[4] A@2_           mi_  nao,\     @@
+
+--
+
+[S] |r        :d        :t-1      ||
+[A] |l-1      :s-1      :s-1      ||
+[T] |f        :m        :r        ||
+[B] |f-1      :s-1      :s-1      ||
+
+[1] Fa        Za_       na_       @@
+[2] Ny        ta_       ho_       @@
+[3] An-_      da_       ni_       @@
+[4] ma_       ndra_     ki_       @@
+
+--
+
+[S] |d        :-        :-        ||
+[A] |s-1      :-        :-        ||
+[T] |m        :-        :-        ||
+[B] |d-1      :-        :-        ||
+
+[1] kao.@3
+[2] tray.@3
+[3] tra.@3
+[4] zay.@3

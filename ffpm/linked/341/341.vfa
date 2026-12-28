@@ -1,0 +1,182 @@
+[#] title="TOMPO O, AMPITANDREMO"
+[#] author={"Lina Sandell, 1832 - 1903","Nad. O. Eilertsen, 1860 - 1894","Nad. A. T hunem, 1871 - 1954"}
+[#] composer="W.B. Bradbury, 1816 - 1868"
+[#] meter="8.7.8.7.8.8.8.7"
+[#] language="mg"
+[#] verses={2}
+
+[$] key={C} | time={3,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :s   .d+1 |d+1      :t        :r   .f   ||
+[A] :m   .m   |m        :r        :t-1 .r   ||
+[T] :s   .s   |s        :s        :s   .t   ||
+[B] :d   .d   |s        :s        :s-1 .s-1 ||
+
+[1] To_  mpo  ô!        a_        mpi_ ta_  @@
+[2] Ka   re_  he_       fa        ho_  di_  @@
+
+--
+
+[$] barline={double:1}
+
+[S] |l        :s        :s   .d+1 ||
+[A] |f        :m        :m   .m   ||
+[T] |t        :d+1      :s   .s   ||
+[B] |s-1      :d        :d   .d   ||
+
+[1] ndre_     mo\       I_   zay  @@
+[2] ma_       ndry\     I_   za_  @@
+
+--
+
+[S] |t        :-   .s   :l   .t   ||
+[A] |r        :-   .s   :f   .f   ||
+[T] |s        :-   .t   :r+1 .r+1 ||
+[B] |s        :-   .s   :s-1 .s-1 ||
+
+[1] la@2_          zai_ (nao i)_za_@@
+[2] hay,@2         ry   To_  mpo_ @@
+
+--
+
+[$] jump={DC:1}
+
+[S] |d+1      :-        :d+1 .t   ||
+[A] |m        :-        :m   .s   ||
+[T] |d+1      :-        :d+1 .d+1 ||
+[B] |d        :-        :d   .m   ||
+
+[1] hay&scl@2\          Ha_  za_  @@
+[2] nay,@2\             Tsy  ho   @@
+
+--
+
+[S] |l        :-   .t   :d+1 .l   ||
+[A] |f        :-   .s   :l   .f   ||
+[T] |d+1      :-   .d+1 :d+1 .d+1 ||
+[B] |f        :-   .f   :f   .f   ||
+
+[1] vao@2          ka   mba  o_   @@
+[2] ta@2_          i_   tra, fa   @@
+
+--
+
+[$] barline={double:1}
+
+[S] |l        :s        :d+1 .t   ||
+[A] |f        :m        :m   .s   ||
+[T] |d+1      :d+1      :s   .d+1 ||
+[B] |d        :d        :d   .m   ||
+
+[1] me_       o\        He_  ry   @@
+[2] hia_      ndry\     Ny   ha_  @@
+
+--
+
+[S] |l        :-   .t   :d+1 .l   ||
+[A] |f        :-   .s   :l   .f   ||
+[T] |d+1      :-   .d+1 :d+1 .d+1 ||
+[B] |f        :-   .f   :f   .f   ||
+
+[1] ny@2           fa_  na_  hi_  @@
+[2] ndrai@2_       sa_  nao  a_   @@
+
+--
+
+[S] |l        :s        :s   .d+1 ||
+[A] |f        :m        :m   .m   ||
+[T] |d+1      :d+1      :s   .s   ||
+[B] |d        :d        :d   .d   ||
+
+[1] nay&scl\  Ka        ny   fo   @@
+[2] nay,\     Ry        Je_  so_  @@
+
+--
+
+[$] mark={S:0}
+
+[S] |m+1      :-   .r+1 :d+1 .t   ||
+[A] |s        :-   .f   :m   .s   ||
+[T] |s        :-   .t   :d+1 .d+1 ||
+[B] |d        :-   .r   :m   .m   ||
+
+[1] a@2_           mpi_ o_   no_  @@
+[2] sy@2           To_  mpo_ n’ai_@@
+
+--
+
+[$] barline={double:1}
+
+[S] |r+1      :d+1      :t   .l   ||
+[A] |f        :l        :s   .f   ||
+[T] |l        :l        :t   .d+1 ||
+[B] |f        :f        :f   .f   ||
+
+[1] ny\       Tsy       hi_  te_  @@
+[2] na,\      Hi_       a_   nao  @@
+
+--
+
+[S] |s        :-   .l   :s   .f   ||
+[A] |m        :-   .f   :m   .r   ||
+[T] |d+1      :-   .t   :t   .t   ||
+[B] |s        :-   .s   :s-1 .s-1 ||
+
+[1] bi@2_          te_(by i)_ntso_@@
+[2] no@2           a_   nte_ nai_ @@
+
+--
+
+[$] jump={DS:2.5}
+
+[S] |m        :-        :s   .d+1 ||
+[A] |d        :-        :m   .m   ||
+[T] |d+1      :-        :s   .s   ||
+[B] |d        :-        :d   .d   ||
+
+[1] ny&scl@2\           :Mba di_  @@
+[2] na,@2\              :Hi_ a_   @@
+
+--
+
+[S] |m+1      :-   .r+1 :d+1 .t   ||
+[A] |s        :-   .f   :m   .s   ||
+[T] |s        :-   .t   :d+1 .d+1 ||
+[B] |d        :-   .r   :m   .m   ||
+
+[1] o@2_           vy,  ha_  ma_  @@
+[2] nao@2          no   ha_  na_  @@
+
+--
+
+[$] barline={double:1}
+
+[S] |r+1      :d+1      :t   .l   ||
+[A] |f        :l        :s   .f   ||
+[T] |l        :l        :t   .d+1 ||
+[B] |f        :f        :f   .f   ||
+
+[1] si_       no\       I_   za_  @@
+[2] za_       va\       Ny   ho_  @@
+
+--
+
+[S] |s        :-   .d+1 :t   .r   ||
+[A] |m        :-   .m   :r   .f   ||
+[T] |d+1      :-   .s   :s   .s   ||
+[B] |s        :-   .s   :s-1 .s-1 ||
+
+[1] hay,@2         ry   To_  mpo  @@
+[2] di@2_          a_   nay  a_   @@
+
+--
+
+[S] |d+1      :-        ||
+[A] |m        :-        ||
+[T] |s        :-        ||
+[B] |d        :-        ||
+
+[1] ô!:@2
+[2] rý:@2

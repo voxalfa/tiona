@@ -1,0 +1,232 @@
+[#] title="AMENA, JESO NO MPIFEHY"
+[#] author={"N. Brorson, 1690 - 1757","Nad. I C. Borchgrevink, 1841 - 1919"}
+[#] composer="A.P. Berggreen, 1801 - 1880"
+[#] meter="8.7.8.7.7.7"
+[#] language="mg"
+[#] verses={4}
+
+[$] key={C} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |s   :-   !m   :-   ||
+[A] |m   :-   !d   :-   ||
+[T] |d+1 :-   !s   :-   ||
+[B] |d   :-   !d   :-   ||
+
+[1] A@2_      men,@2    @@
+[2] A@2_      men,@2    @@
+[3] A@2_      men,@2    @@
+[4] Ao@2_     (ka i)@2_ @@
+
+--
+
+[S] |r   :r   !m   :f   ||
+[A] |d   :t-1 !d   :r   ||
+[T] |l   :s   !s   :s   ||
+[B] |f   :f   !m   :t-1 ||
+
+[1] Je_  so   no   Mpi_ @@
+[2] Je_  so   no   Mpa_ @@
+[3] ny   fa_  na_  nte_ @@
+[4] si_  ka   hi_  hi_  @@
+
+--
+
+[$] barline={double}
+
+[S] |f   :-   !m   :    ||
+[A] |r   :-   !d   :    ||
+[T] |s   :-   !s   :    ||
+[B] |d   :-   !d   :    ||
+
+[1] fe@2_     hy\  ~    @@
+[2] nja@2_    ka,\ ~    @@
+[3] na@2_     na\  ~    @@
+[4] (ra A)@2_ men,\~    @@
+
+--
+
+[S] |d+1 :-   !t   :-   ||
+[A] |d   :-   !r   :-   ||
+[T] |s   :-   !f   :-   ||
+[B] |m   :-   !r   :-   ||
+
+[1] A@2_      men,@2    @@
+[2] A@2_      men,@2    @@
+[3] Za@2_     va@2_     @@
+[4] A@2_      men@2     @@
+
+--
+
+[S] |l   :r   !s   :f   ||
+[A] |m   :r   !r   :r   ||
+[T] |m   :f   !s   :s   ||
+[B] |d   :d   !t-1 :t-1 ||
+
+[1] ny   Fa_  na_  hi_  @@
+[2] ny   A_   na_  ra_  @@
+[3] tra  ma_  ha_  ri_  @@
+[4] ho   ma_  ndra_ki_  @@
+
+--
+
+[$] barline={double}
+
+[S] |m   :-   !-   :    ||
+[A] |d   :-   !-   :    ||
+[T] |s   :-   !-   :    ||
+[B] |d   :-   !-   :    ||
+
+[1] ny,@3\         ~    @@
+[2] ny&scl@3\      ~    @@
+[3] tra&scl@3\     ~    @@
+[4] zay!@3\        ~    @@
+
+--
+
+[S] |l   :-   !s   :-   ||
+[A] |d   :-   !d   :-   ||
+[T] |f   :-   !s   :-   ||
+[B] |f   :-   !m   :-   ||
+
+[1] A@2_      men,@2    @@
+[2] A@2_      men,@2    @@
+[3] A@2_      men@2     @@
+[4] Je@2_     so,@2     @@
+
+--
+
+[S] |f   :f   !r+1 :d+1 ||
+[A] |r   :r   !r   :r   ||
+[T] |l   :l   !s   :fi  ||
+[B] |r   :d   !t-1 :l-1 ||
+
+[1] A_   men  re   ny   @@
+[2] Je_  so   to_  nga  @@
+[3] re,  ny   fi_  fi_  @@
+[4] mba  va_  li_  o    @@
+
+--
+
+[$] barline={double}
+
+[S] |d+1 :-   !t   :    ||
+[A] |r   :-   !r   :    ||
+[T] |s   :-   !s   :    ||
+[B] |s-1 :-   !s-1 :    ||
+
+[1] te@2_     ny\  ~    @@
+[2] ma@2_     ka\  ~    @@
+[3] ndra@2_   na,\ ~    @@
+[4] A@2_      men,\~    @@
+
+--
+
+[S] |d+1 :-   !l   :-   ||
+[A] |d   :-   !m   :-   ||
+[T] |s   :-   !d+1 :-   ||
+[B] |m   :-   !d   :-   ||
+
+[1] Mba@2_    mi@2_     @@
+[2] A@2_      hy@2      @@
+[3] Ra@2_     ha@2      @@
+[4] Dia@2     ho@2      @@
+
+--
+
+[S] |s   :fi  !m   :fi  ||
+[A] |r   :r   !r   :r   ||
+[T] |t   :l   !s   :l   ||
+[B] |r   :r   !r   :r   ||
+
+[1] n’ny fa_ ndrai_sa_  @@
+[2] ho   a_   nja_ ra_  @@
+[3] ma_  (nkao an-)_da_ni_@@
+[4] fa_  ly   i_   za_  @@
+
+--
+
+[$] barline={double}
+
+[S] |s   :-   !-   :    ||
+[A] |r   :-   !-   :    ||
+[T] |t   :-   !-   :    ||
+[B] |s-1 :-   !-   :    ||
+
+[1] ny@3\          ~    @@
+[2] ny@3\          ~    @@
+[3] tra@3\         ~    @@
+[4] hay&scl@3\     ~    @@
+
+--
+
+[S] |r+1 :-   !d+1 :-   ||
+[A] |f   :-   !m   :-   ||
+[T] |s   :-   !s   :-   ||
+[B] |t-1 :-   !d   :-   ||
+
+[1] A@2_      men,@2    @@
+[2] A@2_      men,@2    @@
+[3] A@2_      men,@2    @@
+[4] A@2_      men,@2    @@
+
+--
+
+[S] |d+1 :t   !l   :s   ||
+[A] |r   :r   !r   :r   ||
+[T] |s   :s   !f   :f   ||
+[B] |s-1 :s-1 !s-1 :s-1 ||
+
+[1] ny   ba_  ti_  sa_  @@
+[2] A_   men  a_   ry   @@
+[3] ny   fia_ da_  na_  @@
+[4] no   ho   hi_  ra_  @@
+
+--
+
+[S] |d+1 :-   !-   :-   ||
+[A] |d   :-   !-   :-   ||
+[T] |m   :-   !-   :-   ||
+[B] |l-1 :-   !-   :-   ||
+
+[1] ny,@4\              @@
+[2] to@4\               @@
+[3] na,@4\              @@
+[4] nay@4\              @@
+
+--
+
+[S] |f   :-   !m   :    ||
+[A] |r   :-   !d   :    ||
+[T] |s   :-   !s   :    ||
+[B] |t-1 :-   !d   :    ||
+
+[1] A@2_      men, ~    @@
+[2] I@2_      zy,  ~    @@
+[3] A@2_      men, ~    @@
+[4] Ra@2_     ha   ~    @@
+
+--
+
+[S] |l   :f   !m   :r   ||
+[A] |d   :r   !d   :t-1 ||
+[T] |f   :l   !s   :f   ||
+[B] |f-1 :f-1 !s-1 :s-1 ||
+
+[1] ny   fia_ i_   na_  @@
+[2] I_(zay i)_no_  a_   @@
+[3] ny   fia_ i_   na_  @@
+[4] (mby A)_mi_(nao i)_za_@@
+
+--
+
+[S] |d   :-   !-   :-   ||
+[A] |d   :-   !-   :-   ||
+[T] |m   :-   !-   :-   ||
+[B] |d   :-   !-   :-   ||
+
+[1] ny.@4
+[2] ko!@4
+[3] na!@4
+[4] hay.@4

@@ -1,0 +1,133 @@
+[#] title="JESOSY NO MPIANDRY TSARA MATY TIA"
+[#] author="H. Rabeony 1860 eo ho eo - 1956"
+[#] composer="(Fihirana :\"Freylinghansen\", 1704)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={96} | voices={S,A,T,B}
+
+---
+
+[S] :m   |m   :s   !f   :m   ||
+[A] :d   |d   :d   !d   :d   ||
+[T] :s   |l   :s   !l   :s   ||
+[B] :d   |l-1 :m-1 !f-1 :d   ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |r   :-   !-   :s   ||
+[A] |t-1 :-   !-   :d   ||
+[T] |s   :-   !-   :s   ||
+[B] |s-1 :-   !-   :m-1 ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |d   :r   !m   :f   ||
+[A] |l-1 :t-1 !d   :d   ||
+[T] |m   :s   !s   :l   ||
+[B] |l-1 :s-1 !d   :f-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r   :-   !d   :m   ||
+[A] |`d  :t-1`!d   :d   ||
+[T] |s   :-   !m   :s   ||
+[B] |s-1 :-   !d-1 :d   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m   :s   !f   :m   ||
+[A] |d   :d   !d   :d   ||
+[T] |l   :s   !l   :s   ||
+[B] |l-1 :m-1 !f-1 :d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r   :-   !-   :r   ||
+[A] |t-1 :-   !-   :t-1 ||
+[T] |s   :-   !-   :s   ||
+[B] |s-1 :-   !-   :s-1 ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m   :s   !s   :fi  ||
+[A] |d   :s-1 !l-1 :l-1 ||
+[T] |s   :r   !m   :r   ||
+[B] |d   :t-1 !d   :r   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s   :-   !-   :r   ||
+[A] |t-1 :-   !-   :t-1 ||
+[T] |r   :-   !-   :s   ||
+[B] |s-1 :-   !-   :s-1 ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |f   :f   !m   :s   ||
+[A] |l-1 :t-1 !d   :d   ||
+[T] |f   :f   !s   :s   ||
+[B] |r   :r   !d   :m-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r   :-   !-   :s   ||
+[A] |t-1 :-   !-   :s-1 ||
+[T] |s   :-   !-   :r   ||
+[B] |s-1 :-   !-   :t-1 ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |d   :r   !m   :m   ||
+[A] |l-1 :t-1 !d   :d   ||
+[T] |m   :f   !s   :s   ||
+[B] |l-1 :r   !d   :d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |f   :-   !m   :m   ||
+[A] |d   :-   !d   :d   ||
+[T] |l   :-   !s   :s   ||
+[B] |f-1 :-   !d-1 :d   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |r   :m   !r   :r   ||
+[A] |t-1 :d   !d   :t-1 ||
+[T] |s   :s   !l   :s   ||
+[B] |s-1 :m-1 !f-1 :s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d   :-   !-   ||
+[A] |d   :-   !-   ||
+[T] |m   :-   !-   ||
+[B] |d   :-   !-   ||
+
+;; @slots pattern="$++"

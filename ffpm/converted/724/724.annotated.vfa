@@ -1,0 +1,155 @@
+[#] title="MPAMONJY MASOANDRONAY"
+[#] author={"J. Keble, 1792 - 1866","Nad. R.G. Hartley, 1836 - 1870"}
+[#] composer="(Fihirana Katolika, Wien, 1774)"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={F} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |d   :d   :d   ||
+[A] |s-1 :s-1 :s-1 ||
+[T] |m   :m   :m   ||
+[B] |d   :d   :d   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`d  :t-1`:d   ||
+[A] |s-1 :-   :s-1 ||
+[T] |`m  :r`  :m   ||
+[B] |d   :-   :d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`r  :m`  :r   ||
+[A] |t-1 :-   :t-1 ||
+[T] |`f  :s`  :f   ||
+[B] |s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |d   :-   :-   ||
+[A] |s-1 :-   :-   ||
+[T] |m   :-   :-   ||
+[B] |d   :-   :-   ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |m   :m   :m   ||
+[A] |d   :d   :d   ||
+[T] |s   :s   :s   ||
+[B] |d   :d   :d   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`m  :r`  :m   ||
+[A] |`d  :t-1`:d   ||
+[T] |s   :-   :s   ||
+[B] |d   :-   :d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s  :f`  :m   ||
+[A] |`d  :t-1`:d   ||
+[T] |`m  :f`  :s   ||
+[B] |`m  :r`  :d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r   :-   :-   ||
+[A] |t-1 :-   :-   ||
+[T] |s   :-   :-   ||
+[B] |s-1 :-   :-   ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |r   :r   :m   ||
+[A] |t-1 :l-1 :di  ||
+[T] |s   :l   :s   ||
+[B] |s   :f   :m   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |f   :-   :r   ||
+[A] |`r  :l-1`:t-1 ||
+[T] |f   :-   :s   ||
+[B] |r   :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m   :-   :f   ||
+[A] |d   :-   :d   ||
+[T] |s   :-   :d   ||
+[B] |d   :-   :l-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |s   :-   :-   ||
+[A] |`d  :t-1`:-   ||
+[T] |`r  :-   :m`  ||
+[B] |s-1 :-   :-   ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |l   :l   :l   ||
+[A] |l-1 :d   :d   ||
+[T] |f   :f   :f   ||
+[B] |f-1 :f-1 :f-1 ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s   :-   :m   ||
+[A] |`d  :t-1`:d   ||
+[T] |r   :-   :d   ||
+[B] |s-1 :-   :l-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`f  :m`  :r   ||
+[A] |d   :-   :t-1 ||
+[T] |`l  :s`  :f   ||
+[B] |`f-1:s-1`:s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d   :-   :-   ||
+[A] |s-1 :-   :-   ||
+[T] |m   :-   :-   ||
+[B] |d   :-   :-   ||
+
+;; @slots pattern="$++"

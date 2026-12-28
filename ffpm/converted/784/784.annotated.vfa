@@ -1,0 +1,83 @@
+[#] title="JESO BE FITIA"
+[#] author="T . Rowlands, 1852 - 1921"
+[#] composer="S. Baring- Gould, 1834 - 1924"
+[#] meter="6.5.6.5"
+[#] language="mg"
+
+[$] key={Ab} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m        :m        !f        :f        ||
+[A] |s-1      :s-1      !l-1      :d        ||
+[T] |d        :d        !d        :d        ||
+[B] |d-1      :d-1      !l-1      :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :-        !m        :-        ||
+[A] |t-1      :-        !s-1      :-        ||
+[T] |r        :-        !m        :-        ||
+[B] |s-1      :-        !d        :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |f        :f        !m        :m        ||
+[A] |l-1      :l-1      !s-1      :s-1      ||
+[T] |d        :d        !d        :d        ||
+[B] |f-1      :f-1      !d-1      :d-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r        :-        !-        :-        ||
+[A] |s-1      :-        !-        :-        ||
+[T] |t-1      :-        !-        :-        ||
+[B] |s-1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |m        :m        !r        :d        ||
+[A] |s-1      :s-1      !s-1      :s-1      ||
+[T] |t-1      :t-1      !t-1      :d        ||
+[B] |m-1      :m-1      !s-1      :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |f        :-        !m        :-        ||
+[A] |l-1      :-        !s-1      :-        ||
+[T] |d        :-        !d        :-        ||
+[B] |f-1      :-        !d-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |m        :m        !r        :r        ||
+[A] |l-1      :s-1      !l-1      :`s-1.f-1`||
+[T] |d        :d        !d        :t-1      ||
+[B] |l-1      :m-1      !f-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |m-1      :-        !-        :-        ||
+[T] |d        :-        !-        :-        ||
+[B] |d-1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"

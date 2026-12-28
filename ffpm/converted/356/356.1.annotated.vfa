@@ -1,0 +1,165 @@
+[#] title="RY MPANOTA! MIHEVERA."
+[#] author="J. Ralaikera"
+[#] composer="G.C. Stebbins 1864 - 1945"
+[#] meter="8.7.8.7.4.7"
+[#] language="mg"
+
+[$] key={F} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s            .,l   |s                  :m                  :m            .,f   ||
+[A] :m            .,f   |m                  :d                  :d            .,d   ||
+[T] :s            .,s   |s                  :s                  :s            .,l   ||
+[B] :d            .,d   |d                  :d                  :d            .,d   ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |m                  :d                  :t-1      .d        ||
+[A] |d                  :d                  :s-1      .d        ||
+[T] |s                  :s                  :s        .s        ||
+[B] |d                  :m                  :f        .m        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r                  :-        .m        :f        .s        ||
+[A] |t-1                :-        .d        :r        .t-1      ||
+[T] |s                  :-        .s        :s        .s        ||
+[B] |r                  :-        .d        :t-1      .s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |m                  :-                  :s            .,l   ||
+[A] |d                  :-                  :m            .,f   ||
+[T] |s                  :-                  :s            .,s   ||
+[B] |d                  :-                  :d            .,d   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s                  :m                  :m            .,f   ||
+[A] |m                  :d                  :d            .,d   ||
+[T] |s                  :s                  :s            .,l   ||
+[B] |d                  :d                  :d            .,d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |m                  :d                  :d        .d        ||
+[A] |d                  :s        .         :d        .ta-1     ||
+[T] |s                  :m                  :m        .m        ||
+[B] |d                  :d                  :l-1      .s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        .f        :m                  :r                  ||
+[A] |l-1      .r        :d                  :t-1                ||
+[T] |f        .l        :s                  :f                  ||
+[B] |f-1      .r-1      :s-1                :s-1                ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d                  :-                  :s            .,s   ||
+[A] |d                  :-                  :d            .,d   ||
+[T] |m                  :-                  :m            .,m   ||
+[B] |d                  :-                  :d            .,d   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |l                  :f                  :l            .,l   ||
+[A] |d                  :l-1                :d            .,d   ||
+[T] |f                  :d                  :f            .,f   ||
+[B] |f-1                :f-1                :f-1          .,l-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |s                  :m                  :s        .m        ||
+[A] |d                  :d                  :d        .d        ||
+[T] |m                  :s                  :m        .s        ||
+[B] |d                  :d                  :d        .d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r        .s        :t                  :l                  ||
+[A] |t-1      .r        :r                  :d                  ||
+[T] |s        .t        :s                  :fi                 ||
+[B] |r        .r        :r                  :r-1                ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:0}
+
+[S] |s                  :-                  :s            .,l   ||
+[A] |t-1                :-                  :d            .,d   ||
+[T] |`s                 :f`                 :m            .,f   ||
+[B] |s-1                :-                  :d            .,d   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] mark={S:0}
+
+[S] |s                  :m                  :m            .,f   ||
+[A] |d                  :d                  :d            .,d   ||
+[T] |m                  :s                  :s            .,l   ||
+[B] |d                  :d                  :d            .,d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |m                  :d                  :d        .d        ||
+[A] |d                  :s        .         :d        .ta-1     ||
+[T] |s                  :m                  :m        .m        ||
+[B] |d                  :d                  :l-1      .s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        .f        :m                  :r                  ||
+[A] |l-1      .r        :d                  :t-1                ||
+[T] |f        .l        :s                  :f                  ||
+[B] |f-1      .r-1      :s-1                :s-1                ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] jump={DS}
+
+[S] |d                  :-                  ||
+[A] |d                  :-                  ||
+[T] |m                  :-                  ||
+[B] |d                  :-                  ||
+
+;; @slots pattern="$+"

@@ -1,0 +1,193 @@
+[#] title="NY HIRAN'NY LANITRA TSARA TOKOA"
+[#] author={"Elvine Heede, 1820 - 1883","Nad. Valborg Anderssen, 1851 - 1935"}
+[#] composer="J.R. Murray, 1841 - 1905"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={6,4} | tempo={108} | voices={S,A,T,B}
+
+---
+
+[S] :d   .r   |m        :m        :m        !m        :-   .r   :d        ||
+[A] :d        |d        :d        :d        !d        :-   .d   :d        ||
+[T] :`m  .f`  |s        :s        :s        !s        :-   .f   :m        ||
+[B] :d        |d        :d        :d        !d        :-   .d   :d        ||
+
+;; @slots pattern="$$$$$+$$"
+
+--
+
+[S] |f        :f        :f        !f        :-   .m   :r        ||
+[A] |r        :r        :r        !r        :-   .d   :t-1      ||
+[T] |s        :s        :s        !s        :-   .s   :s        ||
+[B] |s-1      :s-1      :s-1      !s-1      :-   .s-1 :s-1      ||
+
+;; @slots pattern="$$$$+$$"
+
+--
+
+[S] |m        :d        :m        !s        :-   .f   :m        ||
+[A] |d        :s-1      :d        !m        :-   .r   :d        ||
+[T] |s        :m        :s        !d+1      :-   .s   :s        ||
+[B] |d        :d        :d        !d        :-   .d   :d        ||
+
+;; @slots pattern="$$$$+$$"
+
+--
+
+[S] |r        :-        :-        !-        :d   .r   ||
+[A] |t-1      :-        :-        !-        :d        ||
+[T] |s        :-        :-        !-        :`m  .f`  ||
+[B] |s-1      :-        :-        !-        :d        ||
+
+;; @slots pattern="$+++$"
+
+--
+
+[S] :m        |m        :m        :m        !-   .r   :d        ||
+[A] :d        |d        :d        :d        !-   .d   :d        ||
+[T] :s        |s        :s        :s        !-   .f   :m        ||
+[B] :d        |d        :d        :d        !-   .d   :d        ||
+
+;; @slots pattern="$$$$+$$"
+
+--
+
+[S] :f        |f        :f        :f        !-   .m   :r        ||
+[A] :r        |r        :r        :r        !-   .d   :t-1      ||
+[T] :s        |s        :s        :s        !-   .s   :s        ||
+[B] :s-1      |s-1      :s-1      :s-1      !-   .s-1 :s-1      ||
+
+;; @slots pattern="$$$$+$$"
+
+--
+
+[S] :s        |m        :d        :r        !-   .f   :l        ||
+[A] :d        |d        :ta-1     :l-1      !-   .l-1 :d        ||
+[T] :s        |s        :s        :f        !-   .f   :f        ||
+[B] :m-1      |m-1      :m-1      :f-1      !-   .f-1 :f-1      ||
+
+;; @slots pattern="$$$$+$$"
+
+--
+
+[S] :s        |-   .f   :r        :d        !-        :d        ||
+[A] :t-1      |-   .t-1 :t-1      :s-1      !-        :d        ||
+[T] :r        |-   .s   :f        :m        !-        :m        ||
+[B] :s-1      |-   .s-1 :s-1      :d        !-        :d        ||
+
+;; @slots pattern="$+$$$+$"
+
+--
+
+[S] :d+1      |-        :-        :-        !t        :l        ||
+
+;; @slots pattern="$+++$$"
+
+++
+
+[A] :d        |d        :d        :d        !d        :d        ||
+[T] :l        |l        :l        :l        !l        :f        ||
+[B] :f        |f        :f        :f        !f        :f        ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[S] :s        |-        :-        :-        !l        :m        ||
+
+;; @slots pattern="$+++$$"
+
+++
+
+[A] :`d       |m`       :r        :d        !d        :-        ||
+[T] :`m       |s`       :f        :m        !m        :-        ||
+[B] :d        |-        :d        :d        !d        :-        ||
+
+;; @slots pattern="$+$$$+"
+
+--
+
+[S] :f        |-        :-        :-        !s        :r        ||
+
+;; @slots pattern="$+++$$"
+
+++
+
+[A] :r        |r        :r        :r        !t-1      :t-1      ||
+[T] :s        |s        :s        :s        !r        :s        ||
+[B] :s-1      |s-1      :s-1      :s-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[S] :m        |-        :-        :s        !-        :d        ||
+
+;; @slots pattern="$++$+$"
+
+++
+
+[A] :d        |-        :-        :d        !-        :d        ||
+[T] :s        |-        :-        :m        !-        :m        ||
+[B] :d        |-        :-        :d        !-        :d        ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] :d+1      |-        :-        :-        !t        :l        ||
+
+;; @slots pattern="$+++$$"
+
+++
+
+[A] :d        |d        :d        :d        !d        :d        ||
+[T] :l        |l        :l        :l        !l        :f        ||
+[B] :f        |f        :f        :f        !f        :f        ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[S] :s        |-        :-        :-        !l        :m        ||
+
+;; @slots pattern="$+++$$"
+
+++
+
+[A] :`d       |m`       :r        :d        !d        :-        ||
+[T] :`m       |s`       :f        :m        !m        :-        ||
+[B] :d        |-        :d        :d        !d        :-        ||
+
+;; @slots pattern="$+$$$+"
+
+--
+
+[S] :f        |-        :-        :f        !`m       :r`       ||
+
+;; @slots pattern="$++$$+"
+
+++
+
+[A] :r        |r        :r        :r        !`d       :t-1`     ||
+[T] :s        |s        :s        :s        !`s       :f`       ||
+[B] :s-1      |s-1      :s-1      :s-1      !s-1      :-        ||
+
+;; @slots pattern="$$$$$+"
+
+--
+
+[$] touches={fermata:4}
+
+[S] :d        |-        :-        :d        !-        ||
+
+;; @slots pattern="$++$+"
+
+++
+
+[A] :s-1      |-        :-        :s-1      !-        ||
+[T] :m        |-        :-        :m        !-        ||
+[B] :d        |-        :-        :d        !-        ||
+
+;; @slots pattern="$++$+"

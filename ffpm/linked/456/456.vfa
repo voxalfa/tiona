@@ -1,0 +1,174 @@
+[#] title="HE, SAMBATRA NY NAVELANAO"
+[#] author={"Salamo faha-32","Wilberk Anderssen, 1851 - 1935"}
+[#] composer="C.E.F. Weyese, 1774 - 1842"
+[#] meter="9.8.9.8.9.8"
+[#] language="mg"
+[#] verses={5}
+
+[$] key={C} | time={4,4} | tempo={112} | voices={S,A,T,B}
+
+---
+
+[S] :d        |m        :m   .m   !s        :s        ||
+[A] :d        |d        :t-1 .d   !d        :t        ||
+[T] :m        |s        :s   .d   !r        :f        ||
+[B] :d        |d        :s-1 .l-1 !s-1      :r        ||
+
+[1] He,       sa_       mba_ tra  ny        na_       @@
+[2] Ny        fo        no_  ny   na_       mpa_      @@
+[3] Ny        o_        ta_  ko   dia       na_       @@
+[4] Je_       ho_       vah  no   fi_       a_        @@
+[5] Ry        o_        lo_  n’A_ ndri_     a_        @@
+
+--
+
+[$] barline={double:2}
+
+[S] |d+1      :l        !s        :m        ||
+[A] |d        :d        !d        :d        ||
+[T] |s        :f        !m        :s        ||
+[B] |m        :f        !d        :d        ||
+
+[1] ve_       la_       nao\      Ny        @@
+[2] gi_       ni_       ko,\      Ny        @@
+[3] mba_      ra_       ko,\      Ni_       @@
+[4] lo_       fa_       ko\       Sy        @@
+[5] ma_       ni_       tra,\     Vo_       @@
+
+--
+
+[S] |l        :s   .s   !f        :r        ||
+[A] |d        :d   .d   !d        :r        ||
+[T] |f        :f   .m   !d        :s        ||
+[B] |f-1      :s-1 .s-1 !l-1      :t-1      ||
+
+[1] he_       lo_  ny,  ry        Je_       @@
+[2] he_       ri_  ko   ni_       ha_       @@
+[3] a_        ntso ny   To_       mpo       @@
+[4] ma_       nda  mi_  a_        ro        @@
+[5] nje_      o    ny   a_        ndro      @@
+
+--
+
+[$] barline={double:2}
+
+[S] |m        :-        !r        :s        ||
+[A] |d        :-        !t-1      :r        ||
+[T] |s        :-        !s        :t        ||
+[B] |d        :-        !s-1      :s        ||
+
+[1] ho@2_               vah!\     Ny        @@
+[2] la@2_               ny&scl\   Ny        @@
+[3] a@2_                ho,\      Niai_     @@
+[4] a@2_                hy&scl\   Ny        @@
+[5] so@2_               a,\       Ny        @@
+
+--
+
+[S] |s        :s   .s   !l        :l        ||
+[A] |m        :m   .r   !d        :d        ||
+[T] |t        :d+1 .s   !s        :fi       ||
+[B] |m        :d   .t-1 !l-1      :r        ||
+
+[1] o_        ta_  ny   vo_       a_        @@
+[2] o_        ta   i_   zay       na_       @@
+[3] ky        ny   fa_  ha_       di_       @@
+[4] ra_       no,  na   di_       a         @@
+[5] o_        ta_  nao  i_        zay       @@
+
+--
+
+[S] |t        :d+1      !r+1      :r+1      ||
+[A] |t-1      :s        !s        :fi       ||
+[T] |s        :s        !t        :l        ||
+[B] |s-1      :m        !r        :d        ||
+
+[1] sa_       ro_       nao,\     Ka        @@
+[2] fe_       ni_       ko\       No        @@
+[3] so_       a_        ko,\      Ni_       @@
+[4] to_       ndra_     ka,\      Dia       @@
+[5] mia_      fi_       na,\      I_        @@
+
+--
+
+[S] |s        :s   .s   !t        :d+1      ||
+[A] |s        :s   .m   !s        :s        ||
+[T] |r+1      :t   .d+1 !r+1      :d+1      ||
+[B] |t-1      :m   .d   !t-1      :l-1      ||
+
+[1] tsy       mba  i_   sai_      na        @@
+[2] dia       na_  ha_  to_       (nga i)_  @@
+[3] va_       lo   sy   ni_       ta_       @@
+[4] tsy       ha_  ha_  tra_      tra       @@
+[5] tso_      ri_  nao  a_        vo_       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |l        :-        !s        :s        ||
+[A] |`s       :fi`      !s        :r        ||
+[T] |d+1      :-        !t        :s        ||
+[B] |r        :-        !s-1      :t-1      ||
+
+[1] ko@2_               a&scl\    He,       @@
+[2] za@2_               ny,\      Ka        @@
+[3] la@2_               ho,\      Ka        @@
+[4] a@2_                hy&scl\   Ny        @@
+[5] ko@2_               a&scl\    Ra_       @@
+
+--
+
+[$] touches={fermata:2}
+
+[S] |m        :m   .m   !f        :s        ||
+[A] |r        :d   .d   !d        :d        ||
+[T] |s        :s   .s   !s        :f        ||
+[B] |d        :d   .ta-1!l-1      :s-1      ||
+
+[1] sa_       mba_ tra  ny        ma_       @@
+[2] ke_       tra_ ka   ny        fa_       @@
+[3] di_       a    no_  me_       ny        @@
+[4] ho_       bi_  n’ny a_        fa-_      @@
+[5] ha        mi_(ta i)_(lay o)_  ny        @@
+
+--
+
+[$] barline={double:2}
+
+[S] |l        :l        !s        :s        ||
+[A] |d        :d        !d        :r        ||
+[T] |f        :f        !m        :s        ||
+[B] |f-1      :l-1      !d        :t-1      ||
+
+[1] hi_       tsy       fo,\      Fa        @@
+[2] na_       hi_       ko,\      Ni_       @@
+[3] i_        ndra_     fo,\      Mba       @@
+[4] ke_       lo_       ka\       No        @@
+[5] mai_      zi_       na,\      Dia       @@
+
+--
+
+[S] |d+1      :d+1 .d+1 !t        :d+1      ||
+[A] |m        :m   .m   !r        :s        ||
+[T] |l        :d+1 .d+1 !s        :s        ||
+[B] |l-1      :l   .s   !f        :m        ||
+
+[1] a_        zy   ny   lo_       va_       @@
+[2] se_       nto  sy   ni_       to_       @@
+[3] ho        a_   fa-_ ke_       lo_       @@
+[4] a_        mpi_ hi_  rai_      nao       @@
+[5] a_        ro_  nao  ny        Tsi_      @@
+
+--
+
+[S] |r+1      :-        !d+1      ||
+[A] |f        :-        !m        ||
+[T] |`l       :t`       !s        ||
+[B] |`f       :s`       !d        ||
+
+[1] so@2_               a.
+[2] ma@2_               ny.
+[3] (ka a)@2_           ho.
+[4] a@2_                hy.
+[5] to@2_               ha.

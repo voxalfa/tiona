@@ -1,0 +1,100 @@
+[#] title="ATREHO NY SAKAFONAY"
+[#] author="J. Richardson, 1844 - 1922"
+[#] composer="B. Crasselius, 1667 - 1724"
+[#] meter="L.M"
+[#] language="mg"
+[#] verses={1}
+
+[$] key={C} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s        |d+1      :s        !l        :l        ||
+[A] :m        |s        :m        !f        :f        ||
+[T] :d+1      |d+1      :d+1      !d+1      :d+1      ||
+[B] :d        |m        :d        !f        :f        ||
+
+[1] A_        tre_      ho        ny        sa_       @@
+
+--
+
+[S] |s        :f        !m        ||
+[A] |m        :r        !d        ||
+[T] |d+1      :d+1 .t   !d+1      ||
+[B] |s        :s        !d        ||
+
+[1] ka_       fo_       nay,\     @@
+
+--
+
+[S] :m        ||
+[A] :d        ||
+[T] :d+1      ||
+[B] :l        ||
+
+[1] Je_       @@
+
+--
+
+[S] |f        :m        !r        :s        ||
+[A] |d        :d        !t-1      :r        ||
+[T] |l        :s        !s        :t        ||
+[B] |f        :d        !s        :t-1      ||
+
+[1] ho_       vah,      mpa_      no_       @@
+
+--
+
+[S] |s        :fi       !s        :s        ||
+[A] |m        :r        !r        :r        ||
+[T] |l        :l        !t        :t        ||
+[B] |d        :r        !s        :s   .f   ||
+
+[1] me        ny        soa!\     Ve_       @@
+
+--
+
+[S] |d+1      :r+1      !m+1      :d+1      ||
+[A] |s        :f        !m        :m        ||
+[T] |d+1      :t        !d+1      :d+1      ||
+[B] |m        :r        !d        :l        ||
+
+[1] lo_       mi_       nao       ny        @@
+
+--
+
+[S] |f+1      :m+1      !r+1      ||
+[A] |l        :s        !s        ||
+[T] |d+1      :d+1      !t        ||
+[B] |f        :d        !s        ||
+
+[1] te_       na_       nay,\     @@
+
+--
+
+[S] :m+1      ||
+[A] :s        ||
+[T] :t        ||
+[B] :m        ||
+
+[1] Ny        @@
+
+--
+
+[S] |d+1      :l        !s        :d+1      ||
+[A] |m        :f        !f        :m        ||
+[T] |d+1      :d+1      !t        :d+1      ||
+[B] |l        :r        !s        :l        ||
+
+[1] sai_      nay       ha_       ta_       @@
+
+--
+
+[$] touches={fermata:2}
+
+[S] |d+1      :t        !d        ||
+[A] |s        :-   .f   !m        ||
+[T] |m+1      :r+1      !d+1      ||
+[B] |s        :s        !d        ||
+
+[1] nja_      ho        koa.

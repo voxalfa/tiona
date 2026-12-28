@@ -1,0 +1,85 @@
+[#] title="AHY VA JESOSY TOMPON'AINA"
+[#] author={"Lina Sandell, 1832 - 1903","Nad. P. Pedersen, 1839 - 1880"}
+[#] composer="O. Ahnfelt, 1813 - 1882"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={112} | voices={S,A,T,B}
+
+---
+
+[S] :s-1          .,s-1 |m                  :-        .m        !r        .d        :t-1      .d        ||
+[A] :s-1          .,s-1 |d                  :-        .d        !t-1      .d        :s-1      .s-1      ||
+[T] :s            .,s   |s                  :-        .s        !s        .s        :f        .m        ||
+[B] :s-1          .,s-1 |d                  :-        .d        !f        .m        :r        .d        ||
+
+;; @slots pattern="$$$+$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |r                  :s-1                !-                  :s-1          .,s-1 ||
+[A] |s-1                :s-1                !-                  :s-1          .,s-1 ||
+[T] |r                  :r                  !-                  :s            .,s   ||
+[B] |t-1                :t-1                !-                  :s-1          .,s-1 ||
+
+;; @slots pattern="$$+$$"
+
+--
+
+[S] |f                  :-        .f        !m        .r        :d        .r        ||
+[A] |t-1                :-        .t-1      !t-1      .t-1      :d        .t-1      ||
+[T] |s                  :-        .s        !s        .s        :s        .s        ||
+[B] |r                  :-        .r        !s        .f        :m        .r        ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |m                  :-                  !-                  :m            .,m   ||
+[A] |d                  :-                  !-                  :m            .,m   ||
+[T] |s                  :-                  !-                  :m            .,m   ||
+[B] |d                  :-                  !-                  :m            .,m   ||
+
+;; @slots pattern="$++$$"
+
+--
+
+[S] |m                  :-        .d        !l-1      .d        :m        .s        ||
+[A] |d                  :-        .l-1      !l-1      .l-1      :d        .d        ||
+[T] |d+1                :-        .m        !d        .m        :d        .d        ||
+[B] |l-1                :-        .l-1      !l-1      .l-1      :l-1      .m-1      ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s                  :f                  !-                  :l            .,f   ||
+[A] |l-1                :l-1                !-                  :l-1          .,l-1 ||
+[T] |d                  :d                  !-                  :f            .,r   ||
+[B] |f-1                :f-1                !-                  :f-1          .,f-1 ||
+
+;; @slots pattern="$$+$$"
+
+--
+
+[S] |r                  :-        .s-1      !fi-1     .s-1      :m            .,r   ||
+[A] |s-1                :-        .s        !fi-1     .s-1      :t-1          .,t-1 ||
+[T] |t-1                :-        .t-1      !t-1      .t-1      :s            .,f   ||
+[B] |s-1                :-        .s-1      !s-1      .s-1      :s-1          .,s-1 ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |d                  :-                  !-                  ||
+[A] |d                  :-                  !-                  ||
+[T] |m                  :-                  !-                  ||
+[B] |d                  :-                  !-                  ||
+
+;; @slots pattern="$++"

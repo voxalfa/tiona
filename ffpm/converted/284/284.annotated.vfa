@@ -1,0 +1,151 @@
+[#] title="MANGATAKA AMINAO NY OLONAO"
+[#] author="Rabary, 1864 - 1947"
+[#] composer="A. Bost, 1790 - 1874"
+[#] meter="13.12.13.12"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s-1      |m        :-   .f   !m        :r        ||
+[A] :s-1      |s-1      :-   .l-1 !s-1      :f-1      ||
+[T] :s-1      |d        :-   .d   !d        :t-1      ||
+[B] :s-1      |d        :-   .f-1 !s-1      :s-1      ||
+
+;; @slots pattern="$$+$$$"
+
+--
+
+[S] |d        :-        !-        :d        ||
+[A] |m-1      :-        !-        :s-1      ||
+[T] |d        :-        !-        :d        ||
+[B] |d-1      :-        !-        :m-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |r        :r        !r        :`m  .r`  ||
+[A] |f-1      :f-1      !f-1      :`s-1.f-1`||
+[T] |t-1      :t-1      !t-1      :t-1      ||
+[B] |s-1      :s-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r        :-        !d        :s-1      ||
+[A] |f-1      :-        !m-1      :s-1      ||
+[T] |t-1      :-        !d        :s-1      ||
+[B] |s-1      :-        !d-1      :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :-   .f   !m        :r        ||
+[A] |s-1      :-   .l-1 !s-1      :f-1      ||
+[T] |d        :-   .d   !d        :t-1      ||
+[B] |d        :-   .f-1 !s-1      :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d        :-        !-        :d        ||
+[A] |m-1      :-        !-        :s-1      ||
+[T] |d        :-        !-        :d        ||
+[B] |d-1      :-        !-        :m-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |r        :r        !r        :-   .m   ||
+[A] |f-1      :f-1      !f-1      :-   .r-1 ||
+[T] |t-1      :t-1      !t-1      :t-1      ||
+[B] |s-1      :s-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :-        !-        :`m  .f`  ||
+[A] |m-1      :-        !-        :`d  .r`  ||
+[T] |d        :-        !-        :s        ||
+[B] |d-1      :-        !-        :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |s        :s        !l        :-   .s   ||
+[A] |m        :d        !d        :d        ||
+[T] |s        :m        !f        :-   .m   ||
+[B] |d        :d        !d        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |f        :-        !-        :`r  .m`  ||
+[A] |t-1      :-        !-        :`t-1.d`  ||
+[T] |r        :-        !-        :f        ||
+[B] |s-1      :-        !-        :s-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |f        :-   .f   !s        :f        ||
+[A] |r        :-   .t-1 !t-1      :t-1      ||
+[T] |f        :-   .r   !m        :r        ||
+[B] |s-1      :-   .s-1 !s-1      :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |f        :-        !m        :s        ||
+[A] |t-1      :-        !d        :s-1      ||
+[T] |r        :-        !d        :m        ||
+[B] |s-1      :-        !d-1      :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s        :m        !d        :ta-1     ||
+[A] |s-1      :s-1      !s-1      :s-1      ||
+[T] |m        :m        !m        :d        ||
+[B] |d        :d        !d        :m-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l-1      :-        !`f       :m   .r`  ||
+[A] |f-1      :-        !l-1      :-        ||
+[T] |d        :-        !`r       :s   .f`  ||
+[B] |f-1      :-        !`r-1     :m-1 .f-1`||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d        :-   .d   !r        :t-1      ||
+[A] |s-1      :-   .s-1 !s-1      :s-1      ||
+[T] |m        :-   .m   !f        :r        ||
+[B] |s-1      :-   .s-1 !s-1      :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d        :-        !-        ||
+[A] |s-1      :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d-1      :-        !-        ||
+
+;; @slots pattern="$++"

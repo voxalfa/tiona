@@ -1,0 +1,124 @@
+[#] title="AVIA, FANAHY O, FANAHY MASINA"
+[#] author="Nad. J.A. Houlder, 1844 - 1932"
+[#] composer="H.G. Nageli, 1773 - 1836"
+[#] meter="S.M"
+[#] language="mg"
+[#] verses={6}
+
+[$] key={F} | time={4,4} | tempo={84} | voices={S,A,T,B}
+
+---
+
+[S] :`d  .r`  |m        :-   .m   !f        :m        ||
+[A] :d        |d        :-   .d   !r        :d        ||
+[T] :`m  .f`  |s        :-   .s   !s        :s        ||
+[B] :d        |d        :-   .d   !t-1      :d        ||
+
+[1] A_        via,@2         Fa_  na_       hy        @@
+[2] Fa        di@2_          so   là_       la_       @@
+[3] Mi_       di@2_          na   Hi_       a_        @@
+[4] A_        via,@2         Mpa_ na_       na_       @@
+[5] Ry        Mpa@2_         mpia_na_       tra       @@
+[6] Mi_       to@2_          mo_  e_        (ra a)_   @@
+
+--
+
+[$] barline={double:2}
+
+[S] |`m       :-        !r`       :`m  .r`  ||
+[A] |`d       :-        !t-1`     :t-1      ||
+[T] |s        :-        !-        :`s  .f`  ||
+[B] |s-1      :-        !-        :s-1      ||
+
+[1] ô,@3\                         Fa_       @@
+[2] na@3\                         Ka        @@
+[3] nao,@3\                       Ry        @@
+[4] (tra ô!)@3\                   Mo_       @@
+[5] ô!@3\                         A_        @@
+[6] tý@3\                         A_        @@
+
+--
+
+[S] |d        :-   .d   !r        :s        ||
+[A] |d        :-   .d   !d        :t-1      ||
+[T] |m        :-   .m   !s        :s        ||
+[B] |l-1      :-   .l-1 !s-1      :s-1      ||
+
+[1] na@2_          hy   Ma_       si_       @@
+[2] o@2_           ry   i_        za_       @@
+[3] Mpa@2_         na_  zva       a_        @@
+[4] (mbà a)@2_     nay  to_       ko_       @@
+[5] mpi@2_         o_   (nao i)_  za_       @@
+[6] na@2_          ti_  n’ny      fo_       @@
+
+--
+
+[S] |m        :-        !-        :s        ||
+[A] |d        :-        !-        :d        ||
+[T] |s        :-        !-        :m        ||
+[B] |d        :-        !-        :d        ||
+
+[1] (na ô!)@3\                    Mi_       @@
+[2] hay&scl@3\                    Ny        @@
+[3] nay,@3\                       Ha_       @@
+[4] a&scl@3\                      A_        @@
+[5] hay,@3\                       Ka        @@
+[6] nay&scl@3\                    I_        @@
+
+--
+
+[S] |l        :-   .s   !f        :m        ||
+[A] |d        :-   .t-1 !d        :d        ||
+[T] |f        :-   .r   !l        :s        ||
+[B] |f-1      :-   .s-1 !l-1      :d        ||
+
+[1] di@2_          na   e_        to        @@
+[2] sa@2_          i_   nay       dia       @@
+[3] nai@2_         so_  tra       ny        @@
+[4] mpa@2_         ha_  tsi_      a_        @@
+[5] ao@2_          ka   re        ho        @@
+[6] za@2_        (ny i)_ndri_     ndra,     @@
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-   .f   !m        :r        ||
+[A] |d        :-   .d   !d        :t-1      ||
+[T] |s        :-   .l   !s        :f        ||
+[B] |m-1      :-   .f-1 !s-1      :s-1      ||
+
+[1] a@2_           mi_  nay\      Hi_       @@
+[2] mai@2_         zi_  na,\      Ny        @@
+[3] mai@2_         zi_  na,\      A_        @@
+[4] ro@2_          vi_  nao\      Ny        @@
+[5] ma@2_          ri_  na\       I_        @@
+[6] ry@2           To_  mpo,\     No        @@
+
+--
+
+[S] |d        :-   .r   !m        :r        ||
+[A] |d        :-   .d   !d        :t-1      ||
+[T] |m        :-   .l   !s        :f        ||
+[B] |l-1      :-   .f-1 !s-1      :s-1      ||
+
+[1] ta@2_          ri-_ dà_       la_       @@
+[2] fo@2_          nay  ra_       tsy       @@
+[3] tý@2           a_   na_       ti_       @@
+[4] te@2_          ny   ma_       ha_       @@
+[5] zay@2          ia_  na_       ra_       @@
+[6] a@2_           nga_ ta_       hi_       @@
+
+--
+
+[S] |d        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||
+
+[1] na!@3
+[2] koa@3
+[3] nay!@3
+[4] soa.@3
+[5] nay!@3
+[6] nay!@3

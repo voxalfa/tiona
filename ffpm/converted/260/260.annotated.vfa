@@ -1,0 +1,153 @@
+[#] title="RY KRISTY O, MALALAKO"
+[#] author="J. Andrianaivoravelona Z. 1877 - 1961"
+[#] composer="J. Uglow"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={E} | time={3,4} | tempo={84} | voices={S,A,T,B}
+
+---
+
+[S] :s        |`s       :fi`      :s        ||
+[A] :m        |`m       :ri`      :m        ||
+[T] :s        |`s       :l`       :s        ||
+[B] :d        |d        :-        :d        ||
+
+;; @slots pattern="$$+$"
+
+--
+
+[S] |m        :-        :d        ||
+[A] |d        :-        :d        ||
+[T] |s        :-        :s        ||
+[B] |d        :-        :m-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`r       :-   .f`  :`m  .r`  ||
+[A] |`d       :t-1 .l-1`:`s-1.t-1`||
+[T] |`s       :-   .t-1`:`d  .f`  ||
+[B] |s-1      :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`r       :d`       :d        ||
+[A] |`t-1     :d`       :d        ||
+[T] |`f       :m`       :m        ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s       :f`       :m        ||
+[A] |`m       :r`       :d        ||
+[T] |`s       :t`       :d+1      ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`d+1     :t`       :l        ||
+[A] |`m       :r`       :d        ||
+[T] |`m       :si`      :l        ||
+[B] |`l-1     :t-1`     :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s        :-        :`fi .l`  ||
+[A] |`t-1.d   :m   .r`  :d        ||
+[T] |`t  .l   :d+1`.t   :`l  .fi` ||
+[B] |r        :-        :r        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`l       :s`       :s        ||
+[A] |`d       :t-1`     :t-1      ||
+[T] |`fi      :s`       :s        ||
+[B] |s-1      :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r        :-        :m        ||
+[A] |t-1      :-        :di       ||
+[T] |s        :-        :`s  .l`  ||
+[B] |`s       :f`       :m        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s       :f`       :r        ||
+[A] |`m       :r`       :t-1      ||
+[T] |l        :-        :s        ||
+[B] |r        :-        :s        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`m       :s`       :f   .r   ||
+[A] |d        :-        :`d  .l-1`||
+[T] |`s       :ta`      :l   .f   ||
+[B] |`d       :m-1`     :f-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`d       :t-1`     :t-1      ||
+[A] |s-1      :-        :s-1      ||
+[T] |`m       :r`       :r        ||
+[B] |s-1      :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`d       :r`       :m        ||
+[A] |`s-1     :t-1`     :d        ||
+[T] |`m       :f`       :s        ||
+[B] |d        :-        :ta-1     ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`f       :s`       :l        ||
+[A] |d        :-        :d        ||
+[T] |`f       :m`       :ri       ||
+[B] |`l-1     :s-1`     :fi-1     ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s  .d   :m`       :r        ||
+[A] |d        :-        :t-1      ||
+[T] |`m       :s`       :f        ||
+[B] |s-1      :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] touches={fermata:1}
+
+[S] |`r       :d`       ||
+[A] |`t-1     :d`       ||
+[T] |`f       :m`       ||
+[B] |d-1      :-        ||
+
+;; @slots pattern="$+"

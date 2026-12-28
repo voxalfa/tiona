@@ -1,0 +1,168 @@
+[#] title="FANDALOVANA ATY"
+[#] author="R.G. Hartley, 1836 - 1870"
+[#] composer="R.W. Beaty"
+[#] meter="7.7.7.7.D"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m        :`s  .f`  !m        :s        ||
+[A] |d        :r        !d        :t-1      ||
+[T] |s        :s        !s        :s        ||
+[B] |d        :t-1      !d        :r        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d+1      :`t  .l`  !s        :-        ||
+[A] |d        :d        !d        :-        ||
+[T] |s        :f        !m        :-        ||
+[B] |m        :f        !d        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |s        :d        !f        :m        ||
+[A] |d        :d        !t-1      :d        ||
+[T] |m        :s        !s        :s        ||
+[B] |d        :m        !r        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :-   .r   !r        :-        ||
+[A] |d        :-   .d   !t-1      :-        ||
+[T] |l        :-   .l-1 !s        :-        ||
+[B] |f-1      :fi-1     !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |m        :`s  .f`  !m        :s        ||
+[A] |d        :d        !d        :r        ||
+[T] |s        :l        !s        :s        ||
+[B] |d        :d        !d        :t-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d+1      :`t  .l`  !s        :-        ||
+[A] |d        :d        !t-1      :-        ||
+[T] |m        :fi       !s        :-        ||
+[B] |l-1      :r        !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |s        :d        !f        :m        ||
+[A] |d        :d        !d        :d        ||
+[T] |s        :m        !l        :l        ||
+[B] |m-1      :l-1      !f-1      :f-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :r        !d        :-        ||
+[A] |d        :t-1      !d        :-        ||
+[T] |s        :`s  .f`  !m        :-        ||
+[B] |s-1      :s-1      !d        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |f        :m        !l        :s        ||
+[A] |r        :d        !t-1      :d        ||
+[T] |s        :s        !f        :s        ||
+[B] |t-1      :d        !r        :m        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |t        :`l  .s`  !d+1      :-        ||
+[A] |r        :`d  .t-1`!d        :-        ||
+[T] |s        :s        !s        :-        ||
+[B] |f        :f        !m        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |t        :l        !s        :m        ||
+[A] |m        :d        !r        :d        ||
+[T] |s        :f        !r        :s        ||
+[B] |m        :f        !t-1      :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :`f  .m`  !r        :-        ||
+[A] |d        :l-1      !t-1      :-        ||
+[T] |s        :d        !s        :-        ||
+[B] |m-1      :f-1      !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |m        :`s  .f`  !m        :s        ||
+[A] |d        :d        !d        :r        ||
+[T] |s        :l        !s        :s        ||
+[B] |d        :d        !d        :t-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d+1      :`t  .l`  !s        :-        ||
+[A] |d        :`r  .d`  !t-1      :-        ||
+[T] |m        :fi       !s        :-        ||
+[B] |l-1      :r        !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |l        :s        !f        :m        ||
+[A] |t-1      :d        !d        :d        ||
+[T] |f        :m        !f        :l        ||
+[B] |r        :m        !l-1      :f-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :r        !d        :-        ||
+[A] |d        :t-1      !s-1      :-        ||
+[T] |s        :`s  .f`  !m        :-        ||
+[B] |s-1      :s-1      !d        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |d        :-        !d        :-        ||
+[A] |l-1      :-        !s-1      :-        ||
+[T] |f        :-        !m        :-        ||
+[B] |f-1      :-        !d        :-        ||
+
+;; @slots pattern="$+$+"

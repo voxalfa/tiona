@@ -1,0 +1,224 @@
+[#] title="MPAMONJY SOA MALALA O"
+[#] author="J. Andrianaivoravelona, 1835 - 1897"
+[#] composer="I.D. Sankey, 1840 - 1909"
+[#] meter="7.6.8.6.D"
+[#] language="mg"
+[#] verses={5}
+
+[$] key={Eb} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s        |s        :-   .s   !fi       :s        ||
+[A] :m        |m        :-   .m   !ri       :m        ||
+[T] :s        |s        :-   .s   !l        :s        ||
+[B] :d        |d        :-   .d   !d        :d        ||
+
+[1] Mpa_      mo@2_          njy  soa       ma_       @@
+[2] Mpia_     ndry@2         o_   ndry      mo_       @@
+[3] Ry        Kri@2_         sty  be        fi_       @@
+[4] Ry        To@2_          mpo  Za_       na_       @@
+[5] Ry        Je@2_          so   tsy       mi_       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |d+1      :-        !s        :m        ||
+[A] |m        :-        !m        :d        ||
+[T] |s        :-        !s        :s        ||
+[B] |d        :-        !d        :d        ||
+
+[1] la@2_               (la ô!)\  Mba       @@
+[2] ra@2                ô!\       Ry        @@
+[3] ti@2_               a!\       Ry        @@
+[4] ha@2_               ry\       Be        @@
+[5] o@2_                va!\      Ry        @@
+
+--
+
+[S] |s        :-   .s   !f        :r        ||
+[A] |m        :-   .m   !r        :t-1      ||
+[T] |s        :-   .s   !s        :s        ||
+[B] |s-1      :-   .s-1 !s-1      :s-1      ||
+
+[1] mia@2_         ndra_ndra      A_        @@
+[2] Je@2_          so   be        fi_       @@
+[3] To@2_          mpo  tsy       ma_       @@
+[4] fa@2_          ha_  re_       tam-_     @@
+[5] Vo@2_          ni_  va_       to_       @@
+
+--
+
+[S] |m        :-        !-        :s        ||
+[A] |d        :-        !-        :m        ||
+[T] |s        :-        !-        :s        ||
+[B] |d        :-        !-        :d        ||
+
+[1] nao@3\                        Ny        @@
+[2] tia!@3\                       Ha_       @@
+[3] ndao!@3\                      Ny        @@
+[4] po!@3\                        I_        @@
+[5] ko!@3\                        Ry        @@
+
+--
+
+[S] |s        :-   .s   !fi       :s        ||
+[A] |m        :-   .m   !ri       :m        ||
+[T] |s        :-   .s   !l        :s        ||
+[B] |d        :-   .d   !d        :d        ||
+
+[1] fo@2_          ko   sy        fa_       @@
+[2] zo@2_          ny   a_        ho        @@
+[3] sa@2_          ndri_(nao i)_  o_        @@
+[4] za@2_          ho   te-_      ho        @@
+[5] Za@2_          na_  k'A_      ndria_    @@
+
+--
+
+[$] barline={double:2}
+
+[S] |d+1      :-   .s   !s        :m        ||
+[A] |m        :-   .m   !m        :d        ||
+[T] |s        :-   .s   !s        :s        ||
+[B] |d        :-   .d   !d        :d        ||
+
+[1] na@2_          hi_  ko\       A_        @@
+[2] o@2_           ndri_nao\      Mba       @@
+[3] nda@2_         na_  ko\       Fa        @@
+[4] o@2_           lo_  nao\      Ma_       @@
+[5] ma@2_          ni_  (tra ô!)\ Ry        @@
+
+--
+
+[S] |s        :-   .s   !f        :t-1      ||
+[A] |d        :-   .d   !r        :s-1      ||
+[T] |m        :-   .m   !s        :f        ||
+[B] |s-1      :-   .s-1 !s-1      :s-1      ||
+
+[1] nke@2_         hi_  tri_      (ny i)_   @@
+[2] tsy@2          ha_  ni_       a_        @@
+[3] ma@2_          my   Hi_       a_        @@
+[4] hi@2_          tsy  sy        ma_       @@
+[5] A@2_           ro   le_       hi_       @@
+
+--
+
+[S] |d        :-        !-        :m        ||
+[A] |s-1      :-        !-        :d        ||
+[T] |m        :-        !-        :s        ||
+[B] |d        :-        !-        :d        ||
+
+[1] zao&scl@3\                    Fa        @@
+[2] sia&scl@3\                    A_        @@
+[3] nao&scl@3\                    Hia_      @@
+[4] dio&scl@3\                    O_        @@
+[5] be!@3\                        I_        @@
+
+--
+
+[S] |r        :-   .di  !r        :l        ||
+[A] |t-1      :-   .li-1!t-1      :f        ||
+[T] |s        :-   .s   !s        :s        ||
+[B] |s-1      :-   .s-1 !s-1      :s-1      ||
+
+[1] Hi@2_          a_   nao       i_        @@
+[2] ndra@2_        so   i_        san-_     @@
+[3] nao@2          na_  no_       lo-_      @@
+[4] vay@2          ny   to_       e-_       @@
+[5] za@2_          ho   dia       ma_       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |`s       :-   .m`  !s        :m        ||
+[A] |`m       :-   .d`  !m        :d        ||
+[T] |s        :-        !s        :s        ||
+[B] |d        :-        !d        :d        ||
+
+[1] re@2_               ry\       No        @@
+[2] a@2_                ndro,\    A_        @@
+[3] te@2_               na\       Ho        @@
+[4] tsai@2_             ko,\      Ny        @@
+[5] to@2_               ky\       Ny        @@
+
+--
+
+[S] |r        :s        !`s  .fi` :t   .l   ||
+[A] |t-1      :t-1      !d        :r   .d   ||
+[T] |s        :s        !l        :l        ||
+[B] |r        :r        !r        :r        ||
+
+[1] te_       na        Mpa_      no_       @@
+[2] ro_       vi_       (nao a)_  ni_       @@
+[3] fa_       ty        fa_       hi_       @@
+[4] fo_       ko        mba       sa_       @@
+[5] fi_       ti_       a_        va_       @@
+
+--
+
+[S] |s        :-        !-        :s   .f   ||
+[A] |t-1      :-        !-        :t-1 .r   ||
+[T] |s        :-        !-        :s        ||
+[B] |s-1      :-        !-        :s-1      ||
+
+[1] me@3\                         Ny        @@
+[2] e,@3\                         E_        @@
+[3] zay,@3\                       Ha_       @@
+[4] sao,@3\                       Mba       @@
+[5] nao&scl@3\                    Fa        @@
+
+--
+
+[S] |m        :m        !s        :s        ||
+[A] |d        :d        !r        :r        ||
+[T] |s        :s        !s        :f        ||
+[B] |d        :d        !t-1      :t-1      ||
+
+[1] fa_       ha_       fi_       na_       @@
+[2] ndrey     fa        ma_       ha_       @@
+[3] na_       nga_      (na o)_   lo-_      @@
+[4] ho        te_       mpo_      ly        @@
+[5] sa_       mba_      tra       ny        @@
+
+--
+
+[$] barline={double:2}
+
+[S] |d+1      :-   .d+1 !l        :t   .l   ||
+[A] |d        :-   .d   !d        :s   .f   ||
+[T] |m        :-   .m   !f        :f        ||
+[B] |l-1      :-   .l-1 !f-1      :f-1      ||
+
+[1] re@2_          ta_  na\       Sy        @@
+[2] ta@2_          ho_  tra\      Ny        @@
+[3] me@2_          lo_  ka\       Ho        @@
+[4] me@2_          ndri_ka\       Ny        @@
+[5] o@2_           lo_  nao\      Mia_      @@
+
+--
+
+[S] |s        :-   .s   !f        :t-1      ||
+[A] |d        :-   .d   !r        :s-1      ||
+[T] |m        :-   .m   !s        :f        ||
+[B] |s-1      :-   .s-1 !s-1      :s-1      ||
+
+[1] fi@2_          tsa_ ha_       ram-_     @@
+[2] bi@2_          by   ma_       ro_       @@
+[3] za@2_          na_  kao       i_        @@
+[4] hi@2_          to_  e_        ra_       @@
+[5] nki@2_         na   A_        mi_       @@
+
+--
+
+[S] |d        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||
+
+[1] be.@3
+[2] be.@3
+[3] ndray.@3
+[4] nao.@3
+[5] nao.@3

@@ -1,0 +1,184 @@
+[#] title="AVIA, MIONDREHA"
+[#] author="Ramahandry"
+[#] composer="R. Whately, 1787 - 1863"
+[#] meter="7.6.7.6.D"
+[#] language="mg"
+[#] verses={3}
+
+[$] key={C} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :s        |m        :-   .f   !s        :d+1      ||
+[A] :m        |d        :-   .r   !m        :m        ||
+[T] :s        |s        :-   .s   !s        :s        ||
+[B] :d        |d        :-   .d   !d        :d        ||
+
+[1] A_        vi@2_          a,   mi_       o_        @@
+[2] A_        ndri@2_        a_   na_       na_       @@
+[3] Re        a@2_           ny   la_       vi_       @@
+
+--
+
+[S] |t        :l        !         :s        ||
+[A] |f        :f        !         :m        ||
+[T] |f        :d+1      !         :s        ||
+[B] |f        :f        !         :d        ||
+
+[1] ndre_     ha,\      ~         Ry        @@
+[2] ha_       ry,\      ~         Ma_       @@
+[3] (tra a)_  ny\       ~         I_        @@
+
+--
+
+[S] |m        :-   .m   !m        :d        ||
+[A] |d        :-   .d   !d        :d        ||
+[T] |s        :-   .s   !s        :`m  .fi` ||
+[B] |d        :-   .d   !d        :l-1      ||
+
+[1] va@2_          zan-_ta_       ny        @@
+[2] nai@2_         ky   i_        za_       @@
+[3] zao@2          ny   he_       ri_       @@
+
+--
+
+[S] |r        :-        !-        ||
+[A] |t-1      :-        !-        ||
+[T] |s        :-        !-        ||
+[B] |s-1      :-        !-        ||
+
+[1] ô!@3\                         @@
+[2] hay@3\                        @@
+[3] nao,@3\                       @@
+
+--
+
+[S] :s        |m        :-   .f   !s        :d+1      ||
+[A] :r        |d        :-   .r   !m        :m        ||
+[T] :s        |s        :-   .s   !s        :s        ||
+[B] :t-1      |d        :-   .d   !d        :d        ||
+
+[1] Fa        le@2_          hi_  be        Je_       @@
+[2] Fa        A@2_           mi_  nao       ny        @@
+[3] Ka        i@2_           sam-_ba_       zan-_     @@
+
+--
+
+[S] |t        :l        !         :l        ||
+[A] |f        :f        !         :f        ||
+[T] |f        :d+1      !         :d+1      ||
+[B] |f        :f        !         :f        ||
+
+[1] ho_       vah,\     ~         Sy        @@
+[2] he_       ry\       ~         Tsy       @@
+[3] ta_       ny\       ~         Hi_       @@
+
+--
+
+[S] |s        :d+1      !r+1      :t        ||
+[A] |m        :m        !f        :r        ||
+[T] |d+1      :d+1      !l        :s        ||
+[B] |d        :l        !f        :s        ||
+
+[1] ma_       si_       na        to_       @@
+[2] hay       to_       he_       ri_       @@
+[3] o_        ndri_     (ka A)_   mi_       @@
+
+--
+
+[S] |d+1      :-        !-        ||
+[A] |m        :-        !-        ||
+[T] |s        :-        !-        ||
+[B] |d        :-        !-        ||
+
+[1] koa&scl@3\                    @@
+[2] na.@3\                        @@
+[3] nao&scl@3\                    @@
+
+--
+
+[S] :r+1      |s        :-   .l   !t        :d+1      ||
+[A] :s        |t-1      :-   .d   !r        :m        ||
+[T] :t        |s        :-   .s   !s        :s        ||
+[B] :s-1      |s-1      :-   .s-1 !s-1      :s-1      ||
+
+[1] Mi_       a@2_           nko_ ho_       fa        @@
+[2] Tsy       mi@2_          sy   ma_       ha_       @@
+[3] Mpa_      nja@2_         ka   sy        Mpi_      @@
+
+--
+
+[S] |t        :l        !         :l        ||
+[A] |r        :r        !         :r        ||
+[T] |s        :fi       !         :fi       ||
+[B] |r        :r        !         :r        ||
+
+[1] tsa_      ra,\      ~         Ma_       @@
+[2] ra_       ra\       ~         Ny        @@
+[3] tsa_      ra\       ~         Ma_       @@
+
+--
+
+[S] |d+1      :l        !m        :fi       ||
+[A] |fi       :r        !d        :r        ||
+[T] |l        :fi       !s        :l        ||
+[B] |r        :r        !r        :r        ||
+
+[1] na_       to_       (na A)_   zy        @@
+[2] ti_       a_        nao       ha_       @@
+[3] he_       ry        Hi_       a_        @@
+
+--
+
+[S] |s        :-        !-        ||
+[A] |r        :-        !-        ||
+[T] |t        :-        !-        ||
+[B] |s-1      :-        !-        ||
+
+[1] 'zao@3\                       @@
+[2] tao,@3\                       @@
+[3] nao&scl@3\                    @@
+
+--
+
+[S] :s        |m        :-   .f   !s        :d+1      ||
+[A] :m        |d        :-   .r   !m        :m        ||
+[T] :d+1      |s        :-   .s   !s        :s        ||
+[B] :d        |d        :-   .d   !d        :d        ||
+
+[1] Ha_       ne@2_          ho   fa_       na_       @@
+[2] Fa        Hi@2_          a_   nao       Mpi_      @@
+[3] Mi_       a@2_           da_  na        ny        @@
+
+--
+
+[S] |t        :l        !         :l        ||
+[A] |f        :f        !         :f        ||
+[T] |f        :d+1      !         :d+1      ||
+[B] |f        :f        !         :f        ||
+
+[1] ja_       na\       ~         I_        @@
+[2] to_       ndra\     ~         I_        @@
+[3] ta_       ny\       ~         Mia_      @@
+
+--
+
+[S] |s        :d+1      !r+1      :t        ||
+[A] |m        :m        !f        :r        ||
+[T] |d+1      :d+1      !t        :s        ||
+[B] |d        :d        !s        :s        ||
+
+[1] Lay       Mpa_      nao       a_        @@
+[2] zao       re_       he_       (tra i)_  @@
+[3] nki_      na        a_        mi_       @@
+
+--
+
+[S] |d+1      :-        !-        ||
+[A] |m        :-        !-        ||
+[T] |s        :-        !-        ||
+[B] |d        :-        !-        ||
+
+[1] nao.@3
+[2] zao.@3
+[3] nao.@3

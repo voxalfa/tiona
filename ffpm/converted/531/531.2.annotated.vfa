@@ -1,0 +1,161 @@
+[#] title="RY JESO LOHARANON'AINA"
+[#] composer="Nar. S. Raveloson 1917 -"
+[#] meter="9.8.9.8.D"
+[#] language="mg"
+
+[$] key={F} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |         :    .s-1 :d   .r   ||
+[A] |         :    .m-1 :s-1 .s-1 ||
+[T] |         :    .d   :d   .t-1 ||
+[B] |         :    .d-1 :m-1 .s-1 ||
+
+;; @slots pattern="~~$$$"
+
+--
+
+[S] |m        :-   .f   :m   .r   ||
+[A] |s-1      :-   .l-1 :s-1 .s-1 ||
+[T] |d        :-   .d   :d   .t-1 ||
+[B] |d        :-   .f-1 :s-1 .s-1 ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |m        :d   .s-1 :d   .m   ||
+[A] |s-1      :m-1 .m-1 :s-1 .s-1 ||
+[T] |d        :s-1 .d   :m   .s   ||
+[B] |d        :d-1 .d-1 :d   .d   ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |s        :-   .l   :s   .m   ||
+[A] |d        :-   .d   :d   .d   ||
+[T] |m        :-   .f   :s   .s   ||
+[B] |d        :-   .f   :m   .d   ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |r        :-   .s-1 :d   .r   ||
+[A] |t-1      :-   .s-1 :s-1 .s-1 ||
+[T] |s        :-   .f   :m   .r   ||
+[B] |s-1      :-   .r   :d   .t-1 ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |m        :-   .r   :m   .f   ||
+[A] |s-1      :-   .t-1 :t-1 .l-1 ||
+[T] |d        :-   .f   :m   .r   ||
+[B] |d        :-   .s-1 :s-1 .f-1 ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |s        :s   .d   :f   .f   ||
+[A] |s-1      :s-1 .l-1 :l-1 .l-1 ||
+[T] |d        :d   .m   :d   .d   ||
+[B] |m-1      :m-1 .l-1 :f-1 .f-1 ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |m        :-   .f   :m   .r   ||
+[A] |s-1      :-   .t-1 :d   .s-1 ||
+[T] |d        :-   .r   :s   .f   ||
+[B] |s-1      :-   .s-1 :s-1 .s-1 ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d        :-   .s   :s   .s   ||
+[A] |s-1      :-   .t-1 :m   .r   ||
+[T] |m        :-   .r   :s   .f   ||
+[B] |d        :-   .s-1 :d   .ta-1||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |l        :-   .s-1 :f   .m   ||
+[A] |di       :-   .di  :r   .di  ||
+[T] |m        :-   .m   :l   .l   ||
+[B] |l-1      :-   .l-1 :l-1 .l-1 ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |f        :f   .r   :s   .l   ||
+[A] |r        :r   .t-1 :r   .r   ||
+[T] |`l  .si` :s   .s   :s   .fi  ||
+[B] |`r  .d`  :t-1 .s   :t-1 .r   ||
+
+;; @slots pattern="+$$$$"
+
+--
+
+[S] |t        :-   .l   :s   .f   ||
+[A] |r        :-   .t-1 :d   .t-1 ||
+[T] |s        :-   .s   :s   .s   ||
+[B] |s        :-   .f   :m   .r   ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |m        :-   .s-1 :d   .r   ||
+[A] |d        :-   .s-1 :l-1 .t-1 ||
+[T] |s        :-   .m   :m   .f   ||
+[B] |d        :-   .d   :l-1 .s-1 ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |m        :-   .r   :m   .f   ||
+[A] |d        :-   .t-1 :t-1 .l-1 ||
+[T] |s        :-   .r   :s   .r   ||
+[B] |d        :-   .s-1 :s-1 .f-1 ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |s        :s   .d   :f   .f   ||
+[A] |s-1      :ta-1.l-1 :l-1 .l-1 ||
+[T] |d        :d   .d   :r   .r   ||
+[B] |m-1      :m-1 .l-1 :f-1 .f-1 ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |m        :-   .f   :m   .r   ||
+[A] |d        :-   .t-1 :d   .t-1 ||
+[T] |m        :-   .r   :s   .f   ||
+[B] |s-1      :-   .s-1 :s-1 .s-1 ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] touches={fermata:0}
+
+[S] |d        :-        ||
+[A] |s-1      :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+;; @slots pattern="$+"

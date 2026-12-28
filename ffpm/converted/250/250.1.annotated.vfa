@@ -1,0 +1,92 @@
+[#] title="ATOLOTRAY HATAO BATISA"
+[#] author="Rakotonjanahary, 1896 - 1983"
+[#] composer="(Feon-kira anglisy)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={F} | time={6,4} | tempo={76} | voices={S,A,T,B}
+
+---
+
+[S] |    :    :    !    :    :    ||
+[A] |    :    :    !    :    :    ||
+[T] |    :    :    !    :    :    ||
+[B] |    :    :    !    :    :    ||
+
+;; @slots pattern="~~~~~~"
+
+--
+
+[S] |s-1 :d   :m   !s   :-   :s   ||
+[A] |s-1 :d   :m   !d   :-   :d   ||
+[T] |s-1 :d   :m   !m   :-   :m   ||
+[B] |s-1 :d   :m   !d   :-   :d   ||
+
+;; @slots pattern="$$$$+$"
+
+--
+
+[$] barline={double}
+
+[S] |`m  :f`  :s   !l   :-   :l   ||
+[A] |d   :-   :d   !d   :-   :d   ||
+[T] |s   :-   :s   !f   :-   :f   ||
+[B] |`d  :r`  :m   !f   :-   :f   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |l   :s   :m   !m   :-   :-   ||
+[A] |d   :d   :d   !d   :-   :-   ||
+[T] |f   :s   :s   !s   :-   :-   ||
+[B] |f   :m   :d   !d   :-   :-   ||
+
+;; @slots pattern="$$$$++"
+
+--
+
+[S] |d   :m   :m   !r   :-   :    ||
+[A] |s-1 :s-1 :s-1 !s-1 :-   :    ||
+[T] |d   :d   :d   !t-1 :-   :    ||
+[B] |m-1 :m-1 :d-1 !s-1 :-   :    ||
+
+;; @slots pattern="$$$$+~"
+
+--
+
+[S] |s-1 :d   :m   !s   :-   :s   ||
+[A] |s-1 :d   :m   !d   :-   :d   ||
+[T] |s-1 :d   :m   !m   :-   :m   ||
+[B] |s-1 :d   :m   !d   :-   :d   ||
+
+;; @slots pattern="$$$$+$"
+
+--
+
+[$] barline={double}
+
+[S] |`m  :f`  :s   !l   :-   :l   ||
+[A] |d   :-   :d   !d   :-   :d   ||
+[T] |s   :-   :s   !f   :-   :f   ||
+[B] |`d  :r`  :m   !f   :-   :f   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |s   :d   :f   !m   :-   :r   ||
+[A] |d   :d   :r   !d   :-   :t-1 ||
+[T] |s   :m   :l   !s   :-   :f   ||
+[B] |m   :l-1 :f-1 !s-1 :-   :s-1 ||
+
+;; @slots pattern="$$$$+$"
+
+--
+
+[S] |d   :-   :-   !-   :-   :    ||
+[A] |d   :-   :-   !-   :-   :    ||
+[T] |m   :-   :-   !-   :-   :    ||
+[B] |d   :-   :-   !-   :-   :    ||
+
+;; @slots pattern="$++++~"

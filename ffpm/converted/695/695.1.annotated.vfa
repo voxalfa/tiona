@@ -1,0 +1,347 @@
+[#] title="ARY AN-KOATRA ARY"
+[#] author={"H.W. Baker, 1821 - 1877","Nad. Rakotondranisa, 1890 - 1938"}
+[#] composer="J. Stainer, 1840 - 1901"
+[#] meter="6.6.6.6.D"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] :m   |r   :l-1 !t-1 :s-1 ||
+[A] :s-1 |l-1 :l-1 !s-1 :f-1 ||
+[T] :d   |f   :f   !m   :r   ||
+[B] :d-1 |f-1 :f-1 !s-1 :s-1 ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |d   :-   !-   :m   ||
+[A] |`m-1:f-1 !s-1`:s-1 ||
+[T] |`d  :r   !m`  :m   ||
+[B] |d-1 :-   !-   :d   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |r   :l-1 !t-1 :s-1 ||
+[A] |l-1 :l-1 !s-1 :f-1 ||
+[T] |f   :f   !m   :r   ||
+[B] |f-1 :f-1 !s-1 :s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d   :-   !-   :f   ||
+[A] |s-1 :-   !-   :d   ||
+[T] |m   :-   !-   :l   ||
+[B] |d-1 :-   !-   :f   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[$] key={D}
+
+[S] |m   :r   !m   :f   ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[A] |d   :t-1 !d   :t-1 ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[T] |s   :s   !s   :f   ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[B] |f   :f   !m   :r   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:0}
+
+[S] |s   :l   !s   :d   ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[A] |d   :d   !d   :d   ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[T] |m   :f   !s   :l   ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[B] |d   :f   !m   :f   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |`m  :f`  !r   :-   ||
+
+;; @slots pattern="$+$+"
+
+++
+
+[A] |`d  :r`  !t-1 :-   ||
+
+;; @slots pattern="$+$+"
+
+++
+
+[T] |s   :-   !-   :f   ||
+
+;; @slots pattern="$++$"
+
+++
+
+[B] |s   :-   !s-1 :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d   :-   !-   :s-1 ||
+
+;; @slots pattern="$++$"
+
+++
+
+[A] |d   :-   !-   :s-1 ||
+
+;; @slots pattern="$++$"
+
+++
+
+[T] |m   :-   !-   :t-1 ||
+
+;; @slots pattern="$++$"
+
+++
+
+[B] |d   :-   !-   :s-1 ||
+
+;; @slots pattern="$++$"
+
+--
+
+[$] key={G}
+
+[S] |r   :di  !r   :m   ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[A] |s-1 :s-1 !s-1 :ta-1||
+
+;; @slots pattern="$$$$"
+
+++
+
+[T] |t-1 :li-1!t-1 :di-1||
+
+;; @slots pattern="$$$$"
+
+++
+
+[B] |s-1 :s-1 !s-1 :m-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |f   :-   !`m  :r`  ||
+
+;; @slots pattern="$+$+"
+
+++
+
+[A] |l-1 :-   !si-1:-   ||
+
+;; @slots pattern="$+$+"
+
+++
+
+[T] |`r  :d`  !`t-1:m`  ||
+
+;; @slots pattern="$+$+"
+
+++
+
+[B] |r-1 :-   !m-1 :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d   :t-1 !d   :r   ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[A] |l-1 :t-1 !l-1 :l-1 ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[T] |m   :m   !d   :l-1 ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[B] |l-1 :si-1!l-1 :f-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m   :-   !-   :s   ||
+
+;; @slots pattern="$++$"
+
+++
+
+[A] |si-1:-   !-   :m   ||
+
+;; @slots pattern="$++$"
+
+++
+
+[T] |t-1 :-   !-   :s   ||
+
+;; @slots pattern="$++$"
+
+++
+
+[B] |m-1 :-   !-   :m   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[$] key={C}
+
+[S] |l   :t   !d+1 :r+1 ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[A] |d   :r   !s   :f   ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[T] |s   :s   !s   :t   ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[B] |m   :f   !m   :s   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |m+1 :-   !-   :r+1 ||
+
+;; @slots pattern="$++$"
+
+++
+
+[A] |m   :-   !-   :f   ||
+
+;; @slots pattern="$++$"
+
+++
+
+[T] |d+1 :-   !-   :t   ||
+
+;; @slots pattern="$++$"
+
+++
+
+[B] |d+1 :-   !-   :s   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[$] key={G}
+
+[S] |d+1 :l-1 !l-1 :t-1 ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[A] |m   :l-1 !l-1 :s-1 ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[T] |d+1 :f   !f   :f   ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[B] |d   :f-1 !s-1 :s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d   :-   !-   ||
+
+;; @slots pattern="$++"
+
+++
+
+[A] |s-1 :-   !-   ||
+
+;; @slots pattern="$++"
+
+++
+
+[T] |m   :-   !-   ||
+
+;; @slots pattern="$++"
+
+++
+
+[B] |d-1 :-   !-   ||
+
+;; @slots pattern="$++"

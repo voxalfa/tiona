@@ -1,0 +1,96 @@
+[#] title="NY TOMPO RAHA VAO NANAO VELOMA"
+[#] author={"Harriet Auber, 1773 - 1862","Hira Anglikana"}
+[#] composer="J.B. Dykes, 1823 - 1876"
+[#] meter="8.6.8.4"
+[#] language="mg"
+[#] verses={4}
+
+[$] key={Eb} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :d                  |d                  :-        .d        !r                  :m                  ||
+[A] :s-1                |s-1                :-        .d        !d                  :d                  ||
+[T] :m                  |m                  :-        .m        !f                  :s                  ||
+[B] :d                  |d                  :-        .d        !d                  :d                  ||
+
+[1] Ny                  To@2_                         mpo,      ra_                 ha                  @@
+[2] Dia                 to@2_                         nga       I_                  zy                  @@
+[3] Ma_                 le@2_                         my        ny                  fi_                 @@
+[4] Tsi_                njo@2_                        vy,       ry                  Fa_                 @@
+
+--
+
+[$] touches={fermata:2} | barline={double:2}
+
+[S] |f                  :-        .f        !m                  :s        .d+1      |m                  :m                  !fi                 ||
+[A] |d                  :-        .d        !d                  :`d       .t`  ,d   |d                  :d                  !d                  ||
+[T] |l                  :-        .l        !s                  :`m       .f`  ,s   |s                  :s                  !l                  ||
+[B] |f-1                :-        .f-1      !d                  :`d       .r`  ,m   |d                  :l-1                !r                  ||
+
+[1] vao@2                         na_       nao\                Ve_       lo_       ma                  ny                  ta_                 @@
+[2] ha@2_                         no_       me\                 Ny        he_       ry                  ma_                 ha_                 @@
+[3] bi@2_                         tsi_      ny,\                Ka_       ne_       fa                  mo_                 ra                  @@
+[4] na@2_                         hy        ô!\                 Ka        ia_       ntrao               i_                  za_                 @@
+
+--
+
+[S] :s                  |-                  :-                  !f                  ||
+[A] :t-1                |-                  :-                  !t-1                ||
+[T] :s                  |-                  :-                  !r                  ||
+[B] :s-1                |-                  :-                  !s-1                ||
+
+[1] tý,@3\                                                      Na_                 @@
+[2] soa,@3\                                                     Dia                 @@
+[3] re,@3\                                                      Ma_                 @@
+[4] hay&scl@3\                                                  A_                  @@
+
+--
+
+[S] :m                  |-        .m        :f                  !s                  ||
+[A] :s-1                |-        .d        :d                  !ta-1               ||
+[T] :m                  |-        .s        :l                  !m                  ||
+[B] :d                  |-        .d        :d                  !d                  ||
+
+[1] me@2_                         la        ny                  Mpa_                @@
+[2] he@2_                         ry        fa_                 na_                 @@
+[3] ha@2_                         zo        fi_                 o_                  @@
+[4] mboa@2_                       ry        ho                  te_                 @@
+
+--
+
+[$] touches={fermata:2} | barline={double:2}
+
+[S] :l                  |l                  :s                  !m                  ||
+[A] :l-1                |t-1                :d                  !d                  ||
+[T] :f                  |f                  :s                  !s                  ||
+[B] :f                  |r                  :m                  !d                  ||
+
+[1] na_                 na_                 tra\                Ho                  @@
+[2] dio_                va_                 na\                 Ny                  @@
+[3] no_                 na_                 na\                 I_                  @@
+[4] mpo_                li_                 nao\                Ny                  @@
+
+--
+
+[S] :s                  |-                  :-                  !f                  ||
+[A] :d                  |-                  :t-1                !-                  ||
+[T] :m                  |-                  :`r                 !s`                 ||
+[B] :s-1                |-                  :s-1                !-                  ||
+
+[1] a@2_                                    ro@2_                                   @@
+[2] fo@2                                    to@2_                                   @@
+[3] zay@2                                   ma@2_                                   @@
+[4] te@2_                                   na@2_                                   @@
+
+--
+
+[S] :m                  |-                  :-                  ||
+[A] :d                  |-                  :-                  ||
+[T] :s                  |-                  :-                  ||
+[B] :d                  |-                  :-                  ||
+
+[1] ny.@3
+[2] koa.@3
+[3] ndre.@3
+[4] nay.@3

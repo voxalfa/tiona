@@ -1,0 +1,100 @@
+[#] title="IZAHO MINO NY MPAMORONA"
+[#] author="E. Rainimilavonjy 1869 - 1938"
+[#] composer="(feon-kira Soedoà)"
+[#] meter="10.10.10.10"
+[#] language="mg"
+[#] verses={3}
+
+[$] key={D} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] !    .m   :m   .f   |s        :-   .s   !s   .s   :l   .f   ||
+[A] !    .d   :d   .d   |d        :-   .d   !d   .d   :d   .r   ||
+[T] !    .s   :s   .s   |s        :-   .s   !s   .s   :f   .l   ||
+[B] !    .d   :d   .r   |m        :-   .m   !m   .m   :f   .f   ||
+
+[1] ~    I_   za_  ho   mi@2_          no   ny   MPA_ MO_  RO_  @@
+[2] ~    I_   za_  ho   mi@2_          no   ny   MPA_ NA_  VO_  @@
+[3] ~    I_   no_  a_   ko@2           ny   MPA_ NA_  MA_  SI_  @@
+
+--
+
+[$] barline={double:1}
+
+[S] |r        :-        !    .r   :r   .m   ||
+[A] |t-1      :-        !    .t-1 :t-1 .d   ||
+[T] |s        :-        !    .s   :s   .s   ||
+[B] |s        :-        !    .s   :f   .m   ||
+
+[1] NA,@2\              ~    Mpa_ nao  ny   @@
+[2] TRA,@2\             ~    Ny   ra_  ny   @@
+[3] NA,@2\              ~    Mpa_ na_  na_  @@
+
+--
+
+[S] |f        :-   .f   !f   .f   :s   .f   ||
+[A] |r        :-   .r   !r   .r   :m   .r   ||
+[T] |s        :-   .s   !s   .s   :s   .s   ||
+[B] |r        :-   .d   !t-1 .t-1 :l-1 .t-1 ||
+
+[1] ta@2_          ny   sy   ny   la_  ni_  @@
+[2] ma@2_          si_  na   no   ma_  mi_  @@
+[3] tro@2          sy   Ma_  so_  a_   ndro_@@
+
+--
+
+[S] |m        :-        !    .m   :m   .f   ||
+[A] |d        :-        !    .d   :d   .d   ||
+[T] |s        :-        !    .s   :s   .s   ||
+[B] |d        :-        !    .d   :d   .r   ||
+
+[1] tra&scl@2\          ~    I_   za_  ho   @@
+[2] ko,@2\              ~    Ny   mo_  mba  @@
+[3] ko&scl@2\           ~    I_   za_(ho o)_@@
+
+--
+
+[S] |s        :-   .s   !d+1 .d+1 :d+1 .t   ||
+[A] |d        :-   .d   !d   .d   :d   .d   ||
+[T] |s        :-   .s   !m   .m   :f   .s   ||
+[B] |m        :-   .m   !d   .d   :r   .m   ||
+
+[1] ma@2_          nam-_pa_  no_  re_  na_  @@
+[2] A@2_           zy   di_  a    sa_  mba_ @@
+[3] me@2_          ny   a_   fo   ma_  si_  @@
+
+--
+
+[$] barline={double:1}
+
+[S] |l        :-        !    .l   :t   .l   ||
+[A] |d        :-        !    .d   :r   .t-1 ||
+[T] |f        :-        !    .f   :s   .f   ||
+[B] |f        :-        !    .f-1 :r-1 .r-1 ||
+
+[1] na,@2\              ~    Fa   ma_  nan-_@@
+[2] tra,@2\             ~    Ny   di_  a_   @@
+[3] na,@2\              ~    Mba  ho   ma_  @@
+
+--
+
+[S] |s        :-   .s   !s   .s   :f   .t-1 ||
+[A] |d        :-   .d   !t-1 .t-1 :t-1 .s-1 ||
+[T] |m        :-   .m   !m   .m   :r   .f   ||
+[B] |s-1      :-   .s-1 !s-1 .s-1 :s-1 .s-1 ||
+
+[1] dRay@2         a_   rý   an-_ da_  ni_  @@
+[2] ny@2           no   mba  ha_  ra_  hi_  @@
+[3] di@2_          o    ny   fia_ i_   na_  @@
+
+--
+
+[S] |d        :-        !-        ||
+[A] |s-1      :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||
+
+[1] tra.@3
+[2] ko.@3
+[3] ko.@3

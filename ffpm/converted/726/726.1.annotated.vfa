@@ -1,0 +1,83 @@
+[#] title="EFA HARIVA, JESO TIA"
+[#] author="R.G. Hartley, 1836 - 1870"
+[#] composer="J.B. Dykes, 1823 - 1876"
+[#] meter="8.7.8.7"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |s        :-   .m   !l        :d+1      ||
+[A] |d        :-   .d   !d        :d        ||
+[T] |m        :-   .s   !f        :l        ||
+[B] |d        :-   .d   !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |t        :l        !s        :m        ||
+[A] |d        :d        !d        :d        ||
+[T] |s        :f        !m        :s        ||
+[B] |d        :d        !d        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :d        !r        :m        ||
+[A] |l-1      :d        !t-1      :d        ||
+[T] |f        :s        !s        :s        ||
+[B] |f        :m        !r        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :l        !s        :-        ||
+[A] |t-1      :d        !t-1      :-        ||
+[T] |s        :fi       !s        :-        ||
+[B] |r        :r        !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |s        :-   .m   !l        :d+1      ||
+[A] |d        :-   .d   !d        :m        ||
+[T] |m        :-   .s   !l        :s        ||
+[B] |d        :-   .d   !l-1      :l-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |t        :l        !s        :s        ||
+[A] |ri       :ri       !m        :t-1      ||
+[T] |fi       :fi       !s        :f        ||
+[B] |t-1      :t-1      !m        :r        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :d+1      !d+1      :m        ||
+[A] |d        :d        !d        :d        ||
+[T] |m        :f        !m        :s        ||
+[B] |d        :l-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :r        !d        :-        ||
+[A] |d        :t-1      !s-1      :-        ||
+[T] |`r  .m`  :f        !m        :-        ||
+[B] |s-1      :s-1      !d        :-        ||
+
+;; @slots pattern="$$$+"

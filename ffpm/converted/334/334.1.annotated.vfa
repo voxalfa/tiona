@@ -1,0 +1,123 @@
+[#] title="SAMBATRA NY SOFIKO"
+[#] author="P. Nilsen-Lund, 1842 - 1914"
+[#] composer="L.M. Lindeman, 1812 - 1887"
+[#] meter="7.6.7.6.D"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] |s        :m        !m        :r        ||
+[A] |d        :d        !t-1      :t-1      ||
+[T] |s        :s        !s        :f        ||
+[B] |m        :d        !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d        :d        !f        :-        ||
+[A] |d        :l-1      !l-1      :-        ||
+[T] |m        :f        !f        :-        ||
+[B] |l-1      :f-1      !r        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |r        :r        !`m  .fi` :`s  .t`  ||
+[A] |t-1      :r        !d        :r        ||
+[T] |s        :s        !s        :s        ||
+[B] |s-1      :t-1      !d        :`t-1.s-1`||
+
+;; @slots pattern="$$$+"
+
+--
+
+[$] jump={DC:3}
+
+[S] |l        :-        !s        :-        ||
+[A] |d        :-        !t-1      :-        ||
+[T] |`s       :fi`      !s        :-        ||
+[B] |r        :-        !s-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d+1      :t        !l        :m        ||
+[A] |d        :m        !m        :d        ||
+[T] |m        :m        !l        :l        ||
+[B] |l-1      :r        !d        :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :f        !m        :-   .    ||
+[A] |r        :r        !t-1      :-   .    ||
+[T] |l        :l        !si       :-   .    ||
+[B] |r        :r        !m        :-   .    ||
+
+;; @slots pattern="$$$+~"
+
+--
+
+[S] |l        :t        !d+1      :l        ||
+[A] |m        :r        !d        :d        ||
+[T] |m        :m        !l        :f        ||
+[B] |d        :t-1      !l-1      :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-        !m        :-        ||
+[A] |r        :-        !d        :-        ||
+[T] |r        :-        !s        :-        ||
+[B] |t-1      :-        !d        :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |m        :d+1      !t        :t        ||
+[A] |d        :r        !r        :s        ||
+[T] |l        :fi       !s        :s        ||
+[B] |l-1      :r        !s        :m        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |l        :l        !s        :-   .    ||
+[A] |m        :r        !t-1      :-   .    ||
+[T] |s        :fi       !s        :-   .    ||
+[B] |d        :r        !s-1      :-   .    ||
+
+;; @slots pattern="$$$+~"
+
+--
+
+[S] |s        :l   .t   !d+1      :d        ||
+[A] |r        :r        !d        :d        ||
+[T] |t        :l        !s        :m        ||
+[B] |s        :f        !m        :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r        :-        !d        :-        ||
+[A] |t-1      :-        !d        :-        ||
+[T] |f        :-        !m        :-        ||
+[B] |s-1      :-        !d        :-        ||
+
+;; @slots pattern="$+$+"

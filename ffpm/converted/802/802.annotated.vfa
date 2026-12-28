@@ -1,0 +1,123 @@
+[#] title="MISY NY FONENANA"
+[#] author="M.J. Meeg, 1851 - 1924"
+[#] composer="(Feon-kira alemàna)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |d        :-   .m   !s        :d+1      ||
+[A] |d        :-   .d   !m        :d        ||
+[T] |m        :-   .s   !d+1      :m        ||
+[B] |d        :-   .d   !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |l        :d+1 .l   !s        :-        ||
+[A] |d        :d        !d        :-        ||
+[T] |f        :l   .f   !m        :-        ||
+[B] |d        :d        !d        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |f        :-   .s   !m        :d        ||
+[A] |r        :-   .t-1 !d        :d        ||
+[T] |s        :-   .s   !s        :m        ||
+[B] |t-1      :-   .r   !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] jump={DC:3}
+
+[S] |r        :-        !d        :         ||
+[A] |t-1      :-        !d        :         ||
+[T] |f        :-        !m        :         ||
+[B] |s-1      :-        !d        :         ||
+
+;; @slots pattern="$+$~"
+
+--
+
+[S] |s        :s        !f        :f        ||
+[A] |d        :d        !r        :t-1      ||
+[T] |m        :m        !s        :s        ||
+[B] |d        :d        !t-1      :r        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |m        :`s  .m`  !r        :-        ||
+[A] |d        :d        !t-1      :-        ||
+[T] |s        :`m  .s`  !s        :-        ||
+[B] |d        :d        !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |s        :s        !f        :f        ||
+[A] |d        :d        !r        :t-1      ||
+[T] |m        :m        !s        :s        ||
+[B] |d        :d        !t-1      :r        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :`s  .m`  !r        :-        ||
+[A] |d        :d        !t-1      :-        ||
+[T] |s        :`m  .s`  !s        :-        ||
+[B] |d        :d        !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |d        :-   .m   !s        :d+1      ||
+[A] |d        :-   .d   !m        :d        ||
+[T] |m        :-   .s   !d+1      :m        ||
+[B] |d        :-   .d   !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |l        :d+1 .l   !s        :-        ||
+[A] |d        :d        !d        :-        ||
+[T] |f        :l   .f   !m        :-        ||
+[B] |d        :d        !d        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |f        :-   .s   !m        :d        ||
+[A] |t-1      :-   .r   !d        :d        ||
+[T] |s        :-   .s   !s        :m        ||
+[B] |r        :-   .t-1 !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |r        :-        !d        :-        ||
+[A] |t-1      :-        !s-1      :-        ||
+[T] |f        :-        !m        :-        ||
+[B] |s-1      :-        !d        :-        ||
+
+;; @slots pattern="$+$+"

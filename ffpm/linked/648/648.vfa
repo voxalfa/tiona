@@ -1,0 +1,172 @@
+[#] title="MIAMBENA IZAO,"
+[#] author={"J.O. Wallin, 1779 - 1839","Nad. N. Nilsen, 1834 - 1923"}
+[#] composer="A. Drese, 1620 - 1701"
+[#] meter="5.5.8.8.5.5"
+[#] language="mg"
+[#] verses={5}
+
+[$] key={G} | time={3,4} | tempo={76} | voices={S,A,T,B}
+
+---
+
+[S] |d   .d   :t-1      :d        ||
+[A] |m-1 .s-1 :s-1      :s-1      ||
+[T] |d   .d   :r        :d        ||
+[B] |d-1 .m-1 :f-1      :m-1      ||
+
+[1] Mia_ mbe_ na        i_        @@
+[2] Mia_ mbe_ na        i_        @@
+[3] Mia_ mbe_ na        i_        @@
+[4] Mia_ mbe_ na        i_        @@
+[5] Mia_ mbe_ na        i_        @@
+
+--
+
+[$] barline={double}
+
+[S] |r        :-        :-        ||
+[A] |s-1      :-        :-        ||
+[T] |t-1      :-        :-        ||
+[B] |s-1      :-        :-        ||
+
+[1] zao,@3\                       @@
+[2] zao,@3\                       @@
+[3] zao,@3\                       @@
+[4] zao,@3\                       @@
+[5] zao,@3\                       @@
+
+--
+
+[S] |d   .r   :m        :r        ||
+[A] |m-1 .fi-1:s-1      :t-1      ||
+[T] |d   .d   :d        :f        ||
+[B] |l-1 .l-1 :s-1      :s-1      ||
+
+[1] Ry   fa_  na_       hi_       @@
+[2] Ry   fa_  na_       hi_       @@
+[3] Ry   fa_  na_       hi_       @@
+[4] Ry   fa_  na_       hi_       @@
+[5] Ry   fa_  na_       hi_       @@
+
+--
+
+[S] |d        :-        :-        ||
+[A] |d        :-        :-        ||
+[T] |m        :-        :-        ||
+[B] |d        :-        :-        ||
+
+[1] ko!@3\                        @@
+[2] ko!@3\                        @@
+[3] ko!@3\                        @@
+[4] ko!@3\                        @@
+[5] ko!@3\                        @@
+
+--
+
+[S] |m   .f   :s        :f        ||
+[A] |d   .d   :d        :t-1      ||
+[T] |s   .s   :s        :s        ||
+[B] |d   .r   :m        :r        ||
+
+[1] Mi_  sy   ra_       fi_       @@
+[2] Mba  tsy  ho        a_        @@
+[3] Ka   to_  he_       ro        @@
+[4] Tsy  ho   e_        la        @@
+[5] Fa   ho   a_        (vy i)_   @@
+
+--
+
+[$] touches={fermata:2} | barline={double}
+
+[S] |m   .r   :m        :r        ||
+[A] |d   .t-1 :d        :t   .    ||
+[T] |s   .s   :s        :s        ||
+[B] |d   .s-1 :d        :s   .    ||
+
+[1] nao  mi_  sai_      na\       @@
+[2] nde_ vo_  n’o_      ta,\      @@
+[3] ny   de_  vo_       ly,\      @@
+[4] tsy  a_   ko_       ry\       @@
+[5] ndray ny  To_       mpo\      @@
+
+--
+
+[S] |d   .r   :m        :r        ||
+[A] |l-1 .l-1 :l-1      :si-1     ||
+[T] |m   .m   :m        :m        ||
+[B] |l-1 .t-1 :d        :t-1      ||
+
+[1] Ha_  na_  ngo_      ly        @@
+[2] Na   ho_  tao_      mi_       @@
+[3] Ra_  ha   a_        vy        @@
+[4] Dia  ho   la_       sa        @@
+[5] Mba  ha_  mpo_      dy        @@
+
+--
+
+[$] touches={fermata:2}
+
+[S] |d   .t-1 :d        :t-1      ||
+[A] |l-1 .si-1:l-1      :si-1     ||
+[T] |m   .m   :m        :m        ||
+[B] |l-1 .m-1 :l-1      :m-1      ||
+
+[1] ny   ma_  lai_      na&scl\   @@
+[2] n’ny mpa_ no_       ta&scl\   @@
+[3] ma_  na_  ngo_      ly&scl\   @@
+[4] ny   ma_  ho_       ry,\      @@
+[5] ny   mpa_ no_       mpo\      @@
+
+--
+
+[S] |d   .d   :t-1      :d        ||
+[A] |l-1 .l-1 :s-1      :s-1      ||
+[T] |m   .m   :r        :d        ||
+[B] |l-1 .s-1 :f-1      :m-1      ||
+
+[1] Be   ny   fa_       ndri_     @@
+[2] Mi_  va_  va_       (ha i)_   @@
+[3] Kri_ sty  rai_      so_       @@
+[4] Ka   ho   a_        fa_       @@
+[5] Ho   fi_  na_       ri_       @@
+
+--
+
+[$] barline={double}
+
+[S] |r        :-        :-        ||
+[A] |s-1      :-        :-        ||
+[T] |t-1      :-        :-        ||
+[B] |s-1      :-        :-        ||
+
+[1] ka@3\                         @@
+[2] zao,@3\                       @@
+[3] nao@3\                        @@
+[4] ka@3\                         @@
+[5] tra@3\                        @@
+
+--
+
+[S] |d   .r   :m        :r        ||
+[A] |m-1 .f-1 :s-1      :f-1      ||
+[T] |d   .d   :d        :t-1      ||
+[B] |l-1 .l-1 :s-1      :s-1      ||
+
+[1] Vo_  a_   ve_       la_       @@
+[2] Ry   fa_  na_       hi_       @@
+[3] Mba  ho   a_        ro_       @@
+[4] Ny   mpi_ a_        mbi_      @@
+[5] Ao   an-_ da_       ni_       @@
+
+--
+
+[S] |d        :-        :-        ||
+[A] |m-1      :-        :-        ||
+[T] |d        :-        :-        ||
+[B] |d-1      :-        :-        ||
+
+[1] tra.@3
+[2] ko!@3
+[3] nao.@3
+[4] na.@3
+[5] tra.@3

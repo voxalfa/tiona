@@ -1,0 +1,192 @@
+[#] title="AZA KIVY HIANAO"
+[#] author="E. Andrianjafitrimo, 1884 - 1972"
+[#] composer="J.B. Dykes, 1823 - 1876"
+[#] meter="7.7.7.7.D"
+[#] language="mg"
+[#] verses={3}
+
+[$] key={Eb} | time={4,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] |m        :s        !l        :s        ||
+[A] |d        :d        !l-1      :d        ||
+[T] |s        :s        !d+1      :s        ||
+[B] |d        :m        !f        :m        ||
+
+[1] A_        za        ki_       vy        @@
+[2] A_        za        ki_       vy        @@
+[3] A_        za        ki_       vy        @@
+
+--
+
+[$] barline={double}
+
+[S] |s        :-   .f   !m        :-        ||
+[A] |d        :t-1      !d        :-        ||
+[T] |l        :s        !s        :-        ||
+[B] |r        :s-1      !d        :-        ||
+
+[1] hi_       a_        nao@2\              @@
+[2] hi_       a_        nao@2\              @@
+[3] hi_       a_        nao@2\              @@
+
+--
+
+[S] |d+1      :t        !l        :s        ||
+[A] |d        :d        !d        :t-1      ||
+[T] |s        :s        !l        :f        ||
+[B] |m        :m        !f        :r        ||
+
+[1] A_        zom-_     pa_       ho_       @@
+[2] No_       ho        ny        ma_       @@
+[3] Na        dia       o_        (ry a)_   @@
+
+--
+
+[S] |m        :d        !r        :-        ||
+[A] |d        :d        !t-1      :-        ||
+[T] |s        :fi       !s        :-        ||
+[B] |d        :l-1      !s-1      :-        ||
+
+[1] ri_       a_        na,@2\              @@
+[2] njo       i_        zao,@2\             @@
+[3] za        e_        tý,@2\              @@
+
+--
+
+[S] |m        :s        !l        :s        ||
+[A] |d        :d        !`d  .f`  :m        ||
+[T] |s        :m        !`f  .l`  :d+1      ||
+[B] |d        :d        !d        :d        ||
+
+[1] Ta_       ny        no        fo_       @@
+[2] Ra_       ha        Je_       so        @@
+[3] Ny        Mpa_      nja_      ka        @@
+
+--
+
+[$] barline={double}
+
+[S] |s        :-   .f   !m        :-        ||
+[A] |r        :d        !t-1      :-        ||
+[T] |t        :l        !si       :-        ||
+[B] |r        :r        !m        :-        ||
+
+[1] ne_       na_       nao,@2\             @@
+[2] a_        mi_       nao,@2\             @@
+[3] To_       mpo_      nao@2\              @@
+
+--
+
+[S] |m        :f        !m        :r        ||
+[A] |d        :d        !d        :d        ||
+[T] |l        :f        !s        :l        ||
+[B] |l-1      :l-1      !s-1      :f-1      ||
+
+[1] Mi_       sy        fi_       ha_       @@
+[2] A_        fa-_      ta_       ho_       @@
+[3] Mba       ni_       ha_       fy        @@
+
+--
+
+[S] |m        :-   .r   !d        :-        ||
+[A] |d        :t-1      !d        :-        ||
+[T] |s        :f        !m        :-        ||
+[B] |s-1      :s-1      !d        :-        ||
+
+[1] fi_       a_        na.@2\              @@
+[2] tra       hia_      nao&scl@2\          @@
+[3] koa       te_       tý&scl@2\           @@
+
+--
+
+[S] |d        :f        !m        :f        ||
+[A] |l-1      :d        !d        :d        ||
+[T] |f        :l        !s        :l        ||
+[B] |d        :d        !d        :f        ||
+
+[1] Ma_       to_       ki_       a         @@
+[2] Ma_       to_       ki_       a         @@
+[3] Ma_       to_       ki_       a         @@
+
+--
+
+[$] barline={double}
+
+[S] |ta       :l        !s        :-        ||
+[A] |d        :d        !m        :-        ||
+[T] |s        :l        !d+1      :-        ||
+[B] |m        :f        !d        :-        ||
+
+[1] hi_       a_        nao@2\              @@
+[2] hi_       a_        nao@2\              @@
+[3] hi_       a_        nao@2\              @@
+
+--
+
+[S] |l        :l        !t        :d+1      ||
+[A] |d        :d        !f        :m        ||
+[T] |l        :s        !s        :s        ||
+[B] |f        :m        !r        :d        ||
+
+[1] Ra_       ha        tra_      tri_      @@
+[2] Fa        ny        To_       mpo       @@
+[3] (Na i)_   no_       na        mi_       @@
+
+--
+
+[S] |f        :m        !r        :-        ||
+[A] |r        :d        !t-1      :-        ||
+[T] |s        :s        !s        :-        ||
+[B] |t-1      :d        !s-1      :-        ||
+
+[1] n’ny      ma_       njo,@2\             @@
+[2] tia       to_       koa,@2\             @@
+[3] ha_       (tra i)_  zao,@2\             @@
+
+--
+
+[S] |m        :s        !l        :s        ||
+[A] |d        :d        !`d  .f`  :m        ||
+[T] |s        :m        !`f  .l`  :d+1      ||
+[B] |d        :d        !d        :d        ||
+
+[1] Je_       so        To_       mpo       @@
+[2] (Ka i)_   zao       re_       he_       @@
+[3] Je_       (so I)_   lay       Sa_       @@
+
+--
+
+[$] barline={double}
+
+[S] |s        :-   .f   !m        :-        ||
+[A] |r        :d        !t-1      :-        ||
+[T] |t        :l        !si       :-        ||
+[B] |r        :r        !m        :-        ||
+
+[1] he_       ri_       nao,@2\             @@
+[2] tra       i_        zao@2\              @@
+[3] kai_      za_       nao@2\              @@
+
+--
+
+[S] |m        :f        !m        :r        ||
+[A] |d        :d        !d        :d        ||
+[T] |l        :f        !s        :l        ||
+[B] |l-1      :l-1      !s-1      :f-1      ||
+
+[1] A_        za        me_       ty        @@
+[2] Dia       me_       ty        ma_       @@
+[3] Tsy       mba       ma_       ha_       @@
+
+--
+
+[S] |m        :-   .r   !d        :-        ||
+[A] |d        :t-1      !d        :-        ||
+[T] |s        :f        !m        :-        ||
+[B] |s-1      :s-1      !d        :-        ||
+
+[1] re_       ra-_      po.@2
+[2] ha_       so_       a.@2
+[3] foy       a_        nao.@2

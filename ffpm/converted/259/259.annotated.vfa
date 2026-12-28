@@ -1,0 +1,83 @@
+[#] title="NY LATABATRAO, RY JESO"
+[#] author="W.E. Cousins, 1840 - 1939"
+[#] composer="C.F. Witt, 1660 - 1716"
+[#] meter="8.7.8.7"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |s-1      :s-1      !d        :d        ||
+[A] |s-1      :s-1      !m-1      :m-1      ||
+[T] |m        :r        !d        :d        ||
+[B] |d        :t-1      !l-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |r        :r        !m        :d        ||
+[A] |l-1      :s-1      !s-1      :s-1      ||
+[T] |d        :t-1      !d        :m        ||
+[B] |f-1      :s-1      !d        :d-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :s        !l        :f        ||
+[A] |d        :d        !d        :d        ||
+[T] |d        :m        !f        :l        ||
+[B] |m-1      :d-1      !f-1      :r-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r        :s        !m        :-        ||
+[A] |d        :t-1      !d        :-        ||
+[T] |s        :s        !s        :-        ||
+[B] |s-1      :s-1      !d        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |m        :m        !r        :m        ||
+[A] |s-1      :s-1      !s-1      :s-1      ||
+[T] |d        :d        !t-1      :t-1      ||
+[B] |d-1      :m-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d        :r        !t-1      :s-1      ||
+[A] |s-1      :fi-1     !s-1      :s-1      ||
+[T] |m        :r        !r        :t-1      ||
+[B] |l-1      :r-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :l-1      !s-1      :d        ||
+[A] |s-1      :f-1      !m-1      :s-1      ||
+[T] |d        :d        !s        :m        ||
+[B] |m-1      :f-1      !d        :`m-1.f-1`||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |d        :t-1      !d        :-        ||
+[A] |s-1      :s-1      !s-1      :-        ||
+[T] |`r  .m`  :f        !m        :-        ||
+[B] |s-1      :s-1      !d-1      :-        ||
+
+;; @slots pattern="$$$+"

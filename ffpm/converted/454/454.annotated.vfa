@@ -1,0 +1,159 @@
+[#] title="VELOMA NO APETRAKO"
+[#] author={"(Hira Suédois)","Nad. \"3 lahy\":","J. Ramala, 1876 - 1916 ; Andriamampihantona, 1868 - 1928 ; Rajaobelona, 1868 - 1938."}
+[#] composer="(Pilgrimsonger 1859)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={6,4} | tempo={84} | voices={S,A,T,B}
+
+---
+
+[S] :s-1 |d   :-   :d   !`d  :t-1`:d   ||
+[A] :s-1 |s-1 :-   :s-1 !s-1 :-   :s-1 ||
+[T] :s   |m   :-   :m   !`m  :r`  :m   ||
+[B] :s-1 |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |r   :-   :r   !r   :-   :r   ||
+[A] |t-1 :-   :t-1 !t-1 :-   :t-1 ||
+[T] |s   :-   :s   !s   :-   :s   ||
+[B] |s-1 :-   :s-1 !s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |r   :-   :r   !`r  :d`  :r   ||
+[A] |t-1 :-   :t-1 !t-1 :-   :s-1 ||
+[T] |s   :-   :s   !s   :-   :s   ||
+[B] |s-1 :-   :s-1 !`s-1:l-1`:t-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |m   :-   :m   !m   :-   ||
+[A] |d   :-   :d   !d   :-   ||
+[T] |s   :-   :s   !s   :-   ||
+[B] |d   :-   :d   !d   :-   ||
+
+;; @slots pattern="$+$$+"
+
+--
+
+[S] :r   |m   :-   :s   !f   :-   :r   ||
+[A] :t-1 |d   :-   :m   !r   :-   :t-1 ||
+[T] :s   |s   :-   :s   !s   :-   :f   ||
+[B] :s-1 |d   :-   :d   !s-1 :-   :s-1 ||
+
+;; @slots pattern="$$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |m   :-   :s   !s   :-   :f   ||
+[A] |d   :-   :d   !d   :-   :l-1 ||
+[T] |m   :-   :m   !m   :-   :d   ||
+[B] |d   :-   :d   !d   :-   :f-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |m   :-   :m   !r   :-   :r   ||
+[A] |s-1 :-   :d   !d   :-   :t-1 ||
+[T] |d   :-   :s   !s   :-   :f   ||
+[B] |s-1 :-   :s-1 !s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |r   :-   :d   !d   :-   ||
+[A] |t-1 :-   :s-1 !s-1 :-   ||
+[T] |f   :-   :m   !m   :-   ||
+[B] |s-1 :-   :d   !d   :-   ||
+
+;; @slots pattern="$+$$+"
+
+--
+
+[S] :s-1 |d   :-   :d   !`d  :t-1`:d   ||
+[A] :m-1 |s-1 :-   :s-1 !s-1 :-   :s-1 ||
+[T] :d   |m   :-   :m   !`m  :r`  :m   ||
+[B] :d   |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |r   :-   :-   !-   :-   :r   ||
+[A] |t-1 :-   :-   !-   :-   :t-1 ||
+[T] |s   :-   :-   !-   :-   :s   ||
+[B] |s-1 :-   :-   !-   :-   :s-1 ||
+
+;; @slots pattern="$++++$"
+
+--
+
+[S] |r   :-   :r   !`r  :d`  :r   ||
+[A] |t-1 :-   :t-1 !t-1 :-   :t-1 ||
+[T] |s   :-   :s   !`f  :m`  :s   ||
+[B] |s-1 :-   :s-1 !s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |m   :-   :-   !-   ||
+[A] |d   :-   :-   !-   ||
+[T] |s   :-   :-   !-   ||
+[B] |d   :-   :-   !-   ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] :r   :m   |-   :s   :f   !-   :r   ||
+[A] :t-1 :d   |-   :m   :r   !-   :t-1 ||
+[T] :s   :s   |-   :s   :s   !-   :f   ||
+[B] :s-1 :d   |-   :d   :t-1 !-   :s-1 ||
+
+;; @slots pattern="$$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] :m   |-   :s   :s   !-   :f   ||
+[A] :d   |-   :ta-1:ta-1!-   :l-1 ||
+[T] :m   |-   :m   :m   !-   :d   ||
+[B] :d   |-   :d   :d   !-   :f-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] :m   |-   :m   :r   !-   :r   ||
+[A] :s-1 |-   :d   :d   !-   :t-1 ||
+[T] :d   |-   :s   :s   !-   :f   ||
+[B] :s-1 |-   :s-1 :s-1 !-   :s-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] :d   |-   :-   :-   !-   ||
+[A] :s-1 |-   :-   :-   !-   ||
+[T] :m   |-   :-   :-   !-   ||
+[B] :d-1 |-   :-   :-   !-   ||
+
+;; @slots pattern="$++++"

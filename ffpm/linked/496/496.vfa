@@ -1,0 +1,182 @@
+[#] title="JESO IANKINAKO"
+[#] author="Pedersen, 1839 - 1880"
+[#] composer="(Feon-kira espagnol)"
+[#] meter="7.7.7.7.7.7"
+[#] language="mg"
+[#] verses={6}
+
+[$] key={Ab} | time={6,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] |d   :-   :d   !t-1 :-   :d   ||
+[A] |s-1 :-   :s-1 !s-1 :-   :s-1 ||
+[T] |m   :-   :m   !r   :-   :d   ||
+[B] |d-1 :-   :m-1 !s-1 :-   :m-1 ||
+
+[1] Je@2_     so   i@2_      a_   @@
+[2] Na@2_     ha_  foy@2     ny   @@
+[3] Fa@2_     ho_  ria@2_    mbe  @@
+[4] He,@2     ni_  ja@2_     ly   @@
+[5] Sa@2_     ro_  bi@2_     dy   @@
+[6] Ra@2_     vo_  ra@2_     vo   @@
+
+--
+
+[$] barline={double}
+
+[S] |l-1 :-   :d   !s-1 :-   :-   ||
+[A] |f-1 :-   :f-1 !m-1 :-   :-   ||
+[T] |d   :-   :d   !d   :-   :-   ||
+[B] |f-1 :-   :l-1 !d   :-   :-   ||
+
+[1] nki@2_    na_  ko,@3\         @@
+[2] la@2_     ni_  tra@3\         @@
+[3] ny@2      e_   rý@3\          @@
+[4] Hi@2_     a_   nao@3\         @@
+[5] i@2_      za_  hay,@3\        @@
+[6] i@2_      za_  hay,@3\        @@
+
+--
+
+[S] |m   :-   :d   !f   :-   :r   ||
+[A] |s-1 :-   :l-1 !l-1 :-   :l-1 ||
+[T] |d   :-   :d   !d   :-   :r   ||
+[B] |d   :-   :l-1 !f-1 :-   :f-1 ||
+
+[1] I@2_      zy   no@2      mpa_ @@
+[2] Hi@2_     a_   nao,@2    Mpa_ @@
+[3] No@2      na_  njo@2     A_   @@
+[4] No@2_     ho   ny@2      fi_  @@
+[5] Fa@2      ny   ra@2_     nao  @@
+[6] Ry@2      Mpa_ mo@2_     njy  @@
+
+--
+
+[S] |d   :-   :t-1 !d   :-   :-   ||
+[A] |s-1 :-   :f-1 !m-1 :-   :-   ||
+[T] |m   :-   :r   !d   :-   :-   ||
+[B] |s-1 :-   :s-1 !d-1 :-   :-   ||
+
+[1] na@2_     vo_  tro&scl@3\     @@
+[2] na@2_     vo_  tra&scl@3\     @@
+[3] nao@2     ta_  tý@3\          @@
+[4] tia@2_    va_  nao@3\         @@
+[5] a@2_      vo_  tray,@3\       @@
+[6] ma@2_     mi_  nay,@3\        @@
+
+--
+
+[S] |m   :-   :m   !r   :-   :m   ||
+[A] |s-1 :-   :s-1 !s-1 :-   :s-1 ||
+[T] |d   :-   :d   !t-1 :-   :d   ||
+[B] |d-1 :-   :m-1 !s-1 :-   :s-1 ||
+
+[1] Kri@2_    sty  i@2_      to_  @@
+[2] Ra@2_     ha   ny@2      va_  @@
+[3] Fa@2      ny   fa@2_     ha_  @@
+[4] Ka@2      ny   fa@2_     mi_  @@
+[5] I@2_      zay  no@2_     me_  @@
+[6] Ka@2      ny   fa@2_     na_  @@
+
+--
+
+[$] barline={double}
+
+[S] |f   :-   :m   !r   :-   :-   ||
+[A] |l-1 :-   :s-1 !s-1 :-   :-   ||
+[T] |d   :-   :d   !t-1 :-   :-   ||
+[B] |f-1 :-   :d-1 !s-1 :-   :-   ||
+
+[1] ki@2_     a_   ko@3\          @@
+[2] ho@2_     a_   kao@3\         @@
+[3] va@2_     lo_  nao@3\         @@
+[4] ndra@2_   mpo_ nao@3\         @@
+[5] nao@2   (ho a)_nay,@3\        @@
+[6] vo@2_     ta_  nao@3\         @@
+
+--
+
+[S] |m   :-   :m   !r   :-   :m   ||
+[A] |s-1 :-   :s-1 !s-1 :-   :s-1 ||
+[T] |d   :-   :d   !t-1 :-   :d   ||
+[B] |d-1 :-   :m-1 !s-1 :-   :s-1 ||
+
+[1] A@2_      min-_tsai@2_   na   @@
+[2] No@2_     ba_  boi@2_    n’ny @@
+[3] Dia@2     na_  ne@2_     nji_ @@
+[4] No@2      na_  ha@2_     fa_  @@
+[5] Mba@2     ha_  na@2_     fa_  @@
+[6] A@2_      n’i_ zao@2     to_  @@
+
+--
+
+[S] |f   :-   :m   !r   :-   :-   ||
+[A] |l-1 :-   :s-1 !s-1 :-   :-   ||
+[T] |d   :-   :d   !t-1 :-   :-   ||
+[B] |f-1 :-   :d-1 !s-1 :-   :-   ||
+
+[1] sy@2      ny   fo&scl@3\      @@
+[2] ra@2_     fi_  nao,@3\        @@
+[3] ka@2      A_   nao&scl@3\     @@
+[4] te@2_     sa_  nao&scl@3\     @@
+[5] ka@2      a_   nay&scl@3\     @@
+[6] nto@2_  (lo i)_zao@3\         @@
+
+--
+
+[S] |d   :-   :d   !t-1 :-   :d   ||
+[A] |s-1 :-   :s-1 !s-1 :-   :s-1 ||
+[T] |m   :-   :m   !r   :-   :d   ||
+[B] |d-1 :-   :m-1 !s-1 :-   :m-1 ||
+
+[1] Kri@2_    sty  i@2_      fa_  @@
+[2] Hi@2_     a_   nao@2     ma_  @@
+[3] Ne@2_     fa   no@2_     va_  @@
+[4] Hi@2_     a_   nao@2     na_  @@
+[5] To@2_     nga  o@2_      lom-_@@
+[6] Sy@2      ny   fi@2_     ti_  @@
+
+--
+
+[$] barline={double}
+
+[S] |l-1 :-   :d   !s-1 :-   :-   ||
+[A] |f-1 :-   :f-1 !m-1 :-   :-   ||
+[T] |d   :-   :d   !d   :-   :-   ||
+[B] |f-1 :-   :l-1 !d   :-   :-   ||
+
+[1] li@2_     a_   ko,@3\         @@
+[2] ngo@2_    ra_  ka,@3\         @@
+[3] li@2_     a_   nao@3\         @@
+[4] sa@2_     ndra_tra,@3\        @@
+[5] po@2_     tsi_ nao@3\         @@
+[6] va@2_     na_  o@3\           @@
+
+--
+
+[S] |m   :-   :d   !f   :-   :r   ||
+[A] |s-1 :-   :l-1 !l-1 :-   :l-1 ||
+[T] |d   :-   :d   !d   :-   :r   ||
+[B] |d   :-   :l-1 !f-1 :-   :f-1 ||
+
+[1] I@2_      zy   ma@2_     ri_  @@
+[2] Ry@2      Kri_ sty@2     Mpa_ @@
+[3] I@2_      ndra_fo@2      ny   @@
+[4] Fa@2      ni_  ja@2_     ly   @@
+[5] I@2_      za_  hay@2     na_  @@
+[6] No@2      i_   sao@2_    ra_  @@
+
+--
+
+[S] |d   :-   :t-1 !d   :-   :-   ||
+[A] |s-1 :-   :f-1 !m-1 :-   :-   ||
+[T] |m   :-   :r   !d   :-   :-   ||
+[B] |s-1 :-   :s-1 !d-1 :-   :-   ||
+
+[1] na@2      sy   to.@3
+[2] na@2_     fa_  ka.@3
+[3] ra@2_     fi_  nao.@3
+[4] fa@2_     tra_ tra.@3
+[5] vo@2_     ta_  nao.@3
+[6] nay@2     A_   nao.@3

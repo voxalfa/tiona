@@ -1,0 +1,209 @@
+[#] title="MBA MIFOHAZA RE"
+[#] author={"Lina Sandell, 1832 - 1903","Nad. C. Borchgrevink, 1841 - 1919"}
+[#] composer="O. Ahnfelt, 1813 - 1882"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={3,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :s-1 |`s-1:fi-1`:s-1 ||
+[A] :s-1 |`s-1:fi-1`:s-1 ||
+[T] :s-1 |`s-1:fi-1`:s-1 ||
+[B] :s-1 |`s-1:fi-1`:s-1 ||
+
+;; @slots pattern="$$+$"
+
+--
+
+[S] |`m-1:s-1`:d   ||
+[A] |`m-1:s-1`:d   ||
+[T] |`m-1:s-1`:d   ||
+[B] |`m-1:s-1`:d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |m   :-   :s   ||
+[A] |s-1 :-   :d   ||
+[T] |d   :-   :m   ||
+[B] |d-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s  :fi` :s   ||
+[A] |t-1 :-   :t-1 ||
+[T] |r   :-   :r   ||
+[B] |s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m   :-   :m   ||
+[A] |s-1 :-   :s-1 ||
+[T] |d   :-   :d   ||
+[B] |d   :-   :d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`m  :ri` :m   ||
+[A] |s-1 :-   :s-1 ||
+[T] |d   :-   :d   ||
+[B] |d   :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |f   :-   :s-1 ||
+[A] |s-1 :-   :s-1 ||
+[T] |r   :-   :r   ||
+[B] |s-1 :-   :t-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s-1 :-   :s-1 ||
+[A] |s-1 :-   :s-1 ||
+[T] |r   :-   :r   ||
+[B] |t-1 :-   :t-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s-1:l-1`:s-1 ||
+[A] |`s-1:l-1`:r-1 ||
+[T] |r   :-   :r   ||
+[B] |t-1 :-   :t-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m-1 :-   :m   ||
+[A] |m-1 :-   :s-1 ||
+[T] |d   :-   :d   ||
+[B] |d   :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`m  :ri` :m   ||
+[A] |s-1 :-   :s-1 ||
+[T] |d   :-   :d   ||
+[B] |s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d   :-   :m-1 ||
+[A] |m-1 :-   :m-1 ||
+[T] |d   :-   :m-1 ||
+[B] |l-1 :-   :m-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s-1 :-   :d   ||
+[A] |s-1 :-   :d   ||
+[T] |s-1 :-   :d   ||
+[B] |s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m   :-   :m   ||
+[A] |s-1 :-   :s-1 ||
+[T] |d   :-   :d   ||
+[B] |s-1 :-   :d-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m   :-   :-   ||
+[A] |s-1 :-   :-   ||
+[T] |d   :-   :-   ||
+[B] |s-1 :-   :-   ||
+
+;; @slots pattern="$++"
+
+--
+
+[$] touches={fermata:0} | barline={double:1}
+
+[S] |r   :-   :l-1 ||
+[A] |s-1 :-   :l-1 ||
+[T] |t-1 :-   :f   ||
+[B] |s-1 :-   :f-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`l-1:d`  :t-1 ||
+[A] |`l-1:d`  :t-1 ||
+[T] |f   :-   :f   ||
+[B] |f-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |l   :-   :s   ||
+[A] |d   :-   :d   ||
+[T] |f   :-   :m   ||
+[B] |f-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |f   :-   :r   ||
+[A] |t-1 :-   :s-1 ||
+[T] |r   :-   :t-1 ||
+[B] |s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |l-1 :-   :t-1 ||
+[A] |f-1 :-   :s-1 ||
+[T] |d   :-   :r   ||
+[B] |s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r   :-   :-   ||
+[A] |t-1 :-   :-   ||
+[T] |`s  :-   :f`  ||
+[B] |s-1 :-   :-   ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |d   :-   ||
+[A] |d   :-   ||
+[T] |m   :-   ||
+[B] |d   :-   ||
+
+;; @slots pattern="$+"

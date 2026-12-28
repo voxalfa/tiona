@@ -1,0 +1,295 @@
+[#] title="NY HIRAKO IZAO, RAY BE FITIA"
+[#] author={"Sarah F. Adams 1805 -1848","Nad. D.O. Jones 1880 - 1951"}
+[#] composer="J.B. Dykes, 1823 - 1876"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |d        :r        :m        ||
+
+;; @slots pattern="$$$"
+
+++
+
+[A] |d        :d        :d        ||
+
+;; @slots pattern="$$$"
+
+++
+
+[T] |m        :f        :s        ||
+
+;; @slots pattern="$$$"
+
+++
+
+[B] |d        :d        :d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :-   .f   :m        ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[A] |d        :-   .d   :d        ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[T] |l        :-   .l   :s        ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[B] |d        :-   .d   :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :`r  .m`  :f        ||
+
+;; @slots pattern="$$+$"
+
+++
+
+[A] |d        :d        :t-1      ||
+
+;; @slots pattern="$$$"
+
+++
+
+[T] |s        :s        :s        ||
+
+;; @slots pattern="$$$"
+
+++
+
+[B] |s-1      :s-1      :s-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] barline={double}
+
+[S] |m        :-        :-        ||
+
+;; @slots pattern="$++"
+
+++
+
+[A] |d        :-        :-        ||
+
+;; @slots pattern="$++"
+
+++
+
+[T] |s        :-        :-        ||
+
+;; @slots pattern="$++"
+
+++
+
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[$] key={Bb}
+
+[S] |l-1      :r        :r        ||
+
+;; @slots pattern="$$$"
+
+++
+
+[A] |r-1      :`r-1.m-1`:f-1      ||
+
+;; @slots pattern="$$+$"
+
+++
+
+[T] |l-1      :`f-1.s-1`:`l-1.t-1`||
+
+;; @slots pattern="$$+$+"
+
+++
+
+[B] |f-1      :r-1      :r-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d        :-   .t-1 :l-1      ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[A] |m-1      :-   .m-1 :m-1      ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[T] |d        :-   .r   :d        ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[B] |l-1      :-   .l-1 :l-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |l-1      :`si-1.l-1`:t-1      ||
+
+;; @slots pattern="$$+$"
+
+++
+
+[A] |m-1      :m-1      :m-1      ||
+
+;; @slots pattern="$$$"
+
+++
+
+[T] |d        :`t-1.d`  :r        ||
+
+;; @slots pattern="$$+$"
+
+++
+
+[B] |m-1      :m-1      :m-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] key={Eb} | barline={double}
+
+[S] |`m       :-        :s`       ||
+
+;; @slots pattern="$++"
+
+++
+
+[A] |t-1      :-        :-        ||
+
+;; @slots pattern="$++"
+
+++
+
+[T] |`s       :-        :f`       ||
+
+;; @slots pattern="$++"
+
+++
+
+[B] |`m       :-        :r`       ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |s        :ta       :l        ||
+
+;; @slots pattern="$$$"
+
+++
+
+[A] |d        :r        :d        ||
+
+;; @slots pattern="$$$"
+
+++
+
+[T] |m        :f        :-   .r   ||
+
+;; @slots pattern="$$+$"
+
+++
+
+[B] |d        :ta-1     :f-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s        :-   .s   :f   .r   ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[A] |d        :-   .l-1 :t-1      ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[T] |m        :-   .m   :r   .f   ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[B] |s-1      :-   .s-1 :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :r        :`m  .s`  ||
+[A] |d        :d        :d        ||
+[T] |m        :f        :`s  .ta` ||
+[B] |d        :d        :d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :-   .f   :m        ||
+[A] |d        :-   .d   :d        ||
+[T] |l        :-   .l   :s        ||
+[B] |f-1      :-   .f-1 :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :`r  .d`  :r        ||
+[A] |d        :s-1      :s-1      ||
+[T] |s        :m        :f        ||
+[B] |s-1      :s-1      :s-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |d        :-        :-        ||
+[A] |s-1      :-        :-        ||
+[T] |m        :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"

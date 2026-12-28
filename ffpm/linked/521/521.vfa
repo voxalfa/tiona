@@ -1,0 +1,116 @@
+[#] title="RAVORAVO RE NY FOKO"
+[#] author={"A. Fritsch 1629 - 1701","Nad. L. Stueland 1843 - 1930"}
+[#] composer="A.P. Berggreen 1801 - 1880"
+[#] meter="8.8.7.7"
+[#] language="mg"
+[#] verses={5}
+
+[$] key={C} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :s   .f   |m        :m        !f        :l        ||
+[A] :r   .r   |d        :d        !d        :f        ||
+[T] :s   .s   |s        :s        !d+1      :d+1      ||
+[B] :t-1 .t-1 |d        :ta-1     !l-1      :f-1      ||
+
+[1] Ra_  vo_  ra_       vo        re        ny        @@
+[2] A_   ndro fo_       hy,       mo_       ra        @@
+[3] Tsy  mba  mi_       sy        o_        ta        @@
+[4] A_   ny   a_        ho        no        ha_       @@
+[5] Di_  a    ao        no        ha_       hi_       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |l        :-        !s        :d+1 .t   ||
+[A] |f        :-        !m        :s   .s   ||
+[T] |d+1      :-        !d+1      :d+1 .d+1 ||
+[B] |d        :-        !d        :m   .m   ||
+
+[1] fo@2_               ko,\      Fa   Je_  @@
+[2] la@2_               ny\       No   (mba a)_@@
+[3] a@2_                ny,\      Ka   tsy  @@
+[4] ha@2_               zo\       Za_  va-_ @@
+[5] ta@2_               ko\       Sa_  dy   @@
+
+--
+
+[S] |l        :l        !r+1      :d+1      ||
+[A] |s        :f        !l        :l        ||
+[T] |d+1      :d+1      !r+1      :r+1      ||
+[B] |f        :f        !fi       :fi       ||
+
+[1] so_       sy        ao        am-_      @@
+[2] hy        a_        tý        an-_      @@
+[3] hi_       sy        hi_       to_       @@
+[4] tso_      a         tsy       ha_       @@
+[5] te_       na        hi_       de_       @@
+
+--
+
+[S] |d+1      :-        !t        :l   .s   ||
+[A] |l        :-        !s        :r   .r   ||
+[T] |r+1      :-        !r+1      :t   .t   ||
+[B] |s        :-        !s        :f   .f   ||
+
+[1] po@2_               ko,\      I_   zy   @@
+[2] ta@2_               ny,\      Fa   ny   @@
+[3] ma@2_               ny,\      Tsy  mba  @@
+[4] la@2_               zo,\      Sa_  tro_ @@
+[5] ra@2_               ko\       A_   n’i  @@
+
+--
+
+[S] |s        :m        !l        :s        ||
+[A] |d        :m        !m        :m        ||
+[T] |d+1      :ta       !l        :l        ||
+[B] |m        :d        !di       :di       ||
+
+[1] no        tsa_      ro_       a_        @@
+[2] ao        an-_      da_       ni_       @@
+[3] hi_       sy        ny        ma_       @@
+[4] bo_       ni_       na_       hi_       @@
+[5] Je_       so        a_        vo_       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |f        :-        !-        :s   .f   ||
+[A] |r        :-        !-        :r   .r   ||
+[T] |l        :-        !-        :s   .s   ||
+[B] |r        :-        !-        :t-1 .t-1 ||
+
+[1] ko@3\                         A_   mi_  @@
+[2] tra@3\                        Di_  a    @@
+[3] njo,@3\                       Na   ny   @@
+[4] tra,@3\                       Hai_ ngo_ @@
+[5] tro.@3\                       Mi_  fa_  @@
+
+--
+
+[S] |m        :d+1      !d+1      :t        ||
+[A] |d        :m        !r        :r        ||
+[T] |s        :l        !l        :s        ||
+[B] |d        :l-1      !f-1      :s-1      ||
+
+[1] n’ny      a_        le_       ha_       @@
+[2] tsa_      ra        la_       vi_       @@
+[3] a_        la_       he_       lom-_     @@
+[4] n’ny      na_       na_       fi_       @@
+[5] li_       a         re,       ry        @@
+
+--
+
+[S] |d+1      :-        !-        ||
+[A] |m        :-        !-        ||
+[T] |s        :-        !-        ||
+[B] |d        :-        !-        ||
+
+[1] ko.@3
+[2] tra.@3
+[3] po.@3
+[4] ka.@3
+[5] fo!@3

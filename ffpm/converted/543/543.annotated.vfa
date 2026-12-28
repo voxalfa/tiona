@@ -1,0 +1,123 @@
+[#] title="MIHOBY NY FANAHIKO"
+[#] author={"P.P. Bliss 1838 - 1876","Nad. Eilertsen 1860 - 1894"}
+[#] composer="P.P. Bliss 1838 - 1876"
+[#] meter="8.6.8.6.6.6.6.6"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :s        |d+1      :d+1      !t        :d+1      ||
+[A] :s        |m        :f        !f        :s        ||
+[T] :s        |s        :l        !s        :s        ||
+[B] :d        |d        :d        !r        :m        ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |r+1      :d+1      !t        :l        ||
+[A] |f        :f        !f        :f        ||
+[T] |l        :l        !t        :`d+1.r+1`||
+[B] |f        :f        !f        :f        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :s        !l        :t        ||
+[A] |s        :m        !f        :f        ||
+[T] |m+1      :`m+1.d+1`!d+1      :r+1      ||
+[B] |s        :s        !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] jump={DC:2}
+
+[S] |d+1      :-        !-        ||
+[A] |m        :-        !-        ||
+[T] |d+1      :-        !-        ||
+[B] |d        :-        !-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] :d+1      |r+1      :-        !r+1      :r+1      ||
+[A] :s        |s        :-        !s        :s        ||
+[T] :s        |t        :-        !t        :r+1      ||
+[B] :m        |s        :-        !s        :s        ||
+
+;; @slots pattern="$$+$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |m+1      :-        !d+1      :d+1      ||
+[A] |s        :-        !s        :m        ||
+[T] |d+1      :-        !d+1      :d+1      ||
+[B] |d+1      :-        !m        :l        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |t        :t        !d+1      :d+1      ||
+[A] |s        :s        !s        :m        ||
+[T] |r+1      :r+1      !d+1      :d+1      ||
+[B] |s        :f        !m        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r+1      :-        !-        ||
+[A] |s        :-        !-        ||
+[T] |t        :-        !-        ||
+[B] |s        :-        !-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] :r+1      |m+1      :-        !r+1      :d+1      ||
+[A] :s        |s        :-        !s        :m        ||
+[T] :t        |d+1      :-        !t        :d+1      ||
+[B] :s        |d+1      :-        !s        :l        ||
+
+;; @slots pattern="$$+$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |d+1      :-        !l        :l        ||
+[A] |l        :-        !f        :f        ||
+[T] |d+1      :-        !d+1      :`d+1.r+1`||
+[B] |f        :-        !f        :f        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s        :s        !l        :t        ||
+[A] |m        :m        !f        :f        ||
+[T] |m+1      :d+1      !s        :s        ||
+[B] |s        :s        !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d+1      :-        !-        ||
+[A] |m        :-        !-        ||
+[T] |s        :-        !-        ||
+[B] |d        :-        !-        ||
+
+;; @slots pattern="$++"

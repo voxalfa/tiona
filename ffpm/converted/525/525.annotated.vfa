@@ -1,0 +1,233 @@
+[#] title="VAHINY ETO ISIKA"
+[#] author={"Lina Sandell 1832 - 1903","Nad. P. Nilsen-Lund 1842 - 1914"}
+[#] composer="H.R. Bishop 1786 - 1855"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={E} | time={2,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :         .d        |m            .,f   :f            .,s   ||
+[A] :         .d        |d            .,d   :d            .,r   ||
+[T] :         .m        |s            .,l   :l            .,s   ||
+[B] :         .d        |d            .,l-1 :l-1          .,t-1 ||
+
+;; @slots pattern="~$$$$$"
+
+--
+
+[S] |s                  :m        .s        ||
+[A] |r                  :d        .d        ||
+[T] |s                  :s        .m        ||
+[B] |t-1                :d        .d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |f            .,m   :f        .r        ||
+[A] |l-1          .,s-1 :t-1      .t-1      ||
+[T] |f            .,s   :s        .s        ||
+[B] |d            .,d   :s-1      .s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:0}
+
+[S] |m                  :         .d        ||
+[A] |d                  :         .d        ||
+[T] |s                  :         .m        ||
+[B] |d                  :         .d        ||
+
+;; @slots pattern="$~$"
+
+--
+
+[S] |m            .,f   :f            .,s   ||
+[A] |d            .,d   :d            .,r   ||
+[T] |s            .,l   :l            .,s   ||
+[B] |d            .,l-1 :l-1          .,t-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s                  :m        .s        ||
+[A] |r                  :d        .d        ||
+[T] |s                  :s        .m        ||
+[B] |t-1                :d        .d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |f            .,m   :f        .r        ||
+[A] |t-1          .,d   :t-1      .t-1      ||
+[T] |s            .,s   :s        .f        ||
+[B] |s-1          .,s-1 :s-1      .s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:0}
+
+[S] |d                  :         .s        ||
+[A] |d                  :         .d        ||
+[T] |s                  :         .m        ||
+[B] |d                  :         .d        ||
+
+;; @slots pattern="$~$"
+
+--
+
+[S] |d+1          .,t   :l            .,s   ||
+[A] |d            .,d   :d            .,d   ||
+[T] |s            .,s   :f            .,m   ||
+[B] |m            .,m   :f            .,d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s                  :m        .s        ||
+[A] |d                  :d        .d        ||
+[T] |m                  :s        .m        ||
+[B] |d                  :d        .d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |f            .,m   :f        .r        ||
+[A] |l-1          .,s-1 :t-1      .t-1      ||
+[T] |f            .,s   :s        .s        ||
+[B] |d            .,d   :s-1      .s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:0}
+
+[S] |m                  :         .s        ||
+[A] |d                  :         .d        ||
+[T] |s                  :         .m        ||
+[B] |d                  :         .d        ||
+
+;; @slots pattern="$~$"
+
+--
+
+[S] |d+1          .,t   :l            .,s   ||
+[A] |d            .,d   :d            .,d   ||
+[T] |m            .,s   :f            .,m   ||
+[B] |d            .,m   :f            .,d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s                  :m        .s        ||
+[A] |d                  :d        .d        ||
+[T] |m                  :s        .m        ||
+[B] |d                  :d        .d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |f            .,m   :f        .r        ||
+[A] |t-1          .,d   :t-1      .t-1      ||
+[T] |s            .,s   :s        .f        ||
+[B] |s-1          .,s-1 :s-1      .s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d                  :-                  ||
+[A] |d                  :-                  ||
+[T] |m                  :-                  ||
+[B] |d                  :-                  ||
+
+;; @slots pattern="$+"
+
+--
+
+[S] |s                  :-                  ||
+[A] |d                  :-                  ||
+[T] |s                  :-                  ||
+[B] |m                  :-                  ||
+
+;; @slots pattern="$+"
+
+--
+
+[S] |f                  :r                  ||
+[A] |d                  :t-1                ||
+[T] |l                  :f                  ||
+[B] |r                  :s-1                ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |d                  :r                  ||
+[A] |d                  :t-1                ||
+[T] |m                  :s                  ||
+[B] |l-1                :s-1                ||
+
+;; @slots pattern="$$"
+
+--
+
+[$] barline={double:0}
+
+[S] |m                  :         .s        ||
+[A] |d                  :         .d        ||
+[T] |s                  :         .m        ||
+[B] |d                  :         .d        ||
+
+;; @slots pattern="$~$"
+
+--
+
+[S] |d+1          .,t   :l            .,s   ||
+[A] |d            .,d   :d            .,d   ||
+[T] |m            .,s   :f            .,m   ||
+[B] |d            .,m   :f            .,d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s                  :m        .s        ||
+[A] |d                  :d        .d        ||
+[T] |m                  :s        .m        ||
+[B] |d                  :d        .d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s        .l        :f        .r        ||
+[A] |d        .d        :t-1      .t-1      ||
+[T] |m        .f        :r        .f        ||
+[B] |d        .f-1      :s-1      .s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:0}
+
+[S] |d                  :-                  ||
+[A] |d                  :-                  ||
+[T] |m                  :-                  ||
+[B] |d                  :-                  ||
+
+;; @slots pattern="$+"

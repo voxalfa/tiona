@@ -1,0 +1,156 @@
+[#] title="MANATONA ANAO IZAO"
+[#] author={"H.A. Brorson, 1694 - 1764","Nad. C. Borchgrevink, 1841 - 1919"}
+[#] composer="J.A.P. Schulz, 1747 - 1800"
+[#] meter="L.M"
+[#] language="mg"
+[#] verses={8}
+
+[$] key={F} | time={4,4} | tempo={120} | voices={S,A,T,B}
+
+---
+
+[S] :`d  .r`  |m        :m        !f        :f        ||
+[A] :d        |s-1      :l-1      !l-1      :s-1      ||
+[T] :d        |d        :d        !d        :r        ||
+[B] :d        |d        :l-1      !f-1      :f-1      ||
+
+[1] Ma_       na_       to_       na        A_        @@
+[2] Hi_       de_       ra        ny        A_        @@
+[3] Ny        la_       ni_       tra       ni_       @@
+[4] Tsy       ta_       ka_       tray      he_       @@
+[5] Ta_       ri_       ho,       To_       mpo,      @@
+[6] O,        ry        Sa_       kai_      za        @@
+[7] Ra_       ha        ma_       na_       (na A)_   @@
+[8] Ra_       (ha ao)   an-_      da_       ni_       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |m        :-   .r   !d        :`d  .m`  ||
+[A] |s-1      :-   .f-1 !m-1      :d        ||
+[T] |d        :-   .s-1 !d        :`m  .d`  ||
+[B] |s-1      :-   .s-1 !d-1      :l-1      ||
+
+[1] nao@2          i_   zao,\     Ry        @@
+[2] na@2_          ra_  nao\      No        @@
+[3] lao@2_         za_  nao,\     Ha_       @@
+[4] ve@2_          ri_  na\       Ny        @@
+[5] i@2_           za_  hay,\     A_        @@
+[6] ma@2_          mi_  nay,\     Mba       @@
+[7] (nao i)@2_     za_  hay,\     Tsy       @@
+[8] tra@2          vao_ vao,\     I_        @@
+
+--
+
+[S] |s        :s        !l        :l        ||
+[A] |t-1      :t-1      !d        :r        ||
+[T] |r        :m        !f        :f        ||
+[B] |s-1      :s-1      !f-1      :f-1      ||
+
+[1] Je_       so,       ny        ma_       @@
+[2] za_       va-_      ti_       a_        @@
+[3] na_       vo_       tra       ny        @@
+[4] fi_       ti_       a_        van-_     @@
+[5] mbi_      no_       na_       o         @@
+[6] te-_      (ho o)_   lo_       nao       @@
+[7] hi_       sy        ha_       ta_       @@
+[8] za_       hay       sy        (ny a)_   @@
+
+--
+
+[S] |s        :-   .f   !m        :`m  .r`  ||
+[A] |t-1      :-   .r   !d        :t-1      ||
+[T] |r        :-   .s   !s        :s        ||
+[B] |s-1      :-   .t-1 !d        :m        ||
+
+[1] di@2_          ni_  kao,\     A_        @@
+[2] nay@2          ha_  tao&scl\  Mi_       @@
+[3] o@2_           lo_  nao,\     Ho        @@
+[4] da@2_          li_  na,\      I_        @@
+[5] ny@2           dia_ nay,\     Fa        @@
+[6] i@2_           za_  hay\      Hi_       @@
+[7] ho@2_          ra_  nay,\     Fa        @@
+[8] nje@2_         li_  nao\      Hi_       @@
+
+--
+
+[S] |d        :d        !f        :f        ||
+[A] |l-1      :l-1      !l-1      :l-1      ||
+[T] |m        :m        !r        :r        ||
+[B] |l-1      :s-1      !f-1      :r-1      ||
+
+[1] mpa_      ndro_     so_       y         @@
+[2] ra_       vo_       ra_       vo        @@
+[3] za_       na_       k’A_      ndria_    @@
+[4] zay       ni_       tia_      va_       @@
+[5] sa_       my        ta-_      ha_       @@
+[6] pe_       tra_      (ka e)_   (o a)_    @@
+[7] za_       za        vo_       a_        @@
+[8] sao_      tra       sy        hi_       @@
+
+--
+
+[$] touches={fermata:2} | barline={double:2}
+
+[S] |r        :r        !s        :m        ||
+[A] |s-1      :s-1      !s-1      :l-1      ||
+[T] |t-1      :t-1      !d        :d        ||
+[B] |s-1      :f-1      !m-1      :l-1      ||
+
+[1] ny        dia_      nay,\     Fa        @@
+[2] i_        za_       hay\      Fa        @@
+[3] ma_       ni_       tra\      Hi_       @@
+[4] nao       a_        nay,\     Ka        @@
+[5] ndray     A_        nao\      I_        @@
+[6] ni_       la_       nao,\     Fa        @@
+[7] ma_       ri_       kao\      Ho        @@
+[8] de_       (ra A)_   nao\      Ha_       @@
+
+--
+
+[S] |f        :r        !m        :d        ||
+[A] |l-1      :s-1      !m-1      :s-1      ||
+[T] |r        :t-1      !t-1      :d        ||
+[B] |r-1      :s-1      !m-1      :m-1      ||
+
+[1] ta-_      ha_       hi_       (ta A)_   @@
+[2] te_       ra_       ka        ny        @@
+[3] fa_       ly        ao        an-_      @@
+[4] dia       mi_       sao_      (tra A)_  @@
+[5] za_       hay       mi_       vo_       @@
+[6] ma_       my        ny        fi_       @@
+[7] i_        sa_       n’ny      a_        @@
+[8] na_       tri_      ka        ny        @@
+
+--
+
+[S] |l-1      :-        !t-1      :-        ||
+[A] |f-1      :-        !s-1      :-        ||
+[T] |d        :-        !r        :-        ||
+[B] |l-1      :-        !s-1      :-        ||
+
+[1] (nao i)@2_          za@2_               @@
+[2] To@2_               mpo@2_              @@
+[3] da@2_               ni@2_               @@
+[4] (nao i)@2_          za@2_               @@
+[5] (ry e)@2_           (to i)@2_           @@
+[6] ti@2_               a@2_                @@
+[7] ro@2_               va@2_               @@
+[8] ta@2_               va@2_               @@
+
+--
+
+[S] |d        :-        !-        ||
+[A] |s-1      :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d-1      :-        !-        ||
+
+[1] hay.@3
+[2] nay@3
+[3] tra.@3
+[4] hay.@3
+[5] zao.@3
+[6] nao.@3
+[7] nao.@3
+[8] nao.@3

@@ -1,0 +1,157 @@
+[#] title="AVIA, FANAHY MASINA O"
+[#] author="W.E. Cousins, 1840 - 1939"
+[#] composer="H. Baker, 1835 - 1910"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={Eb} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m        :m        :m        ||
+[A] |d        :d        :d        ||
+[T] |s        :s        :s        ||
+[B] |d        :d        :d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s        :-        :d        ||
+[A] |d        :-        :d        ||
+[T] |s        :-        :m        ||
+[B] |m-1      :-        :l-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r        :-        :r        ||
+[A] |d        :-        :t-1      ||
+[T] |l        :-        :s        ||
+[B] |f-1      :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |m        :-        :-        ||
+[A] |d        :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |s        :s        :s        ||
+[A] |d        :d        :d        ||
+[T] |s        :s        :d+1      ||
+[B] |m        :m        :m        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |f        :-        :s        ||
+[A] |d        :-        :t-1      ||
+[T] |l        :-        :s        ||
+[B] |r        :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m        :-        :f        ||
+[A] |d        :-        :r        ||
+[T] |s        :-        :l        ||
+[B] |d        :-        :f-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |r        :-        :-        ||
+[A] |t-1      :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |s-1      :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |r        :r        :r        ||
+[A] |t-1      :t-1      :t-1      ||
+[T] |s        :s        :s        ||
+[B] |s-1      :s-1      :s-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |r        :-        :r        ||
+[A] |l-1      :-        :t-1      ||
+[T] |fi       :-        :s        ||
+[B] |r        :-        :r        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |fi       :-        :fi       ||
+[A] |d        :-        :d        ||
+[T] |l        :-        :l        ||
+[B] |r        :-        :r        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :-        :-        ||
+[A] |t-1      :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |s-1      :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |m        :m        :m        ||
+[A] |d        :d        :ta       ||
+[T] |s        :s        :s        ||
+[B] |d        :d        :d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`m       :r`       :d        ||
+[A] |l-1      :-        :l-1      ||
+[T] |`s       :f`       :-   .m   ||
+[B] |f-1      :-        :f-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d        :-        :t-1      ||
+[A] |s-1      :-        :s-1      ||
+[T] |`r       :m`       :f        ||
+[B] |s-1      :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d        :-        :-        ||
+[A] |s-1      :-        :-        ||
+[T] |m        :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"

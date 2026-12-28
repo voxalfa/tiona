@@ -1,0 +1,126 @@
+[#] title="RAHA MAFY NY MANJO."
+[#] author="G. Cousins, 1842 - 1926"
+[#] composer="(Christian Psalmist, 261)"
+[#] meter="7.7.7.7"
+[#] language="mg"
+[#] verses={6}
+
+[$] key={G} | time={3,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :d   .r   |m        :-   .m   :m   .r   ||
+[A] :d   .t-1 |d        :-   .d   :d   .t-1 ||
+[T] :s   .s   |s        :-   .s   :s   .s   ||
+[B] :m   .r   |d        :-   .d   :d   .s-1 ||
+
+[1] Ra_  ha   ma@2_          fy   ny   ma_  @@
+[2] E_   ndri_kay@2          no_  ta_  fi_  @@
+[3] Ma_  fy   ny@2           na_  njo  A_   @@
+[4] Vo_  a_   ho@2_          mbo  Hi_  a_   @@
+[5] Ra_  ha   o@2_           ry   i_   za_  @@
+[6] Ra_  ha   ta@2_          pi_  (tra a)_mi_@@
+
+--
+
+[$] barline={double:1.5}
+
+[S] |m        :-   .    :m   .r   ||
+[A] |d        :-   .    :d   .t-1 ||
+[T] |s        :-   .    :s   .s   ||
+[B] |d        :-   .    :d   .s-1 ||
+
+[1] njo,@2\        ~    Ra_  ha   @@
+[2] nao,@2\        ~    Ne_  nti_ @@
+[3] nao@2\         ~    Ne_  fa   @@
+[4] nao,@2\        ~    Vo_  a_   @@
+[5] hay,@2\        ~    Ka   ny   @@
+[6] nay@2\         ~    Ny   fe-_ @@
+
+--
+
+[S] |m        :-   .m   :r   .d   ||
+[A] |d        :-   .d   :t-1 .d   ||
+[T] |s        :-   .s   :s   .m   ||
+[B] |d        :-   .d   :s-1 .l-1 ||
+
+[1] be@2           ny   ho_  vi_  @@
+[2] nao@2          ny   e_   nta_ @@
+[3] tsy@2          mba  me_  lo_  @@
+[4] tsi@2_       ndron-_de_  fo_  @@
+[5] fi@2_          ta_  rai_ na_  @@
+[6] taom-@2_       boa_ te_  ndri_@@
+
+--
+
+[S] |r        :-        :d   .r   ||
+[A] |t-1      :-        :d   .t-1 ||
+[T] |s        :-        :s   .s   ||
+[B] |s-1      :-        :m   .r   ||
+
+[1] tray,@2\            Ra_  ha   @@
+[2] nay,@2\             Ni_  to_  @@
+[3] ka&scl@2\           He_  lo_  @@
+[4] na,@2\              Na_  ndry @@
+[5] nay@2\              To_  (nga e)_@@
+[6] nao,@2\             A_   za   @@
+
+--
+
+[S] |m        :-   .m   :s   .r   ||
+[A] |d        :-   .d   :d   .t-1 ||
+[T] |s        :-   .d   :r   .s   ||
+[B] |d        :-   .d   :s-1 .s-1 ||
+
+[1] ma@2_          la_  he_  lo   @@
+[2] ma@2_          ny   Hi_  a_   @@
+[3] kay@2          ny   ne_  nti_ @@
+[4] tao@2          am-_ pa_  sa_  @@
+[5] o@2            an-_ tso_ fi_  @@
+[6] mba@2          ma_  ndao a_   @@
+
+--
+
+[$] barline={double:1.5}
+
+[S] |m        :-   .    :m   .r   ||
+[A] |d        :-   .    :d   .t-1 ||
+[T] |s        :-   .    :s   .s   ||
+[B] |d        :-   .    :d   .s-1 ||
+
+[1] fo,@2\         ~    Mi_  hai_ @@
+[2] nao,@2\        ~    Mi_  hai_ @@
+[3] nao,@2\        ~    Mi_  hai_ @@
+[4] na,@2\         ~    Mi_  hai_ @@
+[5] nao,@2\        ~    Mi_  hai_ @@
+[6] nay,@2\        ~    Mi_  hai_ @@
+
+--
+
+[S] |d        :-   .d   :r   .m   ||
+[A] |d        :-   .l-1 :t-1 .d   ||
+[T] |m        :-   .m   :s   .s   ||
+[B] |l-1      :-   .l-1 :s-1 .d   ||
+
+[1] no@2_          a,   Je_  so   @@
+[2] no@2_          a,   Je_  so   @@
+[3] no@2_          a,   Je_  so   @@
+[4] no@2_          a,   Je_  so   @@
+[5] no@2_          a,   Je_  so   @@
+[6] no@2_          a,   Je_  so   @@
+
+--
+
+[$] touches={fermata:1}
+
+[S] |`r       :d`       ||
+[A] |`t-1     :d`       ||
+[T] |`f       :m`       ||
+[B] |`s-1     :d-1`     ||
+
+[1] ô!@2
+[2] ô!@2
+[3] ô!@2
+[4] ô!@2
+[5] ô!@2
+[6] ô!@2

@@ -1,0 +1,121 @@
+[#] title="TANY BETLEHEMA FAHINY"
+[#] author={"Cecil Frances","Alexander, 1818 - 1895","Karoly anglikana"}
+[#] composer="H. J. Gauntlett 1805 - 1876"
+[#] meter="8.7.8.7.7.7"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] !s-1      :t-1      |d        :-   .d   !`d  .t-1`:`d  .r`  ||
+[A] !s-1      :f-1      |s-1      :-   .s-1 !s-1      :`s-1.t-1`||
+[T] !m        :r        |d        :-   .m   !`m  .r`  :`m  .f`  ||
+[B] !d-1      :r-1      |m-1      :-   .d-1 !s-1      :s-1      ||
+
+;; @slots pattern="$$$+$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |r        :d        !d        :m        ||
+[A] |t-1      :d        !s        :d        ||
+[T] |f        :m        !m        :d        ||
+[B] |s-1      :d        !d        :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-   .m   !`m  .r`  :`d  .t-1`||
+[A] |d        :-   .d   !l-1      :s-1      ||
+[T] |d        :-   .s   !`s  .f`  :`m  .r`  ||
+[B] |m-1      :-   .d-1 !f-1      :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d        :-        !s-1      :t-1      ||
+[A] |s-1      :-        !s-1      :f-1      ||
+[T] |m        :-        !m        :r        ||
+[B] |d-1      :-        !d-1      :r-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :-   .d   !`d  .t-1`:`d  .r`  ||
+[A] |s-1      :-   .s-1 !fi-1     :fi-1     ||
+[T] |d        :-   .m   !d        :d        ||
+[B] |m-1      :-   .d-1 !l-1      :r-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |r        :d        !d        :m        ||
+[A] |`s-1.f-1`:m        !s-1      :d        ||
+[T] |t-1      :d        !m        :d        ||
+[B] |s-1      :d        !d        :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-   .m   !`m  .r`  :`d  .t-1`||
+[A] |d        :-   .d   !l-1      :s-1      ||
+[T] |d        :-   .s   !`s  .f`  :`m  .r`  ||
+[B] |m-1      :-   .d-1 !f-1      :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d        :-        !l        :l        ||
+[A] |s-1      :-        !d        :d        ||
+[T] |m        :-        !f        :f        ||
+[B] |d-1      :-        !`f-1.s-1`:`l-1.t-1`||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |s        :-   .d   !f        :f        ||
+[A] |`d  .t-1`:`d  .d`  !d        :t-1      ||
+[T] |`m  .f`  :`s  .m`  !r        :s        ||
+[B] |`d  .r`  :`m  .d`  !s-1      :s-1      ||
+
+;; @slots pattern="+$+$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |m        :-        !l        :l        ||
+[A] |d        :-        !`l-1.t-1`:`d  .r`  ||
+[T] |s        :-        !f        :f        ||
+[B] |d        :-        !`f-1.s-1`:`l-1.t-1`||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |s        :-   .m   !`m  .r`  :`d  .t-1`||
+[A] |`s-1.t-1`:`d  .s-1`!l-1      :`s-1.s-1`||
+[T] |f   .r   :`m  .s`  !s   .f   :`m  .r`  ||
+[B] |d        :-   .d   !f-1      :`s-1.s-1`||
+
+;; @slots pattern="$$$$$+"
+
+--
+
+[S] |d        :-        ||
+[A] |s-1      :-        ||
+[T] |m        :-        ||
+[B] |d-1      :-        ||
+
+;; @slots pattern="$+"

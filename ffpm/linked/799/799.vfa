@@ -1,0 +1,108 @@
+[#] title="ZAZA SAMBATRA TOKOA,"
+[#] author="C. Borchgrevink, 1841 - 1919"
+[#] composer="C.F. Witt 1660 - 1716"
+[#] meter="8.7.8.7"
+[#] language="mg"
+[#] verses={4}
+
+[$] key={G} | time={4,4} | tempo={96} | voices={S,A,T,B}
+
+---
+
+[S] |s-1 :s-1 !d   :d   ||
+[A] |s-1 :s-1 !s-1 :s-1 ||
+[T] |s-1 :s-1 !m   :m   ||
+[B] |s-1 :s-1 !m-1 :d-1 ||
+
+[1] Za_  za   sa_  mba_ @@
+[2] Za_  za   sa_  mba_ @@
+[3] Za_  za   sa_  mba_ @@
+[4] Za_  za   sa_  mba_ @@
+
+--
+
+[$] barline={double}
+
+[S] |r   :r   !m   :d   ||
+[A] |t-1 :t-1 !d   :d   ||
+[T] |s   :s   !s   :m   ||
+[B] |s-1 :s-1 !d   :d   ||
+
+[1] tra  to_  ko_  a,\  @@
+[2] tra  to_  ko_  a,\  @@
+[3] tra  to_  ko_  a,\  @@
+[4] tra  to_  ko_  a,\  @@
+
+--
+
+[S] |s   :s   !l   :f   ||
+[A] |r   :d   !d   :d   ||
+[T] |s   :m   !f   :l   ||
+[B] |t-1 :d   !f-1 :f-1 ||
+
+[1] Ry   Je_  so_  sy,  @@
+[2] Ry   Je_  so_  sy,  @@
+[3] Ry   Je_  so_  sy,  @@
+[4] Ry   Je_  so_  sy,  @@
+
+--
+
+[S] |r   :s   !m   :-   ||
+[A] |d   :t-1 !d   :-   ||
+[T] |s   :s   !s   :-   ||
+[B] |s-1 :s-1 !d   :-   ||
+
+[1] i_   za_  hay,@2\   @@
+[2] i_   za_  hay,@2\   @@
+[3] i_   za_  hay,@2\   @@
+[4] i_   za_  hay,@2\   @@
+
+--
+
+[S] |m   :m   !r   :m   ||
+[A] |d   :d   !t-1 :t-1 ||
+[T] |l   :m   !f   :m   ||
+[B] |l-1 :l-1 !s-1 :si-1||
+
+[1] Fa   ny   To_  mpo  @@
+[2] Hi_  a_   nao  ni_  @@
+[3] Ny   Fa_  na_  hy   @@
+[4] Fi_  a_   ro_  va_  @@
+
+--
+
+[$] barline={double}
+
+[S] |d   :r   !d   :t-1 ||
+[A] |l-1 :l-1 !s-1 :s-1 ||
+[T] |m   :r   !r   :r   ||
+[B] |l-1 :f-1 !s-1 :s-1 ||
+
+[1] Za_  na_  ha_  ry\  @@
+[2] ja_  ly   ma_  fy\  @@
+[3] Mpa_ na_  di_  o\   @@
+[4] nay  tsy  to_  ha\  @@
+
+--
+
+[S] |d   :l-1 !s-1 :d   ||
+[A] |s-1 :f-1 !m-1 :s-1 ||
+[T] |d   :d   !d   :d   ||
+[B] |m-1 :f-1 !d   :m-1 ||
+
+[1] No   ma_  me_  lo_  @@
+[2] Ha_  na_  vo_  ta_  @@
+[3] Ma_  na_  ma_  si_  @@
+[4] Hi_  a_   nao, ry   @@
+
+--
+
+[S] |d   :t-1 !d   :-   ||
+[A] |s-1 :s-1 !s-1 :-   ||
+[T] |r   :r   !m   :-   ||
+[B] |s-1 :s-1 !d-1 :-   ||
+
+[1] na   a_   nay.@2
+[2] nao  a_   nay.@2
+[3] na   a_   nay.@2
+[4] To_  mpo_ nay!@2

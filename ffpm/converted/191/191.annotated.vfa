@@ -1,0 +1,123 @@
+[#] title="NY TENY SY FANAHINAO"
+[#] author={"H.A. Bronson, 1694 - 1764","Nad. C. Borchgrevink, 1841 - 1919"}
+[#] composer="P.Nilsen-Lund, 1842 - 1914"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s-1      |d        :d        !r        :r        ||
+[A] :s-1      |s-1      :s-1      !`l-1.s-1`:f-1      ||
+[T] :s-1      |s-1      :m        !r        :r        ||
+[B] :`s-1.f-1`|m-1      :d-1      !`f-1.s-1`:`l-1.t-1`||
+
+;; @slots pattern="+$$++"
+
+--
+
+[$] barline={double:2}
+
+[S] |m        :m        !f        :`s  .f`  ||
+[A] |s-1      :d        !t-1      :s-1      ||
+[T] |d        :d        !r        :r        ||
+[B] |d        :d-1      !s-1      :t-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :m        !f        :r        ||
+[A] |s-1      :d        !r        :t-1      ||
+[T] |m        :m        !l        :`s  .f`  ||
+[B] |d        :l-1      !f-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] jump={DC:1}
+
+[S] |d        :-        !-        :`t-1.d`  ||
+[A] |d        :-        !-        :s-1      ||
+[T] |m        :-        !-        :`r  .d`  ||
+[B] |d        :-        !-        :s-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |r        :`r  .m`  !`f  .m`  :`r  .d`  ||
+[A] |s-1      :`f-1.m-1`!`s-1.d`  :l-1      ||
+[T] |t-1      :`t-1.d`  !`r  .m`  :`f  .m`  ||
+[B] |s-1      :s-1      !s-1      :r-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |t-1      :-        !-        :`r  .m`  ||
+[A] |s-1      :-        !-        :`s-1.d`  ||
+[T] |r        :-        !-        :`r  .d`  ||
+[B] |s-1      :-        !-        :s-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |`f  .m`  :`r  .d`  !t-1      :l-1      ||
+[A] |`r  .d`  :`t-1.l-1`!s-1      :fi-1     ||
+[T] |`t-1.d`  :`r  .m`  !r        :d        ||
+[B] |`s-1.l-1`:`t-1.d`  !r        :r-1      ||
+
+;; @slots pattern="$+$+$$"
+
+--
+
+[S] |s-1      :-        !-        :s-1      ||
+[A] |s-1      :-        !-        :s-1      ||
+[T] |t-1      :-        !-        :s-1      ||
+[B] |s-1      :-        !-        :`s-1.f-1`||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |d        :d        !r        :r        ||
+[A] |s-1      :s-1      !`l-1.s-1`:f-1      ||
+[T] |s-1      :m        !r        :r        ||
+[B] |m-1      :d-1      !`f-1.s-1`:`l-1.t-1`||
+
+;; @slots pattern="$$++"
+
+--
+
+[$] barline={double:2}
+
+[S] |m        :m        !f        :s   .f   ||
+[A] |s-1      :d        !t-1      :s-1      ||
+[T] |d        :d        !r        :r        ||
+[B] |d        :d-1      !s-1      :t-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :m        !f        :r        ||
+[A] |s-1      :d        !r        :t-1      ||
+[T] |m        :m        !l        :`s  .f`  ||
+[B] |d        :l-1      !f-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||
+
+;; @slots pattern="$++"

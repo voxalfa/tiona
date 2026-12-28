@@ -1,0 +1,163 @@
+[#] title="LAZAO, LAZAO, RANKIZY"
+[#] author="Rainizafimanga, 1842 - 1912"
+[#] composer="(Sunday School C, 41)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :d        |m        :m        !r        :m        ||
+[A] :s-1      |d        :d        !t-1      :d        ||
+[T] :m        |s        :s        !f        :s        ||
+[B] :d        |d        :d        !s-1      :d        ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |f        :-        !m        :r        ||
+[A] |d        :-        !d        :l-1      ||
+[T] |l        :-        !s        :f        ||
+[B] |f-1      :-        !d-1      :f-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :d        !r        :r        ||
+[A] |s-1      :s-1      !t-1      :t-1      ||
+[T] |m        :m        !s        :s        ||
+[B] |s-1      :s-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :-        !-        :s-1      ||
+[A] |d        :-        !-        :s-1      ||
+[T] |s        :-        !-        :m        ||
+[B] |d        :-        !-        :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m        :m        !r        :m        ||
+[A] |d        :d        !t-1      :d        ||
+[T] |s        :s        !f        :s        ||
+[B] |d        :d        !s-1      :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |f        :-        !m        :r        ||
+[A] |d        :-        !d        :l-1      ||
+[T] |l        :-        !s        :f        ||
+[B] |f-1      :-        !d-1      :f-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :m        !r        :t-1      ||
+[A] |s-1      :s-1      !s-1      :s-1      ||
+[T] |m        :d        !f        :r        ||
+[B] |s-1      :s-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] jump={DC:0}
+
+[S] |d        :-        !-        :d   .r   ||
+[A] |s-1      :-        !-        :s-1 .s-1 ||
+[T] |m        :-        !-        :m   .f   ||
+[B] |d        :-        !-        :d   .t-1 ||
+
+;; @slots pattern="$++$$"
+
+--
+
+[S] |m        :-        !m        :m        ||
+[A] |d        :-        !d        :d        ||
+[T] |s        :-        !s        :s        ||
+[B] |d        :-        !d        :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] mark={S:3.5}
+
+[S] |s        :-        !-        :f   .m   ||
+[A] |m        :-        !-        :r   .d   ||
+[T] |s        :-        !-        :s   .s   ||
+[B] |d        :-        !-        :t-1 .d   ||
+
+;; @slots pattern="$++$$"
+
+--
+
+[S] |r        :-        !r        :m        ||
+[A] |t-1      :-        !t-1      :d        ||
+[T] |s        :-        !f        :m        ||
+[B] |s-1      :-        !s-1      :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |f        :-        !-        :m   .r   ||
+[A] |r        :-        !-        :d   .t-1 ||
+[T] |r        :-        !-        :s   .f   ||
+[B] |s-1      :-        !-        :s-1 .s-1 ||
+
+;; @slots pattern="$++$$"
+
+--
+
+[S] |d        :-        !m        :d   .d   ||
+[A] |d        :-        !d        :s-1 .s-1 ||
+[T] |m        :-        !s        :m   .m   ||
+[B] |d        :-        !d        :d   .d   ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] touches={fermata:2} | barline={double:2}
+
+[S] |r        :-        !f        :m   .r   ||
+[A] |l-1      :-        !r        :d   .l-1 ||
+[T] |f        :-        !l        :s   .f   ||
+[B] |f-1      :-        !r   .    :m-1 .f-1 ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |`d       :m`       !r        :t-1      ||
+[A] |s-1      :-        !s-1      :s-1      ||
+[T] |`m       :s`       !f        :r        ||
+[B] |s-1      :-        !s-1      :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] jump={DS}
+
+[S] |d        :-        !-        ||
+[A] |s-1      :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||
+
+;; @slots pattern="$++"

@@ -1,0 +1,167 @@
+[#] title="JESO TOMPO! VATOLAMPY"
+[#] author="W.E. Cousins, 1840 - 1939"
+[#] composer="H.R. Bishop, 1786 - 1855"
+[#] meter="8.7.8.7.4.7"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :d   .r   |m        :-   .m   !f        :-   .f   ||
+[A] :d   .d   |d        :-   .d   !d        :-   .d   ||
+[T] :m   .f   |s        :-   .s   !l        :-   .l   ||
+[B] :d   .d   |d        :-   .d   !d        :-   .d   ||
+
+;; @slots pattern="$$$+$$+$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-        !m        :m   .s   ||
+[A] |m        :-        !d        :d   .d   ||
+[T] |d+1      :-        !s        :s   .m   ||
+[B] |d        :-        !d        :d   .d   ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |f        :-   .m   !f        :r        ||
+[A] |d        :-   .d   !t-1      :t-1      ||
+[T] |l        :-   .s   !s        :s        ||
+[B] |f-1      :-   .s-1 !s-1      :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |m        :-        !-        :d   .r   ||
+[A] |d        :-        !-        :d   .d   ||
+[T] |s        :-        !-        :m   .f   ||
+[B] |d        :-        !-        :d   .d   ||
+
+;; @slots pattern="$++$$"
+
+--
+
+[S] |m        :-   .m   !f        :-   .f   ||
+[A] |d        :-   .d   !t-1      :-   .t-1 ||
+[T] |s        :-   .s   !s        :-   .s   ||
+[B] |d        :-   .d   !r        :-   .r   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-        !m        :m   .s   ||
+[A] |d        :-        !d        :d   .d   ||
+[T] |s        :-        !s        :s   .ta  ||
+[B] |m        :-        !d        :d   .m   ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |f        :-   .m   !f        :r        ||
+[A] |d        :-   .d   !t-1      :t-1      ||
+[T] |l        :-   .l   !s        :f        ||
+[B] |f        :-   .f   !s        :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d        :-        !-        :s   .s   ||
+[A] |d        :-        !-        :m   .m   ||
+[T] |m        :-        !-        :s   .s   ||
+[B] |d        :-        !-        :d   .d   ||
+
+;; @slots pattern="$++$$"
+
+--
+
+[$] mark={S1:2}
+
+[S] |d+1      :-   .t   !l        :-   .s   ||
+[A] |m        :-   .s   !f        :-   .f   ||
+[T] |s        :-   .s   !l        :-   .t   ||
+[B] |d        :-   .d   !d        :-   .d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-        !m        :m   .s   ||
+[A] |m        :-        !d        :d   .m   ||
+[T] |d+1      :-        !s        :s   .s   ||
+[B] |d        :-        !d        :d   .d   ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |f        :-   .m   !f        :r        ||
+[A] |r        :-   .d   !r        :t-1      ||
+[T] |s        :-   .s   !s        :s        ||
+[B] |s-1      :-   .s-1 !s-1      :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] jump={DS1:3.5}
+
+[S] |m        :-        !-        :s   .s   ||
+[A] |d        :-        !-        :m   .m   ||
+[T] |s        :-        !-        :s   .s   ||
+[B] |d        :-        !-        :d   .d   ||
+
+;; @slots pattern="$++$$"
+
+--
+
+[$] mark={S2:2}
+
+[S] |d+1      :-   .t   !l        :-   .s   ||
+[A] |m        :-   .s   !f        :-   .f   ||
+[T] |s        :-   .s   !l        :-   .t   ||
+[B] |d        :-   .d   !d        :-   .d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-        !m        :m   .s   ||
+[A] |m        :-        !d        :d   .d   ||
+[T] |d+1      :-        !s        :s   .ta  ||
+[B] |d        :-        !d        :d   .m   ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |f        :-   .m   !f        :r        ||
+[A] |d        :-   .d   !t-1      :t-1      ||
+[T] |l        :-   .l   !s        :f        ||
+[B] |f        :-   .f-1 !s-1      :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] jump={DS2}
+
+[S] |d        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||
+
+;; @slots pattern="$++"

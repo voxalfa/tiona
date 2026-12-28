@@ -1,0 +1,254 @@
+[#] title="JEHOVAH, RAY MAHARI-PO."
+[#] author="J.A. Houlder, 1844 - 1932"
+[#] composer="E. Miller, 1731 - 1807"
+[#] meter="L.M"
+[#] language="mg"
+[#] verses={7}
+
+[$] key={Eb} | time={3,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :d                  |`m                 :f`                 :r                  ||
+[A] :s-1                |d                  :-                  :t-1                ||
+[T] :m                  |`s                 :l`                 :f                  ||
+[B] :d                  |d                  :-                  :d                  ||
+
+[1] Je_                 ho@2_                                   vah,                @@
+[2] I_                  za@2_                                   (ho i)_             @@
+[3] Tsy                 ta@2_                                   mbo_                @@
+[4] He!                 mi@2_                                   sy                  @@
+[5] Fa                  Je@2_                                   so                  @@
+[6] Tsi_                njo@2_                                  vy                  @@
+[7] O!                  mba@2                                   je_                 @@
+
+--
+
+[S] |d                  :-                  :m                  ||
+[A] |d                  :-                  :d                  ||
+[T] |m                  :-                  :d                  ||
+[B] |d                  :-                  :l-1                ||
+
+[1] Ray@2                                   ma_                 @@
+[2] zay@2                                   ma_                 @@
+[3] ko@2                                    i_                  @@
+[4] ha@2_                                   na_                 @@
+[5] no@2                                    A_                  @@
+[6] re@2                                    ny                  @@
+[7] re@2_                                   o                   @@
+
+--
+
+[S] |s                  :-                  :l                  ||
+[A] |d                  :-                  :d                  ||
+[T] |m                  :-                  :f                  ||
+[B] |s-1                :-                  :f-1                ||
+
+[1] ha@2_                                   ri-_                @@
+[2] nga@2_                                  ta_                 @@
+[3] sai@2_                                  na                  @@
+[4] to@2_                                   na_                 @@
+[5] na@2_                                   ra_                 @@
+[6] za@2_                                   na_                 @@
+[7] ka@2                                    ia_                 @@
+
+--
+
+[$] barline={double:1}
+
+[S] |s                  :-                  :s                  ||
+[A] |d                  :-                  :d                  ||
+[T] |m                  :-                  :m                  ||
+[B] |d                  :-                  :d                  ||
+
+[1] po,@2\                                  I_                  @@
+[2] ka@2\                                   Tsy                 @@
+[3] re@2\                                   Ny                  @@
+[4] ko@2\                                   A_                  @@
+[5] na@2\                                   I_                  @@
+[6] kao@2\                                  Mi_                 @@
+[7] ntrao@2\                                I_                  @@
+
+--
+
+[S] |d+1                :-                  :t                  ||
+[A] |d                  :-                  :d                  ||
+[T] |`m                 :f`                 :s                  ||
+[B] |`d                 :r`                 :m                  ||
+
+[1] zay@2                                   tia                 @@
+[2] a@2_                                    zo                  @@
+[3] fa@2_                                   ho_                 @@
+[4] nao,@2                                  Mpa_                @@
+[5] (zay e)@2_                              nti_                @@
+[6] ve@2_                                   ri_                 @@
+[7] za@2_                                   ho                  @@
+
+--
+
+[S] |l                  :-                  :s                  ||
+[A] |`d                 :r`                 :m                  ||
+[T] |`l                 :t`                 :d+1                ||
+[B] |f                  :-                  :m                  ||
+
+[1] sy@2                                    ma_                 @@
+[2] ha@2_                                   ma_                 @@
+[3] ta@2_                                   ko                  @@
+[4] ndray@2                                 mpi_                @@
+[5] ko@2                                    ma_                 @@
+[6] (na A)@2_                               mi_                 @@
+[7] mia@2_                                  ndra_               @@
+
+--
+
+[S] |`s                 :f`                 :m                  ||
+[A] |r                  :-                  :d                  ||
+[T] |s                  :-                  :s                  ||
+[B] |t-1                :-                  :d                  ||
+
+[1] mi@2_                                   ndra                @@
+[2] ri@2_                                   ni_                 @@
+[3] ma@2_                                   ro_                 @@
+[4] be@2_                                   ba_                 @@
+[5] nga@2_                                  ta_                 @@
+[6] nao@2                                   i_                  @@
+[7] ndra@2                                  A_                  @@
+
+--
+
+[$] touches={fermata:1} | barline={double:1}
+
+[S] |`m                 :r`                 :r                  ||
+[A] |`d                 :t-1`               :t-1                ||
+[T] |s                  :-                  :s                  ||
+[B] |s-1                :-                  :s-1                ||
+
+[1] fo@2\                                   O,                  @@
+[2] na&scl@2\                               I_                  @@
+[3] be,@2\                                  Ka                  @@
+[4] ka:@2\                                  I_                  @@
+[5] ka@2\                                   Ny                  @@
+[6] zao@2\                                  Fa                  @@
+[7] nao&scl@2\                              Ny                  @@
+
+--
+
+[S] |s                  :-                  :l                  ||
+[A] |r                  :-                  :r                  ||
+[T] |t                  :-                  :fi                 ||
+[B] |`s-1               :t-1`               :r                  ||
+
+[1] mi@2_                                   hai_                @@
+[2] ndri@2_                                 sy!                 @@
+[3] be@2                                    to_                 @@
+[4] za@2_                                   ho                  @@
+[5] ha@2_                                   me_                 @@
+[6] mi@2_                                   ta_                 @@
+[7] he@2_                                   lo_                 @@
+
+--
+
+[S] |t                  :-                  :s                  ||
+[A] |r                  :-                  :t-1                ||
+[T] |s                  :-                  :s                  ||
+[B] |s                  :-                  :f                  ||
+
+[1] noa@2                                   ny                  @@
+[2] be@2                                    ny                  @@
+[3] koa@2                                   ny                  @@
+[4] di@2_                                   so                  @@
+[5] la@2_                                   nao                 @@
+[6] rai@2_                                  na                  @@
+[7] ko@2                                    vo_                 @@
+
+--
+
+[S] |`d+1               :m`                 :fi                 ||
+[A] |d                  :-                  :d                  ||
+[T] |`s                 :l`                 :l                  ||
+[B] |`m                 :d`                 :r                  ||
+
+[1] ha@2_                                   ta_                 @@
+[2] tsi@2_                                  ni_                 @@
+[3] ta@2_                                   ho_                 @@
+[4] fa@2_                                   tra_                @@
+[5] he@2_                                   lo_                 @@
+[6] A@2_                                    mi_                 @@
+[7] no@2_                                   i_                  @@
+
+--
+
+[$] barline={double:1}
+
+[S] |s                  :-                  :d                  ||
+[A] |t-1                :-                  :s-1                ||
+[T] |s                  :-                  :s                  ||
+[B] |s-1                :-                  :m                  ||
+
+[1] ko:@2\                                  Mba                 @@
+[2] ko&scl@2\                               Mba                 @@
+[3] tro&scl@2\                              Mba                 @@
+[4] tra&scl@2\                              Mba                 @@
+[5] ka:@2\                                  Mba                 @@
+[6] nao:@2\                                 Mba                 @@
+[7] nao,@2\                                 Fa                  @@
+
+--
+
+[S] |f                  :-        .m        ||
+[A] |`l-1               :t-1`     .d        ||
+[T] |f                  :-        .s        ||
+[B] |r                  :-        .d        ||
+
+[1] ma@2_                         mi_       @@
+[2] ma@2_                         mi_       @@
+[3] ma@2_                         mi_       @@
+[4] ma@2_                         mi_       @@
+[5] ma@2_                         mi_       @@
+[6] ma@2_                         mi_       @@
+[7] ma@2_                         mpi_      @@
+
+--
+
+[S] :r                  |-                  :d                  ||
+[A] :t-1                |-                  :d                  ||
+[T] :`s                 |f`                 :m                  ||
+[B] :s-1                |-                  :l-1                ||
+
+[1] ndrà@2                                  fo                  @@
+[2] ndrà@2                                  fo                  @@
+[3] ndrà@2                                  fo                  @@
+[4] ndrà@2                                  fo                  @@
+[5] ndrà@2                                  fo                  @@
+[6] ndrà@2                                  fo                  @@
+[7] sa@2_                                   ra_                 @@
+
+--
+
+[S] :`d           .,r   |m`                 :r                  ||
+[A] :d                  |-                  :t-1                ||
+[T] :`l                 |s`                 :f                  ||
+[B] :`f-1               |s-1`               :s-1                ||
+
+[1] a@2_                                    mi_                 @@
+[2] a@2_                                    mi_                 @@
+[3] a@2_                                    mi_                 @@
+[4] a@2_                                    mi_                 @@
+[5] a@2_                                    mi_                 @@
+[6] a@2_                                    mi_                 @@
+[7] (ka A)@2_                               mi_                 @@
+
+--
+
+[S] :d                  |-                  ||
+[A] :d                  |-                  ||
+[T] :m                  |-                  ||
+[B] :d                  |-                  ||
+
+[1] ko!@2
+[2] ko!@2
+[3] ko!@2
+[4] ko!@2
+[5] ko!@2
+[6] ko!@2
+[7] nao.@2

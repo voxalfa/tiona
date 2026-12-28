@@ -1,0 +1,83 @@
+[#] title="HE! BE NY FAHASOAVANA"
+[#] author="Maintimolaly"
+[#] composer="J. Hatton, 1710 - 1793"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |d        :m   .f   !s        :`l  .t`  ||
+[A] |s-1      :d   .t-1 !d        :`d  .r`  ||
+[T] |m        :s   .s   !s        :f        ||
+[B] |d        :d   .r   !m        :`f  .r`  ||
+
+;; @slots pattern="$$$$+"
+
+--
+
+[$] barline={double}
+
+[S] |d+1      :`t  .l`  !s        :-        ||
+[A] |m        :`r  .d`  !t-1      :-        ||
+[T] |s        :`s  .fi` !s        :-        ||
+[B] |d        :r        !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |s        :s   .s   !l        :s        ||
+[A] |d        :t-1 .d   !d        :d        ||
+[T] |m        :f   .s   !f        :s        ||
+[B] |d        :r   .m   !f        :m        ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |f        :m        !r        :-        ||
+[A] |r        :d        !t-1      :-        ||
+[T] |s        :s        !s        :-        ||
+[B] |t-1      :d        !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |m        :m   .r   !`d  .m`  :`s  .d+1`||
+[A] |d        :t-1 .t-1 !d        :d        ||
+[T] |s        :s   .f   !m        :`d+1.s`  ||
+[B] |d        :s-1 .s-1 !l-1      :m        ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |`l  .s`  :`f  .m`  !r        :-        ||
+[A] |d        :`t-1.d`  !t-1      :-        ||
+[T] |`f  .s`  :s        !s        :-        ||
+[B] |`f  .m`  :`r  .d`  !s-1      :-        ||
+
+;; @slots pattern="++$+"
+
+--
+
+[S] |s        :l   .t   !d+1      :-   .f   ||
+[A] |d        :d   .f   !`m  .f`  :`d  .d`  ||
+[T] |s        :f   .s   !s        :`s  .l`  ||
+[B] |m        :f   .r   !`d  .r`  :`m  .f`  ||
+
+;; @slots pattern="$$$+$+"
+
+--
+
+[S] |m        :r        !d        :-        ||
+[A] |d        :t-1      !d        :-        ||
+[T] |s        :`s  .f`  !m        :-        ||
+[B] |s        :s-1      !d        :-        ||
+
+;; @slots pattern="$$$+"

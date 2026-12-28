@@ -1,0 +1,199 @@
+[#] title="IZAHAY NATAO BATISA"
+[#] author="C. Borchgrevink, 1841 - 1919"
+[#] composer="(Pilgrimssonger 1859)"
+[#] meter="8.7.8.7.D"
+[#] language="mg"
+
+[$] key={D} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :m            .,f   |l                  :s                  :l            .,t   ||
+[A] :d            .,r   |f                  :m                  :f            .,r   ||
+[T] :s            .,s   |d+1                :d+1                :d+1          .,d+1 ||
+[B] :d            .,d   |d                  :d                  :d            .,d   ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |d+1                :s                  :d+1          .,l   ||
+[A] |m                  :m                  :f            .,f   ||
+[T] |d+1                :d+1                :l            .,f   ||
+[B] |d                  :d                  :d            .,d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s                  :-        .m        :s            .,m   ||
+[A] |m                  :-        .d        :r            .,d   ||
+[T] |d+1                :-        .s        :s            .,s   ||
+[B] |d                  :-        .d        :t-1          .,d   ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |r                  :-                  :m            .,f   ||
+[A] |t-1                :-                  :d            .,r   ||
+[T] |s                  :-                  :s            .,s   ||
+[B] |s-1                :-                  :d            .,d   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |l                  :s                  :l            .,t   ||
+[A] |f                  :m                  :f            .,r   ||
+[T] |d+1                :d+1                :d+1          .,d+1 ||
+[B] |d                  :d                  :d            .,d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |d+1                :s                  :s            .,d+1 ||
+[A] |m                  :m                  :m            .,m   ||
+[T] |d+1                :d+1                :s            .,s   ||
+[B] |d                  :d                  :d            .,d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |t            .,s   :t                  :`t           .,l`  ||
+[A] |r            .,t-1 :r                  :`r           .,d`  ||
+[T] |s            .,s   :s                  :fi                 ||
+[B] |r            .,r   :r                  :r                  ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s                  :-                  :r+1          .,d+1 ||
+[A] |t-1                :-                  :f            .,m   ||
+[T] |s                  :-                  :                   ||
+[B] |s-1                :-                  :                   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |t                  :-        .t        :l        .s        ||
+[A] |r                  :-        .r        :r        .r        ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[T] |s            .,s   :s        .s        :f        .f        ||
+[B] |s-1          .,s-1 :s-1      .s-1      :l-1      .t-1      ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |`s           .,d+1`:d+1                :r+1          .,d+1 ||
+[A] |`d           .,m`  :m                  :f            .,m   ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[T] |`m           .,s`  :s                  :                   ||
+[B] |d                  :d                  :                   ||
+
+;; @slots pattern="$$~"
+
+--
+
+[S] |t                  :-        .t        :l        .s        ||
+[A] |r                  :-        .r        :r        .r        ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[T] |s            .,s   :s        .s        :f        .f        ||
+[B] |s-1          .,s-1 :s-1      .s-1      :l-1      .t-1      ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[S] |`s                 :d+1`               :d+1          .,l   ||
+[A] |`d                 :m`                 :f            .,f   ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[T] |`m                 :s`                 :l            .,f   ||
+[B] |d                  :-                  :d            .,d   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s                  :m                  :d+1          .,l   ||
+[A] |m                  :d                  :f            .,f   ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[T] |d+1                :s                  :l            .,f   ||
+[B] |d                  :d                  :d            .,d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |s                  :m                  :`m   ,d`   ,l      ||
+[A] |m                  :d                  :`m   ,d`   ,f      ||
+
+;; @slots pattern="$$$+$"
+
+++
+
+[T] |d+1                :s                  :                   ||
+[B] |d                  :d                  :                   ||
+
+;; @slots pattern="$$~"
+
+--
+
+[S] |s                  :-        .d+1      :t            .,r+1 ||
+[A] |m                  :-        .m        :f        .f        ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[T] |d+1          .,d+1 :d+1      .d+1      :r+1          .,t   ||
+[B] |s-1          .,s-1 :s-1      .s-1      :s-1          .,s-1 ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[S] |d+1                :-                  ||
+[A] |m                  :-                  ||
+
+;; @slots pattern="$+"
+
+++
+
+[T] |d+1                :-                  ||
+[B] |d                  :-                  ||
+
+;; @slots pattern="$+"

@@ -1,0 +1,127 @@
+[#] title="NITOMANY NY MPAMONJY"
+[#] author="P. Nilsen Lund, 1842 - 1914"
+[#] composer="G. Nanini, 1545 - 1607"
+[#] meter="8.8.7"
+[#] language="mg"
+
+[$] key={F} | time={3,4} | tempo={76} | voices={S,A,T,B}
+
+---
+
+[$] dynamics={p:0}
+
+[S] |m   :-   :f   ||
+[A] |d   :-   :d   ||
+[T] |s   :-   :l   ||
+[B] |d   :-   :f-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m   :-   :m   ||
+[A] |d   :-   :d   ||
+[T] |s   :-   :s   ||
+[B] |d   :-   :d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r   :-   :r   ||
+[A] |d   :-   :t-1 ||
+[T] |l   :-   :s   ||
+[B] |f-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] touches={fermata:2} | barline={double}
+
+[S] |m   :-   :m   ||
+[A] |d   :-   :d   ||
+[T] |s   :-   :s   ||
+[B] |d   :-   :d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] dynamics={mf:0, cresc:1..5}
+
+[S] |s   :-   :s   ||
+[A] |r   :-   :r   ||
+[T] |s   :-   :s   ||
+[B] |t-1 :-   :t-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s   :-   :s   ||
+[A] |d   :-   :d   ||
+[T] |m   :-   :m   ||
+[B] |d   :-   :d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s   :-   :fi  ||
+[A] |l-1 :-   :l-1 ||
+[T] |r   :-   :r   ||
+[B] |r   :-   :r-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] touches={fermata:2} | barline={double}
+
+[S] |s   :-   :s   ||
+[A] |t-1 :-   :t-1 ||
+[T] |r   :-   :r   ||
+[B] |s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] dynamics={decresc:0..8}
+
+[S] |s   :    :s   ||
+[A] |d   :    :d   ||
+[T] |m   :    :m   ||
+[B] |d   :    :d   ||
+
+;; @slots pattern="$~$"
+
+--
+
+[S] |l   :-   :l   ||
+[A] |d   :-   :d   ||
+[T] |f   :-   :f   ||
+[B] |f-1 :    :f-1 ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s   :-   :s   ||
+[A] |d   :-   :t-1 ||
+[T] |r   :-   :r   ||
+[B] |s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] touches={fermata:0}
+
+[S] |s   :-   :-   ||
+[A] |d   :-   :-   ||
+[T] |m   :-   :-   ||
+[B] |d   :-   :-   ||
+
+;; @slots pattern="$++"

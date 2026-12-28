@@ -1,0 +1,231 @@
+[#] title="MATY MALALA, KA ORY NY FO"
+[#] author="Rainitovo, 1852 - 1943"
+[#] composer="(Voice of Praise, 395)"
+[#] meter="10.10.10.10.D"
+[#] language="mg"
+
+[$] key={G} | time={3,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] |d        :-   .t-1 :d        ||
+[A] |s-1      :-   .s-1 :s-1      ||
+[T] |m        :-   .f   :m        ||
+[B] |d        :-   .r   :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |r        :-   .d   :r        ||
+[A] |t-1      :-   .l-1 :t-1      ||
+[T] |s        :-   .s   :s        ||
+[B] |s-1      :-   .s-1 :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :-   .r   :d        ||
+[A] |d        :-   .t-1 :s-1      ||
+[T] |s        :-   .f   :m        ||
+[B] |d        :-   .d   :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] barline={double}
+
+[S] |r        :-        :-        ||
+[A] |t-1      :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |s-1      :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |d        :-   .r   :m        ||
+[A] |s-1      :-   .s-1 :s-1      ||
+[T] |m        :-   .r   :d        ||
+[B] |d        :-   .t-1 :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |f        :-   .m   :r        ||
+[A] |l-1      :-   .l-1 :l-1      ||
+[T] |r        :-   .r   :r        ||
+[B] |f-1      :-   .f-1 :f-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :m        :r        ||
+[A] |s-1      :d        :t-1      ||
+[T] |m        :s        :f        ||
+[B] |s-1      :s-1      :s-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] jump={DC:2} | barline={double}
+
+[S] |d        :-        :-        ||
+[A] |s-1      :-        :-        ||
+[T] |m        :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |s        :-   .f   :m        ||
+[A] |d        :-   .t-1 :d        ||
+[T] |s        :-   .s   :s        ||
+[B] |m        :-   .r   :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |f        :-   .m   :r        ||
+[A] |t-1      :-   .d   :t-1      ||
+[T] |s        :-   .s   :s        ||
+[B] |r        :-   .d   :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :-   .r   :d        ||
+[A] |d        :-   .s-1 :s-1      ||
+[T] |s        :-   .f   :m        ||
+[B] |d        :-   .d   :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |r        :-        :-        ||
+[A] |t-1      :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |s-1      :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |s        :-   .f   :m        ||
+[A] |d        :-   .t-1 :d        ||
+[T] |s        :-   .s   :s        ||
+[B] |m        :-   .r   :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |f        :-   .m   :r        ||
+[A] |r        :-   .d   :t-1      ||
+[T] |r        :-   .m   :s        ||
+[B] |t-1      :-   .d   :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :r        :d        ||
+[A] |d        :s-1      :l-1      ||
+[T] |s        :s        :fi       ||
+[B] |d        :t-1      :l-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :-        :-        ||
+[A] |t-1      :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |s-1      :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |d        :-   .t   :d        ||
+[A] |s-1      :-   .s-1 :s-1      ||
+[T] |m        :-   .f   :m        ||
+[B] |d        :-   .r   :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |r        :-   .d   :r        ||
+[A] |t-1      :-   .l-1 :t-1      ||
+[T] |s        :-   .s   :s        ||
+[B] |s-1      :-   .s-1 :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :-   .r   :d        ||
+[A] |d        :-   .t-1 :s-1      ||
+[T] |s        :-   .f   :m        ||
+[B] |d        :-   .d   :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] barline={double}
+
+[S] |r        :-        :-        ||
+[A] |t-1      :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |s-1      :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |s        :-   .f   :m        ||
+[A] |d        :-   .t-1 :d        ||
+[T] |s        :-   .s   :s        ||
+[B] |m        :-   .r   :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |f        :-   .m   :r        ||
+[A] |l-1      :-   .l-1 :l-1      ||
+[T] |f        :-   .f   :f        ||
+[B] |f-1      :-   .f-1 :f-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :m        :r        ||
+[A] |s-1      :d        :t-1      ||
+[T] |m        :s        :f        ||
+[B] |s-1      :s-1      :s-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |d        :-        :-        ||
+[A] |d        :-        :-        ||
+[T] |m        :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"

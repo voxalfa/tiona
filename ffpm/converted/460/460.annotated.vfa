@@ -1,0 +1,159 @@
+[#] title="ARIO NY TAHOTRAO"
+[#] author="W.E., Cousins, 1840 - 1939"
+[#] composer="Ratany, 1855 - 1944"
+[#] meter="S.M.D"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s        |d+1      :-   .d+1 !d+1      :t        ||
+[A] :s        |m        :-   .m   !m        :r        ||
+[T] :s        |s        :-   .s   !s        :s        ||
+[B] :s        |d        :-   .m   !s        :s-1      ||
+
+;; @slots pattern="$$+$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |d+1      :-        !-        :`s  .f`  ||
+[A] |m        :-        !-        :`m  .r`  ||
+[T] |s        :-        !-        :s        ||
+[B] |d        :-        !-        :s-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m        :-   .f   !s        :l        ||
+[A] |d        :-   .t-1 !d        :d        ||
+[T] |s        :-   .s   !d+1      :l        ||
+[B] |d        :-   .r   !m        :f        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |r        :-        !-        :r        ||
+[A] |t-1      :-        !-        :t-1      ||
+[T] |s        :-        !-        :s        ||
+[B] |s        :-        !-        :s-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m        :-   .m   !f        :-   .f   ||
+[A] |d        :-   .d   !t-1      :-   .t-1 ||
+[T] |s        :-   .s   !s        :-   .s   ||
+[B] |d        :-   .d   !r        :-   .r   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-   .s   !l        :t        ||
+[A] |d        :-   .d   !f        :f        ||
+[T] |d+1      :-   .d+1 !d+1      :s        ||
+[B] |m        :-   .m   !f        :r        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d+1      :-   .d+1 !r+1      :t        ||
+[A] |m        :-   .m   !f        :r        ||
+[T] |s        :-   .s   !l        :s        ||
+[B] |d        :-   .d   !f        :s        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d+1      :-        !-        :d+1      ||
+[A] |m        :-        !-        :m        ||
+[T] |s        :-        !-        :         ||
+[B] |d        :-        !-        :         ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |t        :l        !s        :f        ||
+[A] |s        :f        !m        :r        ||
+[T] |         :         !         :         ||
+[B] |         :         !         :         ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |`f       :-        !m`       :`d+1.t`  ||
+[A] |`r       :-        !d`       :`m  .s`  ||
+[T] |         :         !         :         ||
+[B] |         :         !         :         ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |l        :-   .s   !f        :m        ||
+[A] |f        :-   .m   !r        :d        ||
+[T] |         :         !         :         ||
+[B] |         :         !         :         ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |`m       :-        !r`       :r        ||
+[A] |`d       :-        !t-1`     :t-1      ||
+[T] |         :         !         :s        ||
+[B] |         :         !         :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :-   .m   !f        :-   .f   ||
+[A] |d        :-   .d   !t-1      :-   .t-1 ||
+[T] |s        :-   .s   !s        :-   .s   ||
+[B] |d        :-   .d   !r        :-   .r   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-   .s   !l        :t        ||
+[A] |d        :-   .d   !f        :f        ||
+[T] |d+1      :-   .d+1 !d+1      :s        ||
+[B] |m        :-   .m   !f        :r        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d+1      :-   .d+1 !r+1      :t        ||
+[A] |m        :-   .m   !f        :r        ||
+[T] |s        :-   .s   !l        :s        ||
+[B] |d        :-   .d   !f        :s        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d+1      :-        !-        ||
+[A] |m        :-        !-        ||
+[T] |s        :-        !-        ||
+[B] |d        :-        !-        ||
+
+;; @slots pattern="$++"

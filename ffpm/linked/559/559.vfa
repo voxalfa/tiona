@@ -1,0 +1,116 @@
+[#] title="HE, VETIVETY NY ETY AN-TANY"
+[#] author={"J.F. Crewdson 1809 - 1863","Nad. Valborg Anderssen 1851 - 1935"}
+[#] composer="I.D. Sankey 1840 - 1908"
+[#] meter="11.10.11.10"
+[#] language="mg"
+[#] verses={5}
+
+[$] key={G} | time={4,4} | tempo={84} | voices={S,A,T,B}
+
+---
+
+[S] !    .s-1 :m-1 .s-1 |m        :-   .m   !r   .d   :l-1 .d   ||
+[A] !    .s-1 :m-1 .s-1 |s-1      :-   .s-1 !s-1 .s-1 :f-1 .s-1 ||
+[T] !    .s-1 :m-1 .s-1 |d        :-   .d   !t-1 .d   :d   .d   ||
+[B] !    .s-1 :m-1 .s-1 |d-1      :-   .d-1 !r-1 .m-1 :f-1 .m-1 ||
+
+[1] ~    He,  ve_  ti_  ve@2_          ty   ny   a_   tý   an-_ @@
+[2] ~    He,  ve_  ti_  ve@2_          ty   ao   an-_ da_  lan-_@@
+[3] ~    He,  ve_  ti_  ve@2_          ty   ao   an-_ ta_  ny   @@
+[4] ~    A_   ra_  ho_  nao@2          ny   la_  lan-_to_  ra_  @@
+[5] ~    He,  ve_  ti_  ve@2_          ty   a_   ry   dia  ho   @@
+
+--
+
+[$] barline={double:1}
+
+[S] |l-1      :s-1      !    .s-1 :t-1 .r   ||
+[A] |f-1      :m-1      !    .s-1 :s-1 .s-1 ||
+[T] |d        :d        !    .t-1 :r   .f   ||
+[B] |f-1      :d-1      !    .s-1 :s-1 .s-1 ||
+
+[1] ta_       ny,\      ~    Fa   tra_ no   @@
+[2] te_       ry\       ~    No   ma_  ha_  @@
+[3] mai_      na\       ~    No   ma_  ha_  @@
+[4] ta_       dy,\      ~    Mba  ha_  ha_  @@
+[5] hi_       ta\       ~    Ny   ta_  ny   @@
+
+--
+
+[S] |f        :-   .f   !f   .fi  :s   .r   ||
+[A] |t-1      :-   .l-1 !s-1 .l-1 :s-1 .t-1 ||
+[T] |r        :-   .r   !r   .r   :r   .s   ||
+[B] |s-1      :-   .l-1 !t-1 .d   :t-1 .s-1 ||
+
+[1] lay@2          no   i_   to_  e_   ra_  @@
+[2] sa@2_          ro_  tra  ny   di_  a_   @@
+[3] be@2           ny   fi_  ja_  li_  a_   @@
+[4] fa@2_          i_   nga_ na   ny   dia_ @@
+[5] so@2_          a    ma_  ndry fa_  hi_  @@
+
+--
+
+[$] barline={double:1}
+
+[S] |m        :-        !    .s-1 :m-1 .s-1 ||
+[A] |d        :-        !    .s-1 :m-1 .s-1 ||
+[T] |s        :-        !    .s-1 :m-1 .s-1 ||
+[B] |d        :-        !    .s-1 :m-1 .s-1 ||
+
+[1] nao&scl@2\          ~    Ka   a_   za   @@
+[2] nao,@2\             ~    Ka   a_   za   @@
+[3] nao,@2\             ~    Ka   dia  ho   @@
+[4] nao&scl@2\          ~    Je_  so_  sy   @@
+[5] zay&scl@2\          ~    Je_  so_  sy   @@
+
+--
+
+[S] |m        :-   .m   !r   .d   :l-1 .d   ||
+[A] |s-1      :-   .s-1 !s-1 .s-1 :f-1 .s-1 ||
+[T] |d        :-   .d   !t-1 .d   :d   .d   ||
+[B] |d-1      :-   .d-1 !r-1 .m-1 :f-1 .m-1 ||
+
+[1] ke@2_          tra_ ka   na   mi_  to_  @@
+[2] ki@2_          vy,  fa   I_   lay  Ma_  @@
+[3] hi@2_          ta_  nao  ny   ra_  no_  @@
+[4] To@2_          mpo_ nao  no   va_  va_  @@
+[5] ô,@2           fai_ ngà_ na   ha_  ha_  @@
+
+--
+
+[S] |l-1      :s-1      !    .s-1 :d   .m   ||
+[A] |f-1      :m-1      !    .s-1 :s-1 .s-1 ||
+[T] |d        :d        !    .s-1 :m   .m   ||
+[B] |f-1      :d-1      !    .s-1 :m   .d   ||
+
+[1] ma_       ny,\      ~    Fa   a_   ndra_@@
+[2] he_       ry\       ~    Ma_  mbo_ a-_  @@
+[3] n’ai_     na\       ~    Ha_  ha_  fa_  @@
+[4] ha_       dy,\      ~    Ny   la_  ni_  @@
+[5] vi_       ta\       ~    Ny   fi_  ka_  @@
+
+--
+
+[S] |s   .m   :d   .r   !`m  .d`  :r        ||
+[A] |s-1 .s-1 :fi-1.fi-1!s-1      :f-1      ||
+[T] |r   .d   :d   .d   !`d  .l-1`:t-1      ||
+[B] |t-1 .d   :l-1 .l-1 !s-1      :s-1      ||
+
+[1] ndrao ny  ta_  ni_  ndra_     za_       @@
+[2] tra_ no   hi_  tsa_ ha_       ra_       @@
+[3] ka   ny   he_  ta_  he_       ta_       @@
+[4] tra  no   ho_  va_  nta_      ni_       @@
+[5] sa_  nao  tsa_ ra   a_        mi_       @@
+
+--
+
+[S] |d        :-        !-        ||
+[A] |m-1      :-        !-        ||
+[T] |d        :-        !-        ||
+[B] |d-1      :-        !-        ||
+
+[1] nao.@3
+[2] nao.@3
+[3] nao.@3
+[4] nao.@3
+[5] nay!@3

@@ -1,0 +1,214 @@
+[#] title="TOROTORO VA NY FONAO"
+[#] author={"B.E. (mpamorona suèdois)","Nad. C. Borchgrevink, 1841 - 1919"}
+[#] composer="J.A. Josephson"
+[#] meter="8.7.8.7.8.8.8.7"
+[#] language="mg"
+[#] verses={4}
+
+[$] key={D} | time={3,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :m   .f   |s        :m        :l   .d+1 ||
+[A] :d   .r   |m        :m        :f   .f   ||
+[T] :d+1 .d+1 |d+1      :s        :f   .l   ||
+[B] :d   .d   |d        :d        :d   .d   ||
+
+[1] To_  ro_  to_       ro        va   ny   @@
+[2] Ny   Fa_  na_       hi_       n’ny Mpa_ @@
+[3] Ma_  ro   no        ma_       nai_ (ky i)_@@
+[4] Ko_  a    di_       a         mi_  a_   @@
+
+--
+
+[$] barline={double:1}
+
+[S] |s        :m        :d+1 .l   ||
+[A] |m        :d        :d   .d   ||
+[T] |d+1      :s        :l   .f   ||
+[B] |d        :d        :f-1 .f-1 ||
+
+[1] fo_       nao,\     Ry   mpa_ @@
+[2] mo_       njy\      Mo_  a    @@
+[3] ha_       ny\       A_   ra_  @@
+[4] nga_      vy\       A_   ho,  @@
+
+--
+
+[S] |s        :m        :r   .m   ||
+[A] |d        :d        :t-1 .t-1 ||
+[T] |m        :s        :f   .s   ||
+[B] |s-1      :s-1      :s-1 .s-1 ||
+
+[1] no_       ta        re,  i_   @@
+[2] na_       nga_      ta_  hi_  @@
+[3] ka        ny        va_  va_  @@
+[4] ry        sa_       kai_ za_  @@
+
+--
+
+[$] barline={double:1}
+
+[S] |d        :-        :m   .f   ||
+[A] |d        :-        :d   .r   ||
+[T] |m        :-        :d+1 .d+1 ||
+[B] |d        :-        :d   .d   ||
+
+[1] zao?@2\             Ka   i_   @@
+[2] nao@2\              Ha_  mpa_ @@
+[3] ny,@2\              Fa   ha_  @@
+[4] ko@2\               Ma_  he_  @@
+
+--
+
+[S] |s        :m        :l   .d+1 ||
+[A] |m        :m        :f   .f   ||
+[T] |d+1      :s        :f   .l   ||
+[B] |d        :d        :d   .d   ||
+
+[1] fo_       na_       nao  to_  @@
+[2] ndray     a_        nao  ny   @@
+[3] no_       a         ny   Mpa_ @@
+[4] re_       za        mba  hi_  @@
+
+--
+
+[$] barline={double:1}
+
+[S] |s        :m        :s   .m   ||
+[A] |m        :d        :m   .d   ||
+[T] |d+1      :s        :s   .s   ||
+[B] |d        :d        :d   .d   ||
+
+[1] ko_       a\        Va   ny   @@
+[2] vo_       njy\      Ha_  ha_  @@
+[3] mo_       njy,\     Ka   ho   @@
+[4] ta_       dy\       Fia_ da_  @@
+
+--
+
+[S] |r        :s        :l   .t   ||
+[A] |t-1      :t-1      :d   .r   ||
+[T] |s        :s        :fi  .fi  ||
+[B] |r        :r        :r   .r   ||
+
+[1] ha_       di_       so_  a_   @@
+[2] ma_       si_       na   a_   @@
+[3] te_       na        ha_  va_  @@
+[4] na_       na        ao   am-_ @@
+
+--
+
+[$] barline={double:1}
+
+[S] |s        :-        :s   .l   ||
+[A] |t-1      :-        :s   .f   ||
+[T] |s        :-        :s   .s   ||
+[B] |s-1      :-        :s   .s   ||
+
+[1] nao?@2\             Hi_  a_   @@
+[2] nao?@2\             Mo_  a    @@
+[3] ny.@2\              Ne_  fa   @@
+[4] po@2\               Mba  ha_  @@
+
+--
+
+[S] |s        :f        :r+1 .d+1 ||
+[A] |m        :r        :r   .m   ||
+[T] |s        :s        :t   .d+1 ||
+[B] |s        :s        :s   .s   ||
+
+[1] nao       va        mi_  to_  @@
+[2] fa_       nta_      trao to_  @@
+[3] ko_       sa        mbo_ la   @@
+[4] tò_       ny        ny   Mpa_ @@
+
+--
+
+[$] barline={double:1.5}
+
+[S] |d+1      :t   .    :s   .l   ||
+[A] |f        :f   .    :s   .f   ||
+[T] |r+1      :r+1 .    :s   .s   ||
+[B] |s        :s   .    :s   .s   ||
+
+[1] ma_       ny\  ~    Ka   ma_  @@
+[2] ko_       a\   ~    Fa   ny   @@
+[3] ti_       a\   ~    Fo_  mba  @@
+[4] mo_       njy,\~    A_   nga_ @@
+
+--
+
+[S] |s        :f        :r+1 .d+1 ||
+[A] |m        :r        :r   .m   ||
+[T] |s        :s        :t   .d+1 ||
+[B] |s        :s        :s   .s   ||
+
+[1] ni_       ry        mba  ho   @@
+[2] ra_       ny        ma_  ha_  @@
+[3] ra_       tsy,      ka   ma_  @@
+[4] ta_       ho_       nao  ny   @@
+
+--
+
+[$] barline={double:1}
+
+[S] |t   .l   :s   .f   :m   .f   ||
+[A] |r        :r        :d   .r   ||
+[T] |r+1 .d+1 :t        :s   .s   ||
+[B] |s        :s        :s   .s   ||
+
+[1] a_        ny\       A_   min-_@@
+[2] so_       a\        Di_  a    @@
+[3] ni_       a,\       Di_  a    @@
+[4] vo_       njy\      Dia  tsy  @@
+
+--
+
+[S] |s        :m        :f   .s   ||
+[A] |m        :d        :d   .d   ||
+[T] |s        :s        :f   .m   ||
+[B] |d        :ta-1     :l-1 .s-1 ||
+
+[1] Je_       (so, I)_  zay  na_  @@
+[2] a_        vo_       tra  na_  @@
+[3] tsy       ha_       ndra_y    @@
+[4] mai_      ntsy      ho   tra-_@@
+
+--
+
+[$] barline={double:1}
+
+[S] |l        :d+1      :t   .l   ||
+[A] |d        :d        :d   .d   ||
+[T] |f        :l        :s   .f   ||
+[B] |f-1      :f   .    :f-1 .f-1 ||
+
+[1] nda_      ny\       Re   ny   @@
+[2] lo_       a\        Mba  ha_  @@
+[3] fi_       tia\      Ra_  ha   @@
+[4] bo_       njy,\     Je_  so   @@
+
+--
+
+[S] |s        :m        :r   .m   ||
+[A] |d        :d        :t-1 .t-1 ||
+[T] |m        :s        :f   .s   ||
+[B] |s-1      :s-1      :s-1 .s-1 ||
+
+[1] ai_       ny        ho   a_   @@
+[2] ha_       fa-_      tro_ (sa a)_@@
+[3] ao        am-_      pa_  ra_  @@
+[4] no        ma_       mi_  ndra @@
+
+--
+
+[S] |d        :-        ||
+[A] |d        :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+[1] nao?@2
+[2] nao?@2
+[3] ny.@2
+[4] fo.@2

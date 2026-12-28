@@ -1,0 +1,166 @@
+[#] title="TOMPO O! MBA TE-HIHAONA"
+[#] author={"Lina Sandell, 1832 - 1903","Nad. O. Eilertsen, 1860 - 1894","Nad. Rajaobelona, 1868 - 1938"}
+[#] composer="W.B. Bradbury, 1816 - 1868"
+[#] meter="8.7.8.7.8.8.8.7"
+[#] language="mg"
+[#] verses={1}
+
+[$] key={C} | time={3,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :s   .d+1 |d+1      :t        :r   .f   ||
+[A] :m   .m   |m        :r        :t-1 .r   ||
+[T] :s   .s   |s        :s        :s   .t   ||
+[B] :d   .d   |s        :s        :s-1 .s-1 ||
+
+[1] To_  mpo  ô!        mba       te-_ hi_  @@
+
+--
+
+[$] barline={double:1}
+
+[S] |l        :s        :s   .d+1 ||
+[A] |f        :m        :m   .m   ||
+[T] |t        :d+1      :s   .s   ||
+[B] |s-1      :d        :d   .d   ||
+
+[1] hao_      na\       A_   mi_  @@
+
+--
+
+[S] |t        :-   .s   :l   .t   ||
+[A] |r        :-   .s   :f   .f   ||
+[T] |s        :-   .t   :r+1 .r+1 ||
+[B] |s        :-   .s   :s-1 .s-1 ||
+
+[1] nao@2          ny   o_   lo_  @@
+
+--
+
+[$] jump={DC:1}
+
+[S] |d+1      :-        :d+1 .t   ||
+[A] |m        :-        :m   .s   ||
+[T] |d+1      :-        :d+1 .d+1 ||
+[B] |d        :-        :d   .m   ||
+
+[1] nao.@2\             Ka   ny   @@
+
+--
+
+[S] |l        :-   .t   :d+1 .l   ||
+[A] |f        :-   .s   :l   .f   ||
+[T] |d+1      :-   .d+1 :d+1 .d+1 ||
+[B] |f        :-   .f   :f   .f   ||
+
+[1] o@2_           ran-_do_  ha_  @@
+
+--
+
+[$] barline={double:1}
+
+[S] |l        :s        :d+1 .t   ||
+[A] |f        :m        :m   .s   ||
+[T] |d+1      :d+1      :s   .d+1 ||
+[B] |d        :d        :d   .m   ||
+
+[1] tao_      na\       A_   mpo_ @@
+
+--
+
+[S] |l        :-   .t   :d+1 .l   ||
+[A] |f        :-   .s   :l   .f   ||
+[T] |d+1      :-   .d+1 :d+1 .d+1 ||
+[B] |f        :-   .f   :f   .f   ||
+
+[1] mbay@2         ny   te_  ni_  @@
+
+--
+
+[S] |l        :s        :s   .d+1 ||
+[A] |f        :m        :m   .m   ||
+[T] |d+1      :d+1      :s   .s   ||
+[B] |d        :d        :d   .d   ||
+
+[1] nao&scl\  Ny        Fa_  na_  @@
+
+--
+
+[$] mark={S:0}
+
+[S] |m+1      :-   .r+1 :d+1 .t   ||
+[A] |s        :-   .f   :m   .s   ||
+[T] |s        :-   .t   :d+1 .d+1 ||
+[B] |d        :-   .r   :m   .m   ||
+
+[1] hi@2_          nao  i_   ra_  @@
+
+--
+
+[$] barline={double:1}
+
+[S] |r+1      :d+1      :t   .l   ||
+[A] |f        :l        :s   .f   ||
+[T] |l        :l        :t   .d+1 ||
+[B] |f        :f        :f   .f   ||
+
+[1] ho\       A_        mi_  (nay i)_@@
+
+--
+
+[S] |s        :-   .l   :s   .f   ||
+[A] |m        :-   .f   :m   .r   ||
+[T] |d+1      :-   .t   :t   .t   ||
+[B] |s        :-   .s   :s-1 .s-1 ||
+
+[1] zay@2          mi_  ta_  la_  @@
+
+--
+
+[$] jump={DS:2.5}
+
+[S] |m        :-        :s   .d+1 ||
+[A] |d        :-        :m   .m   ||
+[T] |d+1      :-        :s   .s   ||
+[B] |d        :-        :d   .d   ||
+
+[1] ho&scl@2\           :Mba vo_  @@
+
+--
+
+[S] |m+1      :-   .r+1 :d+1 .t   ||
+[A] |s        :-   .f   :m   .s   ||
+[T] |s        :-   .t   :d+1 .d+1 ||
+[B] |d        :-   .r   :m   .m   ||
+
+[1] ki@2_          so   za_  va-_ @@
+
+--
+
+[$] barline={double:1}
+
+[S] |r+1      :d+1      :t   .l   ||
+[A] |f        :l        :s   .f   ||
+[T] |l        :l        :t   .d+1 ||
+[B] |f        :f        :f   .f   ||
+
+[1] tso_      a\        Ny   ma_  @@
+
+--
+
+[S] |s        :-   .d+1 :t   .r   ||
+[A] |m        :-   .m   :r   .f   ||
+[T] |d+1      :-   .s   :s   .s   ||
+[B] |s        :-   .s   :s-1 .s-1 ||
+
+[1] nge@2_         ta_  he_(ta A)_@@
+
+--
+
+[S] |d+1      :-        ||
+[A] |m        :-        ||
+[T] |s        :-        ||
+[B] |d        :-        ||
+
+[1] nao:@2

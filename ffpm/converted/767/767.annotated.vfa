@@ -1,0 +1,195 @@
+[#] title="RY JESO ZAZA MASINA O!"
+[#] author={"V. T hilo, 1607 - 1662","Nad. D. Ranaivoniarivo, 1915 -"}
+[#] composer={"(Cologne, 1623","Nar. J.S. Bach, 1685 - 1750)"}
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Bb} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :d        |`d       :-   .t-1`:d        ||
+[A] :s-1      |`l-1     :si-1`    :l-1      ||
+[T] :m        |m        :-        :m        ||
+[B] :d   .t-1 |`l-1     :m-1`     :`l-1.s-1`||
+
+;; @slots pattern="$$++"
+
+--
+
+[S] |r        :-        :t-1      ||
+[A] |`l-1     :fi-1`    :s-1      ||
+[T] |r        :-        :r        ||
+[B] |`fi-1    :r-1`     :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`d       :t-1`     :l-1      ||
+[A] |s-1      :-        :fi-1     ||
+[T] |`d       :m`       :l-1      ||
+[B] |`m-1     :d-1`     :r-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |s-1      :-        :m        ||
+[A] |s-1      :-        :s-1      ||
+[T] |t-1      :-        :d        ||
+[B] |s-1      :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r        :-        :r        ||
+[A] |s-1      :-        :t-1      ||
+[T] |`d       :t-1`     :f        ||
+[B] |`s-1.fi-1:s-1`     :s-1      ||
+
+;; @slots pattern="++$"
+
+--
+
+[S] |d        :-        :r        ||
+[A] |`t-1     :l-1`     :s-1      ||
+[T] |m        :-        :f        ||
+[B] |`l-1.si-1:l-1`     :t-1      ||
+
+;; @slots pattern="++$"
+
+--
+
+[S] |`s-1     :l-1`     :t-1      ||
+[A] |s-1      :-        :f-1      ||
+[T] |m        :-        :r        ||
+[B] |`d       :f-1`     :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |d        :-        :m        ||
+[A] |m-1      :-        :s-1      ||
+[T] |d        :-        :d        ||
+[B] |d-1      :-        :`d  .t-1`||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |f        :-        :f        ||
+[A] |`f-1     :l-1`     :l-1      ||
+[T] |d        :-        :d        ||
+[B] |`l-1     :f-1`     :r-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r        :-        :r        ||
+[A] |s-1      :-        :`s-1.l-1`||
+[T] |`d       :t-1`     :r        ||
+[B] |s-1      :-        :`t-1.l-1`||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |m        :-        :m        ||
+[A] |ta-1     :-        :ta-1     ||
+[T] |d        :-        :d        ||
+[B] |`s-1     :m-1`     :d-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |d        :-        :d        ||
+[A] |l-1      :-        :m-1      ||
+[T] |d        :-        :d        ||
+[B] |f-1      :-        :`l-1.s-1`||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |r        :-        :r        ||
+[A] |`r-1     :fi-1`    :l-1      ||
+[T] |l-1      :-        :r        ||
+[B] |`f-1     :r-1`     :fi-1     ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |t-1      :-        :t-1      ||
+[A] |`l-1.m-1 :s-1 .fi-1`:s-1      ||
+[T] |r        :-        :r        ||
+[B] |`s-1     :s`       :`s-1.f-1`||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |d        :-        :d        ||
+[A] |`s-1     :m-1`     :s-1      ||
+[T] |s-1      :-        :d        ||
+[B] |`m-1     :d-1`     :m-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |l-1      :-        :r        ||
+[A] |`s-1     :f-1`     :f-1      ||
+[T] |d        :-        :t-1      ||
+[B] |f-1      :-        :r-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s-1     :l-1`     :t-1      ||
+[A] |s-1      :         :s-1      ||
+[T] |d        :-        :r        ||
+[B] |`s-1     :f-1 .m-1`:`f-1.r-1`||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |d        :-        :m        ||
+[A] |s-1      :-        :s-1      ||
+[T] |d        :-        :d        ||
+[B] |`m-1     :f-1 .m-1`:`r-1.d-1`||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |`r       :-   .d`  :t-1      ||
+[A] |l-1      :-        :s-1      ||
+[T] |`l-1     :f`       :f        ||
+[B] |`f-1     :r-1`     :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d        :-        ||
+[A] |s-1      :-        ||
+[T] |m        :-        ||
+[B] |d-1      :-        ||
+
+;; @slots pattern="$+"

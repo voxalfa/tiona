@@ -1,0 +1,125 @@
+[#] title="HE, SAMBATRA NY NAVELANAO"
+[#] author={"Salamo faha-32","Wilberk Anderssen, 1851 - 1935"}
+[#] composer="C.E.F. Weyese, 1774 - 1842"
+[#] meter="9.8.9.8.9.8"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={112} | voices={S,A,T,B}
+
+---
+
+[S] :d        |m        :m   .m   !s        :s        ||
+[A] :d        |d        :t-1 .d   !d        :t        ||
+[T] :m        |s        :s   .d   !r        :f        ||
+[B] :d        |d        :s-1 .l-1 !s-1      :r        ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |d+1      :l        !s        :m        ||
+[A] |d        :d        !d        :d        ||
+[T] |s        :f        !m        :s        ||
+[B] |m        :f        !d        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l        :s   .s   !f        :r        ||
+[A] |d        :d   .d   !d        :r        ||
+[T] |f        :f   .m   !d        :s        ||
+[B] |f-1      :s-1 .s-1 !l-1      :t-1      ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |m        :-        !r        :s        ||
+[A] |d        :-        !t-1      :r        ||
+[T] |s        :-        !s        :t        ||
+[B] |d        :-        !s-1      :s        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s        :s   .s   !l        :l        ||
+[A] |m        :m   .r   !d        :d        ||
+[T] |t        :d+1 .s   !s        :fi       ||
+[B] |m        :d   .t-1 !l-1      :r        ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |t        :d+1      !r+1      :r+1      ||
+[A] |t-1      :s        !s        :fi       ||
+[T] |s        :s        !t        :l        ||
+[B] |s-1      :m        !r        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :s   .s   !t        :d+1      ||
+[A] |s        :s   .m   !s        :s        ||
+[T] |r+1      :t   .d+1 !r+1      :d+1      ||
+[B] |t-1      :m   .d   !t-1      :l-1      ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |l        :-        !s        :s        ||
+[A] |`s       :fi`      !s        :r        ||
+[T] |d+1      :-        !t        :s        ||
+[B] |r        :-        !s-1      :t-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] touches={fermata:2}
+
+[S] |m        :m   .m   !f        :s        ||
+[A] |r        :d   .d   !d        :d        ||
+[T] |s        :s   .s   !s        :f        ||
+[B] |d        :d   .ta-1!l-1      :s-1      ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |l        :l        !s        :s        ||
+[A] |d        :d        !d        :r        ||
+[T] |f        :f        !m        :s        ||
+[B] |f-1      :l-1      !d        :t-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d+1      :d+1 .d+1 !t        :d+1      ||
+[A] |m        :m   .m   !r        :s        ||
+[T] |l        :d+1 .d+1 !s        :s        ||
+[B] |l-1      :l   .s   !f        :m        ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |r+1      :-        !d+1      ||
+[A] |f        :-        !m        ||
+[T] |`l       :t`       !s        ||
+[B] |`f       :s`       !d        ||
+
+;; @slots pattern="$+$"

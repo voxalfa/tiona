@@ -1,0 +1,183 @@
+[#] title="MIANDRY ANAO NY TOMPONAO"
+[#] author="N. Rabenimanana"
+[#] composer="N. Rabenimanana"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={E} | time={6,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s   |`s  :fi` :s   !l   :-   :s   ||
+[A] :m   |`m  :ri` :m   !f   :-   :m   ||
+[T] :d+1 |d+1 :-   :d+1 !d+1 :-   :s   ||
+[B] :d   |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |d+1 :-   :d+1 !d+1 :-   :d   ||
+[A] |d   :-   :d   !d   :-   :d   ||
+[T] |m   :-   :m   !m   :-   :m   ||
+[B] |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |`d  :r`  :m   !f   :-   :l   ||
+[A] |d   :-   :d   !r   :-   :d   ||
+[T] |`m  :s`  :l   !l   :-   :l   ||
+[B] |`d  :t-1`:l-1 !f-1 :-   :fi-1||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |r   :-   :-   !r   :-   :r   ||
+[A] |t-1 :-   :-   !t-1 :-   :t-1 ||
+[T] |s   :-   :-   !s   :-   :s   ||
+[B] |s-1 :-   :-   !s-1 :-   :s-1 ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] |`m  :ri` :m   !`s  :fi` :s   ||
+[A] |d   :-   :d   !`m  :ri` :m   ||
+[T] |`s  :fi` :s   !d+1 :-   :d+1 ||
+[B] |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |d+1 :-   :d+1 !d+1 :-   :d+1 ||
+[A] |d   :-   :d   !d   :-   :d   ||
+[T] |s   :-   :s   !l   :-   :l   ||
+[B] |m   :-   :m   !f   :-   :f   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |`d+1:t`  :l   !`s  :l`  :s   ||
+[A] |d   :-   :d   !`m  :f`  :m   ||
+[T] |`l  :s`  :f   !s   :-   :s   ||
+[B] |f   :-   :f   !m   :-   :m   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |`m  :-   :r`  !d   :-   :-   ||
+[A] |`d  :-   :t-1`!s-1 :-   :-   ||
+[T] |s   :-   :f   !m   :-   :-   ||
+[B] |`s  :-   :s-1`!d   :-   :-   ||
+
+;; @slots pattern="$++$++"
+
+--
+
+[S] |m   :-   :-   !-   :r   :d   ||
+[A] |d   :-   :-   !-   :t-1 :d   ||
+
+;; @slots pattern="$+++$$"
+
+++
+
+[T] |    :    :    !s   :f   :m   ||
+[B] |    :    :    !d   :d   :d   ||
+
+;; @slots pattern="~~~$$$"
+
+--
+
+[$] barline={double}
+
+[S] |`l  :s`  :fi  !s   :-   :s   ||
+[A] |r   :f   :ri  !m   :-   :m   ||
+
+;; @slots pattern="$$$$+$"
+
+++
+
+[T] |s   :-   :d+1 !d+1 :-   :d+1 ||
+[B] |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |t   :-   :-   !-   :l   :s   ||
+[A] |r   :-   :-   !-   :d   :t-1 ||
+
+;; @slots pattern="$+++$$"
+
+++
+
+[T] |    :    :    !s   :s   :s   ||
+[B] |    :    :    !s-1 :s-1 :s-1 ||
+
+;; @slots pattern="~~~$$$"
+
+--
+
+[S] |`f  :m`  :r   !m   :-   :-   ||
+[A] |`r  :l-1`:t-1 !d   :-   :-   ||
+
+;; @slots pattern="$+$$++"
+
+++
+
+[T] |s   :-   :s   !s   :-   :-   ||
+[B] |d   :-   :d   !d   :-   :-   ||
+
+;; @slots pattern="$+$$++"
+
+--
+
+[S] |d+1 :-   :-   !-   :t   :l   ||
+[A] |`m  :-   :-   !d`  :d   :d   ||
+[T] |`s  :-   :-   !l`  :s   :f   ||
+[B] |`d  :-   :-   !f`  :f   :f   ||
+
+;; @slots pattern="$+++$$"
+
+--
+
+[$] barline={double}
+
+[S] |`s  :l`  :s   !m   :-   :m   ||
+[A] |m   :-   :m   !d   :-   :d   ||
+[T] |s   :-   :s   !s   :-   :s   ||
+[B] |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] tempo={rall:0..5}
+
+[S] |r   :r   :r   !m   :-   :r   ||
+[A] |t-1 :t-1 :t-1 !t-1 :-   :t-1 ||
+[T] |s   :s   :s   !s   :-   :f   ||
+[B] |s-1 :s-1 :s-1 !s-1 :-   :s-1 ||
+
+;; @slots pattern="$$$$+$"
+
+--
+
+[S] |d   :-   :-   !-   :-   ||
+[A] |s-1 :-   :-   !-   :-   ||
+[T] |m   :-   :-   !-   :-   ||
+[B] |d   :-   :-   !-   :-   ||
+
+;; @slots pattern="$++++"

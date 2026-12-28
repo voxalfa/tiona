@@ -1,0 +1,123 @@
+[#] title="ALAHADY ANDRO TSARA"
+[#] author="J. Richardson, 1844 - 1922"
+[#] composer={"(Feo zulu)","Nar. L. Mason, 1792 - 1872"}
+[#] meter="8.7.8.7.D"
+[#] language="mg"
+
+[$] key={G} | time={3,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :d        .s-1      |d                  :-        .s-1      :d        .m        ||
+[A] :s-1      .s-1      |s-1                :-        .s-1      :s-1      .s-1      ||
+[T] :m        .m        |m                  :-        .m        :m        .m        ||
+[B] :d        .d        |d                  :-        .d        :d        .d        ||
+
+;; @slots pattern="$$$+$$$"
+
+--
+
+[$] barline={double:1.5}
+
+[S] |r                  :r        .         :r        .r        ||
+[A] |t-1                :t-1      .         :t-1      .t-1      ||
+[T] |s                  :s        .         :s        .s        ||
+[B] |s-1                :s-1      .         :s-1      .s-1      ||
+
+;; @slots pattern="$$~$$"
+
+--
+
+[S] |m                  :-        .d        :r        .t-1      ||
+[A] |d                  :-        .s-1      :l-1      .s-1      ||
+[T] |s                  :-        .m        :r        .r        ||
+[B] |d                  :-        .m-1      :f-1      .s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] jump={DC:1}
+
+[S] |d                  :-                  :s        .s        ||
+[A] |s-1                :-                  :d        .d        ||
+[T] |m                  :-                  :m        .m        ||
+[B] |d                  :-                  :d        .d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s                  :-        .m        :l        .s        ||
+[A] |d                  :-        .d        :d        .d        ||
+[T] |m                  :-        .s        :f        .m        ||
+[B] |d                  :-        .d        :d        .d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |`s           .,f`  :m        .         :f        .f        ||
+[A] |`d           .,r`  :d        .         :r        .r        ||
+[T] |`m           .,f`  :s        .         :s        .s        ||
+[B] |d                  :d                  :s-1      .s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |f                  :-        .r        :s        .f        ||
+[A] |r                  :-        .t-1      :m        .r        ||
+[T] |s                  :-        .s        :s        .s        ||
+[B] |s-1                :-        .s-1      :s-1      .t-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |m                  :-                  :d        .s-1      ||
+[A] |d                  :-                  :s-1      .s-1      ||
+[T] |s                  :-                  :m        .m        ||
+[B] |d                  :-                  :d        .d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d                  :-        .s-1      :d        .m        ||
+[A] |s-1                :-        .s-1      :s-1      .s-1      ||
+[T] |m                  :-        .m        :m        .m        ||
+[B] |d                  :-        .d        :d        .d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:1.5}
+
+[S] |r                  :r        .         :r        .r        ||
+[A] |t-1                :t-1      .         :t-1      .t-1      ||
+[T] |s                  :s        .         :s        .s        ||
+[B] |s-1                :s-1      .         :s-1      .s-1      ||
+
+;; @slots pattern="$$~$$"
+
+--
+
+[S] |m                  :-        .d        :r        .t-1      ||
+[A] |d                  :-        .s-1      :l-1      .s-1      ||
+[T] |s                  :-        .m        :r        .r        ||
+[B] |d                  :-        .m-1      :f-1      .s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d                  :-                  ||
+[A] |s-1                :-                  ||
+[T] |m                  :-                  ||
+[B] |d                  :-                  ||
+
+;; @slots pattern="$+"

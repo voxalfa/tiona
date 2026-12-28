@@ -1,0 +1,195 @@
+[#] title="EFA NAMANGY NY OLONY"
+[#] author={"N.F.S. Grundtvig, 1783 - 1872","Nad. M.J. Meeg, 1851 - 1924"}
+[#] composer="O. Mailling, 1848 - 1915"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={D} | time={3,4} | tempo={84} | voices={S,A,T,B}
+
+---
+
+[S] |m        :-   .f   :r        ||
+[A] |d        :-   .r   :t-1      ||
+[T] |s        :-   .l   :s        ||
+[B] |d        :-   .f-1 :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :d        :m        ||
+[A] |d        :d        :d        ||
+[T] |s        :s        :s        ||
+[B] |m        :m        :d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s        :-        :f        ||
+[A] |r        :-        :t-1      ||
+[T] |s        :-        :s        ||
+[B] |s-1      :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |m        :-        :-        ||
+[A] |d        :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |r        :t-1      :d        ||
+[A] |t-1      :s-1      :s-1      ||
+[T] |s        :s        :s        ||
+[B] |s        :f        :m        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |r        :-   .m   :r        ||
+[A] |t-1      :-   .d   :t-1      ||
+[T] |s        :-   .s   :s        ||
+[B] |r        :-   .d   :t-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |fi       :-        :-        ||
+[A] |d        :-        :-        ||
+[T] |`l       :r+1      :d+1`     ||
+[B] |`l-1     :-        :r`       ||
+
+;; @slots pattern="$++"
+
+--
+
+[$] barline={double}
+
+[S] |s        :-        :-        ||
+[A] |r        :-        :-        ||
+[T] |t        :-        :-        ||
+[B] |s-1      :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |f        :-   .s   :f        ||
+[A] |t-1      :-   .t-1 :r        ||
+[T] |s        :-   .s   :s        ||
+[B] |r        :-   .r   :t-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :m        :s        ||
+[A] |d        :d        :d        ||
+[T] |s        :s        :s        ||
+[B] |d        :d        :m        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |l        :-        :t        ||
+[A] |d        :-        :f        ||
+[T] |f        :-        :f        ||
+[B] |`f       :m`       :r        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |d+1      :-        :-        ||
+[A] |m        :-        :-        ||
+[T] |l        :-        :-        ||
+[B] |l-1      :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |s        :d+1      :t        ||
+[A] |d        :m        :m        ||
+[T] |s        :l        :s        ||
+[B] |m        :l-1      :m        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |l        :l        :f        ||
+[A] |d        :d        :r        ||
+[T] |f        :f        :l        ||
+[B] |f        :f        :r        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`m       :-        :r`       ||
+[A] |`d       :-        :t-1`     ||
+[T] |s        :-        :-        ||
+[B] |s-1      :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[$] barline={double}
+
+[S] |m        :-        :-        ||
+[A] |d        :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |s        :d+1      :t        ||
+[A] |d        :d        :d        ||
+[T] |m        :f        :s        ||
+[B] |d        :r        :m        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |l        :l        :r+1      ||
+[A] |d        :d        :f        ||
+[T] |f        :f        :l        ||
+[B] |f        :f        :r        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`d+1     :-        :t`       ||
+[A] |`m       :-        :r`       ||
+[T] |s        :-        :-        ||
+[B] |`s       :-        :s-1`     ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |d+1      :-        :-        ||
+[A] |m        :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"

@@ -1,0 +1,159 @@
+[#] title="AZA KIVY HIANAO"
+[#] author="E. Andrianjafitrimo, 1884 - 1972"
+[#] composer="J.B. Dykes, 1823 - 1876"
+[#] meter="7.7.7.7.D"
+[#] language="mg"
+
+[$] key={E} | time={4,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] |s        :-   .s   !fi  .s   :l   .s   ||
+[A] |m        :-   .m   !ri  .m   :ri  .m   ||
+[T] |s        :-   .s   !l   .s   :fi  .s   ||
+[B] |d        :-   .d   !d   .d   :d   .d   ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |m        :-        !-        :-        ||
+[A] |d        :-        !-        :-        ||
+[T] |s        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |f        :-   .f   !m   .f   :s   .f   ||
+[A] |d        :-   .d   !d   .d   :d   .r   ||
+[T] |f        :-   .f   !s   .l   :s   .l   ||
+[B] |l-1      :-   .l-1 !s-1 .f-1 :m-1 .f-1 ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |r        :-        !-        :-        ||
+[A] |`s-1     :-        !l-1      :t-1`     ||
+[T] |f        :-        !-        :-        ||
+[B] |s-1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |m        :-   .m   !s   .f   :m   .r   ||
+[A] |d        :-   .d   !s-1 .l-1 :s-1 .f-1 ||
+[T] |s        :-   .s   !d   .d   :d   .t-1 ||
+[B] |d        :-   .d   !m-1 .f-1 :s-1 .si-1||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |`d       :-        !l-1`     :-        ||
+[A] |`m-1     :-        !f-1`     :-        ||
+[T] |d        :-        !-        :-        ||
+[B] |`l-1     :-        !f-1`     :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |s-1      :-   .s-1 !d   .r   :m   .r   ||
+[A] |m-1      :-   .m-1 !s-1 .t-1 :d   .t-1 ||
+[T] |d        :-   .d   !m   .f   :s   .f   ||
+[B] |s-1      :-   .s-1 !s-1 .s-1 :s-1 .s-1 ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |d        :-        !-        :-        ||
+[T] |m        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |d+1      :-   .d+1 !t   .l   :s   .f   ||
+[A] |m        :-   .m   !s   .f   :r   .r   ||
+[T] |d+1      :-   .d+1 !d+1 .d+1 :s   .s   ||
+[B] |l        :-   .l   !m   .f   :t-1 .t-1 ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |`f       :-        !m`       :-        ||
+[A] |`r       :-        !d`       :-        ||
+[T] |s        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |f        :-   .f   !m   .r   :m   .f   ||
+[A] |l-1      :-   .l-1 !t-1 .t-1 :d   .l-1 ||
+[T] |f        :-   .f   !s   .s   :s   .f   ||
+[B] |r        :-   .r   !s   .f   :m   .r   ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |r        :-        !-        :-        ||
+[A] |`s-1     :-        !l-1      :t-1`     ||
+[T] |f        :-        !-        :-        ||
+[B] |s-1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |d+1      :-   .d+1 !t   .l   :s   .f   ||
+[A] |d        :-   .d   !d   .d   :t-1 .r   ||
+[T] |m        :-   .m   !s   .f   :r   .s   ||
+[B] |l-1      :-   .l-1 !m-1 .f-1 :s-1 .t-1 ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |`f       :-        !m`       :-        ||
+[A] |`r       :-        !d        :ta-1`    ||
+[T] |s        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |r        :f        !l   .s   :f   .r   ||
+[A] |l-1      :l-1      !l-1 .d   :r   .t-1 ||
+[T] |f        :f        !f   .s   :l   .f   ||
+[B] |f        :f        !f   .m   :r   .s-1 ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |d        :-        !-        :-        ||
+[T] |m        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"

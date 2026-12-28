@@ -1,0 +1,235 @@
+[#] title="O! TAHIO NY HAVANAY RE"
+[#] author="W.E. Cousins, 1840 - 1939"
+[#] composer="(Bristol, 215)"
+[#] meter="8.7.8.7.4.7"
+[#] language="mg"
+
+[$] key={D} | time={2,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] |m        :s        ||
+[A] |d        :m        ||
+[T] |s        :s        ||
+[B] |d        :d        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |f        :s        ||
+[A] |r        :r        ||
+[T] |l        :s        ||
+[B] |d        :t-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |m        :s        ||
+[A] |d        :d        ||
+[T] |s        :s        ||
+[B] |d        :m        ||
+
+;; @slots pattern="$$"
+
+--
+
+[$] barline={double}
+
+[S] |r        :s        ||
+[A] |d        :t-1      ||
+[T] |s        :s        ||
+[B] |s        :s-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |m        :s        ||
+[A] |d        :d        ||
+[T] |s        :ta       ||
+[B] |d        :m-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |f        :r        ||
+[A] |l-1      :l-1      ||
+[T] |l        :f        ||
+[B] |f-1      :f-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |d        :t-1      ||
+[A] |s-1      :s-1      ||
+[T] |m        :r        ||
+[B] |s-1      :s-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |d        :-        ||
+[A] |s-1      :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+;; @slots pattern="$+"
+
+--
+
+[S] |d+1      :t        ||
+[A] |m        :f        ||
+[T] |s        :s        ||
+[B] |d        :r        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |d+1      :s        ||
+[A] |s        :d        ||
+[T] |s        :s        ||
+[B] |m        :m        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |f        :r        ||
+[A] |d        :t-1      ||
+[T] |l        :s        ||
+[B] |r        :s-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[$] barline={double}
+
+[S] |m        :s        ||
+[A] |d        :m        ||
+[T] |s        :s        ||
+[B] |d        :d        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |d+1      :t        ||
+[A] |m        :f        ||
+[T] |s        :s        ||
+[B] |d        :r        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |d+1      :s        ||
+[A] |s        :d        ||
+[T] |s        :s        ||
+[B] |m        :m        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |f        :r        ||
+[A] |d        :t-1      ||
+[T] |l        :s        ||
+[B] |f        :s        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |d        :-        ||
+[A] |s-1      :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+;; @slots pattern="$+"
+
+--
+
+[S] |d        :-   .d   ||
+[A] |s-1      :-   .s-1 ||
+[T] |m        :-   .m   ||
+[B] |d        :-   .t-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |d        :d        ||
+[A] |d        :d        ||
+[T] |m        :s        ||
+[B] |l-1      :m-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[$] mark={S:0}
+
+[S] |r        :-   .r   ||
+[A] |d        :-   .d   ||
+[T] |l        :-   .l   ||
+[B] |f-1      :-   .fi-1||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |r        :r        ||
+[A] |t-1      :t-1      ||
+[T] |s        :`s  .f`  ||
+[B] |s-1      :s-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |d        :d        ||
+[A] |s-1      :s-1      ||
+[T] |m        :m        ||
+[B] |d        :t-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |d        :`m  .r`  ||
+[A] |l-1      :l-1      ||
+[T] |m        :r        ||
+[B] |l-1      :f-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |d        :t-1      ||
+[A] |s-1      :s-1      ||
+[T] |m        :r        ||
+[B] |s-1      :s-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[$] jump={DS}
+
+[S] |d        :-        ||
+[A] |s-1      :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+;; @slots pattern="$+"

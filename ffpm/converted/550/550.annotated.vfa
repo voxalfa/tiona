@@ -1,0 +1,139 @@
+[#] title="RY TOMPO O, NY TANY MAINA"
+[#] author={"C. Boissier 1808 - 1916","Nad. J. Johnson 1864 - 1916"}
+[#] composer="P.A. Bost 1790 - 1874"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={3,4} | tempo={90} | voices={S,A,T,B}
+
+---
+
+[S] :s   |d+1 :-   :t   ||
+[A] :m   |s   :-   :s   ||
+[T] :d+1 |m+1 :-   :r+1 ||
+[B] :d   |`d  :m`  :s   ||
+
+;; @slots pattern="$$+$"
+
+--
+
+[S] |l   :-   :s   ||
+[A] |m   :-   :s   ||
+[T] |d+1 :-   :d+1 ||
+[B] |l   :-   :m   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |l   :-   :f   ||
+[A] |f   :-   :d   ||
+[T] |d+1 :-   :l   ||
+[B] |f   :-   :f   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |m   :-   :r   ||
+[A] |d   :-   :t-1 ||
+[T] |s   :-   :s   ||
+[B] |s   :-   :s   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m   :f   :s   ||
+[A] |d   :t-1 :d   ||
+[T] |s   :s   :d+1 ||
+[B] |m   :r   :m   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |l   :-   :l   ||
+[A] |f   :-   :f   ||
+[T] |d+1 :-   :d+1 ||
+[B] |f   :-   :f   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s   :-   :d+1 ||
+[A] |m   :-   :m   ||
+[T] |d+1 :-   :d+1 ||
+[B] |d   :-   :m   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] dynamics={f:0}
+
+[S] |r+1 :-   :d+1 ||
+[A] |s   :-   :s   ||
+[T] |t   :-   :m+1 ||
+[B] |s   :-   :d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |t   :-   :l   ||
+[A] |s   :-   :fi  ||
+[T] |r+1 :-   :d+1 ||
+[B] |r   :-   :r   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s   :-   :f   ||
+[A] |r   :-   :r   ||
+[T] |t   :-   :t   ||
+[B] |s   :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |f   :-   :m   ||
+[A] |r   :-   :d   ||
+[T] |s   :-   :s   ||
+[B] |s-1 :-   :d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d+1 :t   :l   ||
+[A] |m   :s   :f   ||
+[T] |l   :s   :d+1 ||
+[B] |l   :m   :f   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s   :-   :t   ||
+[A] |`m  :r`  :f   ||
+[T] |`d+1:t`  :r+1 ||
+[B] |s   :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d+1 :-   ||
+[A] |m   :-   ||
+[T] |d+1 :-   ||
+[B] |d   :-   ||
+
+;; @slots pattern="$+"

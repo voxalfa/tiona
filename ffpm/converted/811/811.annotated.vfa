@@ -1,0 +1,127 @@
+[#] title="O, RANKIZY, IZAY MIVORY"
+[#] author="A.E. Zarafimandimby, 1897 - 1935"
+[#] composer="A. Nettleton, 1783 - 1844"
+[#] meter="8.7.8.7.8.7"
+[#] language="mg"
+
+[$] key={E} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :m        .r        |d                  :d                  :m        .s        ||
+[A] :d        .t-1      |d                  :d                  :d        .d        ||
+[T] :s        .f        |m                  :m                  :s        .m        ||
+[B] :d        .d        |d                  :d                  :d        .d        ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |r                  :r                  :m        .s        ||
+[A] |t-1                :t        .         :d        .m        ||
+[T] |s                  :s                  :s        .d+1      ||
+[B] |s-1                :s        .         :d        .d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l                  :s                  :m        .r        ||
+[A] |f                  :m                  :d        .t-1      ||
+[T] |d+1                :d+1                :s        .f        ||
+[B] |d                  :d                  :s-1      .s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] jump={DC:1}
+
+[S] |d                  :-                  :s        .l   ,t   ||
+[A] |d                  :-                  :s        .f        ||
+[T] |m                  :-                  :s        .s        ||
+[B] |d                  :-                  :m        .r        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d+1                :t                  :l        .s        ||
+[A] |m                  :s                  :f        .m        ||
+[T] |s                  :d+1                :d+1      .d+1      ||
+[B] |d                  :d                  :d        .d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |`l       .s`       :m                  :s        .l   ,t   ||
+[A] |`f       .m`       :d                  :m        .f        ||
+[T] |d+1                :d                  :s        .s        ||
+[B] |d                  :d                  :m        .r        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d+1                :t                  :l        .s        ||
+[A] |m                  :s                  :f        .f        ||
+[T] |s                  :d+1                :d+1      .t        ||
+[B] |d                  :m                  :f        .s        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d+1                :-                  :m        .r        ||
+[A] |m                  :-                  :d        .t-1      ||
+[T] |d+1                :-                  :s        .f        ||
+[B] |d                  :-                  :d        .d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] mark={S:0}
+
+[S] |d                  :d                  :m        .s        ||
+[A] |d                  :d                  :d        .d        ||
+[T] |m                  :m                  :s        .m        ||
+[B] |d                  :d                  :d        .d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |r                  :r                  :m        .s        ||
+[A] |t-1                :t        .         :d        .m        ||
+[T] |s                  :s                  :s        .d+1      ||
+[B] |s-1                :s        .         :d        .d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l                  :s                  :m        .r        ||
+[A] |f                  :m                  :d        .t-1      ||
+[T] |d+1                :d+1                :s        .f        ||
+[B] |d                  :d                  :s-1      .s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] jump={DS}
+
+[S] |d                  :-                  ||
+[A] |d                  :-                  ||
+[T] |m                  :-                  ||
+[B] |d                  :-                  ||
+
+;; @slots pattern="$+"

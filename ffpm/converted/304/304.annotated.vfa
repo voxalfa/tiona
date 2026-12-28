@@ -1,0 +1,229 @@
+[#] title="HE! ALI-MAIZIM-PITO E."
+[#] author="J. Andrianaivoravelona, 1835 - 1897"
+[#] composer="H.F. Hemy, 1818 - 1888"
+[#] meter="8.8.8.8.8.8"
+[#] language="mg"
+
+[$] key={G} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m   :r   :d   ||
+[A] |s-1 :s-1 :s-1 ||
+[T] |s   :f   :m   ||
+[B] |d   :d   :d   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`d  :t-1`:d   ||
+[A] |s-1 :-   :s-1 ||
+[T] |`m  :f`  :m   ||
+[B] |`d  :r`  :d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`r  :l-1`:t-1 ||
+[A] |l-1 :-   :s-1 ||
+[T] |f   :-   :f   ||
+[B] |f-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |d   :-   :-   ||
+[A] |s-1 :-   :-   ||
+[T] |m   :-   :-   ||
+[B] |d-1 :-   :-   ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |d   :t-1 :l-1 ||
+[A] |l-1 :s-1 :f-1 ||
+[T] |f   :f   :f   ||
+[B] |f-1 :f-1 :f-1 ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s-1 :-   :d   ||
+[A] |s-1 :-   :s-1 ||
+[T] |m   :-   :m   ||
+[B] |d   :-   :d-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`d  :t-1`:d   ||
+[A] |fi-1:-   :fi-1||
+[T] |d   :-   :d   ||
+[B] |r-1 :-   :r-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r   :-   :-   ||
+[A] |s-1 :-   :-   ||
+[T] |t-1 :-   :-   ||
+[B] |s-1 :-   :-   ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |m   :r   :d   ||
+[A] |s-1 :s-1 :s-1 ||
+[T] |s   :f   :m   ||
+[B] |d   :d   :d   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`d  :t-1`:d   ||
+[A] |s-1 :-   :s-1 ||
+[T] |`m  :f`  :m   ||
+[B] |`d  :r`  :d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`r  :l-1`:t-1 ||
+[A] |l-1 :-   :s-1 ||
+[T] |f   :-   :f   ||
+[B] |f-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |d   :-   :-   ||
+[A] |s-1 :-   :-   ||
+[T] |m   :-   :-   ||
+[B] |d-1 :-   :-   ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |d   :t-1 :l-1 ||
+[A] |l-1 :s-1 :f-1 ||
+[T] |f   :f   :f   ||
+[B] |f-1 :f-1 :f-1 ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s-1 :-   :m   ||
+[A] |s-1 :-   :d   ||
+[T] |m   :-   :s   ||
+[B] |d   :-   :d-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`r  :m`  :r   ||
+[A] |d   :-   :t-1 ||
+[T] |fi  :-   :f   ||
+[B] |r-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d   :-   :-   ||
+[A] |d   :-   :-   ||
+[T] |m   :-   :-   ||
+[B] |d   :-   :-   ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |f   :f   :f   ||
+[A] |d   :d   :d   ||
+[T] |l   :l   :l   ||
+[B] |f-1 :f-1 :f-1 ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |m   :-   :m   ||
+[A] |d   :-   :d   ||
+[T] |s   :-   :s   ||
+[B] |d   :-   :d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r   :-   :r   ||
+[A] |d   :-   :t-1 ||
+[T] |s   :-   :s   ||
+[B] |s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |m   :-   :-   ||
+[A] |d   :-   :-   ||
+[T] |s   :-   :-   ||
+[B] |d   :-   :-   ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |m   :r   :d   ||
+[A] |s-1 :s-1 :s-1 ||
+[T] |s   :f   :m   ||
+[B] |d   :d   :d   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |l-1 :-   :d   ||
+[A] |l-1 :-   :l-1 ||
+[T] |f   :-   :m   ||
+[B] |f-1 :-   :l-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r   :-   :r   ||
+[A] |t-1 :-   :t-1 ||
+[T] |s   :-   :f   ||
+[B] |s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d   :-   :-   ||
+[A] |s-1 :-   :-   ||
+[T] |m   :-   :-   ||
+[B] |d-1 :-   :-   ||
+
+;; @slots pattern="$++"

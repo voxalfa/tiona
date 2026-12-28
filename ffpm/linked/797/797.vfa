@@ -1,0 +1,107 @@
+[#] title="RY JESO ZAZA MASINA"
+[#] author="M. Lono, 1866 - 1917"
+[#] meter="C.M"
+[#] language="mg"
+[#] verses={4}
+
+[$] key={Bb} | time={6,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s-1 |s-1 :-   :d   !d   :-   :m   ||
+[A] :m-1 |m-1 :-   :m-1 !m-1 :-   :s-1 ||
+[T] :d   |d   :-   :d   !d   :-   :d   ||
+[B] :d-1 |d-1 :-   :d-1 !d-1 :-   :d-1 ||
+
+[1] Ry   Je@2_     so   Za@2_     za   @@
+[2] Mi_  ho@2_     by   ny@2      fa_  @@
+[3] Ny   za@2_     va_  tra@2     a_   @@
+[4] Ny   la@2_     ni_  tra@2     na_  @@
+
+--
+
+[$] barline={double:4}
+
+[S] |s-1 :-   :m-1 !s-1 :-   :d   ||
+[A] |m-1 :-   :d-1 !m-1 :-   :m-1 ||
+[T] |d   :-   :s-1 !d   :-   :d   ||
+[B] |d-1 :-   :d-1 !d-1 :-   :d   ||
+
+[1] ma@2_     si_  na,@2\    Mi_  @@
+[2] na@2_     hi_  nay@2\    Mi_  @@
+[3] na@2_     na_  nay@2\    Dia  @@
+[4] fo@2_     i_   nao,@2\   Ni_  @@
+
+--
+
+[S] |t-1 :-   :r-1 !f-1 :-   :s-1 ||
+[A] |r-1 :-   :t   !r-1 :-   :r-1 ||
+[T] |r   :-   :s-1 !s-1 :-   :s-1 ||
+[B] |s-1 :-   :s   !t   :-   :t   ||
+
+[1] tsao@2_ (ka A)_(nao i)@2_za_  @@
+[2] hao@2_    na   a@2_      mi_  @@
+[3] ao@2_     ka   ho@2      A_   @@
+[4] lao@2_    za_  nao@2     ny   @@
+
+--
+
+[S] |m-1 :-   :-   !-   :s-1 ||
+[A] |d-1 :-   :-   !-   :s-1 ||
+[T] |s-1 :-   :-   !-   :s-1 ||
+[B] |d-1 :-   :-   !-   :s-1 ||
+
+[1] hay,@4\             A_   @@
+[2] nao&scl@4\          Ry   @@
+[3] nao,@4\             Ny   @@
+[4] Ray@4\              Mba  @@
+
+--
+
+[S] :f   |-   :r   :`m  !d`  :m   ||
+[A] :s-1 |-   :s-1 :s-1 !-   :s-1 ||
+[T] :t-1 |-   :t-1 :`d  !m`  :d   ||
+[B] :s-1 |-   :s-1 :s-1 !-   :s-1 ||
+
+[1] to@2_     lo_  tray@2    ho   @@
+[2] Za@2_     na_  k’A@2_   ndria_@@
+[3] te@2_     na   sy@2      fa_  @@
+[4] ha@2_     na_  vao@2     ny   @@
+
+--
+
+[$] barline={double:4}
+
+[S] :r   |-   :t-1 :d   !-   :s-1 ||
+[A] :s-1 |-   :f-1 :m-1 !-   :s-1 ||
+[T] :t-1 |-   :r   :d   !-   :d   ||
+[B] :s-1 |-   :si-1:l-1 !-   :m-1 ||
+
+[1] ha@2_     si_  na@2\     Ny   @@
+[2] ma@2_     ni_  tray,@2\  Tsy  @@
+[3] na@2_     hi_  nay@2\    Mba  @@
+[4] o@2_      lo_  nao@2\    Ho   @@
+
+--
+
+[S] :l-1 |-   :f   :m   !-   :r   ||
+[A] :f-1 |-   :l-1 :s-1 !-   :f-1 ||
+[T] :d   |-   :d   :d   !-   :t-1 ||
+[B] :f-1 |-   :f-1 :s-1 !-   :s-1 ||
+
+[1] te@2_     na   ke@2_     li_  @@
+[2] mi@2_     sy   to@2_    (a A)_@@
+[3] ha@2_     so_  a@2_      vi_  @@
+[4] ve@2_     lo_  na@2      i_   @@
+
+--
+
+[S] :d   |-   :-   :-   !-   ||
+[A] :m-1 |-   :-   :-   !-   ||
+[T] :d   |-   :-   :-   !-   ||
+[B] :d-1 |-   :-   :-   !-   ||
+
+[1] nay.@5
+[2] nao.@5
+[3] nao.@5
+[4] ndray.@5

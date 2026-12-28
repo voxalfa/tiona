@@ -1,0 +1,121 @@
+[#] title="MIVORY ETO IZAHAY"
+[#] author="R. T oy, 1834 - 1879"
+[#] composer="H. Isaac, 1450 - 1517"
+[#] meter="8.8.6.8.8.6"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :m        |d        :r        !`m  .f`  :s        ||
+[A] :d        |l-1      :t-1      !d        :s-1      ||
+[T] :s        |l   .s   :f        !m        :`m  .r`  ||
+[B] :d        |`f  .m`  :r        !d        :`d  .t-1`||
+
+;; @slots pattern="$+$$+"
+
+--
+
+[$] barline={double:2}
+
+[S] |f        :f        !m        :`m  .f`  ||
+[A] |l-1      :s-1      !s-1      :d        ||
+[T] |d        :r        !m        :s        ||
+[B] |l-1      :t-1      !d        :d   .r   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :s        !r        :`m  .r`  ||
+[A] |d        :d        !t-1      :s-1      ||
+[T] |s        :s        !s        :s   .f   ||
+[B] |m        :`m-1.f-1`!s-1      :m-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :d        !t-1      :s-1      ||
+[A] |s-1      :fi-1     !s-1      :`s-1.f-1`||
+[T] |`m  .r`  :d        !r        :t-1      ||
+[B] |l-1      :l-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :r        !m        :`f  .m`  ||
+[A] |m-1      :s-1      !s-1      :l-1      ||
+[T] |d        :s   .f   !m        :`r  .d`  ||
+[B] |l-1      :t-1      !d        :f-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |r        :-        !-        :m        ||
+[A] |t-1      :-        !-        :d        ||
+[T] |s        :-        !-        :s        ||
+[B] |s-1      :-        !-        :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |d        :r        !`m  .f`  :s        ||
+[A] |l-1      :t-1      !d        :s-1      ||
+[T] |l   .s   :f        !m        :`m  .r`  ||
+[B] |`f  .m`  :r        !d        :`d  .t-1`||
+
+;; @slots pattern="+$$+"
+
+--
+
+[S] |f        :f        !m        :`m  .f`  ||
+[A] |l-1      :s-1      !s-1      :d        ||
+[T] |d        :r        !m        :s        ||
+[B] |l-1      :t-1      !d        :d   .r   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :s        !r        :`m  .r`  ||
+[A] |d        :d        !t-1      :s-1      ||
+[T] |s        :s        !s        :`s  .f`  ||
+[B] |m        :`m-1.f-1`!s-1      :m-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |d        :d        !t-1      :s-1      ||
+[A] |s-1      :fi-1     !s-1      :s-1      ||
+[T] |`m  .r`  :d        !r        :t-1      ||
+[B] |l-1      :l-1      !s   .    :`s-1.f-1`||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |`d  .r`  :m        !r        :r        ||
+[A] |s-1      :s-1      !l-1      :`s-1.f-1`||
+[T] |d        :d        !d        :t-1      ||
+[B] |`m-1.r-1`:d-1      !f-1      :s-1      ||
+
+;; @slots pattern="+$$$"
+
+--
+
+[S] |d        :-        !-        ||
+[A] |m-1      :-        !-        ||
+[T] |d        :-        !-        ||
+[B] |d-1      :-        !-        ||
+
+;; @slots pattern="$++"

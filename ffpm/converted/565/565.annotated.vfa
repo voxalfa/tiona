@@ -1,0 +1,83 @@
+[#] title="MANDRAHONA NY ANDRONAY"
+[#] author="G.W. Parker, 1848-"
+[#] composer="W. Blow"
+[#] meter="8.8.8.6"
+[#] language="mg"
+
+[$] key={E} | time={6,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m   :f   :m   !r   :-   :-   ||
+[A] |d   :d   :d   !d   :-   :-   ||
+[T] |s   :l   :s   !fi  :-   :-   ||
+[B] |d   :d   :d   !l-1 :-   :-   ||
+
+;; @slots pattern="$$$$++"
+
+--
+
+[$] barline={double}
+
+[S] |r   :m   :r   !d   :-   :-   ||
+[A] |t-1 :t-1 :t-1 !s-1 :-   :-   ||
+[T] |f   :s   :f   !m   :-   :-   ||
+[B] |s-1 :s-1 :s-1 !d   :-   :-   ||
+
+;; @slots pattern="$$$$++"
+
+--
+
+[S] |d   :r   :m   !f   :-   :m   ||
+[A] |s-1 :s-1 :d   !d   :-   :d   ||
+[T] |m   :f   :s   !f   :-   :s   ||
+[B] |d   :t-1 :ta-1!l-1 :-   :d   ||
+
+;; @slots pattern="$$$$+$"
+
+--
+
+[S] |l   :-   :r   !s   :-   :-   ||
+[A] |d   :-   :t-1 !d   :-   :-   ||
+[T] |f   :-   :s   !s   :-   :-   ||
+[B] |f-1 :-   :f   !m   :-   :-   ||
+
+;; @slots pattern="$+$$++"
+
+--
+
+[S] |s   :f   :m   !f   :-   :f   ||
+[A] |d   :t-1 :d   !r   :-   :t-1 ||
+[T] |s   :s   :s   !s   :-   :s   ||
+[B] |m   :r   :d   !t-1 :-   :s-1 ||
+
+;; @slots pattern="$$$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |`f  :m`  :r   !d   :-   :d   ||
+[A] |d   :-   :t-1 !d   :-   :d   ||
+[T] |s   :-   :f   !m   :-   :s   ||
+[B] |d   :-   :s-1 !l-1 :-   :m-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |`m  :r`  :l-1 !d   :-   :t-1 ||
+[A] |l-1 :-   :l-1 !s-1 :-   :s-1 ||
+[T] |f   :-   :r   !m   :-   :r   ||
+[B] |f-1 :-   :f-1 !s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |d   :-   :-   !-   :-   :-   ||
+[A] |s-1 :-   :-   !-   :-   :-   ||
+[T] |m   :-   :-   !-   :-   :-   ||
+[B] |d   :-   :-   !-   :-   :-   ||
+
+;; @slots pattern="$+++++"

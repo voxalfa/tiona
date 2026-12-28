@@ -1,0 +1,161 @@
+[#] title="RY RAY MALALA O"
+[#] author="T . Rowlands, 1852 - 1921"
+[#] composer="Ch. Rasoanaivo, 1876 - 1966"
+[#] meter="6.4.6.4.6.6.6.4"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |s        :-        !m        :d        ||
+[A] |m        :-        !d        :d        ||
+[T] |s        :-        !s        :m        ||
+[B] |d        :-        !d        :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] barline={double}
+
+[S] |l        :-   .l   !s        :-        ||
+[A] |f        :-   .f   !m        :-        ||
+[T] |d+1      :-   .d+1 !d+1      :-        ||
+[B] |d        :-   .d   !d        :-        ||
+
+;; @slots pattern="$+$$+"
+
+--
+
+[S] |s        :-        !m        :d        ||
+[A] |m        :-        !d        :d        ||
+[T] |d+1      :-        !s        :fi       ||
+[B] |d        :-        !d        :l-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |r        :-        !-        :-        ||
+[A] |t-1      :-        !-        :-        ||
+[T] |s        :-        !-        :-        ||
+[B] |s-1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |s        :-        !m        :d        ||
+[A] |m        :-        !d        :d        ||
+[T] |s        :-        !s        :m        ||
+[B] |d        :-        !d        :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |l        :-   .l   !s        :l        ||
+[A] |f        :-   .f   !m        :d        ||
+[T] |d+1      :-   .d+1 !d+1      :s        ||
+[B] |d        :-   .d   !d        :m        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |t        :-        !l        :-        ||
+[A] |r        :-        !`r       :d`       ||
+[T] |s        :-        !fi       :-        ||
+[B] |r        :-        !r        :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |s        :-        !-        :-        ||
+[A] |t-1      :-        !-        :-        ||
+[T] |s        :-        !-        :-        ||
+[B] |s-1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |f        :-        !m        :r        ||
+[A] |r        :-        !d        :t-1      ||
+[T] |s        :-        !s        :s        ||
+[B] |s-1      :-        !s-1      :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |l        :-   .s   !s        :s        ||
+[A] |f        :-   .m   !m        :m        ||
+[T] |d+1      :-   .d+1 !d+1      :d+1      ||
+[B] |d        :-   .d   !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |s        :-   .s   !fi       :d+1      ||
+[A] |r        :-   .r   !r        :f        ||
+[T] |l        :-   .l   !l        :r+1      ||
+[B] |r        :-   .r   !r        :r        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |`d+1     :-        !t`       :t        ||
+[A] |f        :-        !-        :r        ||
+[T] |r+1      :-        !-        :s        ||
+[B] |s-1      :-        !-        :s-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |d+1      :-   .d+1 !s        :s        ||
+[A] |m        :-   .m   !f        :f        ||
+[T] |s        :-   .s   !t        :t        ||
+[B] |d        :-   .d   !r        :r        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-        !-        :l        ||
+[A] |m        :-        !-        :r        ||
+[T] |d+1      :-        !-        :d+1      ||
+[B] |m        :-        !-        :f        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m        :-        !r        :-        ||
+[A] |d        :-        !`d       :t-1`     ||
+[T] |s        :-        !`s       :f`       ||
+[B] |s        :-        !s-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |d        :-        !-        :-        ||
+[T] |m        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"

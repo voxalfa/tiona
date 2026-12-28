@@ -1,0 +1,128 @@
+[#] title="HEVERO, RY ANDEVOM-PAHOTANA"
+[#] author={"H.A. Brorson, 1694 - 1774","Nad. L. Dahle, 1843 - 1925"}
+[#] composer="G. Ruud, 1920 - 1970"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={80} | voices={S,A,T,B}
+
+---
+
+[S] :m             |m             :r             !d             :t-1           ||
+[A] :d             |t-1           :si-1          !l-1           :si-1          ||
+[T] :m             |m             :m             !m             :r             ||
+[B] :l-1           |si-1          :m-1           !l-1           :t-1           ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |l-1           :t-1           !d             :r             ||
+[A] |l-1           :si-1          !l-1           :l-1           ||
+[T] |d             :r             !m             :f             ||
+[B] |d             :t-1           !l-1           :f-1           ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |t-1           :s-1           !-             :r             ||
+[A] |s-1           :s-1           !-             :t-1           ||
+[T] |r             :t-1           !-             :s             ||
+[B] |s-1           :s-1           !-             :f             ||
+
+;; @slots pattern="$$+$"
+
+--
+
+[S] |s             :f             !m             :r             ||
+[A] |d             :r             !d             :t-1           ||
+[T] |s             :s             !s             :s             ||
+[B] |m             :t-1           !d             :s-1           ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m             :r             !d             :t-1           ||
+[A] |d             :t-1           !l-1           :si-1          ||
+[T] |s             :f             !m             :r             ||
+[B] |d-1           :r-1           !m-1           :m-1           ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l-1           ||
+[A] |l-1           ||
+[T] |d             ||
+[B] |l-1   .t-1    ||
+
+;; @slots pattern="$"
+
+--
+
+[$] jump={DC:0} | barline={double:1}
+
+[S] :-             !-             :m             ||
+[A] :-             !-             :d             ||
+[T] :-             !-             :m             ||
+[B] :-             !-             :l-1           ||
+
+;; @slots pattern="++$"
+
+--
+
+[S] |m             :m             !l             :s             ||
+[A] |di            :di            !r             :di            ||
+[T] |l             :l             !l             :l             ||
+[B] |l             :s             !f             :m             ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |f             :m             !f             :r             ||
+[A] |r             :di            !r             :r             ||
+[T] |l             :l             !l             :l             ||
+[B] |r             :l-1           !r             :f             ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r             :r             !s             :f             ||
+[A] |t-1           :t-1           !t-1           :t-1           ||
+[T] |s             :s             !s             :s             ||
+[B] |s             :f             !m             :r             ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m             :r             !d             :t-1           ||
+[A] |d             :t-1           !l-1           :f-1           ||
+[T] |s             :f             !m             :r             ||
+[B] |d   ,t-1 ,s-1 :l-1           !r-1           :              ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l-1           :-             !si-1          :-             ||
+[A] |m-1           :-             !m-1           :-             ||
+[T] |d             :-             !t-1           :-             ||
+[B] |m-1           :-             !m-1           :-             ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |l-1           :-             !-             ||
+[A] |m-1           :-             !-             ||
+[T] |d             :-             !-             ||
+[B] |l-1           :-             !-             ||
+
+;; @slots pattern="$++"

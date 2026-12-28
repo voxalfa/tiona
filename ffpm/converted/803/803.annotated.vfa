@@ -1,0 +1,82 @@
+[#] title="AVIA, RY FANAHY Ô !"
+[#] author="J. Ramala, 1876 - 1916"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={F} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :d        |t-1 .r   :r        :r        ||
+[A] :s-1      |s-1 .t-1 :t-1      :t-1      ||
+[T] :m        |r   .f   :f        :f        ||
+[B] :d        |s-1 .s-1 :s-1      :s-1      ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |d   .m   :m        :m        ||
+[A] |s-1 .d   :d        :d        ||
+[T] |m   .s   :s        :s        ||
+[B] |d   .d   :d        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r   .m   :f   .s   :l   .s   ||
+[A] |t-1 .d   :t-1      :r        ||
+[T] |f   .m   :r        :f        ||
+[B] |s-1 .s-1 :s-1      :t-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-        :m   .s   ||
+[A] |d        :-        :d   .m   ||
+[T] |m        :-        :s   .s   ||
+[B] |d        :-        :d   .d   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s   .f   :f        :r   .f   ||
+[A] |m   .r   :r        :t-1 .r   ||
+[T] |s   .s   :s        :s   .s   ||
+[B] |s-1 .s-1 :s-1      :s-1 .s-1 ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |f   .m   :m        :`d  .m`  ||
+[A] |r   .d   :d        :`s-1.d`  ||
+[T] |s   .s   :s        :`m  .s`  ||
+[B] |d   .d   :d        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m   .r   :f        :t-1      ||
+[A] |d   .t-1 :t-1      :s-1      ||
+[T] |s   .f   :r        :f        ||
+[B] |s-1 .s-1 :s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :-        ||
+[A] |s-1      :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+;; @slots pattern="$+"

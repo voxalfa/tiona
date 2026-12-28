@@ -1,0 +1,159 @@
+[#] title="HE, TONGA HO ANTSIKA"
+[#] author="J. Andrianaivoravelona 1835 - 1897"
+[#] composer="(Voice of Praise, 125)"
+[#] meter="7.6.7.6.D"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :d        |m        :s        !d+1      :r+1      ||
+[A] :d        |d        :m        !f        :f        ||
+[T] :m        |s        :d+1 .t   !l        :si       ||
+[B] :d        |d        :d        !d        :d        ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |m+1      :-        !d+1      :s        ||
+[A] |m        :-        !m        :m        ||
+[T] |s        :-        !d+1      :d+1      ||
+[B] |d        :-        !d        :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |l        :t   .d+1 !t        :l        ||
+[A] |d        :d        !r        :r        ||
+[T] |f        :s        !s        :fi       ||
+[B] |f        :m        !r        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-        !-        :r        ||
+[A] |`r       :t-1      !d`       :r        ||
+[T] |s        :-        !-        :s        ||
+[B] |`t-1     :s-1      !l-1`     :t-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m        :l        !s        :f        ||
+[A] |m        :ri       !m        :t-1      ||
+[T] |s        :fi       !s        :s        ||
+[B] |d        :d        !d        :r        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |`m       :l`       !s        :s        ||
+[A] |`d       :ri`      !m        :m        ||
+[T] |`s       :fi`      !s        :d+1      ||
+[B] |d        :-        !d        :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |l        :m+1      !r+1      :d+1      ||
+[A] |f        :s        !s        :d   .r   ||
+[T] |d+1      :d+1      !t        :s   .l   ||
+[B] |f        :d        !r        :`m  .fi` ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |t        :-        !-        :t        ||
+[A] |r        :-        !-        :f        ||
+[T] |s        :-        !-        :r+1      ||
+[B] |s        :-        !-        :si       ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |d+1      :-   .d+1 !t        :l        ||
+[A] |m        :-   .m   !r        :r        ||
+[T] |d+1      :-   .l   !f        :l        ||
+[B] |l        :-   .l   !r        :f        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |l        :-        !si       :si       ||
+[A] |m        :-        !m        :m        ||
+[T] |d+1      :-        !t        :t        ||
+[B] |m        :-        !m        :`m  .r`  ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |l        :-   .l   !s        :f        ||
+[A] |m        :-   .m   !r        :r   .d   ||
+[T] |d+1      :-   .d+1 !t        :t   .l   ||
+[B] |d        :l-1      !r        :r        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :-        !-        :m        ||
+[A] |t-1      :-        !-        :d        ||
+[T] |si       :-        !-        :l        ||
+[B] |m        :-        !-        :l        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |f        :s        !l        :t        ||
+[A] |r        :m        !f        :r        ||
+[T] |l        :s        !f        :s        ||
+[B] |f        :m        !r        :s        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |d+1      :r+1      !m+1      :s        ||
+[A] |`s       :f`       !m        :m        ||
+[T] |`s       :t`       !d+1      :d+1      ||
+[B] |m        :r        !d        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l        :d+1      !d+1      :t        ||
+[A] |f        :s        !f        :f        ||
+[T] |d+1      :d+1      !l        :s        ||
+[B] |f        :m        !r        :s        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d+1      :-        !-        ||
+[A] |m        :-        !-        ||
+[T] |s        :-        !-        ||
+[B] |d        :-        !-        ||
+
+;; @slots pattern="$++"

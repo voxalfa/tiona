@@ -1,0 +1,223 @@
+[#] title="VITA IZAO NY FANDRESENA"
+[#] author="I. Rajaonson"
+[#] composer="E.J. Hopkins, 1818 - 1901"
+[#] meter="8.4.8.4.D"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |s        :-   .s   !l        :t        ||
+[A] |m        :-   .m   !f        :f        ||
+[T] |d+1      :-   .d+1 !d+1      :f+1      ||
+[B] |d        :-   .d   !f        :r        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d+1      :l        !t        :s        ||
+[A] |s        :f        !r        :r        ||
+[T] |m+1      :r+1      !r+1      :t        ||
+[B] |m        :f        !s        :s        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |`d+1     :-        !r+1`     :m+1      ||
+[A] |`s       :-        !l`       :s        ||
+[T] |d+1      :-        !-        :d+1      ||
+[B] |`m       :-        !f`       :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |r+1      :-        !d+1      :-        ||
+[A] |f        :-        !m        :-        ||
+[T] |`d+1     :t`       !d+1      :-        ||
+[B] |s        :-        !d        :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |s        :-   .s   !l        :t        ||
+[A] |s        :-   .s   !fi       :s        ||
+[T] |m+1      :-   .m+1 !r+1      :r+1      ||
+[B] |d        :-   .d+1 !d+1      :t        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d+1      :l        !t        :s        ||
+[A] |s        :fi       !s        :r        ||
+[T] |d+1      :d+1      !r+1      :t        ||
+[B] |l        :l        !s        :s        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |`d+1     :-        !r+1`     :m+1      ||
+[A] |`s       :-        !l`       :f        ||
+[T] |d+1      :-        !-        :d+1      ||
+[B] |`m       :-        !f`       :r        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |r+1      :-        !d+1      :-        ||
+[A] |f        :-        !m        :-        ||
+[T] |`d+1     :t`       !d+1      :-        ||
+[B] |s        :-        !d        :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[$] key={G}
+
+[S] |m        :-   .f   !s        :l        ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[A] |d        :-   .r   !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[T] |s        :-   .f   !m        :m        ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[B] |d        :-   .d   !d        :l-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |f        :m        !r        :r        ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[A] |l-1      :d        !t-1      :t-1      ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[T] |r        :m        !f        :f        ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[B] |r        :r        !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |`d       :-        !r`       :m        ||
+
+;; @slots pattern="$++$"
+
+++
+
+[A] |d        :-        !-        :d        ||
+
+;; @slots pattern="$++$"
+
+++
+
+[T] |`m       :-        !l`       :f        ||
+
+;; @slots pattern="$++$"
+
+++
+
+[B] |`l-1     :-        !f-1`     :r-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[$] key={C}
+
+[S] |r        :-        !s        :-        ||
+
+;; @slots pattern="$+$+"
+
+++
+
+[A] |`d       :t-1`     !s        :-        ||
+
+;; @slots pattern="$+$+"
+
+++
+
+[T] |f        :-        !t-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+++
+
+[B] |s-1      :-        !s-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |s        :-   .s   !m        :f        ||
+[A] |m        :-   .m   !d        :d        ||
+[T] |d+1      :-   .d+1 !m+1      :r+1      ||
+[B] |d        :-   .d   !l        :l        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :d+1      !l        :s        ||
+[A] |s        :si       !l        :m        ||
+[T] |d+1      :d+1      !d+1      :d+1      ||
+[B] |m        :m        !f        :m        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |`d+1     :-        !r+1`     :m+1      ||
+[A] |s        :-        !fi       :fi       ||
+[T] |`m+1     :-        !r+1`     :d+1      ||
+[B] |`s       :-        !l`       :r        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |r+1      :-        !d+1      :-        ||
+[A] |f        :-        !m        :-        ||
+[T] |`d+1     :t`       !d+1      :-        ||
+[B] |s        :-        !d        :-        ||
+
+;; @slots pattern="$+$+"

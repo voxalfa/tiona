@@ -1,0 +1,105 @@
+[#] title="ANDRIANANAHARY, ABA RAY"
+[#] author={"Kyrie, Latina 1800","Nad. O. Eilersten, 1860 - 1894"}
+[#] composer="F. Vogel, 1807 - 1892"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] |m        :r   .d   !l        :s        ||
+[A] |d        :t-1 .d   !d        :d        ||
+[T] |s        :s   .m   !f        :s        ||
+[B] |d        :s-1 .l-1 !f-1      :m-1      ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |f   .m   :r   .f   !m        :-        ||
+[A] |r   .d   :t-1 .r   !d        :-        ||
+[T] |s   .s   :s   .s   !s        :-        ||
+[B] |s-1 .s-1 :s-1 .s-1 !d        :-        ||
+
+;; @slots pattern="$$$$$+"
+
+--
+
+[S] |s        :-        !m   .d   :r   .m   ||
+[A] |d        :-        !d   .d   :t-1 .d   ||
+[T] |m        :-        !s   .s   :f   .s   ||
+[B] |d        :-        !d   .m   :r   .d   ||
+
+;; @slots pattern="$+$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |f        :m        !r        :s        ||
+[A] |r        :d        !t-1      :r        ||
+[T] |s        :s        !s        :s        ||
+[B] |t-1      :d        !s-1      :t-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m   .fi  :s   .l   !t        :l        ||
+[A] |d   .d   :t-1 .m   !r        :d        ||
+[T] |s   .l   :s   .s   !fi       :s        ||
+[B] |d   .l-1 :m   .d   !r        :r        ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-        !-        :s        ||
+[A] |t-1      :-        !-        :s        ||
+[T] |s        :-        !-        :s        ||
+[B] |s-1      :-        !-        :s        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |d+1 .t   :l   .s   !l   .s   :f   .m   ||
+[A] |m   .m   :f   .s   !d   .d   :r   .d   ||
+[T] |d+1 .d+1 :d+1 .d+1 !d+1 .d+1 :s   .s   ||
+[B] |l   .s   :f   .m   !f   .m   :t-1 .d   ||
+
+;; @slots pattern="$$$$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |r        :-        !-        :s        ||
+[A] |t-1      :-        !-        :t-1      ||
+[T] |s        :-        !-        :s        ||
+[B] |s-1      :-        !-        :s-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m        :s   .f   !m        :r        ||
+[A] |d        :d   .r   !d        :t-1      ||
+[T] |s        :s   .l   !s        :f        ||
+[B] |d        :m-1 .f-1 !s-1      :s-1      ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |d        :-        !-        ||
+[A] |s-1      :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||
+
+;; @slots pattern="$++"

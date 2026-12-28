@@ -1,0 +1,163 @@
+[#] title="NY LOHARANOM-PAMONJENA"
+[#] author={"J.A. Rothe, 1688 - 1758","Nad. L. Stueland, 1843 - 1930"}
+[#] composer={"(Feon-kira allemand","Hambourg 1690)"}
+[#] meter="9.8.9.8.8.8"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :d+1      |d+1      :s        !l        :l        ||
+[A] :m        |m        :m        !f        :f        ||
+[T] :s        |d+1      :d+1      !d+1      :f        ||
+[B] :d        |s        :m        !f        :r        ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |s        :f        !m        :-        ||
+[A] |r        :r        !d        :-        ||
+[T] |s        :s        !s        :-        ||
+[B] |t-1      :t-1      !d        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[$] barline={double:2}
+
+[S] |d        :-        !-        :m        ||
+[A] |d        :-        !-        :d        ||
+[T] |s        :-        !-        :s        ||
+[B] |m        :-        !-        :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |f        :m        !r        :s        ||
+[A] |r        :d        !t-1      :d        ||
+[T] |s        :s        !s        :s        ||
+[B] |t-1      :d        !f        :m        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l        :-        !l        :-        ||
+[A] |d        :-        !d        :-        ||
+[T] |s        :-        !fi       :-        ||
+[B] |r        :-        !r        :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-        !-        :d+1      ||
+[A] |t-1      :-        !-        :m        ||
+[T] |s        :-        !-        :s        ||
+[B] |s-1      :-        !-        :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |d+1      :s        !l        :l        ||
+[A] |m        :m        !f        :f        ||
+[T] |d+1      :d+1      !d+1      :f        ||
+[B] |s        :m        !f        :r        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :f        !m        :-        ||
+[A] |r        :r        !d        :-        ||
+[T] |s        :s        !s        :-        ||
+[B] |t-1      :t-1      !d        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[$] barline={double:2}
+
+[S] |d        :-        !-        :m        ||
+[A] |d        :-        !-        :d        ||
+[T] |s        :-        !-        :s        ||
+[B] |m        :-        !-        :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |f        :m        !r        :s        ||
+[A] |r        :d        !t-1      :d        ||
+[T] |s        :s        !s        :s        ||
+[B] |t-1      :d        !f        :m        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l        :-        !l        :-        ||
+[A] |d        :-        !d        :-        ||
+[T] |s        :-        !fi       :-        ||
+[B] |r        :-        !r        :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-        !-        :s        ||
+[A] |t-1      :-        !-        :r        ||
+[T] |s        :-        !-        :t        ||
+[B] |s-1      :-        !-        :s        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |d+1      :r+1      !m+1      :d+1      ||
+[A] |s        :s        !s        :s        ||
+[T] |s        :r+1      !d+1      :d+1      ||
+[B] |m        :t-1      !d        :m        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2.5}
+
+[S] |f+1      :m+1      !r+1 .    :m+1      ||
+[A] |s        :s        !s   .    :m        ||
+[T] |r+1      :d+1      !t   .    :t        ||
+[B] |t-1      :d        !s   .    :s        ||
+
+;; @slots pattern="$$$~$"
+
+--
+
+[S] |d+1      :-   .l   !s        :d+1      ||
+[A] |m        :-   .f   !f        :s        ||
+[T] |d+1      :-   .d+1 !d+1      :d+1      ||
+[B] |l        :-   .f   !f        :m        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] touches={fermata:2}
+
+[S] |d+1      :t        !d+1      ||
+[A] |f        :f        !m        ||
+[T] |l        :s        !s        ||
+[B] |f        :s        !d        ||
+
+;; @slots pattern="$$$"

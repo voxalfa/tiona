@@ -1,0 +1,166 @@
+[#] title="RY JESO O, MPANJAKANAY"
+[#] author="J. Johnson, 1864 - 1916"
+[#] composer="W.B. Bradbury, 1816 - 1888"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={D} | time={3,4} | tempo={84} | voices={S,A,T,B}
+
+---
+
+[S] :`d  .r`  |m        :-        :m        ||
+[A] :d        |d        :-        :d        ||
+[T] :`m  .f`  |s        :-        :s        ||
+[B] :d        |d        :-        :d        ||
+
+;; @slots pattern="$$+$"
+
+--
+
+[S] |`s       :-   .f`  :m        ||
+[A] |`m       :-   .r`  :d        ||
+[T] |s        :-        :s        ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`r       :-   .m`  :f        ||
+[A] |`t-1     :-   .d`  :r        ||
+[T] |s        :-        :s        ||
+[B] |s-1      :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |m        :-        :s        ||
+[A] |d        :-        :m        ||
+[T] |s        :-        :d+1      ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s       :r`       :m        ||
+[A] |`r       :t-1`     :d        ||
+[T] |t        :-        :s        ||
+[B] |s        :-        :s        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |f        :-        :l        ||
+[A] |r        :-        :f        ||
+[T] |s        :-        :t        ||
+[B] |s        :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |l        :-        :s        ||
+[A] |f        :-        :m        ||
+[T] |d+1      :-        :d+1      ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |m        :-        :`d  .r`  ||
+[A] |d        :-        :d        ||
+[T] |s        :-        :`m  .f`  ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m        :-        :m        ||
+[A] |d        :-        :d        ||
+[T] |s        :-        :s        ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s       :-   .f`  :m        ||
+[A] |`m       :-   .r`  :d        ||
+[T] |s        :-        :d+1      ||
+[B] |`d       :-   .r`  :m        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |l        :-        :l        ||
+[A] |f        :-        :f        ||
+[T] |d+1      :-        :d+1      ||
+[B] |f        :-        :f        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |`d+1     :-   .t`  :l        ||
+[A] |f        :-        :f        ||
+[T] |`l       :-   .t`  :d+1      ||
+[B] |f        :-        :f        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s        :-        :s        ||
+[A] |m        :-        :m        ||
+[T] |d+1      :-        :d+1      ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s       :-   .f`  :m        ||
+[A] |`m       :-   .r`  :d        ||
+[T] |s        :-        :s        ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r        :-        :-        ||
+[A] |t-1      :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |s        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |s        :-        :-        ||
+[A] |t-1      :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |s-1      :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |m        :-        ||
+[A] |d        :-        ||
+[T] |s        :-        ||
+[B] |d        :-        ||
+
+;; @slots pattern="$+"

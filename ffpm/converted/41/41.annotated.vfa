@@ -1,0 +1,159 @@
+[#] title="INDRO JESO MANDONDONA"
+[#] author="O. Strand , 1887 - 1941"
+[#] composer="J.A. Josephson"
+[#] meter="8.7.8.7.8.8.8.7"
+[#] language="mg"
+
+[$] key={D} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :m   .f   |s        :m        :l   .d+1 ||
+[A] :d   .r   |m        :m        :f   .f   ||
+[T] :d+1 .d+1 |d+1      :s        :f   .l   ||
+[B] :d   .d   |d        :d        :d   .d   ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |s        :m        :d+1 .l   ||
+[A] |m        :d        :d   .d   ||
+[T] |d+1      :s        :l   .f   ||
+[B] |d        :d        :f-1 .f-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :m        :r   .m   ||
+[A] |d        :d        :t-1 .t-1 ||
+[T] |m        :s        :f   .s   ||
+[B] |s-1      :s-1      :s-1 .s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :-        :m   .f   ||
+[A] |d        :-        :d   .r   ||
+[T] |m        :-        :d+1 .d+1 ||
+[B] |d        :-        :d   .d   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s        :m        :l   .d+1 ||
+[A] |m        :m        :f   .f   ||
+[T] |d+1      :s        :f   .l   ||
+[B] |d        :d        :d   .d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |s        :m        :s   .m   ||
+[A] |m        :d        :m   .d   ||
+[T] |d+1      :s        :s   .s   ||
+[B] |d        :d        :d   .d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r        :s        :l   .t   ||
+[A] |t-1      :t-1      :d   .r   ||
+[T] |s        :s        :fi  .fi  ||
+[B] |r        :r        :r   .r   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-        :s   .l   ||
+[A] |t-1      :-        :s   .f   ||
+[T] |s        :-        :s   .s   ||
+[B] |s-1      :-        :s   .s   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s        :f        :r+1 .d+1 ||
+[A] |m        :r        :r   .m   ||
+[T] |s        :s        :t   .d+1 ||
+[B] |s        :s        :s   .s   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1.5}
+
+[S] |d+1      :t   .    :s   .l   ||
+[A] |f        :f   .    :s   .f   ||
+[T] |r+1      :r+1 .    :s   .s   ||
+[B] |s        :s   .    :s   .s   ||
+
+;; @slots pattern="$$~$$"
+
+--
+
+[S] |s        :f        :r+1 .d+1 ||
+[A] |m        :r        :r   .m   ||
+[T] |s        :s        :t   .d+1 ||
+[B] |s        :s        :s   .s   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |t   .l   :s   .f   :m   .f   ||
+[A] |r        :r        :d   .r   ||
+[T] |`r+1.d+1`:t        :s   .s   ||
+[B] |s        :s        :s   .s   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :m        :f   .s   ||
+[A] |m        :d        :d   .d   ||
+[T] |s        :s        :f   .m   ||
+[B] |d        :ta-1     :l-1 .s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |l        :d+1      :t   .l   ||
+[A] |d        :d        :d   .d   ||
+[T] |f        :l        :s   .f   ||
+[B] |f-1      :f   .    :f-1 .f-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :m        :r   .m   ||
+[A] |d        :d        :t-1 .t-1 ||
+[T] |m        :s        :f   .s   ||
+[B] |s-1      :s-1      :s-1 .s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :-        ||
+[A] |d        :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+;; @slots pattern="$+"

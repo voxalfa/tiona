@@ -1,0 +1,151 @@
+[#] title="EFA RESY IZAO NA DIA NY FASANA AZA"
+[#] author="H. Duvernoy, 1820 - 1906"
+[#] composer={"Ed. Monod 1842 - 1898","Nad. G. Mondain 1872 - 1954"}
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Bb} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s-1          .,s-1 |d                  :-                  !r                  :m                  ||
+[A] :s-1          .,s-1 |m-1                :-                  !f-1                :s-1                ||
+[T] :s-1          .,s-1 |s-1                :-                  !s-1                :s-1                ||
+[B] :s-1          .,s-1 |d-1                :-                  !d-1                :d-1                ||
+
+;; @slots pattern="$$$+$$"
+
+--
+
+[S] |d                  :-                  !-                  :d                  ||
+[A] |m-1                :-                  !-                  :s-1                ||
+[T] |s-1                :-                  !-                  :d                  ||
+[B] |d-1                :-                  !-                  :m-1                ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |t-1                :l-1                !f                  :r                  ||
+[A] |s-1                :f-1                !l-1                :l-1                ||
+[T] |d                  :d                  !r                  :r                  ||
+[B] |f-1                :f-1                !r-1                :f-1                ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d                  :-                  !t-1                ||
+[A] |s-1                :-                  !s-1                ||
+[T] |m                  :-                  !r                  ||
+[B] |s-1                :-                  !s-1                ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] :s-1                |l-1                :-        .l-1      !t-1                :t-1                ||
+[A] :r-1                |r-1                :-        .r-1      !s-1                :s-1                ||
+[T] :t-1                |r                  :-        .r        !r                  :r                  ||
+[B] :s-1                |fi-1               :-        .fi-1     !f-1                :f-1                ||
+
+;; @slots pattern="$$+$$$"
+
+--
+
+[S] |d                  :-                  !-                  :m                  ||
+[A] |s-1                :-                  !-                  :s-1                ||
+[T] |d                  :-                  !-                  :d                  ||
+[B] |`m-1               :s-1                !m-1`               :d-1                ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |r                  :d                  !t-1                :l-1                ||
+[A] |s-1                :s-1                !s-1                :fi-1               ||
+[T] |r                  :m                  !r                  :d                  ||
+[B] |t                  :d-1                !r-1                :r-1                ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s-1                :-                  !-                  ||
+[A] |s-1                :-                  !-                  ||
+[T] |t-1                :-                  !-                  ||
+[B] |s-1                :-                  !-                  ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] :s-1                |t-1                :d                  !r                  :t-1                ||
+[A] :s-1                |s-1                :s-1                !s-1                :s-1                ||
+[T] :t-1                |r                  :m                  !f                  :r                  ||
+[B] :s-1                |s-1                :s-1                !s-1                :s-1                ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |d                  :-                  !-                  :s-1                ||
+[A] |s-1                :-                  !-                  :s-1                ||
+[T] |m                  :-                  !-                  :`m       .d`       ||
+[B] |s-1                :-                  !-                  :s-1                ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |r                  :m                  !f                  :r                  ||
+[A] |s-1                :s-1                !s-1                :s-1                ||
+[T] |t-1                :d                  !r                  :t-1                ||
+[B] |s-1                :s-1                !s-1                :s-1                ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |f                  :-                  !m                  ||
+[A] |l-1                :-                  !s-1                ||
+[T] |d                  :-                  !d                  ||
+[B] |d-1                :-                  !d-1                ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] :m                  |m                  :r                  !d                  :t-1                ||
+[A] :d                  |d                  :t-1                !l-1                :si-1               ||
+[T] :s                  |s                  :f                  !m                  :r                  ||
+[B] :d                  |d                  :si-1               !l-1                :m-1                ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |l-1                :-                  !-                  :f        .r        ||
+[A] |l-1                :-                  !-                  :l-1      .l-1      ||
+[T] |d                  :-                  !-                  :r        .r        ||
+[B] |f-1                :-                  !-                  :r-1      .f-1      ||
+
+;; @slots pattern="$++$$"
+
+--
+
+[S] |t-1                :d                  !r                  :t-1                ||
+[A] |s-1                :s-1                !s-1                :s-1                ||
+[T] |r                  :m                  !f                  :r                  ||
+[B] |s-1                :`m-1     .d-1`     !s-1                :s-1                ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d                  :-                  !-                  ||
+[A] |s-1                :-                  !-                  ||
+[T] |m                  :-                  !-                  ||
+[B] |d-1                :-                  !-                  ||
+
+;; @slots pattern="$++"

@@ -1,0 +1,159 @@
+[#] title="RY JESOSY TOMPO TSARA"
+[#] author="Ramala, 1876 - 1916"
+[#] composer="H.P. Main, 1839 - 1925"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] |s        :-   .s   !s        :m        ||
+[A] |m        :-   .m   !m        :d        ||
+[T] |s        :-   .s   !s        :s        ||
+[B] |d        :-   .d   !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d+1      :-   .l   !s        :m   .    ||
+[A] |f        :-   .f   !m        :d   .    ||
+[T] |l        :-   .d+1 !d+1      :s   .    ||
+[B] |f        :-   .f   !d        :d   .    ||
+
+;; @slots pattern="$+$$$~"
+
+--
+
+[S] |l        :l        !s        :-   .m   ||
+[A] |d        :d        !d        :-   .d   ||
+[T] |f        :f        !s        :-   .s   ||
+[B] |f        :f        !m        :-   .d   ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[S] |r        :-        !-        :-        ||
+[A] |t-1      :-        !-        :-        ||
+[T] |s        :-        !-        :-        ||
+[B] |s-1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |s        :-   .s   !s        :m        ||
+[A] |m        :-   .m   !m        :d        ||
+[T] |s        :-   .s   !s        :s        ||
+[B] |d        :-   .d   !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d+1      :-   .l   !s        :m   .    ||
+[A] |f        :-   .f   !m        :d   .    ||
+[T] |l        :-   .d+1 !d+1      :s   .    ||
+[B] |f        :-   .f   !d        :d   .    ||
+
+;; @slots pattern="$+$$$~"
+
+--
+
+[S] |s        :d+1      !r+1      :-   .t   ||
+[A] |m        :m        !f        :-   .r   ||
+[T] |d+1      :s        !s        :-   .s   ||
+[B] |d        :d        !s-1      :-   .s-1 ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[S] |d+1      :-        !-        :-        ||
+[A] |m        :-        !-        :-        ||
+[T] |s        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |r        :r        !r        :m        ||
+[A] |t-1      :t-1      !t-1      :d        ||
+[T] |s        :s        !s        :s        ||
+[B] |s-1      :s-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :-   .f   !f        :r   .    ||
+[A] |m        :-   .r   !r        :t-1 .    ||
+[T] |s        :s        !s        :s   .    ||
+[B] |s-1      :s-1      !s-1      :s-1 .    ||
+
+;; @slots pattern="$$$$~"
+
+--
+
+[S] |m        :m        !m        :f        ||
+[A] |d        :d        !d        :r        ||
+[T] |s        :s        !s        :s        ||
+[B] |d        :d        !d        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l        :-   .s   !s        :m        ||
+[A] |f        :-   .m   !m        :d        ||
+[T] |d+1      :-   .d+1 !d+1      :s        ||
+[B] |d        :-   .d   !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d+1      :d+1      !d+1      :-   .d+1 ||
+[A] |m        :f        !s        :-   .s   ||
+[T] |s        :s        !s        :-   .ta  ||
+[B] |d        :r        !m        :-   .m   ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[$] barline={double}
+
+[S] |r+1      :d+1      !d+1      :l   .    ||
+[A] |f        :f        !f        :f   .    ||
+[T] |l        :l        !l        :d+1 .    ||
+[B] |f        :f        !f        :f   .    ||
+
+;; @slots pattern="$$$$~"
+
+--
+
+[S] |s        :s        !d+1      :t        ||
+[A] |m        :m        !m        :f        ||
+[T] |d+1      :d+1      !s        :s        ||
+[B] |s        :s        !s        :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d+1      :-        !-        :-        ||
+[A] |m        :-        !-        :-        ||
+[T] |s        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"

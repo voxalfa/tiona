@@ -1,0 +1,160 @@
+[#] title="NY LOHAN'NY EKLESIA"
+[#] author="S.J. Stone, 1839 - 1900"
+[#] composer="S.S. Wesley, 1810 - 1876"
+[#] meter="7.6.7.6.D"
+[#] language="mg"
+[#] verses={1}
+
+[$] key={D} | time={4,4} | tempo={96} | voices={S,A,T,B}
+
+---
+
+[S] :m        |m        :m        !f        :m        ||
+[A] :d        |d        :d        !d        :d        ||
+[T] :s        |s        :s        !l        :s        ||
+[B] :d        |d        :d        !d        :d        ||
+
+[1] Ma_       mi_       ndrà      fo        a_        @@
+
+--
+
+[$] barline={double:2}
+
+[S] |m        :-        !r        :d        ||
+[A] |d        :-        !t-1      :d        ||
+[T] |s        :-        !s        :s        ||
+[B] |s-1      :-        !f-1      :m-1      ||
+
+[1] mi@2_               nay!\     Ma_       @@
+
+--
+
+[S] |d        :l        !s        :f        ||
+[A] |l-1      :d        !d        :t-1      ||
+[T] |r        :r        !m        :s        ||
+[B] |f-1      :f-1      !s-1      :s-1      ||
+
+[1] mi_       ndrà      (fo a)_   mi_       @@
+
+--
+
+[S] |m        :-        !-        :f        ||
+[A] |d        :-        !-        :t-1      ||
+[T] |s        :-        !-        :s        ||
+[B] |d        :-        !-        :r        ||
+
+[1] nay!@3\                       To_       @@
+
+--
+
+[S] |s        :d+1      !d+1      :t        ||
+[A] |d        :d        !d        :r        ||
+[T] |s        :s        !si       :si       ||
+[B] |m        :m        !m        :m-1      ||
+
+[1] mpo       ô,        mba       mi_       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |t        :-        !l        :s        ||
+[A] |r        :-        !d        :m        ||
+[T] |si       :-        !l        :t        ||
+[B] |f-1      :-        !f-1      :s-1      ||
+
+[1] a@2_                ntrà!\    Ma_       @@
+
+--
+
+[S] |f        :s        !m        :d        ||
+[A] |d        :r        !d        :d        ||
+[T] |d+1      :r+1      !s        :fi       ||
+[B] |l-1      :t-1      !d        :l-1      ||
+
+[1] me_       là        re,       ny        @@
+
+--
+
+[S] |r        :-        !-        :r        ||
+[A] |t-1      :-        !-        :t-1      ||
+[T] |s        :-        !-        :s        ||
+[B] |s-1      :-        !-        :s-1      ||
+
+[1] he@3_                         lo_       @@
+
+--
+
+[S] |m        :f        !s        :l        ||
+[A] |d        :t-1      !d        :d        ||
+[T] |s        :s        !s        :f        ||
+[B] |d        :r        !m        :f        ||
+
+[1] kay\      Ry        To_       (mpo ô,)  @@
+
+--
+
+[$] barline={double:2}
+
+[S] |l        :-        !s        :d+1      ||
+[A] |d        :-        !d        :m        ||
+[T] |f        :-        !s        :l        ||
+[B] |f        :-        !m        :l-1      ||
+
+[1] a@2_                (za a)_   tao_      @@
+
+--
+
+[S] |d+1      :-   .t   !l        :m        ||
+[A] |m        :-   .m   !m        :m        ||
+[T] |l        :-   .si  !l        :l        ||
+[B] |m        :-   .r   !d        :di       ||
+
+[1] nao@2\         a_   mi_       nay\      @@
+
+--
+
+[S] |f        :-        !-        :r        ||
+[A] |r        :-        !-        :r        ||
+[T] |l        :-        !-        :s        ||
+[B] |r        :-        !-        :t-1      ||
+
+[1] A@3_                          ra_       @@
+
+--
+
+[S] |m        :m        !f        :m        ||
+[A] |d        :d        !d        :d        ||
+[T] |s        :s        !l        :s        ||
+[B] |d        :d        !d        :d        ||
+
+[1] ka        ny        fa_       ho_       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |m        :-        !r        :d        ||
+[A] |l-1      :-        !l-1      :l-1      ||
+[T] |f        :-        !f        :f        ||
+[B] |f-1      :-        !f-1      :f-1      ||
+
+[1] ta@2_               nay\      He_       @@
+
+--
+
+[S] |d        :r        !d        :t-1      ||
+[A] |l-1      :l-1      !s-1      :s-1      ||
+[T] |f        :f        !r        :f        ||
+[B] |r-1      :r-1      !s-1      :s-1      ||
+
+[1] noy       ny        ha_       ta_       @@
+
+--
+
+[S] |d        :-        !-        ||
+[A] |s-1      :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||
+
+[1] kay,@3

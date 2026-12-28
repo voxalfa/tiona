@@ -1,0 +1,182 @@
+[#] title="FANAHY MASINA O"
+[#] author="W.E. Cousins, 1840 - 1939"
+[#] composer="E. Bunnett, 1834 - 1923"
+[#] meter="6.6.4.6.6.6.4"
+[#] language="mg"
+[#] verses={4}
+
+[$] key={F} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m        :m   .m   !r        :d        ||
+[A] |d        :d   .d   !t-1      :d        ||
+[T] |s        :s   .s   !f        :s        ||
+[B] |d        :d   .d   !r        :m        ||
+
+[1] Fa_       na_  hy   Ma_       si_       @@
+[2] Fa_       na_  hy   Ma_       si_       @@
+[3] Fa_       na_  hy   he_       ndry      @@
+[4] Fa_       na_  hy   Ma_       si_       @@
+
+--
+
+[$] barline={double}
+
+[S] |f        :-        !-        :-        ||
+[A] |`d       :-        !t-1`     :-        ||
+[T] |`l       :-        !s`       :-        ||
+[B] |r        :-        !-        :-        ||
+
+[1] (na ô!)@4\                              @@
+[2] (na ô!)@4\                              @@
+[3] ô!@4\                                   @@
+[4] (na ô!)@4\                              @@
+
+--
+
+[S] |f        :f   .f   !m        :r        ||
+[A] |t-1      :t-1 .t-1 !t-1      :t-1      ||
+[T] |s        :s   .s   !s        :s        ||
+[B] |r        :r   .r   !s        :f        ||
+
+[1] Ny        he_  vi_  tray      i_        @@
+[2] Tsi_      njo_ vi_  nao       i_        @@
+[3] Je_       re_ (o i)_za_       (hay i)_  @@
+[4] Mba       a_   se_  hoy       i_        @@
+
+--
+
+[S] |s        :-        !-        :-        ||
+[A] |`d       :-        !m`       :-        ||
+[T] |s        :-        !-        :-        ||
+[B] |`m       :-        !d`       :-        ||
+
+[1] zao@4\                                  @@
+[2] zao@4\                                  @@
+[3] zao,@4\                                 @@
+[4] zao@4\                                  @@
+
+--
+
+[S] |s        :-        !m        :fi       ||
+[A] |r        :-        !m        :d        ||
+[T] |s        :-        !s        :r        ||
+[B] |t-1      :-        !d        :l-1      ||
+
+[1] O@2_                vay       ho        @@
+[2] Ny@2                o_        lo_       @@
+[3] Ka@2                ha_       za_       @@
+[4] Ny@2                a_        ntra_     @@
+
+--
+
+[$] barline={double}
+
+[S] |s        :-        !-        :-        ||
+[A] |t-1      :-        !-        :-        ||
+[T] |`r       :-        !s`       :-        ||
+[B] |s-1      :-        !-        :-        ||
+
+[1] vao&scl@4\                              @@
+[2] nao&scl@4\                              @@
+[3] vao!@4\                                 @@
+[4] nao&scl@4\                              @@
+
+--
+
+[S] |s        :s   .s   !f        :m        ||
+[A] |di       :di  .di  !di       :di       ||
+[T] |s        :m   .m   !l        :s        ||
+[B] |l-1      :l-1 .l-1 !l-1      :l-1      ||
+
+[1] Vo_       noy  ny   o_        ta_       @@
+[2] Mpa_      na_  na_  (tra ô!)  o_        @@
+[3] A_        da_  la   i_        za_       @@
+[4] Be        ta_  ho_  (tra i)_  za_       @@
+
+--
+
+[S] |f        :-        !-        :-        ||
+[A] |r        :-        !-        :-        ||
+[T] |`f       :-        !l`       :-        ||
+[B] |`r       :-        !d`       :-        ||
+
+[1] nay,@4\                                 @@
+[2] vay@4\                                  @@
+[3] hay,@4\                                 @@
+[4] hay,@4\                                 @@
+
+--
+
+[S] |f        :f   .f   !m        :r        ||
+[A] |r        :t-1 .t-1 !t-1      :t-1      ||
+[T] |s        :s   .s   !s        :f        ||
+[B] |t-1      :s-1 .s-1 !s-1      :s-1      ||
+
+[1] Di_       o_   vi_  (nao i)_  za_       @@
+[2] Ny        e_   ri_  tre_      ri_       @@
+[3] Ma_       nia  ny   he_       vi_       @@
+[4] He_       noy  ny   ha_       ta_       @@
+
+--
+
+[$] barline={double}
+
+[S] |m        :-        !-        :-        ||
+[A] |d        :-        !-        :-        ||
+[T] |s        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+[1] hay,@4\                                 @@
+[2] tray&scl@4\                             @@
+[3] tray&scl@4\                             @@
+[4] kay,@4\                                 @@
+
+--
+
+[S] |m        :m   .m   !f        :s        ||
+[A] |d        :d   .d   !t-1      :ta-1     ||
+[T] |s        :s   .s   !r        :m        ||
+[B] |d        :d   .d   !d        :d        ||
+
+[1] Ka        ny   fa_  na_       hi_       @@
+[2] Ny        ha_  di_  so_       a_        @@
+[3] Dia       a_   to_  roy       a_        @@
+[4] Ka        ny   fa_  na_       hi_       @@
+
+--
+
+[S] |`l       :-        !d`       :-        ||
+[A] |l-1      :-        !-        :-        ||
+[T] |`f       :-        !ri`      :-        ||
+[B] |`f-1     :-        !fi-1`    :-        ||
+
+[1] nay@4\                                  @@
+[2] nay@4\                                  @@
+[3] nay@4\                                  @@
+[4] nay@4\                                  @@
+
+--
+
+[S] |d        :-        !m        :r        ||
+[A] |s-1      :-        !l-1      :t-1      ||
+[T] |m        :-        !s        :f        ||
+[B] |s-1      :-        !s-1      :s-1      ||
+
+[1] O@2_                ne_       no_       @@
+[2] E@2_                so_       ri_       @@
+[3] Ny@2                la_       la_       @@
+[4] O@2_                no_       ni_       @@
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |s-1      :-        !-        :-        ||
+[T] |m        :-        !-        :-        ||
+[B] |d-1      :-        !-        :-        ||
+
+[1] nao.@4
+[2] nao.@4
+[3] nao.@4
+[4] nao.@4

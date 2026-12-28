@@ -1,0 +1,139 @@
+[#] title="NY ALAHADY ANDRONAO"
+[#] author="G. Ravelo 1886 - 1961"
+[#] composer="F. Duckworth"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] !m   :-   |r   :d   !s   :m   ||
+[A] !d   :-   |t-1 :d   !r   :d   ||
+[T] !s   :-   |f   :m   !r   :s   ||
+[B] !d   :-   |s-1 :l-1 !t-1 :d   ||
+
+;; @slots pattern="$+$$$$"
+
+--
+
+[S] |r   :-   !r   :-   ||
+[A] |d   :-   !t-1 :-   ||
+[T] |l   :-   !`s  :f`  ||
+[B] |f-1 :-   !s-1 :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[$] touches={fermata:0} | barline={double:1}
+
+[S] |d   :-   !m   :-   ||
+[A] |d   :-   !d   :-   ||
+[T] |m   :-   !s   :-   ||
+[B] |d   :-   !d   :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |m   :l   !s   :m   ||
+[A] |d   :d   !d   :d   ||
+[T] |s   :f   !s   :s   ||
+[B] |d   :f   !m   :d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d   :-   !f   :-   ||
+[A] |l-1 :-   !d   :-   ||
+[T] |f   :-   !l   :-   ||
+[B] |f   :-   !r   :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[$] barline={double}
+
+[S] |r   :-   !-   :-   ||
+[A] |t-1 :-   !-   :-   ||
+[T] |s   :-   !-   :-   ||
+[B] |s-1 :-   !-   :-   ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |r   :-   !r   :f   ||
+[A] |t-1 :-   !t-1 :t-1 ||
+[T] |f   :-   !f   :s   ||
+[B] |s-1 :-   !s-1 :s-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m   :-   !-   :m   ||
+[A] |d   :-   !-   :d   ||
+[T] |s   :-   !-   :s   ||
+[B] |d   :-   !-   :d   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |`m  :d`  !`d  :f`  ||
+[A] |`d  :ta-1`!`l-1:d`  ||
+[T] |s   :-   !`f  :l`  ||
+[B] |`d  :m`  !f   :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[$] barline={double:2}
+
+[S] |r   :-   !-   :r   ||
+[A] |t-1 :-   !-   :t-1 ||
+[T] |s   :-   !-   :s   ||
+[B] |s   :-   !-   :f   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |s   :-   !f   :-   ||
+[A] |d   :-   !t-1 :-   ||
+[T] |s   :-   !s   :-   ||
+[B] |m   :-   !r   :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |m   :-   !-   :r   ||
+[A] |d   :-   !-   :l-1 ||
+[T] |`s  :ta` !l   :f   ||
+[B] |`d  :m-1`!f-1 :f-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d   :-   !t-1 :-   ||
+[A] |s-1 :-   !s-1 :-   ||
+[T] |m   :-   !`r  :f`  ||
+[B] |s-1 :-   !s-1 :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d   :-   ||
+[A] |s-1 :-   ||
+[T] |m   :-   ||
+[B] |d   :-   ||
+
+;; @slots pattern="$+"

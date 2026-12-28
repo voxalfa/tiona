@@ -1,0 +1,117 @@
+[#] title="NY VOARAIN'ANDRIAMANITRA ARY"
+[#] author={"C. Malan, 1787 - 1864","Nad. Stef. RabeHirahina, 1882 - 1937"}
+[#] composer="C. Malan, 1787 - 1864"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={A} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m        :-        !r   .f   :m   .r   ||
+[A] |s-1      :-        !f-1 .l-1 :s-1 .f-1 ||
+[T] |d        :-        !d   .d   :d   .t-1 ||
+[B] |d-1      :-        !d-1 .d-1 :d-1 .s-1 ||
+
+;; @slots pattern="$+$$$$"
+
+--
+
+[S] |d        :-        !-   .m   :r   .d   ||
+[A] |m-1      :-        !-   .s-1 :f-1 .m-1 ||
+[T] |d        :-        !-   .d   :t-1 .d   ||
+[B] |d-1      :-        !-   .d-1 :s-1 .s-1 ||
+
+;; @slots pattern="$++$$$"
+
+--
+
+[S] |r        :-        !`m       :r`       ||
+[A] |f-1      :-        !`s-1     :f-1`     ||
+[T] |t-1      :-        !`d       :t-1`     ||
+[B] |s-1      :-        !s-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |m-1      :-        !-        :-        ||
+[T] |d        :-        !-        :-        ||
+[B] |d-1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |r        :-        !r   .m   :f   .m   ||
+[A] |t-1      :-        !t-1 .d   :r   .d   ||
+[T] |s        :-        !f   .m   :t-1 .d   ||
+[B] |s-1      :-        !s-1 .s-1 :s-1 .s-1 ||
+
+;; @slots pattern="$+$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |r        :-        !-        :m        ||
+[A] |t-1      :-        !-        :d        ||
+[T] |s        :-        !-        :s        ||
+[B] |s-1      :-        !-        :d-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |s        :-        !s   .f   :`f  .m`  ||
+[A] |m        :-        !m   .r   :`r  .d`  ||
+[T] |d        :-        !d   .r   :`r  .d`  ||
+[B] |d-1      :-        !m-1 .f-1 :`f-1.fi-1`||
+
+;; @slots pattern="$+$$$+"
+
+--
+
+[S] |m-1      :-        !r        :-        ||
+[A] |d        :-        !t-1      :-        ||
+[T] |s        :-        !s        :-        ||
+[B] |s-1      :-        !s-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |m        :-        !r   .f   :m   .r   ||
+[A] |s-1      :-        !f-1 .l-1 :s-1 .f-1 ||
+[T] |d        :-        !t-1 .r   :d   .t-1 ||
+[B] |d-1      :-        !s-1 .s-1 :s-1 .si-1||
+
+;; @slots pattern="$+$$$$"
+
+--
+
+[S] |d        :-        !-   .m   :r   .di  ||
+[A] |m-1      :-        !-   .s-1 :f-1 .s-1 ||
+[T] |d        :-        !-   .di  :r   .m   ||
+[B] |l-1      :-        !-   .l-1 :l-1 .l-1 ||
+
+;; @slots pattern="$++$$$"
+
+--
+
+[S] |r        :f   .r   !`d       :t-1`     ||
+[A] |f-1      :l-1      !s-1      :-        ||
+[T] |f        :f        !`m       :f`       ||
+[B] |r        :r-1 .f-1 !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |s-1      :-        !-        :-        ||
+[T] |m        :-        !-        :-        ||
+[B] |d-1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"

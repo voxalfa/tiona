@@ -1,0 +1,92 @@
+[#] title="AMPIO AHO, ZANAHARY O"
+[#] author={"E. Rainimilavonjy 1869 - 1938","E. Rainimilavonjy, 1869 - 1938"}
+[#] composer={"(feon-kira Soedoà)","Hanaraka ny \"eny\" masina, Izay nataoko taminao, ry To, Ka tsy mba hisy fivadihana.","Ny asa tsara ao anatiko, Arovy aho ho tanteraka, Mba tsy ho faty ny finoako. (feon-kira Soedoà)"}
+[#] meter="10.10.10.10"
+[#] language="mg"
+[#] verses={2}
+
+[$] key={D} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] !    .m   :m   .f   |s        :-   .s   !s   .s   :l   .f   ||
+[A] !    .d   :d   .d   |d        :-   .d   !d   .d   :d   .r   ||
+[T] !    .s   :s   .s   |s        :-   .s   !s   .s   :f   .l   ||
+[B] !    .d   :d   .r   |m        :-   .m   !m   .m   :f   .f   ||
+
+[1] ~    A_   mpi_ o    a@2_           ho,  Za_  na_  ha_  ry   @@
+[2] ~    Ry   To_  mpo_ ko,@2          I_   zay  na_  no_  mbo_ @@
+
+--
+
+[$] barline={double:1}
+
+[S] |r        :-        !    .r   :r   .m   ||
+[A] |t-1      :-        !    .t-1 :t-1 .d   ||
+[T] |s        :-        !    .s   :s   .s   ||
+[B] |s        :-        !    .s   :f   .m   ||
+
+[1] ô!@2\               ~    Ha_  na_  ra_  @@
+[2] ka@2\               ~    Ny   a_   sa   @@
+
+--
+
+[S] |f        :-   .f   !f   .f   :s   .f   ||
+[A] |r        :-   .r   !r   .r   :m   .r   ||
+[T] |s        :-   .s   !s   .s   :s   .s   ||
+[B] |r        :-   .d   !t-1 .t-1 :l-1 .t-1 ||
+
+[1] ka@2           ny   «e_  ny»  ma_  si_  @@
+[2] tsa@2_         ra   ao   a_   na_  ti_  @@
+
+--
+
+[S] |m        :-        !    .m   :m   .f   ||
+[A] |d        :-        !    .d   :d   .d   ||
+[T] |s        :-        !    .s   :s   .s   ||
+[B] |d        :-        !    .d   :d   .r   ||
+
+[1] na,@2\              ~    I_   zay  na_  @@
+[2] ko,@2\              ~    A_   ro_  vy   @@
+
+--
+
+[S] |s        :-   .s   !d+1 .d+1 :d+1 .t   ||
+[A] |d        :-   .d   !d   .d   :d   .d   ||
+[T] |s        :-   .s   !m   .m   :f   .s   ||
+[B] |m        :-   .m   !d   .d   :r   .m   ||
+
+[1] tao@2_         ko   ta_  mi_  nao, ry   @@
+[2] a@2_           ho   ho   ta_  nte_ ra_  @@
+
+--
+
+[$] barline={double:1}
+
+[S] |l        :-        !    .l   :t   .l   ||
+[A] |d        :-        !    .d   :d   .t-1 ||
+[T] |f        :-        !    .f   :s   .f   ||
+[B] |f        :-        !    .f-1 :f-1 .f-1 ||
+
+[1] To,@2\              ~    Ka   tsy  mba  @@
+[2] ka,@2\              ~    Mba  tsy  ho   @@
+
+--
+
+[S] |s        :-   .s   !s   .s   :f   .t-1 ||
+[A] |d        :-   .d   !t-1 .t-1 :t-1 .s-1 ||
+[T] |m        :-   .m   !m   .m   :r   .f   ||
+[B] |s-1      :-   .s-1 !s-1 .s-1 :s-1 .s-1 ||
+
+[1] hi@2_          sy   fi_  va_  di_  ha_  @@
+[2] fa@2_          ty   ny   fi_  no_  a_   @@
+
+--
+
+[S] |d        :-        ||
+[A] |s-1      :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+[1] na.@2
+[2] ko.@2

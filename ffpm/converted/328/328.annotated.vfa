@@ -1,0 +1,134 @@
+[#] title="MBA TAHIO, JESO O"
+[#] author={"H. Schenk, 1634 - 1681","Nad. L. Dahle, 1843 - 1925"}
+[#] composer="J.R. Ahle, 1625 - 1673"
+[#] meter="7.8.7.8.8.8"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] |m        :d        !r        :s        ||
+[A] |s-1      :l-1      !s-1      :t-1      ||
+[T] |m        :m        !r        :r        ||
+[B] |d        :l-1      !t-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |m        :d        !r        :-        ||
+[A] |s-1      :l-1      !t-1      :-        ||
+[T] |m        :m        !s        :-        ||
+[B] |d        :l-1      !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |d        :d        !d        :d        ||
+[A] |s-1      :l-1      !l-1      :s-1      ||
+[T] |m        :m        !f        :s        ||
+[B] |d        :l-1      !f-1      :m-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2, fermata:3}
+
+[S] |r        :m        !r        :d        ||
+[A] |t-1      :d        !`d  .t-1`:d        ||
+[T] |f        :s        !s        :m        ||
+[B] |r-1      :d-1      !s-1      :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :d        !r        :s        ||
+[A] |t-1      :l-1      !t-1      :t-1      ||
+[T] |m        :m        !s        :s        ||
+[B] |si-1     :l-1      !s-1      :`m-1.r-1`||
+
+;; @slots pattern="$$$+"
+
+--
+
+[$] barline={double}
+
+[S] |m        :d        !r        :-        ||
+[A] |d        :d        !t-1      :-        ||
+[T] |s        :s        !s        :-        ||
+[B] |d-1      :m-1      !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |d        :d        !d        :d        ||
+[A] |s-1      :l-1      !ta-1     :l-1      ||
+[T] |s        :f        !m        :f        ||
+[B] |m-1      :f-1      !s-1      :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2, fermata:3}
+
+[S] |r        :m        !r        :d        ||
+[A] |s-1      :`s-1.l-1`!t-1      :d        ||
+[T] |f        :m        !s        :m        ||
+[B] |t-1      :d        !s-1      :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s-1      :s-1      !l-1      :t-1      ||
+[A] |m-1      :`r-1.m-1`!f-1      :f-1      ||
+[T] |d        :t-1      !d        :r        ||
+[B] |d-1      :s-1      !f-1      :r-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2, fermata:3} | barline={double}
+
+[S] |d        :r        !t-1      :s-1      ||
+[A] |s-1      :l-1      !s-1      :s-1      ||
+[T] |s-1      :r        !r        :t-1      ||
+[B] |m-1      :fi-1     !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :d        !r        :m        ||
+[A] |m-1      :ta-1     !`l-1.t-1`:d        ||
+[T] |d        :m        !f        :s        ||
+[B] |l-1      :s-1      !f-1      :m-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |f        :m        !r        :-        ||
+[A] |r        :d        !`d       :t-1`     ||
+[T] |l        :s        !`s       :-   .f`  ||
+[B] |r-1      :`m-1.f-1`!s-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d        :-        !-        :         ||
+[A] |s-1      :-        !-        :         ||
+[T] |m        :-        !-        :         ||
+[B] |d-1      :-        !-        :         ||
+
+;; @slots pattern="$++~"

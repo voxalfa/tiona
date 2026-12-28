@@ -1,0 +1,192 @@
+[#] title="O! RY FANAHIN'NY RAY AO AMBONY"
+[#] author={"J.N. Brun, 1745 - 1816","Nad. L. Dahle, 1843 - 1925"}
+[#] composer="O. Ahnfelt, 1813 - 1882"
+[#] meter="11.10.11.10.D"
+[#] language="mg"
+[#] verses={3}
+
+[$] key={G} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] |d                  :s-1          .,s-1 !m                  :r            .,r   ||
+[A] |s-1                :s-1          .,s-1 !s-1                :l-1          .,l-1 ||
+[T] |m                  :m            .,m   !d                  :r            .,r   ||
+[B] |d                  :d            .,d   !d                  :f-1          .,f-1 ||
+
+[1] O!                  ry             Fa_  na_                 hi_            n’ny @@
+[2] O!                  ry             Mpi_ a_                  nto_           ka   @@
+[3] Ry                  Mpa_           mpi_ o_                  no_            na   @@
+
+--
+
+[$] barline={double}
+
+[S] |l-1                :r            .,d   !d                  :t-1      .         ||
+[A] |f-1                :l-1          .,l-1 !s-1                :s-1      .         ||
+[T] |r                  :r            .,r   !r                  :r        .         ||
+[B] |r-1                :f-1          .,f-1 !s-1                :s-1      .         ||
+
+[1] Ray                 ao             a_   mbo_                ny\       ~         @@
+[2] ny                  fa_            mo_  nje_                na,\      ~         @@
+[3] ô!                  mba            si_  tra_                no\       ~         @@
+
+--
+
+[S] |l-1                :t-1          .,d   !s-1                :f            .,f   ||
+[A] |f-1                :s-1          .,l-1 !s-1                :l-1          .,l-1 ||
+[T] |d                  :d            .,d   !d                  :r            .,r   ||
+[B] |l-1                :f-1          .,f-1 !m-1                :f-1          .,f-1 ||
+
+[1] A_                  ndri_          a_   ma_                 ni_            tra  @@
+[2] A_                  zo             ny   a_                  nto_           ka   @@
+[3] Fa                  vo_            a_   ra_                 tra_       (n’ny o)_@@
+
+--
+
+[S] |m                  :r            .,r   !d                  :-                  ||
+[A] |s-1                :t-1          .,t-1 !d                  :-                  ||
+[T] |d                  :f            .,f   !m                  :-                  ||
+[B] |s-1                :s-1          .,s-1 !d                  :-                  ||
+
+[1] ma_                 ndra_          ki_  zay,@2\                                 @@
+[2] tsa_                ra             i_   zao&scl@2\                              @@
+[3] ta                  i_             za_  hay&scl@2\                              @@
+
+--
+
+[S] |d                  :s-1          .,s-1 !m                  :r            .,r   ||
+[A] |s-1                :s-1          .,s-1 !s-1                :s-1          .,s-1 ||
+[T] |m                  :m            .,m   !d                  :t-1          .,t-1 ||
+[B] |d                  :d            .,d   !d                  :s-1          .,s-1 ||
+
+[1] A_                  (za a)_        ve_  la                  hi_            sa_  @@
+[2] To_                 nga            ny   i_                  ra_            ka   @@
+[3] Ka                  i_             za_  y                   o_             ry   @@
+
+--
+
+[$] barline={double}
+
+[S] |l-1                :r            .,d   !d                  :t-1      .         ||
+[A] |fi-1               :s-1          .,l-1 !l-1                :s-1      .         ||
+[T] |r                  :t-1          .,d   !m                  :r        .         ||
+[B] |r-1                :r-1          .,fi-1!s-1                :s-1      .         ||
+
+[1] ra_                 ka             i_   ntso_               ny\       ~         @@
+[2] be                  fa_            he_  ndre_               na\       ~         @@
+[3] mba                 a_             mpia_da_                 no,\      ~         @@
+
+--
+
+[S] |l-1                :t-1          .,d   !s-1                :f            .,f   ||
+[A] |fi-1               :s-1          .,s-1 !s-1                :l-1          .,d   ||
+[T] |r                  :r            .,m   !m                  :f            .,l   ||
+[B] |l-1                :s-1          .,s-1 !d                  :f-1          .,f-1 ||
+
+[1] Ny                  o_             lo-_ mi_                 no,            fa   @@
+[2] Mba                 ha_            na_  mba_                ra             ny   @@
+[3] Ny                  ma_            la_  he_                 lo             fa_  @@
+
+--
+
+[S] |m                  :r            .,r   !d                  :-                  ||
+[A] |d                  :t-1          .,t-1 !d                  :-                  ||
+[T] |s                  :s            .,f   !m                  :-                  ||
+[B] |s-1                :s-1          .,s-1 !d                  :-                  ||
+
+[1] ao_                 ka             hi_  ray&scl@2\                              @@
+[2] si_                 tra_           po_  nao,@2\                                 @@
+[3] li_                 o              i_   ndray!@2\                               @@
+
+--
+
+[S] |s                  :m            .,m   !l                  :s            .,s   ||
+[A] |d                  :d            .,d   !d                  :d            .,d   ||
+[T] |m                  :s            .,s   !f                  :m            .,m   ||
+[B] |d                  :d            .,d   !d                  :d            .,d   ||
+
+[1] Tao_                my             ho   a_                  n’i            Je_  @@
+[2] Ka                  ny             le_  la_                 fo             no_  @@
+[3] O,                  mba            o_   vao_                nao            to_  @@
+
+--
+
+[$] barline={double}
+
+[S] |f                  :s            .,f   !f                  :m        .         ||
+[A] |t-1                :t-1          .,r   !r                  :d        .         ||
+[T] |r                  :r            .,s   !s                  :s        .         ||
+[B] |s-1                :s-1          .,s-1 !d                  :d        .         ||
+
+[1] so_                 sy             Mpa_ mo_                 njy\      ~         @@
+[2] rai_                si_            n’ny mi_                 no\       ~         @@
+[3] ko_                 a              ny   sai_                nay,\     ~         @@
+
+--
+
+[S] |s                  :m            .,m   !l                  :s            .,s   ||
+[A] |d                  :d            .,d   !d                  :d            .,d   ||
+[T] |m                  :s            .,s   !f                  :m            .,m   ||
+[B] |d                  :d            .,d   !d                  :d            .,d   ||
+
+[1] Ny                  mbo_           la   mai_                zi_            na   @@
+[2] Sy                  ny             fi_  te_                 ni_            ny   @@
+[3] Tao_                my             ka   a_                  mpa_           ha_  @@
+
+--
+
+[S] |f                  :s            .,f   !m                  :-                  ||
+[A] |t-1                :t-1          .,r   !d                  :-                  ||
+[T] |r                  :r            .,s   !s                  :-                  ||
+[B] |s-1                :s-1          .,s-1 !d                  :-                  ||
+
+[1] ka                  ha_            za_  vao,@2\                                 @@
+[2] to_                 nga            vao_ vao@2\                                  @@
+[3] re_                 to             ny   fo&scl@2\                               @@
+
+--
+
+[S] |m                  :r            .,r   !d                  :t-1          .,t-1 ||
+[A] |d                  :t-1          .,t-1 !l-1                :s-1          .,s-1 ||
+[T] |s                  :s            .,f   !m                  :m            .,r   ||
+[B] |d                  :s-1          .,s-1 !l-1                :m-1          .,m   ||
+
+[1] Ha_                 ha_            fa_  nta_                ra_            ny   @@
+[2] Dia                 na_            ha_  ga_                 ga,            ka   @@
+[3] Ka                  ra_            ha   o_                  ry,            a_   @@
+
+--
+
+[$] barline={double}
+
+[S] |l-1                :r            .,d   !d                  :t-1      .         ||
+[A] |l-1                :l-1          .,l-1 !s-1                :s-1      .         ||
+[T] |d                  :f            .,f   !m                  :r        .         ||
+[B] |f-1                :r-1          .,r-1 !s-1                :s-1      .         ||
+
+[1] tsar                a_             ny   vo_                 njy,\     ~         @@
+[2] te_                 na             na_  mpi_                no\       ~         @@
+[3] ro_                 vy             ny   ai_                 nay,\     ~         @@
+
+--
+
+[S] |l-1                :t-1          .,d   !s-1                :f            .,f   ||
+[A] |f-1                :s-1          .,l-1 !s-1                :l-1          .,l-1 ||
+[T] |d                  :d            .,d   !d                  :r            .,r   ||
+[B] |l-1                :f-1          .,f-1 !m-1                :f-1          .,f-1 ||
+
+[1] Di_                 a              ho   fa_                 ly             ny   @@
+[2] O_                  lo_            na   ma_                 ro             ha_  @@
+[3] Mba                 tsy            ha_  foi_                nay            i_   @@
+
+--
+
+[S] |m                  :r            .,r   !d                  :-                  ||
+[A] |s-1                :t-1          .,t-1 !s-1                :-                  ||
+[T] |d                  :f            .,f   !m                  :-                  ||
+[B] |s-1                :s-1          .,s-1 !d                  :-                  ||
+
+[1] mi_                 no             A_   nao.@2
+[2] na_                 ra_          (ka A)_nao.@2
+[3] ntso_               ny             ny   to!@2

@@ -1,0 +1,121 @@
+[#] title="AVIA, RY MANGETAHETA O"
+[#] author="Johanesa, Ambato, 1880 eo ho eo- 1914"
+[#] composer="(Pilgrimssonger 1859)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={F} | time={3,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] :`d       .r`       |m            .,f   :m                  :`d       .m`       ||
+[A] :d                  |d            .,d   :d                  :d                  ||
+[T] :`m       .f`       |s            .,l   :s                  :`m       .s`       ||
+[B] :`m       .r`       |d            .,d   :d                  :d                  ||
+
+;; @slots pattern="+$$$$"
+
+--
+
+[S] |r            .,r   :d                  :t-1                ||
+[A] |l            .,l   :s-1                :s-1                ||
+[T] |f            .,f   :m                  :r                  ||
+[B] |f-1          .,f-1 :s-1                :s-1                ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1.5}
+
+[S] |d                  :-        .         :`t-1     .d`       ||
+[A] |s-1                :-        .         :`s-1     .l-1`     ||
+[T] |m                  :-        .         :r                  ||
+[B] |d                  :-        .         :s-1                ||
+
+;; @slots pattern="$+~$"
+
+--
+
+[S] |r            .,m   :r                  :`t-1     .r`       ||
+[A] |t-1          .,d   :t-1                :`s-1     .t-1`     ||
+[T] |s            .,s   :s                  :s                  ||
+[B] |s-1          .,s-1 :s-1                :s-1                ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        .d        :t-1                :l-1                ||
+[A] |l-1      .l-1      :s-1                :fi-1               ||
+[T] |m        .m        :r                  :d                  ||
+[B] |l-1      .l-1      :r-1                :r-1                ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] jump={DC:1} | barline={double:1.5}
+
+[S] |s-1                :-        .         :s-1                ||
+[A] |s-1                :-        .         :s-1                ||
+[T] |t-1                :-        .         :s                  ||
+[B] |s-1                :-        .         :s-1                ||
+
+;; @slots pattern="$+~$"
+
+--
+
+[S] |d                  :-        .d        :d        .r        ||
+[A] |s-1                :-        .s-1      :d        .t-1      ||
+[T] |m                  :-        .m        :m        .s        ||
+[B] |d                  :-        .d        :s-1      .s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |m                  :-        .m        :f        .m        ||
+[A] |d                  :-        .d        :r        .d        ||
+[T] |s                  :-        .s        :s        .s        ||
+[B] |d                  :-        .d        :t-1      .d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:1.5}
+
+[S] |r                  :-        .         :`d       .r`       ||
+[A] |t-1                :-        .         :`d       .t-1`     ||
+[T] |s                  :-        .         :`m       .f`       ||
+[B] |s-1                :-        .         :`m       .r`       ||
+
+;; @slots pattern="$+~$+"
+
+--
+
+[S] |m            .,f   :m                  :`d       .m`       ||
+[A] |d            .,d   :d                  :d                  ||
+[T] |s            .,l   :s                  :`m       .s`       ||
+[B] |d            .,d   :d                  :d                  ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r            .,r   :d                  :t-1                ||
+[A] |l-1          .,l-1 :s-1                :s-1                ||
+[T] |f            .,f   :m                  :r                  ||
+[B] |f-1          .,f-1 :s-1                :s-1                ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d                  :-                  ||
+[A] |s-1                :-                  ||
+[T] |m                  :-                  ||
+[B] |d                  :-                  ||
+
+;; @slots pattern="$+"

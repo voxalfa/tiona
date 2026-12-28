@@ -1,0 +1,179 @@
+[#] title="RY TOMPO MAHAVONJY O!"
+[#] author="J. L. Rajoelisolo 1916 -"
+[#] composer="Ch. Rajoelisolo 1846 - 1969"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :m        |s        :-        :s        ||
+[A] :d        |m        :-        :`d  .t-1`||
+[T] :s        |s        :-        :s        ||
+[B] :d        |d        :-        :d        ||
+
+;; @slots pattern="$$+$"
+
+--
+
+[S] |d        :-        :d        ||
+[A] |l-1      :-        :l-1      ||
+[T] |m        :-        :m        ||
+[B] |l-1      :-        :l-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r        :-        :f        ||
+[A] |t-1      :-        :`r  .t-1`||
+[T] |s        :-        :s        ||
+[B] |t-1      :-        :`t-1.s-1`||
+
+;; @slots pattern="$++"
+
+--
+
+[$] barline={double:1}
+
+[S] |m        :-        :m        ||
+[A] |d        :-        :d        ||
+[T] |s        :-        :s        ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r        :-        :r        ||
+[A] |t-1      :-        :t-1      ||
+[T] |s        :-        :s        ||
+[B] |t-1      :-        :`r  .t-1`||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |m        :-        :fi       ||
+[A] |d        :-        :`r  .r`  ||
+[T] |m        :-        :`l  .fi` ||
+[B] |l-1      :-        :r        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] touches={fermata:0} | barline={double:1}
+
+[S] |s        :-        :s        ||
+[A] |t-1      :-        :m        ||
+[T] |s        :-        :s        ||
+[B] |s-1      :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d+1      :-        :l        ||
+[A] |m        :-        :d        ||
+[T] |s        :-        :`l  .t`  ||
+[B] |d        :-        :f        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s        :-        :m        ||
+[A] |d        :-        :`d  .t-1`||
+[T] |d+1      :-        :s        ||
+[B] |m        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d        :-        :r        ||
+[A] |l-1      :-        :`t-1.r`  ||
+[T] |m        :-        :`s  .s`  ||
+[B] |l-1      :-        :`t-1.r`  ||
+
+;; @slots pattern="$++"
+
+--
+
+[$] barline={double:1}
+
+[S] |m        :-        :s        ||
+[A] |d        :-        :m        ||
+[T] |s        :-        :s        ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d+1      :-        :l        ||
+[A] |m        :-        :d        ||
+[T] |s        :-        :`l  .t-1`||
+[B] |d+1      :-        :f        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s        :-        :m        ||
+[A] |d        :-        :d        ||
+[T] |d+1      :-        :s        ||
+[B] |m        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`m       :r`       :d        ||
+[A] |`d       :t-1`     :l-1      ||
+[T] |`s       :s`       :fi       ||
+[B] |`d       :t-1`     :r        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |r        :-        :f        ||
+[A] |t-1      :-        :r        ||
+[T] |s        :-        :s        ||
+[B] |s-1      :-        :`l-1.t-1`||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |`m       :s`       :f        ||
+[A] |`d       :m`       :d        ||
+[T] |`s       :-   .m`  :f        ||
+[B] |`d       :m-1`     :l-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`m       :d`       :r        ||
+[A] |d        :-        :t-1      ||
+[T] |`s       :m`       :f        ||
+[B] |s-1      :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] touches={fermata:0}
+
+[S] |d        :-        ||
+[A] |d        :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+;; @slots pattern="$+"

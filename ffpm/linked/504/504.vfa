@@ -1,0 +1,214 @@
+[#] title="AMBARAO, RY MPIVAHINY"
+[#] author={"\"T he pilgrims\"","Golden Chain American)","Nad. J. S. Sewell, 1819 - 1900"}
+[#] composer="W.B. Bradbury, 1816 - 1868"
+[#] meter="8.7.8.7.8.8.8.7"
+[#] language="mg"
+[#] verses={4}
+
+[$] key={C} | time={3,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :s   .d+1 |d+1      :t        :r   .f   ||
+[A] :m   .m   |m        :r        :t-1 .r   ||
+[T] :s   .s   |s        :s        :s   .t   ||
+[B] :d   .d   |s-1      :s-1      :s-1 .s-1 ||
+
+[1] “A_  mba_ rao,      ry        mpi_ va_  @@
+[2] “Lo_ za_  nao,      ry        mpi_ va_  @@
+[3] “I_  no_  na,       ry        mpi_ va_  @@
+[4] “Ti_ a_   nay,      ry        mpi_ va_  @@
+
+--
+
+[$] barline={double:1}
+
+[S] |l        :s        :s   .d+1 ||
+[A] |f        :m        :m   .m   ||
+[T] |t        :d+1      :s   .s   ||
+[B] |s-1      :d        :d   .d   ||
+
+[1] hi_       ny!\      Ny   a_   @@
+[2] hi_       ny,\      Là_  la_  @@
+[3] hi_       ny,\      No   ho   @@
+[4] hi_       ny,\      Mba  hia_ @@
+
+--
+
+[S] |t        :-   .s   :l   .t   ||
+[A] |r        :-   .s   :f   .f   ||
+[T] |s        :-   .t   :r+1 .r+1 ||
+[B] |s-1      :-   .s-1 :s-1 .s-1 ||
+
+[1] le@2_          ha_  nao  i_   @@
+[2] na@2           tsy  fa_  nta_ @@
+[3] a@2_           zo_  nao  a_   @@
+[4] ra@2_          ka   a_   mi_  @@
+
+--
+
+[$] jump={DC:0}
+
+[S] |d+1      :-        :d+1 .t   ||
+[A] |m        :-        :m   .s   ||
+[T] |d+1      :-        :d+1 .d+1 ||
+[B] |d        :-        :d   .m   ||
+
+[1] zao!”@2\            “Fi_ a_   @@
+[2] trao!”@2\           “Tsi_a,   @@
+[3] ry?”@2\             “Je_ so   @@
+[4] nao!”@2\            “Ma_ ndro_@@
+
+--
+
+[S] |l        :-   .t   :d+1 .l   ||
+[A] |f        :-   .s   :l   .f   ||
+[T] |d+1      :-   .d+1 :d+1 .d+1 ||
+[B] |f        :-   .f   :f   .f   ||
+
+[1] ka@2_          ra_  na   mi_  @@
+[2] fa@2           a_   nje_ ly   @@
+[3] Kri@2_         sty  be   fi_  @@
+[4] so@2_          a    ry   sa_  @@
+
+--
+
+[$] barline={double:1}
+
+[S] |l        :s        :d+1 .t   ||
+[A] |f        :m        :m   .s   ||
+[T] |d+1      :d+1      :s   .d+1 ||
+[B] |d        :d        :d   .m   ||
+
+[1] de_       za,\      I_   ho_  @@
+[2] ma_       ro\       No   mia_ @@
+[3] ti_       a\        Vo_  non-_@@
+[4] kai_      za!\      Mi_  a_   @@
+
+--
+
+[S] |l        :-   .t   :d+1 .l   ||
+[A] |f        :-   .s   :l   .f   ||
+[T] |d+1      :-   .d+1 :d+1 .d+1 ||
+[B] |f        :-   .f   :f   .f   ||
+
+[1] a@2_           ra_  (nay a)_ni_@@
+[2] ra@2_          ka   a_   mi_  @@
+[3] ka@2_          no_  me   a_   @@
+[4] ra@2_          ha   a_   mi_  @@
+
+--
+
+[S] |l        :s        :s   .d+1 ||
+[A] |f        :m        :m   .m   ||
+[T] |d+1      :d+1      :s   .s   ||
+[B] |d        :d        :d   .d   ||
+
+[1] o&scl\    Je_       so_  sy   @@
+[2] nay&scl\  Je_       so   To_  @@
+[3] nay\      La_       mba  fo_  @@
+[4] nay&scl\  Fa        i_   zay  @@
+
+--
+
+[$] mark={S:0}
+
+[S] |m+1      :-   .r+1 :d+1 .t   ||
+[A] |s        :-   .f   :m   .s   ||
+[T] |s        :-   .t   :d+1 .d+1 ||
+[B] |d        :-   .r   :m   .m   ||
+
+[1] To@2_          mpo  no   mia_ @@
+[2] mpo@2          no   mi_  to_  @@
+[3] tsy,@2         za_  va-_ tso_ @@
+[4] mi@2_          ta_  dy   tsa_ @@
+
+--
+
+[$] barline={double:1}
+
+[S] |r+1      :d+1      :t   .l   ||
+[A] |f        :l        :s   .f   ||
+[T] |l        :l        :t   .d+1 ||
+[B] |f        :f        :f   .f   ||
+
+[1] ntso\     :Mba      ho   ao   @@
+[2] ndra.\    Tsy       ha_  njo  @@
+[3] a,\       Ra_       no_  n’ai_@@
+[4] ra\       Tsy       mba  la_  @@
+
+--
+
+[S] |s        :-   .l   :s   .f   ||
+[A] |m        :-   .f   :m   .r   ||
+[T] |d+1      :-   .t   :t   .t   ||
+[B] |s        :-   .s-1 :s-1 .s-1 ||
+
+[1] an-@2_         ta_  ny   so_  @@
+[2] a@2_           nay  ny   lo_  @@
+[3] na@2           tsy  ho   la_  @@
+[4] vi@2_          n’i  Je_  so_  @@
+
+--
+
+[$] jump={DS:2.5}
+
+[S] |m        :-        :s   .d+1 ||
+[A] |d        :-        :m   .m   ||
+[T] |d+1      :-        :s   .s   ||
+[B] |d        :-        :d   .d   ||
+
+[1] a&scl@2\            :Mba ho   @@
+[2] za,@2\              :Tsy ha_  @@
+[3] ny,@2\              :Ra_ no_  @@
+[4] sy,@2\              :Tsy mba  @@
+
+--
+
+[S] |m+1      :-   .r+1 :d+1 .t   ||
+[A] |s        :-   .f   :m   .s   ||
+[T] |s        :-   .t   :d+1 .d+1 ||
+[B] |d        :-   .r   :m   .m   ||
+
+[1] ao@2           an-_ ta_  ny   @@
+[2] njo@2          a_   nay  ny   @@
+[3] n’ai@2_        na   tsy  ho   @@
+[4] la@2_          vi_  n’i  Je_  @@
+
+--
+
+[$] barline={double:1}
+
+[S] |r+1      :d+1      :t   .l   ||
+[A] |f        :l        :s   .f   ||
+[T] |l        :l        :t   .d+1 ||
+[B] |f        :f        :f   .f   ||
+
+[1] so_       a&scl\    Je_  so   @@
+[2] lo_       za&scl\   I_   zy   @@
+[3] la_       ny!\      Je_  so   @@
+[4] so_       sy,\      I_   zy   @@
+
+--
+
+[S] |s        :-   .d+1 :t   .r+1 ||
+[A] |m        :-   .m   :r   .f   ||
+[T] |d+1      :-   .s   :s   .s   ||
+[B] |s        :-   .s-1 :s-1 .s-1 ||
+
+[1] no@2           a_   le_  ha_  @@
+[2] no@2           a_   mpi_ nga_ @@
+[3] no@2           ha_  to_  ni_  @@
+[4] no@2           hi_  di_  ra_  @@
+
+--
+
+[S] |d+1      :-        ||
+[A] |m        :-        ||
+[T] |s        :-        ||
+[B] |d        :-        ||
+
+[1] nay:”@2
+[2] nay:”@2
+[3] nay:”@2
+[4] nay:”@2

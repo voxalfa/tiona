@@ -1,0 +1,110 @@
+[#] title="RAY O! ASEHOINAO"
+[#] author="G. Cousins, 1842 - 1926"
+[#] composer="(Christian Psalmist, 261)"
+[#] meter="7.7.7.7"
+[#] language="mg"
+[#] verses={4}
+
+[$] key={G} | time={3,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :d   .r   |m        :-   .m   :m   .r   ||
+[A] :d   .t-1 |d        :-   .d   :d   .t-1 ||
+[T] :s   .s   |s        :-   .s   :s   .s   ||
+[B] :m   .r   |d        :-   .d   :d   .s-1 ||
+
+[1] Ra_  y    ô!@2           a_   se_  hoi_ @@
+[2] Za_  na_  k’A@2_        ndria_ma_  ni_  @@
+[3] Ry   Fa_  na@2_          hy   Ma_  si_  @@
+[4] Ry   Je_  ho@2_          vah  I_(zay I)_@@
+
+--
+
+[$] barline={double:1.5}
+
+[S] |m        :-   .    :m   .r   ||
+[A] |d        :-   .    :d   .t-1 ||
+[T] |s        :-   .    :s   .s   ||
+[B] |d        :-   .    :d   .s-1 ||
+
+[1] nao@2\         ~    A_   mi_  @@
+[2] (tra ô!)@2\    ~ (Mba e)_ke_  @@
+[3] (na ô!)@2\     ~    Mi_  to_  @@
+[4] ray!@2\        ~    Ne_  fa   @@
+
+--
+
+[S] |m        :-   .m   :r   .d   ||
+[A] |d        :-   .d   :t-1 .d   ||
+[T] |s        :-   .s   :s   .m   ||
+[B] |d        :-   .d   :s-1 .l-1 ||
+
+[1] nay@2          ny   a_   ntra_@@
+[2] o@2            ny   ha_  ta_  @@
+[3] e@2_           ra   a_   mi_  @@
+[4] Te@2_          lo,  dia  ny   @@
+
+--
+
+[S] |r        :-        :d   .r   ||
+[A] |t-1      :-        :d   .t-1 ||
+[T] |s        :-        :s   .s   ||
+[B] |s-1      :-        :m   .r   ||
+
+[1] nao,@2\             Rai_ so_  @@
+[2] kay,@2\             Tro_ tri_ @@
+[3] nay,@2\             I_   ndro @@
+[4] Ray,@2\             Za_  na_  @@
+
+--
+
+[S] |m        :-   .m   :s   .r   ||
+[A] |d        :-   .d   :d   .t-1 ||
+[T] |s        :-   .d   :r   .s   ||
+[B] |d        :-   .d   :s-1 .s-1 ||
+
+[1] nao@2          ny   za_  na_  @@
+[2] nao@2          ny   za_  na_  @@
+[3] re@2           ny   za_  na_  @@
+[4] ka,@2          Fa_  na_  hy   @@
+
+--
+
+[$] barline={double:1.5}
+
+[S] |m        :-   .    :m   .r   ||
+[A] |d        :-   .    :d   .t-1 ||
+[T] |s        :-   .    :s   .s   ||
+[B] |d        :-   .    :d   .s-1 ||
+
+[1] kay@2\         ~    A_   tsa_ @@
+[2] kay@2\         ~    Tao_ my   @@
+[3] kay@2\         ~    A_   mpia_@@
+[4] koa!@2\        ~    Mba  ta_  @@
+
+--
+
+[S] |d        :-   .d   :r   .m   ||
+[A] |d        :-   .l-1 :t-1 .d   ||
+[T] |m        :-   .m   :s   .s   ||
+[B] |l-1      :-   .l-1 :s-1 .d   ||
+
+[1] nga@2_         na   ho   A_   @@
+[2] ho@2           mpa_ no_  mpo_ @@
+[3] na@2_          ro,  ha_  za_  @@
+[4] hio@2          ny   za_  na_  @@
+
+--
+
+[$] touches={fermata:1}
+
+[S] |`r       :d`       ||
+[A] |`t-1     :d`       ||
+[T] |`f       :m`       ||
+[B] |`s-1     :d-1`     ||
+
+[1] nao.@2
+[2] nao.@2
+[3] vao.@2
+[4] kay.@2

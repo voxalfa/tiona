@@ -1,0 +1,150 @@
+[#] title="AMPIANARO AHO, TOMPO, MBA HIAMBINA"
+[#] author="Johanesa, Ambato, 1880 eo ho eo - 1914"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :d        |m        :-   .r   !d        :d        ||
+[A] :d        |d        :-   .d   !d        :d        ||
+[T] :m        |s        :-   .f   !m        :m        ||
+[B] :d        |d        :-   .d   !d        :d        ||
+
+;; @slots pattern="$$+$$$"
+
+--
+
+[S] |r        :d        !l-1      :-   .l-1 ||
+[A] |l-1      :l-1      !f-1      :-   .f-1 ||
+[T] |f        :f        !d        :-   .d   ||
+[B] |f-1      :f-1      !f-1      :-   .f-1 ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[S] |s-1      :-   .d   !m        :d        ||
+[A] |s-1      :-   .s-1 !d        :d        ||
+[T] |d        :-   .m   !s        :m        ||
+[B] |m-1      :-   .d-1 !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |r        :-        !-        :s-1      ||
+[A] |t-1      :-        !-        :s-1      ||
+[T] |s        :-        !-        :m        ||
+[B] |s-1      :-        !-        :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m        :-   .r   !d        :d        ||
+[A] |d        :-   .d   !d        :d        ||
+[T] |s        :-   .f   !m        :m        ||
+[B] |d        :-   .d   !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |r        :d        !l-1      :-   .l-1 ||
+[A] |l-1      :l-1      !f-1      :-   .f-1 ||
+[T] |f        :f        !d        :-   .d   ||
+[B] |f-1      :f-1      !f-1      :-   .f-1 ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[S] |s-1      :d        !m        :-   .r   ||
+[A] |s-1      :s-1      !d        :-   .t-1 ||
+[T] |d        :m        !s        :-   .f   ||
+[B] |m-1      :d-1      !s-1      :-   .s-1 ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[S] |d        :-        !-        :d        ||
+[A] |d        :-        !-        :s-1      ||
+[T] |m        :-        !-        :m        ||
+[B] |d        :-        !-        :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |t-1      :-   .d   !r        :t-1      ||
+[A] |s-1      :-   .s-1 !s-1      :s-1      ||
+[T] |r        :-   .m   !f        :r        ||
+[B] |s-1      :-   .s-1 !s-1      :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d        :-   .r   !m        :d        ||
+[A] |s-1      :-   .s-1 !s-1      :d        ||
+[T] |m        :-   .f   !s        :s        ||
+[B] |d        :-   .d   !d        :m-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |r        :-   .m   !f        :r        ||
+[A] |r        :-   .di  !r        :l-1      ||
+[T] |l        :-   .l   !l        :f        ||
+[B] |f-1      :-   .f-1 !r-1      :f-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |`d       :-        !r`       :s-1      ||
+[A] |s-1      :-        !-        :s-1      ||
+[T] |`m       :-        !r`       :m        ||
+[B] |s-1      :-        !-        :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m        :-   .r   !d        :d        ||
+[A] |d        :-   .d   !d        :d        ||
+[T] |s        :-   .f   !m        :m        ||
+[B] |d        :-   .d   !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |r        :d        !l-1      :-   .l-1 ||
+[A] |l-1      :l-1      !f-1      :-   .f-1 ||
+[T] |f        :f        !d        :-   .d   ||
+[B] |f-1      :f-1      !f-1      :-   .f-1 ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[S] |s-1      :d        !m        :-   .r   ||
+[A] |s-1      :s-1      !d        :-   .t-1 ||
+[T] |d        :m        !s        :-   .f   ||
+[B] |m-1      :d-1      !d        :-   .s-1 ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[S] |d        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||
+
+;; @slots pattern="$++"

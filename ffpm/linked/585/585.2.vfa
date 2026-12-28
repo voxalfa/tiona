@@ -1,0 +1,108 @@
+[#] title="MAHANTRA AHO, TOMPO O!"
+[#] author={"N.L. C. von Zinzendorf, 1700 - 1760","Nad. C. Borchgrevink, 1841 - 1919"}
+[#] composer={"C.G. Glaser, 1784 - 1829","Nar. L. Mason, 1792 - 1872"}
+[#] meter="C.M"
+[#] language="mg"
+[#] verses={4}
+
+[$] key={A} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s-1      |d   .d   :r        :r        ||
+[A] :s-1      |s-1 .m-1 :s-1      :s-1      ||
+[T] :s-1      |s-1 .d   :t-1      :t-1      ||
+[B] :s-1      |m-1 .d   :s-1      :s-1      ||
+
+[1] Ma_       ha_  ntra a_        ho,       @@
+[2] Ma_       no_  lo-_ te_       (na a)_   @@
+[3] I_        za_  ho   vo_       a_        @@
+[4] A_        tao_ (vy i)_zay     ha_       @@
+
+--
+
+[$] barline={double:1}
+
+[S] |m   .r   :d        :r        ||
+[A] |s-1 .f-1 :m-1      :s-1      ||
+[T] |d   .t-1 :d        :t-1      ||
+[B] |d   .s-1 :l-1      :s-1      ||
+
+[1] To_  mpo  ô!\       Ka        @@
+[2] ho   i_   zao,\     Ry        @@
+[3] so_  ra_  trao\     Ao        @@
+[4] hai_ za_  ko\       Ha_       @@
+
+--
+
+[S] |m   .m   :f        :m        ||
+[A] |s-1 .s-1 :s-1      :s-1      ||
+[T] |d   .d   :r        :d        ||
+[B] |d   .d   :t-1      :d        ||
+
+[1] mba  tsa_ ro_       vi_       @@
+[2] Je_  so   To_       mpo       @@
+[3] a_   mim-_bo_       ki_       @@
+[4] na_  ra_  ka        A_        @@
+
+--
+
+[S] |r        :-        :s        ||
+[A] |s-1      :-        :t-1      ||
+[T] |t-1      :-        :r        ||
+[B] |s-1      :-        :s-1      ||
+
+[1] nao@2\              Ma_       @@
+[2] ô!@2\               Ka        @@
+[3] nao@2\              Ho        @@
+[4] nao@2\              A_        @@
+
+--
+
+[S] |s   .m   :m        :d        ||
+[A] |d   .s-1 :s-1      :s-1      ||
+[T] |m   .d   :d        :d        ||
+[B] |d   .d   :d        :m-1      ||
+
+[1] ni_  ry   ho        ma_       @@
+[2] a_   za   di_       a         @@
+[3] i_   sa_  n’ny      mpi_      @@
+[4] mi_  n’ny fa_       ha_       @@
+
+--
+
+[$] barline={double:1}
+
+[S] |d   .l-1 :l   .    :`d  .l-1`||
+[A] |l-1 .f-1 :f   .    :`l-1.f-1`||
+[T] |d   .d   :d        :d        ||
+[B] |f-1 .f-1 :f-1      :f-1      ||
+
+[1] di_  o    fo\       Sy        @@
+[2] la_  vi_  nao\      I_        @@
+[3] a_   na_  trao\     Hia_      @@
+[4] dio_ vam-_po\       Ho        @@
+
+--
+
+[S] |s-1 .d   :d        :r        ||
+[A] |m-1 .m-1 :m-1      :f-1      ||
+[T] |d   .d   :d        :t-1      ||
+[B] |s-1 .s-1 :s-1      :s-1      ||
+
+[1] me_  ndri_ka        A_        @@
+[2] zay  a_   to_       lo_       @@
+[3] na_  tra  a_        mi_       @@
+[4] vo_  ni_  na_       hi_       @@
+
+--
+
+[S] |d        :-        ||
+[A] |m-1      :-        ||
+[T] |d        :-        ||
+[B] |d-1      :-        ||
+
+[1] nao.@2
+[2] tro.@2
+[3] nao.@2
+[4] trao.@2

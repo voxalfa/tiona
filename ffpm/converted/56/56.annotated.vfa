@@ -1,0 +1,92 @@
+[#] title="MANATONA ANAO IZAO"
+[#] author={"H.A. Brorson, 1694 - 1764","Nad. C. Borchgrevink, 1841 - 1919"}
+[#] composer="J.A.P. Schulz, 1747 - 1800"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={120} | voices={S,A,T,B}
+
+---
+
+[S] :`d  .r`  |m        :m        !f        :f        ||
+[A] :d        |s-1      :l-1      !l-1      :s-1      ||
+[T] :d        |d        :d        !d        :r        ||
+[B] :d        |d        :l-1      !f-1      :f-1      ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |m        :-   .r   !d        :`d  .m`  ||
+[A] |s-1      :-   .f-1 !m-1      :d        ||
+[T] |d        :-   .s-1 !d        :`m  .d`  ||
+[B] |s-1      :-   .s-1 !d-1      :l-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |s        :s        !l        :l        ||
+[A] |t-1      :t-1      !d        :r        ||
+[T] |r        :m        !f        :f        ||
+[B] |s-1      :s-1      !f-1      :f-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-   .f   !m        :`m  .r`  ||
+[A] |t-1      :-   .r   !d        :t-1      ||
+[T] |r        :-   .s   !s        :s        ||
+[B] |s-1      :-   .t-1 !d        :m        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d        :d        !f        :f        ||
+[A] |l-1      :l-1      !l-1      :l-1      ||
+[T] |m        :m        !r        :r        ||
+[B] |l-1      :s-1      !f-1      :r-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2} | barline={double:2}
+
+[S] |r        :r        !s        :m        ||
+[A] |s-1      :s-1      !s-1      :l-1      ||
+[T] |t-1      :t-1      !d        :d        ||
+[B] |s-1      :f-1      !m-1      :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |f        :r        !m        :d        ||
+[A] |l-1      :s-1      !m-1      :s-1      ||
+[T] |r        :t-1      !t-1      :d        ||
+[B] |r-1      :s-1      !m-1      :m-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l-1      :-        !t-1      :-        ||
+[A] |f-1      :-        !s-1      :-        ||
+[T] |d        :-        !r        :-        ||
+[B] |l-1      :-        !s-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d        :-        !-        ||
+[A] |s-1      :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d-1      :-        !-        ||
+
+;; @slots pattern="$++"

@@ -1,0 +1,178 @@
+[#] title="INDRETO IZAHAY MITOMANY"
+[#] author={"Salamo faha- 42 - 43","N.F. S. Grundtvig, 1783 - 1872"}
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={3,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :s-1      |d        :-        :d   .d   ||
+[A] :s-1      |s-1      :-        :s-1 .s-1 ||
+[T] :s-1      |m        :-        :m   .m   ||
+[B] :s-1      |d        :-        :d   .d   ||
+
+;; @slots pattern="$$+$$"
+
+--
+
+[S] |m        :-        :r   .d   ||
+[A] |d        :-        :t-1 .d   ||
+[T] |s        :-        :f   .m   ||
+[B] |d        :-        :d   .d   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :-        :-        ||
+[A] |s-1      :-        :-        ||
+[T] |m        :-        :-        ||
+[B] |s-1      :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[$] barline={double:1}
+
+[S] |t-1      :-        :r        ||
+[A] |s-1      :-        :t-1      ||
+[T] |r        :-        :s        ||
+[B] |s-1      :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r        :-        :r   .r   ||
+[A] |t-1      :-        :t-1 .t-1 ||
+[T] |f        :-        :f   .f   ||
+[B] |s-1      :-        :s-1 .s-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |r        :-        :d   .r   ||
+[A] |t-1      :-        :d   .t-1 ||
+[T] |f        :-        :m   .s   ||
+[B] |s-1      :-        :s-1 .s-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] jump={DC:0} | barline={double:1}
+
+[S] |m        :-        :m        ||
+[A] |d        :-        :d        ||
+[T] |s        :-        :s        ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s        :-        :s   .s   ||
+[A] |d        :-        :t-1 .t-1 ||
+[T] |m        :-        :f   .f   ||
+[B] |d        :-        :r   .r   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s        :-        :fi  .s   ||
+[A] |d        :-        :d   .t-1 ||
+[T] |s        :-        :s   .s   ||
+[B] |m        :-        :m   .m   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |l        :-        :-        ||
+[A] |d        :-        :-        ||
+[T] |f        :-        :-        ||
+[B] |f        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[$] barline={double:1}
+
+[S] |s        :-        :s        ||
+[A] |d        :-        :d        ||
+[T] |m        :-        :m        ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m        :-        :m   .m   ||
+[A] |d        :-        :d   .d   ||
+[T] |s        :-        :s   .s   ||
+[B] |d        :-        :d   .d   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :-        :r   .d   ||
+[A] |d        :-        :t-1 .d   ||
+[T] |fi       :-        :fi  .fi  ||
+[B] |l-1      :-        :l-1 .r   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :-        :-        ||
+[A] |d        :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |s-1      :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[$] barline={double:1}
+
+[S] |r        :-        :s        ||
+[A] |t-1      :-        :r        ||
+[T] |s        :-        :s        ||
+[B] |s-1      :-        :t-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m        :-        :m   .m   ||
+[A] |d        :-        :d   .d   ||
+[T] |s        :-        :l   .l   ||
+[B] |d        :-        :l-1 .l-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |r        :-        :m   .r   ||
+[A] |d        :-        :t-1 .t-1 ||
+[T] |l        :-        :s   .f   ||
+[B] |f-1      :-        :s-1 .s-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] touches={fermata:0}
+
+[S] |d        :-        ||
+[A] |s-1      :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+;; @slots pattern="$+"

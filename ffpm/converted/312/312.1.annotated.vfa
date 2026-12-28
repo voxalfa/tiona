@@ -1,0 +1,105 @@
+[#] title="MITOERA, RY JESOSY"
+[#] author="A. Rakotovao 1880 - 1956"
+[#] composer="(Feon-kira gallois)"
+[#] meter="8.7.8.7.4.7"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |d        :`s-1.d`  !m        :`d  .m`  ||
+[A] |s-1      :s-1      !d        :d        ||
+[T] |m        :m        !s        :`m  .s`  ||
+[B] |d        :d        !d        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :`f  .m`  !r        :d        ||
+[A] |d        :`t-1.d`  !t-1      :d        ||
+[T] |s        :s        !`s  .f`  :m        ||
+[B] |m        :`r  .d`  !s-1      :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :r        !d        :`f  .m`  ||
+[A] |d        :t-1      !d        :`r  .d`  ||
+[T] |s        :`s  .f`  !m        :s        ||
+[B] |d        :s-1      !l-1      :`t-1.d`  ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[$] jump={DC:3}
+
+[S] |r        :`s  .fi` !s        :-        ||
+[A] |t-1      :l-1      !t-1      :-        ||
+[T] |s        :r        !r        :-        ||
+[B] |r        :r-1      !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |m        :m        !m        :r        ||
+[A] |d        :d        !d        :t-1      ||
+[T] |s        :s        !s        :s        ||
+[B] |d        :d        !d        :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] mark={S:0}
+
+[S] |f        :f        !f        :m        ||
+[A] |d        :d        !d        :d        ||
+[T] |l        :l        !l        :s        ||
+[B] |f-1      :f-1      !f-1      :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] jump={DS:0} | barline={double}
+
+[S] |d        :m        !m        :r        ||
+[A] |s-1      :d        !d        :t-1      ||
+[T] |m        :m        !s        :s        ||
+[B] |d        :l-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :r        !d        :f        ||
+[A] |d        :t-1      !d        :d        ||
+[T] |s        :f        !m        :l        ||
+[B] |d        :s-1      !l-1      :f-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :-        !r        :-        ||
+[A] |d        :-        !t-1      :-        ||
+[T] |s        :-        !`s       :f`       ||
+[B] |s-1      :-        !s-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |d        :-        !-        :-        ||
+[T] |m        :-        !-        :-        ||
+[B] |d-1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"

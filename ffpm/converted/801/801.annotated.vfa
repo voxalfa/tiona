@@ -1,0 +1,82 @@
+[#] title="IZAHO DIA ZAZA"
+[#] author="J. Ramarosandratana, 1888 - 1938"
+[#] composer="7.6.7.6.. nalaina tamin'i F.J. Haydn, 1732 - 1809"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :`s-1.d`  |m        :m        !r        :r        ||
+[A] :s-1      |d        :d        !t-1      :t-1      ||
+[T] :m        |s        :s        !s        :f        ||
+[B] :d        |d        :d        !s-1      :s-1      ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |d        :-        !s   .    :`d  .m`  ||
+[A] |s-1      :-        !s   .    :`m-1.s-1`||
+[T] |m        :-        !m        :d        ||
+[B] |d        :-        !d        :d-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s        :s        !l        :l        ||
+[A] |d        :d        !l-1      :l-1      ||
+[T] |d        :d        !d        :d        ||
+[B] |m-1      :m-1      !f-1      :f-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r        :-        !-        :`r  .m`  ||
+[A] |s-1      :-        !-        :`t-1.d`  ||
+[T] |t-1      :-        !-        :s        ||
+[B] |s-1      :-        !-        :s-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |f        :f        !m        :m        ||
+[A] |d        :r        !d        :s-1      ||
+[T] |f        :s        !s        :m        ||
+[B] |l-1      :t-1      !d        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |r        :-        !l   .    :f   .r   ||
+[A] |l-1      :-        !l-1      :l-1      ||
+[T] |f        :-        !r        :r        ||
+[B] |f-1      :-        !f-1      :r-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :d        !r        :r        ||
+[A] |s-1      :s-1      !t-1      :t-1      ||
+[T] |m        :m        !f        :f        ||
+[B] |s-1      :s-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :-        !-        ||
+[A] |s-1      :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||
+
+;; @slots pattern="$++"

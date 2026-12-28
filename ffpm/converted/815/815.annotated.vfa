@@ -1,0 +1,171 @@
+[#] title="ILAY ORA TAO GETSEMANE"
+[#] author={"Asa Hull, 1850 - 1900","eo ho eo"}
+[#] composer={"E.P. Hammond, 1831 -1910","Nad. Rabary, 1864 - 1947","sy Rakoto"}
+[#] meter="C.M.D"
+[#] language="mg"
+
+[$] key={F} | time={3,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[$] touches={fermata:2}
+
+[S] :m                  |m            .,r   :r                  :f                  ||
+[A] :d                  |d            .,t-1 :t-1                :r                  ||
+[T] :s                  |s            .,s   :s                  :s                  ||
+[B] :d                  |s-1          .,s-1 :s-1                :s-1                ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] touches={fermata:1} | barline={double:1}
+
+[S] |f        .m        :m                  :s                  ||
+[A] |r        .d        :d                  :m                  ||
+[T] |s        .s        :s                  :d+1                ||
+[B] |d        .d        :d                  :d                  ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s                  :-        .m        :d        .m        ||
+[A] |m                  :-        .d        :d        .d        ||
+[T] |d+1                :-        .s        :s        .s        ||
+[B] |d                  :-        .d        :m        .d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |r                  :-                  :m                  ||
+[A] |t-1                :-                  :d                  ||
+[T] |s                  :-                  :s                  ||
+[B] |s-1                :-                  :d                  ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |f        .s        :l                  :-        .l        ||
+[A] |d        .d        :d                  :-        .d        ||
+[T] |f        .m        :f                  :-        .f        ||
+[B] |l-1      .s-1      :f-1                :-        .f-1      ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[$] touches={fermata:1} | barline={double:1}
+
+[S] |l        .s        :s                  :s                  ||
+[A] |d        .d        :d                  :d                  ||
+[T] |f        .m        :m                  :m                  ||
+[B] |d        .d        :d                  :d                  ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s                  :-        .s        :f        .r        ||
+[A] |t-1                :-        .t-1      :t-1      .t-1      ||
+[T] |r                  :-        .r        :r        .r        ||
+[B] |s-1                :-        .s-1      :s-1      .s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |d                  :-                  :m                  ||
+[A] |d                  :-                  :d                  ||
+[T] |m                  :-                  :s                  ||
+[B] |d                  :-                  :d                  ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] touches={fermata:1}
+
+[S] |m            .,r   :r                  :f                  ||
+[A] |d            .,t-1 :t-1                :r                  ||
+[T] |s            .,s   :s-1                :s                  ||
+[B] |s-1          .,s-1 :s-1                :s-1                ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:1}
+
+[S] |f        .m        :m                  :s                  ||
+[A] |r        .d        :d                  :m                  ||
+[T] |s        .s        :s                  :d+1                ||
+[B] |d        .d        :d                  :d                  ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s                  :-        .m        :d        .m        ||
+[A] |m                  :-        .d        :d        .d        ||
+[T] |s-1                :-        .s        :s        .s        ||
+[B] |d-1                :-        .d        :m        .d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |r                  :-                  :m                  ||
+[A] |t-1                :-                  :d                  ||
+[T] |s                  :-                  :s                  ||
+[B] |s-1                :-                  :d                  ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |f        .s        :l                  :-        .l        ||
+[A] |d        .d        :d                  :-        .d        ||
+[T] |f        .m        :f                  :-        .f        ||
+[B] |l-1      .s-1      :f-1                :-        .f-1      ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[$] touches={fermata:1} | barline={double:1}
+
+[S] |l        .s        :s                  :s                  ||
+[A] |d        .d        :d                  :d                  ||
+[T] |f        .m        :m                  :m                  ||
+[B] |d        .d        :d                  :d                  ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s                  :-        .s        :f        .r        ||
+[A] |t-1                :-        .t-1      :t-1      .t-1      ||
+[T] |r                  :-        .r        :r        .f        ||
+[B] |s-1                :-        .s-1      :s-1      .s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] touches={fermata:0}
+
+[S] |d                  :-                  ||
+[A] |s-1                :-                  ||
+[T] |m                  :-                  ||
+[B] |d                  :-                  ||
+
+;; @slots pattern="$+"

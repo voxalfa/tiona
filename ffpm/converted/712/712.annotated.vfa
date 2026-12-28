@@ -1,0 +1,158 @@
+[#] title="RAHA TSY JEHOVAH"
+[#] author="Kotoson Vohanson, 1926 - 1985"
+[#] composer="P.M. Ratovondrahety Rafihavanana Z., 1962 -"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |s-1      :-   .s-1 !s-1      :d        ||
+[A] |m-1      :-   .m-1 !m-1      :s-1      ||
+[T] |d        :-   .d   !d        :m        ||
+[B] |d-1      :-   .d-1 !d-1      :d-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d        :-        !t-1      :-        ||
+[A] |f-1      :-        !f-1      :-        ||
+[T] |r        :-        !r        :-        ||
+[B] |s-1      :-        !s-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |s-1      :-   .s-1 !s-1      :l-1      ||
+[A] |f-1      :-   .f-1 !f-1      :f-1      ||
+[T] |r        :-   .r   !t-1      :t-1      ||
+[B] |t-1      :-   .t-1 !s-1      :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |l-1      :-        !s-1      :-        ||
+[A] |f-1      :-        !m-1      :-        ||
+[T] |d        :-        !d        :-        ||
+[B] |d-1      :-        !d-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |s-1      :-   .d   !m        :m        ||
+[A] |m-1      :-   .s-1 !d        :m        ||
+[T] |d        :-   .m   !s        :m        ||
+[B] |d-1      :-   .d-1 !d        :m-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |m        :-        !r        :-        ||
+[A] |d        :-        !s-1      :-        ||
+[T] |d        :-        !f        :-        ||
+[B] |s-1      :-        !t-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d        :-   .r   !m        :s        ||
+[A] |s-1      :-   .s-1 !s-1      :s-1      ||
+[T] |m        :-   .r   !d        :d        ||
+[B] |d        :-   .t-1 !d-1      :m-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |r        :-        !-        :-        ||
+[A] |s-1      :l-1      !s-1      :f-1      ||
+[T] |d        :d        !t-1      :l-1      ||
+[B] |s-1      :-        !-        :-        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s-1      :-   .s-1 !s-1      :d        ||
+[A] |m-1      :-   .m-1 !m-1      :s-1      ||
+[T] |s-1      :-   .s-1 !d        :m        ||
+[B] |d-1      :-   .d-1 !d-1      :d-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d        :-        !t-1      :-        ||
+[A] |f-1      :-        !f-1      :-        ||
+[T] |r        :-        !r        :-        ||
+[B] |s-1      :-        !s-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |s-1      :-   .t-1 !r        :r        ||
+[A] |f-1      :-   .f-1 !f-1      :f-1      ||
+[T] |t-1      :-   .t-1 !l-1      :t-1      ||
+[B] |s-1      :-   .s-1 !s-1      :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |r        :-        !d        :-        ||
+[A] |f-1      :-        !m-1      :-        ||
+[T] |s-1      :-        !d        :-        ||
+[B] |d-1      :-        !d-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d        :-   .m   !s        :s        ||
+[A] |s-1      :-   .s-1 !s-1      :s-1      ||
+[T] |m        :-   .m   !d        :d        ||
+[B] |d        :-   .d   !m-1      :m-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :-        !f        :-        ||
+[A] |l-1      :-        !l-1      :-        ||
+[T] |d        :-        !d        :-        ||
+[B] |f-1      :-        !f-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |m        :-   .r   !d        :t-1      ||
+[A] |s-1      :-   .s-1 !s-1      :s-1      ||
+[T] |d        :-   .r   !m        :f        ||
+[B] |s-1      :-   .s-1 !s-1      :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |s-1      :-        !-        :-        ||
+[T] |m        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"

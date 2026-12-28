@@ -1,0 +1,237 @@
+[#] title="HE, DERA, LAZA, HERY"
+[#] author="Rainizafimanga, 1842 - 1912"
+[#] composer="A. Rossini, 1792 - 1868"
+[#] meter="7.6.7.6.D"
+[#] language="mg"
+
+[$] key={D} | time={6,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] :m   |m   :-   :m   !`m  :r`  :m   ||
+[A] :d   |d   :-   :d   !`d  :r`  :d   ||
+[T] :s   |s   :-   :s   !s   :-   :d   ||
+[B] :d   |d   :-   :d   !`d  :t-1`:d   ||
+
+;; @slots pattern="$$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |s   :-   :-   !f   :-   :m   ||
+[A] |t-1 :-   :-   !t-1 :-   :d   ||
+[T] |r   :-   :-   !s   :-   :s   ||
+[B] |s-1 :-   :-   !s-1 :-   :d   ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] |m   :-   :m   !`m  :f`  :m   ||
+[A] |d   :-   :d   !`d  :t-1`:d   ||
+[T] |s   :-   :s   !s   :-   :s   ||
+[B] |d   :-   :d   !`d  :r`  :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |r   :-   :-   !-   :-   :m   ||
+[A] |t-1 :-   :-   !-   :-   :d   ||
+[T] |s   :-   :-   !-   :-   :s   ||
+[B] |s-1 :-   :-   !-   :-   :d   ||
+
+;; @slots pattern="$++++$"
+
+--
+
+[S] |m   :-   :m   !`m  :r`  :m   ||
+[A] |d   :-   :d   !`d  :r`  :d   ||
+[T] |s   :-   :s   !s   :-   :s   ||
+[B] |d   :-   :d   !`d  :t-1`:d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |s   :-   :-   !f   :-   :m   ||
+[A] |di  :-   :-   !r   :-   :d   ||
+[T] |l   :-   :-   !l   :-   :s   ||
+[B] |l-1 :-   :-   !r   :-   :m   ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] |m   :-   :m   !`r  :m`  :r   ||
+[A] |d   :-   :d   !t-1 :-   :t-1 ||
+[T] |s   :-   :s   !`f  :s`  :f   ||
+[B] |m   :-   :d   !s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |d   :-   :-   !-   :-   :s   ||
+[A] |d   :-   :-   !-   :-   :t-1 ||
+[T] |m   :-   :-   !-   :-   :s   ||
+[B] |d   :-   :-   !-   :-   :s-1 ||
+
+;; @slots pattern="$++++$"
+
+--
+
+[S] |s   :-   :s   !`s  :l`  :t   ||
+[A] |r   :-   :t-1 !r   :-   :r   ||
+[T] |s   :-   :s   !`t  :fi` :s   ||
+[B] |t-1 :-   :s-1 !r   :-   :t-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |d+1 :-   :-   !r+1 :-   :d+1 ||
+[A] |m   :-   :-   !r   :-   :r   ||
+[T] |s   :-   :-   !fi  :-   :fi  ||
+[B] |l-1 :-   :-   !l-1 :-   :r   ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] |d+1 :-   :t   !`l  :t`  :l   ||
+[A] |d   :-   :r   !r   :-   :d   ||
+[T] |s   :-   :s   !`fi :s`  :fi  ||
+[B] |m   :-   :t-1 !r   :-   :r   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] touches={fermata:4}
+
+[S] |s   :-   :-   !-   :-   :s   ||
+[A] |t-1 :-   :-   !-   :-   :r   ||
+[T] |s   :-   :-   !-   :-   :t   ||
+[B] |s-1 :-   :-   !-   :-   :s   ||
+
+;; @slots pattern="$++++$"
+
+--
+
+[S] |s   :-   :s   !`s  :l`  :t   ||
+[A] |r   :-   :r   !r   :-   :r   ||
+[T] |t   :-   :t   !`t  :l`  :s   ||
+[B] |s   :-   :s   !`s  :fi` :f   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |d+1 :-   :-   !r+1 :-   :d+1 ||
+[A] |m   :-   :-   !f   :-   :m   ||
+[T] |s   :-   :-   !si  :-   :l   ||
+[B] |m   :-   :-   !t-1 :-   :d   ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] |d+1 :-   :t   !`l  :t`  :l   ||
+[A] |r   :-   :r   !`m  :r`  :d   ||
+[T] |fi  :-   :s   !s   :-   :fi  ||
+[B] |l-1 :-   :t-1 !`d  :r`  :r   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |`s  :-   :-   !f`  :-   :m   ||
+[A] |`t-1:-   :-   !r`  :-   :d   ||
+[T] |s   :-   :-   !-   :-   :s   ||
+[B] |s-1 :-   :-   !-   :-   :d   ||
+
+;; @slots pattern="$++++$"
+
+--
+
+[S] |m   :-   :m   !`m  :r`  :m   ||
+[A] |d   :-   :d   !`d  :r`  :d   ||
+[T] |s   :-   :s   !s   :-   :d   ||
+[B] |d   :-   :d   !`d  :t-1`:d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |s   :-   :-   !f   :-   :m   ||
+[A] |t-1 :-   :-   !t-1 :-   :d   ||
+[T] |r   :-   :-   !s   :-   :s   ||
+[B] |s-1 :-   :-   !s-1 :-   :d   ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] |m   :-   :m   !`m  :f`  :m   ||
+[A] |d   :-   :d   !`d  :t-1`:d   ||
+[T] |s   :-   :s   !s   :-   :s   ||
+[B] |d   :-   :d   !`d  :r`  :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |r   :-   :-   !-   :-   :m   ||
+[A] |t-1 :-   :-   !-   :-   :d   ||
+[T] |s   :-   :-   !-   :-   :s   ||
+[B] |s-1 :-   :-   !-   :-   :d   ||
+
+;; @slots pattern="$++++$"
+
+--
+
+[S] |m   :-   :m   !`m  :r`  :m   ||
+[A] |d   :-   :d   !`d  :r`  :d   ||
+[T] |s   :-   :s   !s   :-   :s   ||
+[B] |d   :-   :d   !`d  :t-1`:d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |s   :-   :-   !f   :-   :m   ||
+[A] |di  :-   :-   !r   :-   :d   ||
+[T] |l   :-   :-   !l   :-   :s   ||
+[B] |l-1 :-   :-   !r   :-   :m   ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] |m   :-   :m   !`r  :m`  :r   ||
+[A] |d   :-   :d   !t-1 :-   :t-1 ||
+[T] |s   :-   :s   !`f  :s`  :f   ||
+[B] |m   :-   :d   !s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |d   :-   :-   !-   :-   ||
+[A] |d   :-   :-   !-   :-   ||
+[T] |m   :-   :-   !-   :-   ||
+[B] |d   :-   :-   !-   :-   ||
+
+;; @slots pattern="$++++"

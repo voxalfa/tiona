@@ -1,0 +1,157 @@
+[#] title="JESO, NY HAMARINANAO"
+[#] author={"N.L. von Zinzendorf, 1700 - 1760","Nad. R.G. Hartley, 1836 - 1870"}
+[#] composer="G.F. Haendel, 1685 - 1759"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={F} | time={2,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :d        |m        :-   .f   ||
+[A] :d        |d        :-   .t-1 ||
+[T] :m        |s        :-   .s   ||
+[B] :d        |d        :-   .r   ||
+
+;; @slots pattern="$$+$"
+
+--
+
+[S] |s        :m        ||
+[A] |d        :d        ||
+[T] |s        :s        ||
+[B] |m        :d        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |l        :t        ||
+[A] |d        :r        ||
+[T] |f        :f        ||
+[B] |f        :r        ||
+
+;; @slots pattern="$$"
+
+--
+
+[$] barline={double:0}
+
+[S] |d+1      :d+1      ||
+[A] |m        :m        ||
+[T] |s        :s        ||
+[B] |d        :d        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |s        :l        ||
+[A] |d        :d        ||
+[T] |s        :f        ||
+[B] |m        :f        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |s        :m        ||
+[A] |d        :t-1      ||
+[T] |s        :s        ||
+[B] |m        :s-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |d        :r        ||
+[A] |l-1      :s-1      ||
+[T] |s   .f   :f        ||
+[B] |l-1      :t-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |m        ||
+[A] |s-1      ||
+[T] |m        ||
+[B] |d        ||
+
+;; @slots pattern="$"
+
+--
+
+[S] :s        |l   .d+1 :t   .l   ||
+[A] :d        |d        :d        ||
+[T] :m        |f   .l   :s   .f   ||
+[B] :d        |d        :d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s        :m        ||
+[A] |d        :s-1      ||
+[T] |m        :d        ||
+[B] |d        :d        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |f   .l   :s   .f   ||
+[A] |l-1 .d   :t-1 .r   ||
+[T] |f        :s        ||
+[B] |d        :d        ||
+
+;; @slots pattern="$$"
+
+--
+
+[$] barline={double:0}
+
+[S] |m        :d+1      ||
+[A] |d        :m        ||
+[T] |s        :s        ||
+[B] |d        :d        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |t        :-   .l   ||
+[A] |r        :-   .t-1 ||
+[T] |s        :-   .s   ||
+[B] |s        :-   .f   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s        :d   .r   ||
+[A] |d        :d        ||
+[T] |s        :m        ||
+[B] |m        :l-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |m        :r        ||
+[A] |d        :t-1      ||
+[T] |s        :s   .f   ||
+[B] |s-1      :s-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[$] touches={fermata:0}
+
+[S] |d        ||
+[A] |d        ||
+[T] |m        ||
+[B] |d        ||
+
+;; @slots pattern="$"

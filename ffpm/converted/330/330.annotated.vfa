@@ -1,0 +1,184 @@
+[#] title="SAMBATRA NY MANKATO"
+[#] author={"Paul Gerhardt, 1607 - 1676","Nad. L. Dahle, 1843 - 1925"}
+[#] composer="P. Nilsen-Lund, 1842 - 1914"
+[#] meter="7.8.7.8.8.8"
+[#] language="mg"
+
+[$] key={Eb} | time={2,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m        :-   .r   ||
+[A] |d        :-   .t-1 ||
+[T] |s        :-   .f   ||
+[B] |d        :-   .r   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d        :m        ||
+[A] |d        :d        ||
+[T] |m        :s        ||
+[B] |m        :d        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |r        :-   .d   ||
+[A] |t-1      :-   .d   ||
+[T] |s        :-   .m   ||
+[B] |s-1      :-   .s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |r        :-   .    ||
+[A] |t-1      :-   .    ||
+[T] |s        :-   .    ||
+[B] |s-1      :-   .    ||
+
+;; @slots pattern="$+~"
+
+--
+
+[S] |f        :-   .s   ||
+[A] |d        :-   .d   ||
+[T] |l        :-   .s   ||
+[B] |f-1      :-   .m-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r        :m        ||
+[A] |t-1      :d        ||
+[T] |s        :s        ||
+[B] |s-1      :d        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |s        :-   .fi  ||
+[A] |t-1      :-   .d   ||
+[T] |s        :-   .l   ||
+[B] |r        :-   .r   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |l        :-        ||
+[A] |d        :-        ||
+[T] |fi       :-        ||
+[B] |r        :-        ||
+
+;; @slots pattern="$+"
+
+--
+
+[$] jump={DC:1}
+
+[S] |s        :-        ||
+[A] |t-1      :-        ||
+[T] |s        :-        ||
+[B] |s-1      :-        ||
+
+;; @slots pattern="$+"
+
+--
+
+[S] |s        :-   .f   ||
+[A] |d        :-   .d   ||
+[T] |m        :-   .l   ||
+[B] |d        :-   .d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m        :d        ||
+[A] |d        :d        ||
+[T] |s        :m        ||
+[B] |d        :d        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |m        :-   .f   ||
+[A] |d        :-   .d   ||
+[T] |s        :-   .l   ||
+[B] |d        :-   .f-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m        :-        ||
+[A] |d        :-        ||
+[T] |s        :-        ||
+[B] |s-1      :-        ||
+
+;; @slots pattern="$+"
+
+--
+
+[$] barline={double}
+
+[S] |r        :-        ||
+[A] |t-1      :-        ||
+[T] |s        :-        ||
+[B] |s-1      :-        ||
+
+;; @slots pattern="$+"
+
+--
+
+[S] |l        :-   .t   ||
+[A] |d        :-   .r   ||
+[T] |l        :-   .s   ||
+[B] |f-1      :-   .f   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d+1      :m        ||
+[A] |d        :d        ||
+[T] |s        :s        ||
+[B] |m        :d        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |s        :-   .f   ||
+[A] |d        :-   .t-1 ||
+[T] |m        :-   .r   ||
+[B] |s-1      :-   .s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r        :-        ||
+[A] |t-1      :-        ||
+[T] |f        :-        ||
+[B] |s-1      :-        ||
+
+;; @slots pattern="$+"
+
+--
+
+[S] |d        :-        ||
+[A] |s-1      :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+;; @slots pattern="$+"

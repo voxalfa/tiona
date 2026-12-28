@@ -1,0 +1,138 @@
+[#] title="JESOSY KRISTY TOMPO O!"
+[#] author={"H. Hubert, 1507 - 1577","Nad. L. Stueland, 1843 - 1930"}
+[#] composer="(Bokin-kira \"Babst\", 1545)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={A} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :d        |s-1      :l-1      !d        :m        ||
+[A] :m-1      |m-1      :d-1      !m-1      :s-1      ||
+[T] :l-1      |d        :d        !s-1      :d        ||
+[B] :l        |m-1      :f-1      !m-1      :d-1      ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] touches={fermata:2} | barline={double:2}
+
+[S] |r        :r        !d        :m        ||
+[A] |l-1      :s-1      !m-1      :s-1      ||
+[T] |d        :t-1      !d        :d        ||
+[B] |f-1      :s-1      !d-1      :d-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r        :d        !t-1      :d        ||
+[A] |s-1      :m-1      !f-1      :l-1      ||
+[T] |t-1      :d        !r        :m        ||
+[B] |s-1      :l-1      !r-1      :d-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2} | jump={DC:1}
+
+[S] |t-1      :-        !l-1      :m        ||
+[A] |`l-1     :si-1`    !l-1      :l-1      ||
+[T] |`f       :m`       !d        :di       ||
+[B] |`r-1     :m-1`     !l-1      :l-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |f        :r        !m        :d        ||
+[A] |f-1      :s-1      !s-1      :l-1      ||
+[T] |r        :t-1      !d        :l-1      ||
+[B] |r-1      :s-1      !d-1      :f-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2} | barline={double:2}
+
+[S] |r        :m        !l-1      :m        ||
+[A] |f-1      :m-1      !f   .    :`l-1.s-1`||
+[T] |l-1      :l-1      !l-1      :l-1      ||
+[B] |r-1      :di-1     !r-1      :di-1     ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |f        :r        !m        :d        ||
+[A] |f-1      :s-1      !m-1      :m-1      ||
+[T] |r        :t-1      !t-1      :d        ||
+[B] |r-1      :s-1      !s-1      :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2}
+
+[S] |r        :m        !l-1      :d        ||
+[A] |f-1      :m-1      !m-1      :m-1      ||
+[T] |t-1      :t-1      !d        :l-1      ||
+[B] |l-1      :si-1     !l-1      :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |t-1      :l-1      !s-1      :l-1      ||
+[A] |m-1      :d-1      !m-1      :m-1      ||
+[T] |s-1      :l-1      !d        :l-1      ||
+[B] |m-1      :f-1      !d-1      :d-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2} | barline={double:2}
+
+[S] |f-1      :f-1      !m-1      :l-1      ||
+[A] |m-1      :r-1      !t-1      :l-1      ||
+[T] |l-1      :l-1      !s-1      :l-1      ||
+[B] |r-1      :r-1      !m-1      :f-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2} | barline={double:2}
+
+[S] |s-1      :t-1      !d        :s-1      ||
+[A] |m-1      :f-1      !m-1      :m-1      ||
+[T] |d        :r        !s-1      :d        ||
+[B] |m-1      :r-1      !d-1      :d-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l-1      :t-1      !d        :r        ||
+[A] |f-1      :f-1      !s-1      :f-1      ||
+[T] |d        :r        !d        :l-1      ||
+[B] |f-1      :r-1      !m-1      :r-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2}
+
+[S] |d        :t-1      !l-1      ||
+[A] |m-1      :m-1      !d-1      ||
+[T] |l-1      :si-1     !m-1      ||
+[B] |m-1      :m-1      !l        ||
+
+;; @slots pattern="$$$"

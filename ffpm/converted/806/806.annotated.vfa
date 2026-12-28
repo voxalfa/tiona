@@ -1,0 +1,151 @@
+[#] title="AVIA, RY ZAZA, AVIA IZAO"
+[#] author="Valborg Anderssen, 1851 - 1935"
+[#] composer="J. Blomquist, 1840 - 1930"
+[#] meter="11.11.11.11"
+[#] language="mg"
+
+[$] key={E} | time={2,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :    .s   |s        :l   .s   ||
+[A] :    .d   |d        :d   .d   ||
+[T] :    .m   |m        :f   .m   ||
+[B] :    .d   |d        :d   .d   ||
+
+;; @slots pattern="~$$$$"
+
+--
+
+[S] |m        :r   .d   ||
+[A] |d        :d   .d   ||
+[T] |s        :f   .m   ||
+[B] |d        :d   .d   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |r        :m   .r   ||
+[A] |t-1      :t-1 .t-1 ||
+[T] |f        :s   .f   ||
+[B] |s-1      :s-1 .s-1 ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |d        :-   .m   ||
+[A] |d        :-   .d   ||
+[T] |m        :-   .s   ||
+[B] |d        :-   .d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r        :s   .f   ||
+[A] |t-1      :r   .r   ||
+[T] |s        :s   .s   ||
+[B] |s-1      :t-1 .t-1 ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |m        :l   .s   ||
+[A] |d        :m   .m   ||
+[T] |s        :d+1 .d+1 ||
+[B] |d        :d   .l-1 ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |fi       :m   .fi  ||
+[A] |d        :d   .d   ||
+[T] |l        :s   .l   ||
+[B] |r        :r   .r   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s        :-   .s   ||
+[A] |t-1      :-   .s   ||
+[T] |s        :-   .s   ||
+[B] |s-1      :-   .s   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d+1      :t   .l   ||
+[A] |m        :f   .f   ||
+[T] |s        :s   .t   ||
+[B] |d        :r   .r   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s        :f   .m   ||
+[A] |m        :r   .d   ||
+[T] |d+1      :s   .s   ||
+[B] |m        :t-1 .d   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |l        :l   .s   ||
+[A] |d        :d   .t-1 ||
+[T] |f        :f   .s   ||
+[B] |f        :f   .f   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |d+1      :-   .m   ||
+[A] |d        :-   .d   ||
+[T] |s        :-   .s   ||
+[B] |m        :-   .d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r        :m   .f   ||
+[A] |r        :di  .r   ||
+[T] |l        :l   .l   ||
+[B] |f        :m   .r   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s        :d   .r   ||
+[A] |r        :d   .d   ||
+[T] |s        :m   .f   ||
+[B] |t-1      :d   .d   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |m        :m   .r   ||
+[A] |d        :t-1 .t-1 ||
+[T] |s        :s   .f   ||
+[B] |s-1      :s-1 .s-1 ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |d        :-        ||
+[A] |d        :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+;; @slots pattern="$+"

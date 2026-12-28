@@ -1,0 +1,108 @@
+[#] title="NY FOKO, RY JEHOVAH O!"
+[#] author="J. Andrianaivoravelona, 1835 - 1897"
+[#] composer="W. Wheale - 1745"
+[#] meter="C.M"
+[#] language="mg"
+[#] verses={4}
+
+[$] key={F} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s        |m        :d        !l        :s        ||
+[A] :d        |d        :d        !d        :d        ||
+[T] :m        |s        :s        !f        :s        ||
+[B] :d        |d        :m        !f        :m        ||
+
+[1] Ny        fo_       ko,       ry        Je_       @@
+[2] Ny        fo_       ko,       ry        Je_       @@
+[3] Ny        fo_       ko,       ry        Fa_       @@
+[4] Ray,      Za_       na_       ka,       Fa_       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |f        :m        !r        :s        ||
+[A] |t-1      :d        !t-1      :r        ||
+[T] |s        :s        !s        :r        ||
+[B] |r        :d        !s-1      :t-1      ||
+
+[1] ho_       vah       ô!\       Fi_       @@
+[2] so_       sy        ô!\       Sa_       @@
+[3] na_       hy        ô!\       Mba       @@
+[4] na_       hy        ô!\       Mpa_      @@
+
+--
+
+[S] |d+1      :t        !l        :l        ||
+[A] |d        :r        !m        :`r  .d`  ||
+[T] |`m  .fi` :s        !s        :fi       ||
+[B] |l-1      :t-1      !d        :r        ||
+
+[1] dio       ho        la_       pa_       @@
+[2] sao       ho        vo_       a_        @@
+[3] ha_       ma_       si_       no_       @@
+[4] mo_       njy       ma_       ha_       @@
+
+--
+
+[S] |s        :-        !-        :m        ||
+[A] |t-1      :-        !-        :d        ||
+[T] |s        :-        !-        :s        ||
+[B] |s-1      :-        !-        :d        ||
+
+[1] nao&scl@3\                    E_        @@
+[2] dio&scl@3\                    I_        @@
+[3] nao&scl@3\                    A_        @@
+[4] soa,@3\                       Mpa_      @@
+
+--
+
+[S] |f        :s        !l        :s        ||
+[A] |d        :d        !d        :d        ||
+[T] |f        :m        !f        :s        ||
+[B] |l-1      :s-1      !f-1      :m        ||
+
+[1] ke_       o         ho        fo_       @@
+[2] (zay e)_  ri_       tre_      ri-_      @@
+[3] via,      Fa_       na_       hy        @@
+[4] na_       fa_       ka        a_        @@
+
+--
+
+[$] barline={double:2}
+
+[S] |f        :m        !r        :s        ||
+[A] |t-1      :d        !t-1      :t-1      ||
+[T] |s        :s        !s        :s        ||
+[B] |r        :d        !s-1      :s-1      ||
+
+[1] ne_       na_       nao,\     Ka        @@
+[2] dra_      tsy       ao\       Le_       @@
+[3] Ma_       si_       (na ô!)\  O_        @@
+[4] hy        Hia_      nao,\     I_        @@
+
+--
+
+[S] |d+1      :m        !f        :r        ||
+[A] |d        :d        !d        :t-1      ||
+[T] |s        :l        !l        :`s  .f`  ||
+[B] |m-1      :l-1      !f-1      :s-1      ||
+
+[1] ao        no        a_        nja_      @@
+[2] vo_       ni_       (nao a)_  ni_       @@
+[3] vay       ho        fo        vao_      @@
+[4] sao_      ra_       ko        to_       @@
+
+--
+
+[S] |d        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||
+
+[1] kao.@3
+[2] o.@3
+[3] vao.@3
+[4] koa.@3

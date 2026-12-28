@@ -1,0 +1,157 @@
+[#] title="MISAOTRA ANAO IZAHAY, RY RAY"
+[#] author="H. Randzavola, 1873 - 1953"
+[#] composer="L. Mason, 1792 - 1872"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={Bb} | time={2,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |s-1                :s-1      .d        ||
+[A] |m-1                :m-1      .s-1      ||
+[T] |d                  :d        .m        ||
+[B] |d-1                :d-1      .d-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |t-1                :d                  ||
+[A] |f-1                :m-1                ||
+[T] |r                  :d                  ||
+[B] |s-1                :l-1                ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |s-1                :l-1                ||
+[A] |s-1                :f-1                ||
+[T] |d                  :d                  ||
+[B] |m-1                :f-1                ||
+
+;; @slots pattern="$$"
+
+--
+
+[$] barline={double:0}
+
+[S] |s-1                :-        .s-1      ||
+[A] |m-1                :-        .m-1      ||
+[T] |d                  :-        .d        ||
+[B] |d-1                :-        .d-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s-1                :s-1                ||
+[A] |r-1                :r-1                ||
+[T] |t-1                :t-1                ||
+[B] |s-1                :`s-1     .f-1`     ||
+
+;; @slots pattern="$+"
+
+--
+
+[S] |`s-1     .d`       :-        .r        ||
+[A] |s-1                :-        .s-1      ||
+[T] |d                  :-        .t-1      ||
+[B] |m-1                :-        .s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m                  :`r       .d`       ||
+[A] |s-1                :`s-1     .fi-1`    ||
+[T] |d                  :r                  ||
+[B] |d                  :`t-1     .l-1`     ||
+
+;; @slots pattern="$+"
+
+--
+
+[$] barline={double}
+
+[S] |r                  :-                  ||
+[A] |s-1                :-                  ||
+[T] |t-1                :-                  ||
+[B] |`s-1     .f-1      :m-1      .r`  ,    ||
+
+;; @slots pattern="+$"
+
+--
+
+[S] |s-1                :s-1      .d        ||
+[A] |m-1                :m-1      .s-1      ||
+[T] |d                  :d        .m        ||
+[B] |d-1                :d-1      .d-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |t-1                :d                  ||
+[A] |f-1                :m-1                ||
+[T] |r                  :d                  ||
+[B] |s-1                :l-1                ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |s-1                :l-1                ||
+[A] |s-1                :f-1                ||
+[T] |d                  :d                  ||
+[B] |m-1                :f-1                ||
+
+;; @slots pattern="$$"
+
+--
+
+[$] barline={double:0}
+
+[S] |s-1                :-        .s-1      ||
+[A] |m-1                :-        .m-1      ||
+[T] |d                  :-        .d        ||
+[B] |d-1                :-        .d-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s-1                :s-1                ||
+[A] |r-1                :r-1                ||
+[T] |t-1                :t-1                ||
+[B] |s-1                :`s-1     .f-1`     ||
+
+;; @slots pattern="$+"
+
+--
+
+[S] |`s-1     .d`       :-        .r        ||
+[A] |s-1                :-        .l-1      ||
+[T] |d                  :-        .d        ||
+[B] |m-1                :-        .f-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m                  :r                  ||
+[A] |s-1                :f-1                ||
+[T] |d                  :t-1                ||
+[B] |s-1                :s-1                ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |d                  :-                  ||
+[A] |m-1                :-                  ||
+[T] |d                  :-                  ||
+[B] |d-1                :-                  ||
+
+;; @slots pattern="$+"

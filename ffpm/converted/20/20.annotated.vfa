@@ -1,0 +1,157 @@
+[#] title="TSAROANAY TOKOA IZAO"
+[#] author="D.O. Jones, 1880 -1951"
+[#] composer="R.H. Earnshaw"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={F} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m        :m        :m        ||
+[A] |d        :d        :d        ||
+[T] |s        :s        :s        ||
+[B] |d        :d        :d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |m        :-        :m        ||
+[A] |d        :-        :d        ||
+[T] |l        :-        :m        ||
+[B] |l-1      :-        :l-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s        :-        :f        ||
+[A] |r        :-        :t-1      ||
+[T] |`r       :s`       :s        ||
+[B] |t-1      :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |m        :-        :-        ||
+[A] |d        :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |d        :d        :t-1      ||
+[A] |d        :s-1      :s-1      ||
+[T] |l        :s        :f        ||
+[B] |f        :m        :r        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`d       :-   .r`  :m        ||
+[A] |s-1      :-        :d        ||
+[T] |`m       :-   .f`  :s        ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r        :-        :d        ||
+[A] |l-1      :-        :l-1      ||
+[T] |f        :-        :m        ||
+[B] |f-1      :-        :l-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |r        :-        :-        ||
+[A] |t-1      :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |s-1      :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |m        :m        :m        ||
+[A] |d        :d        :r        ||
+[T] |s        :s        :si       ||
+[B] |d        :d        :t-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |m        :-        :m        ||
+[A] |d        :-        :d        ||
+[T] |l        :-        :ta       ||
+[B] |`l-1     :d`       :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |l        :-        :s        ||
+[A] |d        :-        :di       ||
+[T] |l        :-        :l        ||
+[B] |f        :-        :m        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |f        :-        :-        ||
+[A] |r        :-        :-        ||
+[T] |l        :-        :-        ||
+[B] |r        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |r        :s        :f        ||
+[A] |t-1      :d        :r        ||
+[T] |s        :s        :s        ||
+[B] |s-1      :d        :t-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |m        :-        :d        ||
+[A] |d        :-        :l-1      ||
+[T] |s        :-        :`f  .m`  ||
+[B] |d        :-        :f-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d        :-        :t-1      ||
+[A] |s-1      :-        :s-1      ||
+[T] |`r       :-   .m`  :f        ||
+[B] |s-1      :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d        :-        :-        ||
+[A] |s-1      :-        :-        ||
+[T] |m        :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"

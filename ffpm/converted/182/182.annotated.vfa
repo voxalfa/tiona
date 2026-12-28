@@ -1,0 +1,87 @@
+[#] title="NY PENTEKOSTA TONGA IZAO"
+[#] author={"T h. Kingo, 1634 - 1703","Nad. C. Borchgrevink, 1841 - 1919"}
+[#] composer="Dr. Martin Luther, 1483 - 1546"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :d+1      |t        :l        !t        :s        ||
+[A] :m        |r        :r        !r        :m        ||
+[T] :s        |s        :l        !s        :t        ||
+[B] :d        |s        :fi       !s        :s        ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] touches={fermata:2} | barline={double:2.5}
+
+[S] |l        :t        !d+1 .    :d+1      ||
+[A] |f        :f        !m   .    :f        ||
+[T] |d+1      :r+1      !d+1 .    :l        ||
+[B] |f        :r        !l   .    :f        ||
+
+;; @slots pattern="$$$~$"
+
+--
+
+[S] |d+1      :-   .s   !s        :m        ||
+[A] |m        :-   .r   !d        :d        ||
+[T] |s        :-   .t   !d+1      :s        ||
+[B] |d        :-   .f   !m        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] touches={fermata:2}
+
+[S] |s        :f        !m        :m        ||
+[A] |r        :r        !di       :di       ||
+[T] |t        :l        !l        :l        ||
+[B] |s-1      :r        !l-1      :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l        :l        !s        :t        ||
+[A] |r        :f        !s        :s        ||
+[T] |l        :f        !r+1      :r+1      ||
+[B] |f        :r        !t-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2} | barline={double:2.5}
+
+[S] |d+1      :l        !s   .    :d+1      ||
+[A] |s        :fi       !s   .    :s        ||
+[T] |d+1      :d+1      !t   .    :d+1      ||
+[B] |l-1      :r        !s   .    :m        ||
+
+;; @slots pattern="$$$~$"
+
+--
+
+[S] |t        :-   .l   !s        :l        ||
+[A] |f        :-   .f   !f        :m        ||
+[T] |r+1      :-   .r+1 !r+1      :d+1      ||
+[B] |r        :-   .d   !t-1      :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] touches={fermata:2}
+
+[S] |f        :r        !d        ||
+[A] |`r  .d`  :t-1      !d        ||
+[T] |l        :`s  .f`  !m        ||
+[B] |r        :s-1      !d        ||
+
+;; @slots pattern="$$$"

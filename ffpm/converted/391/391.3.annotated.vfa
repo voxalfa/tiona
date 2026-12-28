@@ -1,0 +1,151 @@
+[#] title="MPANOTA O, MBA MIHEVERA TSARA"
+[#] author="P. Nilsen-Lund, 1842 - 1914"
+[#] composer="Nandrindra: C. Goudimel"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |s   :-   !m   :f   ||
+[A] |d   :-   !d   :l-1 ||
+[T] |m   :-   !s   :f   ||
+[B] |d   :-   !d   :r   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s   :-   !s   :    ||
+[A] |d   :-   !t-1 :    ||
+[T] |m   :-   !r   :    ||
+[B] |d   :-   !s-1 :    ||
+
+;; @slots pattern="$+$~"
+
+--
+
+[S] |m   :f   !r   :r   ||
+[A] |l-1 :l-1 !s-1 :s-1 ||
+[T] |d   :d   !d   :t-1 ||
+[B] |l-1 :f-1 !s-1 :s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d   :-   !d   :-   ||
+[A] |m-1 :-   !m-1 :-   ||
+[T] |d   :-   !d   :-   ||
+[B] |d   :-   !d   :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d   :-   !m   :f   ||
+[A] |d   :-   !d   :l-1 ||
+[T] |m   :-   !s   :f   ||
+[B] |d   :-   !d   :r   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s   :-   !f   :    ||
+[A] |d   :-   !d   :    ||
+[T] |m   :-   !l   :    ||
+[B] |d   :-   !f-1 :    ||
+
+;; @slots pattern="$+$~"
+
+--
+
+[S] |m   :r   !m   :s   ||
+[A] |d   :t-1 !d   :t-1 ||
+[T] |s   :s   !s   :s   ||
+[B] |d   :s-1 !d   :m   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |`fi :-   !s`  :-   ||
+[A] |r   :-   !-   :-   ||
+[T] |`l  :-   !t`  :-   ||
+[B] |`f  :-   !s-1`:-   ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |s   :-   !f   :m   ||
+[A] |d   :-   !l-1 :d   ||
+[T] |m   :-   !f   :s   ||
+[B] |d   :-   !r   :d   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |r   :-   !s   :-   ||
+[A] |t-1 :-   !d   :-   ||
+[T] |s   :-   !s   :-   ||
+[B] |s-1 :-   !m-1 :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |f   :m   !f   :s   ||
+[A] |d   :d   !l-1 :d   ||
+[T] |l   :s   !f   :m   ||
+[B] |f-1 :d   !r   :d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l   :-   !s   :-   ||
+[A] |d   :-   !d   :-   ||
+[T] |f   :-   !m   :-   ||
+[B] |f-1 :-   !d   :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |r   :-   !m   :f   ||
+[A] |t-1 :-   !d   :d   ||
+[T] |s   :-   !s   :l   ||
+[B] |s-1 :-   !d   :l-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s   :-   !r   :-   ||
+[A] |r   :-   !t-1 :-   ||
+[T] |t   :-   !s   :-   ||
+[B] |s-1 :-   !s-1 :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |m   :f   !r   :r   ||
+[A] |d   :d   !d   :t-1 ||
+[T] |s   :l   !s   :s   ||
+[B] |d   :f-1 !s-1 :s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d   :-   !-   :-   ||
+[A] |d   :-   !-   :-   ||
+[T] |m   :-   !-   :-   ||
+[B] |d   :-   !-   :-   ||
+
+;; @slots pattern="$+++"

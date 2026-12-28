@@ -1,0 +1,130 @@
+[#] title="HE, MAHAGAGA ANAY"
+[#] author="D.O. Jones, 1880 - 1951"
+[#] composer="G. Lomas"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={3,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] |m   :r   :m   ||
+[A] |d   :d   :d   ||
+[T] |s   :f   :s   ||
+[B] |d   :d   :d   ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s   :-   :f   ||
+[A] |d   :-   :d   ||
+[T] |`ta :l`  :si  ||
+[B] |d   :-   :d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |m   :-   :r   ||
+[A] |d   :-   :s-1 ||
+[T] |s   :-   :s   ||
+[B] |d   :-   :t-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d   :-   :m   ||
+[A] |l-1 :-   :s-1 ||
+[T] |m   :-   :m   ||
+[B] |l-1 :-   :d-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`l-1:t-1`:d   ||
+[A] |fi-1:-   :fi-1||
+[T] |d   :-   :r   ||
+[B] |r-1 :-   :r-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |t-1 :-   :-   ||
+[A] |s-1 :-   :-   ||
+[T] |r   :-   :-   ||
+[B] |s-1 :-   :-   ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |s-1 :l-1 :t-1 ||
+[A] |s-1 :s-1 :s-1 ||
+[T] |t-1 :d   :r   ||
+[B] |s-1 :s-1 :f-1 ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |d   :-   :s   ||
+[A] |s-1 :-   :ta-1||
+[T] |d   :-   :di  ||
+[B] |m-1 :-   :m-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |f   :-   :m   ||
+[A] |l-1 :-   :s-1 ||
+[T] |r   :-   :m   ||
+[B] |r-1 :-   :di-1||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |r   :-   :l-1 ||
+[A] |f-1 :-   :l-1 ||
+[T] |l-1 :-   :r   ||
+[B] |r-1 :-   :f-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |t-1 :-   :-   ||
+[A] |f-1 :-   :-   ||
+[T] |r   :-   :-   ||
+[B] |s-1 :-   :-   ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |`d  :-   :r`  ||
+[A] |f-1 :-   :-   ||
+[T] |`d  :-   :t-1`||
+[B] |s-1 :-   :-   ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |d   :-   :-   ||
+[A] |m-1 :-   :-   ||
+[T] |d   :-   :-   ||
+[B] |d-1 :-   :-   ||
+
+;; @slots pattern="$++"

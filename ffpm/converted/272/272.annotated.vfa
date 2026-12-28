@@ -1,0 +1,155 @@
+[#] title="FALY IZAHAY NANDRE"
+[#] author="J.A. Houlder, 1844 - 1932"
+[#] composer="King T hibaut of Navarre"
+[#] meter="7.7.7.7"
+[#] language="mg"
+
+[$] key={E} | time={2,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] |m        :-   .f   ||
+[A] |d        :-   .r   ||
+[T] |s        :-   .f   ||
+[B] |d        :-   .d   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s        :d+1      ||
+[A] |m        :d        ||
+[T] |m        :l        ||
+[B] |d        :d        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |t        :l        ||
+[A] |d        :d        ||
+[T] |s        :f        ||
+[B] |d        :d        ||
+
+;; @slots pattern="$$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :-        ||
+[A] |d        :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+;; @slots pattern="$+"
+
+--
+
+[S] |d        :-   .r   ||
+[A] |s-1      :-   .t-1 ||
+[T] |m        :-   .f   ||
+[B] |m        :-   .r   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m        :s        ||
+[A] |d        :d        ||
+[T] |s        :s        ||
+[B] |d        :m        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |f        :m        ||
+[A] |t-1      :d        ||
+[T] |s        :s        ||
+[B] |r        :d        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |r        :-        ||
+[A] |t-1      :-        ||
+[T] |s        :-        ||
+[B] |s-1      :-        ||
+
+;; @slots pattern="$+"
+
+--
+
+[S] |m        :-   .f   ||
+[A] |d        :-   .t-1 ||
+[T] |s        :-   .f   ||
+[B] |d        :-   .r   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s        :d+1      ||
+[A] |d        :m        ||
+[T] |m        :s        ||
+[B] |m        :d        ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |t        :l        ||
+[A] |r        :`r  .d`  ||
+[T] |s        :fi       ||
+[B] |r        :r        ||
+
+;; @slots pattern="$$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :-        ||
+[A] |t-1      :-        ||
+[T] |s        :-        ||
+[B] |s-1      :-        ||
+
+;; @slots pattern="$+"
+
+--
+
+[S] |d        :-   .r   ||
+[A] |s-1      :-   .t-1 ||
+[T] |m        :-   .f   ||
+[B] |m        :-   .r   ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m        :f        ||
+[A] |d        :d        ||
+[T] |s        :l        ||
+[B] |d        :f-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |m        :r        ||
+[A] |d        :t-1      ||
+[T] |s        :f        ||
+[B] |s-1      :s-1      ||
+
+;; @slots pattern="$$"
+
+--
+
+[S] |d        :-        ||
+[A] |d        :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+;; @slots pattern="$+"

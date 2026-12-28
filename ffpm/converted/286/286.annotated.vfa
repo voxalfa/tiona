@@ -1,0 +1,159 @@
+[#] title="RY JESO MPITARIKA HENDRY"
+[#] author="Ramino, 1869 - 1943"
+[#] composer="I.D. Sankey, 1840 - 1908"
+[#] meter="9.9.9.9.D"
+[#] language="mg"
+
+[$] key={C} | time={6,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s        |s        :-   .l   :s        !m        :s        :d+1      ||
+[A] :m        |m        :-   .f   :m        !d        :m        :s        ||
+[T] :d+1      |d+1      :-   .d+1 :d+1      !s        :d+1      :d+1      ||
+[B] :d        |d        :-   .d   :d        !d        :d        :m        ||
+
+;; @slots pattern="$$+$$$$$"
+
+--
+
+[$] barline={double:4}
+
+[S] |d+1      :-        :-        !t        :-        :f        ||
+[A] |f        :-        :-        !f        :-        :r        ||
+[T] |r+1      :-        :-        !r+1      :-        :t        ||
+[B] |s        :-        :-        !s        :-        :s        ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] |f        :-   .s   :f        !r        :s        :f        ||
+[A] |r        :-   .m   :r        !t-1      :t-1      :r        ||
+[T] |t        :-   .t   :t        !s        :s        :s        ||
+[B] |s        :-   .s   :s        !s        :s-1      :s-1      ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |f        :-        :-        !m        :-        :s        ||
+[A] |r        :-        :-        !d        :-        :m        ||
+[T] |l        :-        :-        !s        :-        :d+1      ||
+[B] |d        :-        :-        !d        :-        :d        ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] |s        :-   .l   :s        !m        :s        :d+1      ||
+[A] |m        :-   .f   :m        !d        :m        :m        ||
+[T] |d+1      :-   .d+1 :d+1      !s        :d+1      :d+1      ||
+[B] |d        :-   .d   :d        !d        :d        :d        ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[$] barline={double:4}
+
+[S] |m+1      :-        :-        !d+1      :-        :l        ||
+[A] |s        :-        :-        !m        :-        :f        ||
+[T] |d+1      :-        :-        !d+1      :-        :d+1      ||
+[B] |d        :-        :-        !d        :-        :f        ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] |s        :-   .l   :s        !l        :t        :r+1      ||
+[A] |m        :-   .ri  :m        !f        :f        :f        ||
+[T] |d+1      :-   .d+1 :d+1      !t        :r+1      :t        ||
+[B] |s        :-   .l   :s        !s        :s-1      :s-1      ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |r+1      :-        :-        !d+1      :-        :s        ||
+[A] |f        :-        :-        !m        :-        :s        ||
+[T] |t        :-        :-        !d+1      :-        :s        ||
+[B] |s-1      :-        :-        !d        :-        :s        ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] |r+1      :-   .d+1 :t        !t        :-   .d+1 :r+1      ||
+[A] |f        :-   .f   :f        !f        :-   .m   :f        ||
+[T] |t        :-   .d+1 :r+1      !r+1      :-   .d+1 :t        ||
+[B] |s        :-   .s   :s        !s        :-   .s   :s        ||
+
+;; @slots pattern="$+$$$+$$"
+
+--
+
+[$] barline={double:4}
+
+[S] |d+1      :-        :-        !s        :-        :d+1      ||
+[A] |m        :-        :-        !m        :-        :s        ||
+[T] |d+1      :-        :-        !d+1      :-        :d+1      ||
+[B] |d        :-        :-        !d        :-        :m        ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] |d+1      :-   .d+1 :d+1      !d+1      :t        :d+1      ||
+[A] |m        :-   .m   :m        !fi       :fi       :fi       ||
+[T] |d+1      :-   .d+1 :d+1      !d+1      :r+1      :d+1      ||
+[B] |l        :-   .l   :l        !r        :r        :r        ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |m+1      :-        :-        !r+1      :-        :s        ||
+[A] |s        :-        :-        !s        :-        :s        ||
+[T] |t        :-        :-        !t        :-        :s        ||
+[B] |s        :-        :-        !s        :-        :s        ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] |m+1      :-   .r+1 :d+1      !m        :s        :d+1      ||
+[A] |s        :-   .f   :m        !d        :m        :s        ||
+[T] |d+1      :-   .s   :s        !s        :d+1      :d+1      ||
+[B] |d        :-   .d   :d        !d        :d        :m        ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[$] barline={double:4}
+
+[S] |t        :-        :-        !l        :-        :l        ||
+[A] |s        :-        :-        !f        :-        :f        ||
+[T] |d+1      :-        :-        !d+1      :-        :d+1      ||
+[B] |f        :-        :-        !f        :-        :f        ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] |s        :-   .l   :t        !d+1      :m+1      :r+1      ||
+[A] |m        :-   .m   :f        !s        :s        :f        ||
+[T] |d+1      :-   .d+1 :r+1      !m+1      :d+1      :t        ||
+[B] |s        :-   .s   :s        !s        :s-1      :s-1      ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |r+1      :-        :-        !d+1      :-        ||
+[A] |f        :-        :-        !m        :-        ||
+[T] |t        :-        :-        !d+1      :-        ||
+[B] |s-1      :-        :-        !d        :-        ||
+
+;; @slots pattern="$++$+"

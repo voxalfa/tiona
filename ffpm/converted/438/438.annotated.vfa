@@ -1,0 +1,199 @@
+[#] title="AVIA, JEHOVAH TOMPONAY"
+[#] author="Rajaonary, 1850 - 1903"
+[#] composer={"W.B. Bradbury, 1816 - 1868","Mively in-droa isam-bara"}
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={D} | time={6,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] :s        |m        :-        :s        !d+1      :-        :t        ||
+[A] :m        |m        :-        :m        !m        :-        :s        ||
+[T] :s        |s        :-        :s        !s        :-        :d+1      ||
+[B] :d        |d        :-        :d        !d        :-        :m        ||
+
+;; @slots pattern="$$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |t        :-        :l        !l        :-        :l        ||
+[A] |s        :-        :f        !f        :-        :f        ||
+[T] |d+1      :-        :d+1      !d+1      :-        :d+1      ||
+[B] |f        :-        :f        !f        :-        :f-1      ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |s        :-        :l        !s        :-        :s        ||
+[A] |r        :-        :r        !r        :-        :t-1      ||
+[T] |t        :-        :t        !t        :-        :s        ||
+[B] |s-1      :-        :s-1      !s-1      :-        :s-1      ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |m        :-        :-        !-        :-        :s        ||
+[A] |d        :-        :-        !-        :-        :m        ||
+[T] |s        :-        :-        !-        :-        :s        ||
+[B] |d        :-        :-        !-        :-        :d        ||
+
+;; @slots pattern="$++++$"
+
+--
+
+[S] |m        :-        :s        !d+1      :-        :t        ||
+[A] |d        :-        :m        !m        :-        :s        ||
+[T] |s        :-        :s        !s        :-        :d+1      ||
+[B] |d        :-        :d        !d        :-        :m        ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |t        :-        :l        !l        :-        :l        ||
+[A] |s        :-        :f        !f        :-        :d        ||
+[T] |d+1      :-        :d+1      !d+1      :-        :f        ||
+[B] |f        :-        :f        !f        :-        :f-1      ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |s        :-        :s        !l        :-        :s        ||
+[A] |d        :-        :d        !t-1      :-        :t-1      ||
+[T] |m        :-        :m        !f        :-        :f        ||
+[B] |s-1      :-        :s-1      !s-1      :-        :s-1      ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |d        :-        :-        !-        :-        :s        ||
+[A] |d        :-        :-        !-        :-        :m        ||
+[T] |m        :-        :-        !-        :-        :d+1      ||
+[B] |d        :-        :-        !-        :-        :d        ||
+
+;; @slots pattern="$++++$"
+
+--
+
+[$] mark={S:5}
+
+[S] |`l       :-        :-        !d+1      :t`       :l        ||
+[A] |`f       :-        :-        !l        :s`       :f        ||
+
+;; @slots pattern="$++++$"
+
+++
+
+[T] |d+1      :-        :d+1      !d+1      :-        :d+1      ||
+[B] |f        :-        :f        !f        :-        :f        ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |s        :-        :-        !-        :-        :m        ||
+[A] |m        :-        :-        !-        :-        :d        ||
+
+;; @slots pattern="$++++$"
+
+++
+
+[T] |d+1      :-        :d+1      !d+1      :-   .s   :         ||
+[B] |d        :-        :d        !d        :-   .l   :         ||
+
+;; @slots pattern="$+$$+$~"
+
+--
+
+[S] |r        :-        :m        !`f       :s`       :l        ||
+[A] |t-1      :-        :d        !`r       :m`       :f        ||
+
+;; @slots pattern="$+$$+$"
+
+++
+
+[T] |s        :-        :s        !t        :-        :t        ||
+[B] |f        :-        :f        !s        :-        :s-1      ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |s        :-        :-        !m        :-        :s        ||
+[A] |m        :-        :-        !d        :-        :m        ||
+
+;; @slots pattern="$++$+$"
+
+++
+
+[T] |d+1      :-        :-        !s        :-        :d+1      ||
+[B] |d        :-        :-        !d        :-        :d        ||
+
+;; @slots pattern="$++$+$"
+
+--
+
+[S] |`l       :-        :-        !d+1      :t`       :l        ||
+[A] |`f       :-        :-        !l        :s`       :f        ||
+
+;; @slots pattern="$++++$"
+
+++
+
+[T] |d+1      :-        :d+1      !d+1      :-        :d+1      ||
+[B] |f        :-        :f        !f        :-        :f        ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |s        :-        :-        !-        :-        :d+1      ||
+[A] |m        :-        :-        !-        :-        :m        ||
+
+;; @slots pattern="$++++$"
+
+++
+
+[T] |d+1      :-        :d+1      !d+1      :-   .d+1 :         ||
+[B] |d        :-        :d        !d        :-   .l   :         ||
+
+;; @slots pattern="$+$$+$~"
+
+--
+
+[S] |r+1      :-        :r+1      !`t       :l`       :t        ||
+[A] |f        :-        :f        !`r       :d`       :r        ||
+
+;; @slots pattern="$+$$+$"
+
+++
+
+[T] |l        :-        :l        !s        :-        :s        ||
+[B] |f        :-        :f        !s        :-        :s-1      ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] jump={DS}
+
+[S] |d+1      :-        :-        !-        :-        ||
+[A] |m        :-        :-        !-        :-        ||
+
+;; @slots pattern="$++++"
+
+++
+
+[T] |s        :-        :-        !-        :-        ||
+[B] |d        :-        :-        !-        :-        ||
+
+;; @slots pattern="$++++"

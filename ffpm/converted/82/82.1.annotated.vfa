@@ -1,0 +1,167 @@
+[#] title="HE, ZAZA MAHASAMBATRA"
+[#] author={"Hira alemàna (Siekla faha-14)","Nad. J. Johnson 1864 - 1916)","sy L. Dahle 1843 - 1925"}
+[#] composer="Namboarin'i M. Weisse, 1488 - 1534"
+[#] meter="8.7.8.7.8.8.7.8.8.7"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={96} | voices={S,A,T,B}
+
+---
+
+[S] :d   |d   :d   !r   :m   ||
+[A] :s-1 |l-1 :s-1 !l-1 :s-1 ||
+[T] :m   |d   :d   !l-1 :t-1 ||
+[B] :d   |f-1 :m-1 !f-1 :s-1 ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |f   :r   !d   :m   ||
+[A] |f-1 :s-1 !s-1 :d   ||
+[T] |d   :r   !m   :d   ||
+[B] |l-1 :t-1 !d   :l-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r   :r   !l-1 :t-1 ||
+[A] |l-1 :s-1 !m-1 :f-1 ||
+[T] |d   :t-1 !d   :r   ||
+[B] |f-1 :s-1 !s-1 :f-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2} | jump={DC:2}
+
+[S] |`d  :r`  !d   :d   ||
+[A] |`s-1:f-1`!m-1 :l-1 ||
+[T] |`d  :t-1`!d   :f   ||
+[B] |`m-1:s-1`!d-1 :f-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s   :s   !l   :s   ||
+[A] |t-1 :d   !d   :t-1 ||
+[T] |r   :s   !f   :r   ||
+[B] |f-1 :m-1 !f-1 :s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |m   :fi  !s   :s   ||
+[A] |d   :l-1 !s-1 :t-1 ||
+[T] |d   :d   !t-1 :f   ||
+[B] |l-1 :r-1 !s-1 :r   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s   :s   !l   :s   ||
+[A] |d   :r   !d   :r   ||
+[T] |m   :r   !f   :r   ||
+[B] |d   :t-1 !l-1 :t-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2}
+
+[S] |m   :r   !d   :d   ||
+[A] |s-1 :t-1 !d   :s-1 ||
+[T] |m   :f   !m   :d   ||
+[B] |d   :s-1 !l-1 :m-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l-1 :t-1 !d   :l-1 ||
+[A] |s-1 :f-1 !m-1 :m-1 ||
+[T] |d   :r   !d   :d   ||
+[B] |f-1 :r-1 !l-1 :d-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |`s-1:fi-1`!s-1 :s-1 ||
+[A] |r-1 :-   !r-1 :s-1 ||
+[T] |`t-1:l-1`!t-1 :t-1 ||
+[B] |r-1 :-   !s-1 :m-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d   :d   !r   :m   ||
+[A] |s-1 :f-1 !f-1 :s-1 ||
+[T] |d   :d   !t-1 :t-1 ||
+[B] |l-1 :l-1 !l-1 :s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2}
+
+[S] |f   :r   !d   :m   ||
+[A] |f-1 :f-1 !m-1 :s-1 ||
+[T] |l-1 :t-1 !d   :d   ||
+[B] |r-1 :s-1 !l-1 :m-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r   :r   !l-1 :t-1 ||
+[A] |l-1 :s-1 !fi-1:s-1 ||
+[T] |d   :t-1 !r   :r   ||
+[B] |fi-1:s-1 !d   :t-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |d   :l-1 !s-1 :s-1 ||
+[A] |s-1 :fi-1!s-1 :s-1 ||
+[T] |m   :d   !t-1 :t-1 ||
+[B] |l-1 :r-1 !s-1 :m-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l-1 :t-1 !d   :d   ||
+[A] |s-1 :f-1 !s-1 :m-1 ||
+[T] |m   :r   !d   :d   ||
+[B] |d-1 :r-1 !m-1 :l-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2}
+
+[S] |r   :-   !d   ||
+[A] |f-1 :-   !m-1 ||
+[T] |`d  :t-1`!d   ||
+[B] |s-1 :-   !d-1 ||
+
+;; @slots pattern="$+$"

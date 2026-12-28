@@ -1,0 +1,124 @@
+[#] title="JESO ZANAHARY"
+[#] author="Hira italiana (Siekla faha-17) nad. T oy, 1834 - 1879 (dikany malalaka)"
+[#] composer="F. Filtz, 1804 - 1860"
+[#] meter="6.5.6.5"
+[#] language="mg"
+[#] verses={6}
+
+[$] key={F} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m   :m   !r   :r   ||
+[A] |d   :d   !d   :t-1 ||
+[T] |s   :s   !s   :s   ||
+[B] |d   :d   !s-1 :s-1 ||
+
+[1] Je_  so,  Za_  na_  @@
+[2] Tsy  ni_  a_   ro   @@
+[3] Ne_  nti_ nao  ny   @@
+[4] Je_  so   To_  mpo_ @@
+[5] Ma_  me_  là   ny   @@
+[6] To_  mpo  ô,   Tsi_ @@
+
+--
+
+[$] barline={double}
+
+[S] |d   :-   !t-1 :-   ||
+[A] |`t-1:l-1`!si-1:-   ||
+[T] |m   :-   !m   :-   ||
+[B] |l-1 :-   !m-1 :-   ||
+
+[1] ha@2_     ry!@2\    @@
+[2] lo@2_     za@2\     @@
+[3] ra@2_     tsy,@2\   @@
+[4] nay@2     ô!@2\     @@
+[5] o@2_      ta,@2\    @@
+[6] to@2_     ha@2\     @@
+
+--
+
+[S] |d   :d   !r   :r   ||
+[A] |l-1 :l-1 !t-1 :t-1 ||
+[T] |m   :m   !s   :s   ||
+[B] |l-1 :l-1 !s-1 :s-1 ||
+
+[1] Ma_  si_  na   sy   @@
+[2] Ta_  min-_te_  na_  @@
+[3] Soa  no_  la_  vi_  @@
+[4] To_  mpo  ma_  si_  @@
+[5] Ma_  no_  và   ny   @@
+[6] Va_  to_  la_  mpi_ @@
+
+--
+
+[S] |m   :-   !-   :-   ||
+[A] |d   :-   !-   :-   ||
+[T] |s   :-   !-   :-   ||
+[B] |d   :-   !-   :-   ||
+
+[1] to,@4\              @@
+[2] nao,@4\             @@
+[3] nao,@4\             @@
+[4] na,@4\              @@
+[5] fo,@4\              @@
+[6] nay!@4\             @@
+
+--
+
+[S] |s   :s   !f   :f   ||
+[A] |t-1 :d   !l-1 :r   ||
+[T] |s   :m   !f   :s   ||
+[B] |m   :d   !r   :t-1 ||
+
+[1] Na_  no_  me   ny   @@
+[2] Fa   mba  to_  nga  @@
+[3] La_  pa   ni_  a_   @@
+[4] Ma_  no_  me_  zà   @@
+[5] Dio_ vy   ny   ma_  @@
+[6] Sao_ tra  a_   man-_@@
+
+--
+
+[$] barline={double}
+
+[S] |m   :-   !r   :-   ||
+[A] |`r  :d`  !t-1 :-   ||
+[T] |s   :-   !s   :-   ||
+[B] |d   :-   !s-1 :-   ||
+
+[1] ai@2_     nao@2\    @@
+[2] o@2_      ry@2\     @@
+[3] la@2_     nao,@2\   @@
+[4] so@2_     a@2\      @@
+[5] lo@2_     to&scl@2\ @@
+[6] de@2_     ra@2\     @@
+
+--
+
+[S] |m   :m   !r   :r   ||
+[A] |d   :d   !d   :t-1 ||
+[T] |m   :s   !l   :s   ||
+[B] |d   :m-1 !f-1 :s-1 ||
+
+[1] No_  ho (ny o)_lo_  @@
+[2] No_  ho (ny o)_lo_  @@
+[3] No_  ho (ny o)_lo_  @@
+[4] Ny   mpa_ no_  mpo_ @@
+[5] Ao_  ka (ho o)_lo_  @@
+[6] Rai_ so   ho   A_   @@
+
+--
+
+[S] |d   :-   !-   :-   ||
+[A] |d   :-   !-   :-   ||
+[T] |m   :-   !-   :-   ||
+[B] |d   :-   !-   :-   ||
+
+[1] nao.@4
+[2] nao.@4
+[3] nao.@4
+[4] nao!@4
+[5] nao.@4
+[6] nao!@4

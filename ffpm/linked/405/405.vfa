@@ -1,0 +1,198 @@
+[#] title="JESOSY KRISTY TOMPO O"
+[#] author={"C. Wesley, 1707 - 1788","Nad. O. Eilertsen, 1860 - 1894"}
+[#] composer="(Feon-kira anglais)"
+[#] meter="C.M"
+[#] language="mg"
+[#] verses={5}
+
+[$] key={C} | time={3,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :s   .f   |m        :-        :s        ||
+[A] :r        |d        :-        :t-1      ||
+[T] :t        |s        :-        :f        ||
+[B] :s-1      |d        :-        :r        ||
+
+[1] Je_       so@2_               sy        @@
+[2] Mi_       fo@2_               na        @@
+[3] Ny        fa@2_               mo_       @@
+[4] Ho        he@2_               ri_       @@
+[5] Ny        ha@2_               zo_       @@
+
+--
+
+[S] |d+1      :-        :s        ||
+[A] |d        :-        :s        ||
+[T] |s        :-        :d+1      ||
+[B] |m        :-        :m        ||
+
+[1] Kri@2_              sty       @@
+[2] sy@2                ma_       @@
+[3] nje@2_              na        @@
+[4] ko@2                ny        @@
+[5] fi@2_               ja_       @@
+
+--
+
+[S] |`r+1     :-   .t`  :s   .f   ||
+[A] |f        :-        :`m  .r`  ||
+[T] |t        :-        :t        ||
+[B] |s        :-        :s        ||
+
+[1] To@2_               mpo       @@
+[2] nga@2_              ta_       @@
+[3] vi@2_               ta_       @@
+[4] i@2_                ndra_     @@
+[5] li@2_               a_        @@
+
+--
+
+[$] barline={double:1}
+
+[S] |m        :-        :s        ||
+[A] |d        :-        :m        ||
+[T] |s        :-        :d+1      ||
+[B] |d        :-        :d        ||
+
+[1] ô!@2\               Mba       @@
+[2] ka@2\               I_        @@
+[3] nao,@2\             Tsy       @@
+[4] fo@2\               Sy        @@
+[5] na@2\               A_        @@
+
+--
+
+[S] |`s       :d+1`     :m        ||
+[A] |d        :-        :d        ||
+[T] |s        :-        :s        ||
+[B] |m        :-        :d        ||
+
+[1] ma@2_               mi_       @@
+[2] za@2_               ho        @@
+[3] hai@2_              n’ny      @@
+[4] ny@2                fi_       @@
+[5] nja@2_              ra_       @@
+
+--
+
+[S] |`r       :t`       :l        ||
+[A] |`t-1     :r`       :d        ||
+[T] |s        :-        :fi       ||
+[B] |r        :-        :r        ||
+
+[1] ndra@2              fo,       @@
+[2] To@2_               mpo       @@
+[3] ha@2_               (fa a)_   @@
+[4] tia@2_              va_       @@
+[5] ko@2                a_        @@
+
+--
+
+[$] barline={double:1}
+
+[S] |s        :-        :s        ||
+[A] |t-1      :-        :s        ||
+[T] |r        :-        :s        ||
+[B] |s-1      :-        :s        ||
+
+[1] e!@2\               Fa        @@
+[2] ô,@2\               No_       @@
+[3] tao&scl@2\          Ny        @@
+[4] nao,@2\             Ka        @@
+[5] tý,@2\              Fa        @@
+
+--
+
+[S] |d+1      :-        :s        ||
+[A] |d        :-        :m        ||
+[T] |s        :-        :s        ||
+[B] |m        :-        :d        ||
+
+[1] ra@2_               ha        @@
+[2] ho@2                ny        @@
+[3] te@2_               ny        @@
+[4] fa@2_               ly        @@
+[5] sa@2_               tro-_     @@
+
+--
+
+[S] |r+1      :-        :s        ||
+[A] |f        :-        :f        ||
+[T] |s        :-        :t        ||
+[B] |t-1      :-        :r        ||
+
+[1] tsy@2               ha_       @@
+[2] ra@2_               nao       @@
+[3] sy@2                ny        @@
+[4] ny@2                fa_       @@
+[5] pi@2_               fa_       @@
+
+--
+
+[S] |`m+1     :-   .r+1`:d+1 .t   ||
+[A] |m        :-        :s        ||
+[T] |s        :-        :d+1      ||
+[B] |d        :-        :m        ||
+
+[1] to@2_               ni_       @@
+[2] la@2_               tsa_      @@
+[3] he@2_               ri_       @@
+[4] na@2_               hi_       @@
+[5] li@2_               a_        @@
+
+--
+
+[$] barline={double:1}
+
+[S] |l        :-        :l        ||
+[A] |f        :-        :r        ||
+[T] |d+1      :-        :t        ||
+[B] |f        :-        :f        ||
+
+[1] nao,@2\             Ma_       @@
+[2] ka,@2\              Vo_       @@
+[3] nao@2\              Dia       @@
+[4] ko,@2\              Fa        @@
+[5] na@2\               Ho        @@
+
+--
+
+[S] |`s       :d+1`     :m        ||
+[A] |m        :-        :d        ||
+[T] |d+1      :-        :s        ||
+[B] |d        :-        :m        ||
+
+[1] ha@2_               ntra      @@
+[2] noy@2               ny        @@
+[3] a@2_                mpy       @@
+[4] ve@2_               lon-_     @@
+[5] a@2_                zo_       @@
+
+--
+
+[S] |`s       :f`       :r        ||
+[A] |d        :-        :t-1      ||
+[T] |l        :-        :f        ||
+[B] |r        :-        :s-1      ||
+
+[1] a@2_                ho        @@
+[2] he@2_               lo_       @@
+[3] ha@2_               na_       @@
+[4] ko@2                A_        @@
+[5] ko@2                a_        @@
+
+--
+
+[$] touches={fermata:1}
+
+[S] |d        :-        ||
+[A] |d        :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+[1] re!@2
+[2] ko.@2
+[3] vao.@2
+[4] nao.@2
+[5] rý.@2

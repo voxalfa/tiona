@@ -1,0 +1,165 @@
+[#] title="RY RAIKO O! RY RAIKO O!"
+[#] author="S. Rampisa,"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={3,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] |s        :-        :-        ||
+[A] |m        :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |m        :-        :f        ||
+[A] |d        :-        :r        ||
+[T] |s        :-        :s        ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :-        :-        ||
+[A] |m        :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |m+1      :-        :-        ||
+[A] |s        :-        :-        ||
+[T] |d+1      :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |d+1      :-        :r+1      ||
+[A] |m        :-        :f        ||
+[T] |d+1      :-        :t        ||
+[B] |s        :-        :s        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d+1      :-        :-        ||
+[A] |m        :-        :-        ||
+[T] |d+1      :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |d+1      :d+1      :d+1      ||
+[A] |f        :f        :f        ||
+[T] |l        :l        :l        ||
+[B] |d        :d        :d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |d+1      :t        :l        ||
+[A] |f        :f        :f        ||
+[T] |l        :t        :d+1      ||
+[B] |d        :d        :d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s        :-        :-        ||
+[A] |m        :-        :-        ||
+[T] |d+1      :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |m        :-        :-        ||
+[A] |d        :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |f        :f        :f        ||
+[A] |r        :r        :r        ||
+[T] |s        :s        :s        ||
+[B] |t-1      :t-1      :t-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |f        :m        :f        ||
+[A] |r        :d        :r        ||
+[T] |s        :s        :s        ||
+[B] |s-1      :s-1      :s-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :-        :-        ||
+[A] |m        :-        :-        ||
+[T] |s        :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[$] tempo={rit:0..2.5}
+
+[S] |s        :d+1 .t   :l   .s   ||
+[A] |m        :m   .s   :f   .m   ||
+[T] |s        :s   .s   :d+1 .d+1 ||
+[B] |d        :d   .d   :d   .d   ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |m+1      :-        :-        ||
+[A] |s        :-        :-        ||
+[T] |d+1      :-        :-        ||
+[B] |s        :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |d+1      :-        :r+1      ||
+[A] |m        :-        :f        ||
+[T] |d+1      :-        :t        ||
+[B] |s        :-        :s        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d+1      :-        :-        ||
+[A] |m        :-        :-        ||
+[T] |d+1      :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"

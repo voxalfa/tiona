@@ -1,0 +1,143 @@
+[#] title="MITOERA, RY JESOSY"
+[#] author="A. Rakotovao, 1880 - 1956"
+[#] composer="J. Hughes, 1873 - 1932"
+[#] meter="8.7.8.7.4.7"
+[#] language="mg"
+
+[$] key={A} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |s-1      :l-1      !s-1      :-   .d   ||
+[A] |m-1      :f-1      !s-1      :-   .s-1 ||
+[T] |d        :d        !d        :-   .m   ||
+[B] |d-1      :f-1      !m-1      :r-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |`d  .t-1`:`d  .r`  !m        :r        ||
+[A] |s-1      :s-1 .l-1 !s-1      :s-1      ||
+[T] |`m  .r`  :d        !d        :t-1      ||
+[B] |`d-1.r-1`:`m-1.f-1`!s-1      :s-1      ||
+
+;; @slots pattern="++$$"
+
+--
+
+[S] |m        :d        !l-1      :f        ||
+[A] |s-1      :f-1      !l-1      :l-1      ||
+[T] |d        :d        !d        :d        ||
+[B] |d        :l-1      !f-1      :r-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :r        !d        :-        ||
+[A] |s-1      :f-1      !m-1      :-        ||
+[T] |d        :t-1      !d        :-        ||
+[B] |s-1      :s-1      !d-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |s-1      :l-1      !s-1      :-   .d   ||
+[A] |m-1      :f-1      !s-1      :-   .s-1 ||
+[T] |d        :d        !d        :-   .m   ||
+[B] |d-1      :f-1      !m-1      :r-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |`d  .t-1`:`d  .r`  !m        :r        ||
+[A] |s-1      :`s-1.l-1`!s-1      :s-1      ||
+[T] |`m  .r`  :d        !d        :t-1      ||
+[B] |`d-1.r-1`:`m-1.f-1`!s-1      :s-1      ||
+
+;; @slots pattern="++$$"
+
+--
+
+[S] |m        :f        !s        :`f  .r`  ||
+[A] |s-1      :l-1      !s-1      :l-1      ||
+[T] |d        :d        !d        :`d  .f`  ||
+[B] |d        :l-1      !m-1      :f-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :t-1      !d        :-        ||
+[A] |s-1      :s-1      !s-1      :-        ||
+[T] |m        :r        !m        :-        ||
+[B] |s-1      :s-1      !d-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |r        :-   .m   !f        :r        ||
+[A] |t-1      :-   .d   !r        :s-1      ||
+[T] |f        :-   .m   !`r  .d`  :`t-1.r`  ||
+[B] |s-1      :-   .s-1 !`s-1.l-1`:t-1      ||
+
+;; @slots pattern="$+$+$"
+
+--
+
+[$] barline={double}
+
+[S] |m        :-   .f   !s        :m        ||
+[A] |d        :-   .r   !`m  .r`  :d        ||
+[T] |s        :-   .f   !m        :s        ||
+[B] |d-1      :-   .s-1 !`d  .r`  :m        ||
+
+;; @slots pattern="$+$+$"
+
+--
+
+[S] |s        :-   .s   !s   .s   :s   .s   ||
+[A] |d        :-   .d   !t-1 .d   :s-1 .d   ||
+[T] |s        :-   .s   !f   .m   :r   .d   ||
+[B] |m        :-   .m   !r   .d   :t-1 .l-1 ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |s        :-        !-        :-        ||
+[A] |t-1      :s-1 .t-1 !r        :-        ||
+[T] |s        :-        !-        :-        ||
+[B] |s-1      :t-1 .r   !f        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[$] mark={S:0}
+
+[S] |s        :-   .f   !`m  .s`  :f   .r   ||
+[A] |d        :-   .t-1 !d        :l-1      ||
+[T] |s        :-   .s   !`s  .m`  :`d  .f`  ||
+[B] |m        :-   .r   !d        :f-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] jump={DS}
+
+[S] |d        :t-1      !d        :-        ||
+[A] |s-1      :s-1      !s-1      :-        ||
+[T] |m        :r   .f   !m        :-        ||
+[B] |s-1      :s-1      !d        :-        ||
+
+;; @slots pattern="$$$+"

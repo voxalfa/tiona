@@ -1,0 +1,215 @@
+[#] title="INDRO JESO, MBA VOHAY"
+[#] author="E.O. Excell, 1851 - 1921"
+[#] composer={"J.B. Atchinson, 1840 - 1882","Nad. Rakotovao, 1880 - 1956"}
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Db} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :m   .f   |s        :m+1      !d+1      :l        ||
+
+;; @slots pattern="$$$$$$"
+
+++
+
+[A] :d   .r   |m        :s        !s        :f        ||
+[T] :s   .s   |d+1      :d+1      !d+1      :d+1      ||
+[B] :d   .d   |d        :d        !m        :f        ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[S] |s        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+++
+
+[A] |m        :-        !-        :-        ||
+[T] |`d+1.s`  :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |s        :-        !-        :l        ||
+
+;; @slots pattern="$++$"
+
+++
+
+[A] |r   .r   :t-1 .d   !r        :         ||
+[T] |f   .f   :r   .m   !f        :         ||
+[B] |s-1 .s-1 :s-1 .s-1 !s-1      :         ||
+
+;; @slots pattern="$$$$$~"
+
+--
+
+[S] |s        :-        !-        :m   .f   ||
+
+;; @slots pattern="$++$$"
+
+++
+
+[A] |m   .m   :d   .r   !m        :d   .r   ||
+[T] |s   .s   :m   .f   !s        :s   .s   ||
+[B] |d   .d   :d   .d   !d        :d   .d   ||
+
+;; @slots pattern="$$$$$$$"
+
+--
+
+[S] |s        :m+1      !d+1      :l        ||
+[A] |m        :s        !s        :f        ||
+[T] |d+1      :d+1      !d+1      :d+1      ||
+[B] |d        :d        !m        :f        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-        !-        :-        ||
+[A] |m        :-        !-        :-        ||
+[T] |`d+1.s`  :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |s        :-        !-        :`l  .t`  ||
+[A] |r   .r   :t-1 .d   !r        :         ||
+[T] |f   .f   :r   .m   !f        :         ||
+[B] |s-1 .s-1 :s-1 .s-1 !s-1      :         ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] touches={fermata:2}
+
+[S] |d+1      :-        !-        :s   .s   ||
+[A] |m   .ri  :f   .f   !m        :m   .m   ||
+[T] |s   .fi  :l   .l   !s        :d+1 .d+1 ||
+[B] |d   .d   :d   .d   !d        :d   .d   ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |l        :d+1      !t        :l        ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[A] |f        :l        !s        :f        ||
+[T] |d+1      :d+1      !d+1      :d+1      ||
+[B] |f        :f        !f        :f        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-        !-        :m   .f   ||
+
+;; @slots pattern="$++$$"
+
+++
+
+[A] |m        :-        !-        :d   .r   ||
+[T] |d+1      :-        !-        :s   .s   ||
+[B] |d        :-        !-        :d   .d   ||
+
+;; @slots pattern="$++$$"
+
+--
+
+[S] |s        :d+1      !t        :d+1      ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[A] |m        :m        !s        :fi       ||
+[T] |d+1      :s        !s        :l        ||
+[B] |d        :d        !r        :r        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r+1      :-        !-        :m+1 .r+1 ||
+
+;; @slots pattern="$++$$"
+
+++
+
+[A] |s        :-        !-        :s   .f   ||
+[T] |t        :-        !-        :t   .t   ||
+[B] |s        :-        !-        :s   .s   ||
+
+;; @slots pattern="$++$$"
+
+--
+
+[S] |d+1      :s        !l        :l        ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[A] |m        :m        !f        :f        ||
+[T] |d+1      :d+1      !d+1      :d+1      ||
+[B] |d        :d        !f        :f        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+++
+
+[A] |m        :-        !-        :-        ||
+[T] |`d+1.s`  :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |s        :-        !-        :l   .t   ||
+
+;; @slots pattern="$++$$"
+
+++
+
+[A] |r   .r   :t-1 .d   !r        :         ||
+[T] |f   .f   :r   .m   !f        :         ||
+[B] |s-1 .s-1 :s-1 .s-1 !s-1      :         ||
+
+;; @slots pattern="$$$$$~"
+
+--
+
+[$] tempo={rit:0..0}
+
+[S] |d+1      :-        !-        ||
+
+;; @slots pattern="$++"
+
+++
+
+[A] |m   .ri  :f   .f   !m        ||
+[T] |s   .fi  :l   .l   !s        ||
+[B] |d   .d   :d   .d   !d        ||
+
+;; @slots pattern="$$$$$"

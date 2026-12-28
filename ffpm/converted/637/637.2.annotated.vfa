@@ -1,0 +1,105 @@
+[#] title="MAHARETA, MAHARETA"
+[#] author="W.E. Cousins, 1840 - 1939"
+[#] composer="(Feon-kira Malagasy)"
+[#] meter="8.7.8.7"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |s        :-   .s   !s   .s   :s   .s   ||
+[A] |m        :-   .m   !m   .m   :m   .m   ||
+[T] |s        :-   .s   !s   .s   :d+1 .d+1 ||
+[B] |d        :-   .d   !d   .d   :d   .d   ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :f        !-        :-        ||
+[A] |m        :r        !-        :-        ||
+[T] |t        :t        !-        :-        ||
+[B] |r        :r        !-        :-        ||
+
+;; @slots pattern="$$++"
+
+--
+
+[S] |f        :-   .m   !r   .m   :f   .s   ||
+[A] |r        :-   .d   !t-1 .d   :r   .t-1 ||
+[T] |s        :-   .s   !s   .s   :s   .s   ||
+[B] |s-1      :-   .s-1 !s-1 .s-1 :s-1 .s-1 ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |m        :-        !-        :-        ||
+[A] |d        :-        !-        :-        ||
+[T] |s        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |d+1      :-   .t   !l   .s   :f   .m   ||
+[A] |m        :-   .s   !f   .m   :r   .d   ||
+[T] |s        :-   .s   !d+1 .s   :s   .s   ||
+[B] |d        :-   .d   !d   .d   :t-1 .d   ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |r        :l        !-        :-        ||
+[A] |l-1      :l-1      !-        :-        ||
+[T] |f        :r        !-        :-        ||
+[B] |f-1      :f-1      !-        :-        ||
+
+;; @slots pattern="$$++"
+
+--
+
+[S] |s        :-   .s   !s   .s   :l   .t   ||
+[A] |d        :-   .d   !t-1 .t-1 :r   .r   ||
+[T] |m        :-   .m   !r   .r   :f   .f   ||
+[B] |s-1      :-   .s-1 !s-1 .s-1 :s-1 .s-1 ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |`d+1     :-   .t-1 !r+1 .d+1 :t   .l`  ||
+[A] |`d       :-   .r   !f   .m   :s   .f`  ||
+[T] |m        :-        !         :         ||
+[B] |d        :-        !         :         ||
+
+;; @slots pattern="$+$$$$"
+
+--
+
+[$] mark={S:0}
+
+[S] |s        :-   .s   !s   .s   :f   .r   ||
+[A] |m        :-   .m   !r   .r   :t-1 .t-1 ||
+[T] |s        :-   .d+1 !t   .t   :s   .f   ||
+[B] |d        :-   .m   !s   .s   :s-1 .s-1 ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[$] jump={DS}
+
+[S] |d        :-        !-        :-        ||
+[A] |d        :-        !-        :-        ||
+[T] |m        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"

@@ -1,0 +1,135 @@
+[#] title="TSY RENAO VA NY FEON'NY RAY"
+[#] meter="C.M"
+[#] language="mg"
+
+[$] key={Bb} | time={3,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] :s-1 |m   :-   :r   ||
+[A] :m-1 |m-1 :-   :f-1 ||
+[T] :s-1 |s-1 :-   :t-1 ||
+[B] :d-1 |d-1 :-   :d-1 ||
+
+;; @slots pattern="$$+$"
+
+--
+
+[S] |d   :-   :s-1 ||
+[A] |m-1 :-   :m-1 ||
+[T] |d   :-   :d   ||
+[B] |d-1 :-   :d-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`l-1:d`  :l-1 ||
+[A] |`f-1:l-1`:f-1 ||
+[T] |d   :-   :d   ||
+[B] |d-1 :-   :d-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |s-1 :-   :s-1 ||
+[A] |m-1 :-   :m-1 ||
+[T] |d   :-   :d   ||
+[B] |d-1 :-   :d-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`l-1:t-1`:d   ||
+[A] |`f-1:s-1`:s-1 ||
+[T] |`d  :r`  :m   ||
+[B] |f-1 :-   :m-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`r  :f`  :m   ||
+[A] |s-1 :-   :s-1 ||
+[T] |`t-1:r`  :d   ||
+[B] |`r-1:t`  :d-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |r   :-   :s-1 ||
+[A] |s-1 :-   :f-1 ||
+[T] |t-1 :-   :t-1 ||
+[B] |s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m   :-   :r   ||
+[A] |m-1 :-   :f-1 ||
+[T] |d   :-   :t-1 ||
+[B] |d-1 :-   :d-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d   :-   :s-1 ||
+[A] |`m-1:s-1`:m-1 ||
+[T] |d   :-   :d   ||
+[B] |`d-1:m-1`:s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s   :-   :f   ||
+[A] |`m-1:s-1`:s-1 ||
+[T] |`d  :m`  :r   ||
+[B] |s-1 :-   :t-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |m   :-   :s-1 ||
+[A] |s-1 :-   :m-1 ||
+[T] |d   :-   :d   ||
+[B] |d   :-   :d-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s-1:l-1`:t-1 ||
+[A] |f-1 :-   :s-1 ||
+[T] |d   :-   :r   ||
+[B] |f-1 :-   :f-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`d  :m`  :r   ||
+[A] |s-1 :-   :f-1 ||
+[T] |d   :-   :t-1 ||
+[B] |`m-1:s-1`:s-1 ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d   :-   ||
+[A] |m-1 :-   ||
+[T] |d   :-   ||
+[B] |d-1 :-   ||
+
+;; @slots pattern="$+"

@@ -1,0 +1,121 @@
+[#] title="MODIA, MODIA,"
+[#] author={"Ellen S. Gates, 1835 - 1920","Nad. T .F.M. Brockway, 1864 - 1920"}
+[#] composer="W.H. Doane, 1832 - 1915"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s                  |s                  :-                  !m                  :m                  ||
+[A] :d                  |d                  :-                  !d                  :d                  ||
+[T] :m                  |m                  :-                  !s                  :s                  ||
+[B] :d                  |d                  :-                  !d                  :d                  ||
+
+;; @slots pattern="$$+$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |m                  :-                  !d                  :s        .s        ||
+[A] |d                  :-                  !s        .         :d        .d        ||
+[T] |s                  :-                  !m                  :m        .m        ||
+[B] |d                  :-                  !d                  :d        .d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |l                  :-                  !s                  :m                  ||
+[A] |d                  :-                  !d                  :d                  ||
+[T] |f                  :-                  !m                  :s                  ||
+[B] |d                  :-                  !d                  :d                  ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |r                  :-                  !-                  :r        .r        ||
+[A] |t-1                :-                  !-                  :t-1      .t-1      ||
+[T] |s                  :-                  !-                  :s        .s        ||
+[B] |s-1                :-                  !-                  :`s-1     .s-1`     ||
+
+;; @slots pattern="$++$+"
+
+--
+
+[S] |r                  :-                  !m                  :f                  ||
+[A] |t-1                :-                  !d                  :r                  ||
+[T] |s                  :-                  !s                  :s                  ||
+[B] |s-1                :-                  !s-1                :s-1                ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |`m                 :-                  !s`                 :m        .d        ||
+[A] |d                  :-                  !-                  :d        .d        ||
+[T] |`s                 :-                  !m`                 :s        .m        ||
+[B] |d                  :-                  !-                  :d        .d        ||
+
+;; @slots pattern="$++$$"
+
+--
+
+[S] |r                  :-                  !m                  :f                  ||
+[A] |t-1                :-                  !d                  :r                  ||
+[T] |s                  :-                  !s                  :s                  ||
+[B] |s-1                :-                  !s-1                :s-1                ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |`m                 :-                  !s`                 :-                  ||
+[A] |d                  :-                  !-                  :-                  ||
+[T] |`s                 :-                  !m`                 :-                  ||
+[B] |d                  :-                  !-                  :-                  ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |l                  :-                  !d+1                :-        .t-1 ,l   ||
+[A] |d                  :-                  !d                  :-        .d-1 ,d   ||
+[T] |f                  :-                  !l                  :-        .s-1 ,f   ||
+[B] |f-1                :-                  !f-1                :-        .f-2 ,f-1 ||
+
+;; @slots pattern="$+$+$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s                  :-                  !-                  :m                  ||
+[A] |d                  :-                  !-                  :d                  ||
+[T] |m                  :-                  !-                  :s                  ||
+[B] |d                  :-                  !-                  :d                  ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |`r                 :-                  !s                  :-        .f-1`,r   ||
+[A] |t-1                :-                  !-                  :-        .-   ,t-1 ||
+[T] |`s                 :-                  !r`                 :-        .-   ,f   ||
+[B] |s-1                :-                  !-                  :-        .-   ,s-1 ||
+
+;; @slots pattern="$++++$"
+
+--
+
+[S] |d                  :-                  !-                  ||
+[A] |d                  :-                  !-                  ||
+[T] |m                  :-                  !-                  ||
+[B] |d                  :-                  !-                  ||
+
+;; @slots pattern="$++"

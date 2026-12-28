@@ -1,0 +1,151 @@
+[#] title="ANKEHITRIO NO ISEHOANAO"
+[#] author="W.H. Monk, 1823 - 1889"
+[#] composer={"H.F. Lyte, 1793 - 1847","Nad. J.S. Sewell, 1819 - 1900"}
+[#] meter="10.10.10.10"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] |m        :-        !m        :r        ||
+[A] |d        :-        !t-1      :t-1      ||
+[T] |s        :-        !s        :f        ||
+[B] |d        :-        !s-1      :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :-        !s        :-        ||
+[A] |d        :-        !d        :-        ||
+[T] |m        :-        !d        :-        ||
+[B] |l-1      :-        !m-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |l        :s        !s        :f        ||
+[A] |d        :t-1      !d        :r        ||
+[T] |d        :s        !s        :s        ||
+[B] |f-1      :s-1      !l-1      :t-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :-        !-        :-        ||
+[A] |d        :-        !-        :-        ||
+[T] |s        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |m        :-        !f        :s        ||
+[A] |d        :-        !d        :d        ||
+[T] |s        :-        !f        :m        ||
+[B] |d        :t-1      !l-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l        :-        !s        :-        ||
+[A] |d        :-        !d        :-        ||
+[T] |f        :-        !m        :-        ||
+[B] |f-1      :-        !d        :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |f        :r        !m        :fi       ||
+[A] |d        :r        !d        :d        ||
+[T] |l        :s        !s        :d        ||
+[B] |r        :t-1      !d        :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-        !-        :-        ||
+[A] |t-1      :-        !-        :-        ||
+[T] |r        :-        !-        :-        ||
+[B] |s-1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |m        :-        !m        :r        ||
+[A] |d        :-        !t-1      :t-1      ||
+[T] |`m       :f`       !s        :f        ||
+[B] |d        :-        !s-1      :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :-        !s        :-        ||
+[A] |d        :-        !d        :-        ||
+[T] |m        :-        !`d+1     :t`       ||
+[B] |l-1      :-        !m-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |s        :f        !f        :m        ||
+[A] |d        :d        !di       :di       ||
+[T] |l        :l        !l        :s        ||
+[B] |f-1      :-   .s-1 !l-1      :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r        :-        !-        :-        ||
+[A] |r        :-        !-        :-        ||
+[T] |f        :-        !-        :-        ||
+[B] |r        :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |r        :-        !m        :f        ||
+[A] |t-1      :-        !d        :t-1      ||
+[T] |s        :-        !s        :s        ||
+[B] |f        :-        !m        :r        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :r        !d        :f        ||
+[A] |d        :t-1      !d        :r        ||
+[T] |s        :f        !m        :l        ||
+[B] |d        :s-1      !l-1      :f-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :-        !r        :-        ||
+[A] |d        :-        !t-1      :-        ||
+[T] |s        :-        !-        :f        ||
+[B] |s-1      :-        !s-1      :-        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |d        :-        !-        :-        ||
+[T] |m        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"

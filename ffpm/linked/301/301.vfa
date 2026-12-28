@@ -1,0 +1,116 @@
+[#] title="HE, SAHANAO, MPAMONJY O"
+[#] author="Hira anglikana"
+[#] composer="J. A. Arne, 1710 - 1778"
+[#] meter="C.M"
+[#] language="mg"
+[#] verses={5}
+
+[$] key={G} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] :d        |m        :-   .m   !m        :r        ||
+[A] :s-1      |s-1      :-   .s-1 !s-1      :t-1      ||
+[T] :m        |s        :-   .s   !s        :f        ||
+[B] :d        |d        :-   .d   !d        :s-1      ||
+
+[1] He,       sa@2_          ha_  nao,      Mpa_      @@
+[2] I_        ndre@2_        to,  to_       nga       @@
+[3] Ny        fi@2_          re_  ne_       na        @@
+[4] Vi_       mbi@2_         no_  nao       ny        @@
+[5] Ta_       hi@2_          o    re        ny        @@
+
+--
+
+[$] barline={double:2}
+
+[S] |d        :-   .d   !d        :r        ||
+[A] |l-1      :-   .l-1 !l-1      :t-1      ||
+[T] |m        :-   .m   !m        :s        ||
+[B] |l-1      :-   .l-1 !l-1      :s-1      ||
+
+[1] mo@2_          njy  ô,\       I_        @@
+[2] i@2_           za_  hay\      Hi_       @@
+[3] ma@2_          ro_  be\       Sy        @@
+[4] i@2_           ra_  kay,\     Ny        @@
+[5] o@2_           lo_  nao\      Hi_       @@
+
+--
+
+[S] |m        :s        !f        :m        ||
+[A] |d        :s-1      !l-1      :s-1      ||
+[T] |s        :d        !d        :d        ||
+[B] |d        :m-1      !f-1      :d        ||
+
+[1] zao       re_       he_       (tra i)_  @@
+[2] va_       va_       (ka A)_   mi_       @@
+[3] no_       sy        mba       ta_       @@
+[4] feo_      ny        ha_       ma_       @@
+[5] hai_      no        sy        ha_       @@
+
+--
+
+[S] |r        :-        !-        :f        ||
+[A] |s-1      :-        !-        :s-1      ||
+[T] |t-1      :-        !-        :r        ||
+[B] |s-1      :-        !-        :t-1      ||
+
+[1] zao.@3\                       Ka        @@
+[2] nao,@3\                       Ha_       @@
+[3] hio,@3\                       I_        @@
+[4] mio,@3\                       I_        @@
+[5] noa,@3\                       Mba       @@
+
+--
+
+[S] |m        :-   .m   !m        :l        ||
+[A] |s-1      :-   .s-1 !d        :d        ||
+[T] |m        :-   .r   !d        :f        ||
+[B] |d        :-   .t-1 !l-1      :f-1      ||
+
+[1] be@2           i_   zao       ny        @@
+[2] no@2_          lo_  tra       ny        @@
+[3] ndri@2_        ndra fa        ny        @@
+[4] ndri@2_        ndra fa        o_        @@
+[5] ha@2_          hi_  ta_       ny        @@
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-   .s   !s        :d        ||
+[A] |d        :-   .t-1 !d        :d        ||
+[T] |s        :-   .f   !m        :m        ||
+[B] |m-1      :-   .r-1 !d-1      :l-1      ||
+
+[1] vo@2_          ka_  trao,\    Fa        @@
+[2] te@2_          na_  nay*\     Hi_       @@
+[3] No@2_          si_  nay,\     Ry        @@
+[4] me@2_          o_   nao\      Ny        @@
+[5] A@2_           mi_  nao\      (Ny a)_   @@
+
+--
+
+[S] |r        :f        !m        :r        ||
+[A] |l-1      :r        !d        :t-1      ||
+[T] |f        :l        !s        :f        ||
+[B] |f-1      :r-1      !s-1      :s-1      ||
+
+[1] vi_       tsy       ny        Mpa_      @@
+[2] a_        sa        ho        A_        @@
+[3] To_       (mpo ô)   ta_       hi_       @@
+[4] zo_       tom-_     po        ma_       @@
+[5] ntra      ma_       ha_       so_       @@
+
+--
+
+[S] |d        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d-1      :-        !-        ||
+
+[1] nao.@3
+[2] nao.@3
+[3] o.@3
+[4] dio.@3
+[5] a.@3

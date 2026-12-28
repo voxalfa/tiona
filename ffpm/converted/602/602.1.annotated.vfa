@@ -1,0 +1,148 @@
+[#] title="RY ANDRIAMANITRY NY FAMONJENA"
+[#] author={"Hira anglikana","M.A. von Löwenstern, 1594 - 1648","P. Pusey, 1799 - 1855"}
+[#] composer="J. Barnby, 1838 - 1896"
+[#] meter="11.11.11.5"
+[#] language="mg"
+
+[$] key={Eb} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m        :m        :m        ||
+[A] |d        :d        :d        ||
+[T] |s        :s        :s        ||
+[B] |d        :d        :d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |m        :-        :m        ||
+[A] |d        :-        :d        ||
+[T] |l        :-        :l        ||
+[B] |l-1      :-        :l-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s   .f   :m        :r        ||
+[A] |d   .d   :d        :t-1      ||
+[T] |ta  .l   :s        :f        ||
+[B] |m-1 .f-1 :s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |r        :m        :-        ||
+[A] |t-1      :d        :-        ||
+[T] |f        :m        :-        ||
+[B] |d        :d        :-        ||
+
+;; @slots pattern="$$+"
+
+--
+
+[S] |m        :m        :m        ||
+[A] |r        :r        :r        ||
+[T] |si       :si       :si       ||
+[B] |t-1      :t-1      :t-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |m        :-        :d+1      ||
+[A] |d        :-        :m        ||
+[T] |l        :-        :l        ||
+[B] |l-1      :-        :l-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |t        :-   .l   :s   .fi  ||
+[A] |ri       :-   .ri  :ri  .ri  ||
+[T] |l        :fi       :t   .l   ||
+[B] |t-1      :-   .t-1 :t-1 .t-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |fi       :s        :-        ||
+[A] |ri       :m        :-        ||
+[T] |l        :s        :-        ||
+[B] |m        :m        :-        ||
+
+;; @slots pattern="$$+"
+
+--
+
+[S] |s        :s        :s        ||
+[A] |m        :m        :m        ||
+[T] |ta       :ta       :ta       ||
+[B] |d        :d        :d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |l        :-        :l        ||
+[A] |`m       :r`       :r        ||
+[T] |l        :-        :l        ||
+[B] |f        :-        :f        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |t        :-   .t   :l   .t   ||
+[A] |r        :-   .r   :r   .r   ||
+[T] |l        :si       :fi  .si  ||
+[B] |m        :-   .m   :m   .m   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |t        :d+1      :-        ||
+[A] |r        :d        :-        ||
+[T] |si       :l        :-        ||
+[B] |l-1      :l-1      :-        ||
+
+;; @slots pattern="$$+"
+
+--
+
+[S] |d+1      :l        :f        ||
+[A] |d        :d        :d        ||
+[T] |l        :f        :l        ||
+[B] |f-1      :f-1      :f-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |r        :-        :-        ||
+[A] |`d       :t-1`     :-        ||
+[T] |`s       :-        :f`       ||
+[B] |s-1      :-        :-        ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |d        :-        :-        ||
+[A] |d        :-        :-        ||
+[T] |m        :-        :-        ||
+[B] |d        :-        :-        ||
+
+;; @slots pattern="$++"

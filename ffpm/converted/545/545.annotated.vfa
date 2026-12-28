@@ -1,0 +1,171 @@
+[#] title="ENDREY, IZANY HAFALIANA"
+[#] author="J. Narivony 1898 - 1980"
+[#] composer="A. Emm. Rabary 1914-"
+[#] meter="9.8.9.8.D"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={112} | voices={S,A,T,B}
+
+---
+
+[$] dynamics={f:0, cresc:4..5}
+
+[S] :s-1      |m        :-   .r   !d   .r   :m   .s   ||
+[A] :s-1      |d        :-   .d   !d   .d   :d   .d   ||
+[T] :m        |s        :-   .f   !m   .f   :s   .m   ||
+[B] :d-1      |d        :-   .d   !d   .d   :d   .d   ||
+
+;; @slots pattern="$$+$$$$$"
+
+--
+
+[$] barline={double:2} | dynamics={decresc:1..3}
+
+[S] |`d+1     :l`       !s        :s-1      ||
+[A] |f        :-        !m        :s-1      ||
+[T] |`l       :t`       !d+1      :m        ||
+[B] |d        :         !d        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :-   .f   !m   .r   :d   .t-1 ||
+[A] |d        :-   .d   !d   .t-1 :s-1 .s-1 ||
+[T] |s        :-   .l   !s   .f   :m   .r   ||
+[B] |s-1      :-   .s-1 !s-1 .s-1 :s-1 .s-1 ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |r        :-        !-        :s        ||
+[A] |s-1      :-        !-        :s-1      ||
+[T] |f        :-        !-        :s        ||
+[B] |`s-1     :l-1      !t-1`     :s-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[$] dynamics={f:0, cresc:3..4}
+
+[S] |m        :-   .r   !d   .r   :m   .s   ||
+[A] |d        :-   .d   !d   .d   :d   .d   ||
+[T] |s        :-   .f   !m   .f   :s   .m   ||
+[B] |d        :-   .d   !d   .d   :d   .d   ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[$] barline={double:2} | dynamics={decresc:2..3}
+
+[S] |`d+1     :l`       !s        :s        ||
+[A] |f        :-        !m        :d        ||
+[T] |`l       :t`       !d+1      :m        ||
+[B] |d        :-        !d        :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] dynamics={cresc:1..2, decresc:3.5..5}
+
+[S] |r        :-   .m   !fi  .s   :t   .l   ||
+[A] |d        :-   .d   !d   .t-1 :r   .d   ||
+[T] |fi       :-   .s   !l   .s   :s   .fi  ||
+[B] |r        :-   .r   !r   .r   :r   .r   ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |s        :-        !-        :s        ||
+[A] |t-1      :-        !-        :f        ||
+[T] |s        :-        !-        :t        ||
+[B] |s-1      :-        !-        :s        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[$] dynamics={mf:0}
+
+[S] |s        :-   .d+1 !t   .l   :s   .m   ||
+[A] |m        :-   .l   !s   .f   :m   .d   ||
+[T] |d+1      :-   .d+1 !d+1 .d+1 :d+1 .s   ||
+[B] |d        :-   .d   !d   .d   :d   .d   ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s        :-        !f        :s        ||
+[A] |`s-1     :l-1`     !t-1      :t-1      ||
+[T] |`m       :r`       !s        :s        ||
+[B] |s-1      :-        !s-1      :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] dynamics={p:0}
+
+[S] |t        :-   .l   !s   .f   :m   .r   ||
+[A] |r        :-   .f   !m   .r   :d   .t-1 ||
+[T] |s        :-   .s   !s   .s   :s   .s   ||
+[B] |s-1      :-   .s-1 !s-1 .s-1 :s-1 .s-1 ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |`l       :-        !s`       :m        ||
+[A] |`l-1     :t-1      !d`       :d        ||
+[T] |`f       :r        !m`       :s        ||
+[B] |`d       :-        !d`       :`d  .t-1`||
+
+;; @slots pattern="$+++"
+
+--
+
+[$] dynamics={mf:0, cresc:2..3}
+
+[S] |d        :-   .t-1 !d   .r   :m   .f   ||
+[A] |l-1      :-   .si-1!l-1 .s-1 :d   .t-1 ||
+[T] |m        :-   .r   !m   .f   :s   .s   ||
+[B] |l-1      :-   .l-1 !l-1 .t-1 :d   .r   ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[$] tempo={rit:3..3} | barline={double:2} | dynamics={decresc:1..2}
+
+[S] |s        :-        !f        :r        ||
+[A] |`s-1.d   :t-1 .d`  !r        :l-1      ||
+[T] |s        :-        !l        :f        ||
+[B] |`m       :m-1`     !f-1      :f-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :-   .d   !t-1 .d   :m   .r   ||
+[A] |s-1      :-   .s-1 !s-1 .s-1 :d   .t-1 ||
+[T] |m        :-   .m   !r   .m   :s   .f   ||
+[B] |s-1      :-   .s-1 !s-1 .s-1 :s-1 .s-1 ||
+
+;; @slots pattern="$+$$$$$"
+
+--
+
+[S] |d        :-        !-        ||
+[A] |s-1      :-        !-        ||
+[T] |m        :-        !-        ||
+[B] |d        :-        !-        ||
+
+;; @slots pattern="$++"

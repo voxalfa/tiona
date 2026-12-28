@@ -1,0 +1,123 @@
+[#] title="RY VOASATRO-TSILO"
+[#] author={"Amulphus de Lovanio 1200 - 1250 eo ho eo","anglikana"}
+[#] composer="H.L. Hassler, 1561 - 1612"
+[#] meter="7.6.7.6.D"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] :m        |l        :s        !f        :m        ||
+[A] :d        |`d  .r`  :m        !r        :d        ||
+[T] :l        |`l  .t`  :d+1      !`l  .t`  :d        ||
+[B] :`l  .s`  |f        :m        !r        :d        ||
+
+;; @slots pattern="+$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |r        :-        !m        :t        ||
+[A] |`d       :t-1`     !d        :r        ||
+[T] |`l       :s`       !s        :si       ||
+[B] |`f-1     :s-1`     !d        :t-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d+1      :d+1      !`t  .l`  :t        ||
+[A] |m        :m        !m        :`m  .r`  ||
+[T] |l        :l        !l        :si       ||
+[B] |`l-1.t-1`:`d  .r`  !m        :m        ||
+
+;; @slots pattern="++$$"
+
+--
+
+[$] jump={DC:2}
+
+[S] |l        :-        !-        :d+1      ||
+[A] |d        :-        !-        :m        ||
+[T] |l        :-        !-        :`l  .s`  ||
+[B] |l-1      :-        !-        :l-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |t        :s        !l        :t        ||
+[A] |r        :`r  .d`  !d        :f        ||
+[T] |f        :s        !f        :f   .s   ||
+[B] |r        :m        !`f  .m`  :r        ||
+
+;; @slots pattern="$$+$"
+
+--
+
+[$] barline={double:2}
+
+[S] |d+1      :-        !d+1      :s        ||
+[A] |`f       :m   .r`  !m        :m        ||
+[T] |`l       :s   .f`  !s        :d+1      ||
+[B] |d        :-        !d        :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |l        :s        !f        :f        ||
+[A] |`m  .r`  :di       !m        :r        ||
+[T] |l        :l        !l        :l        ||
+[B] |f        :m        !`r  .m`  :`f  .s`  ||
+
+;; @slots pattern="$$++"
+
+--
+
+[S] |m        :-        !-        :d+1      ||
+[A] |di       :-        !-        :r        ||
+[T] |l        :-        !-        :l        ||
+[B] |l        :-        !-        :fi       ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |t        :r+1      !d+1      :t        ||
+[A] |r        :s        !s        :s        ||
+[T] |`s  .l`  :t        !d+1      :r+1      ||
+[B] |s        :`s  .f`  !m        :r        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |l        :-        !t        :m        ||
+[A] |`s       :fi`      !s        :`d  .t-1`||
+[T] |`m+1     :r+1`     !r+1      :s        ||
+[B] |`d       :r`       !s        :d        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |f        :m        !r        :s        ||
+[A] |`l-1.t-1`:d        !d        :t-1      ||
+[T] |f        :s        !s        :r        ||
+[B] |r        :`m  .f`  !s        :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :-        !-        ||
+[A] |d        :-        !-        ||
+[T] |s        :-        !-        ||
+[B] |d        :-        !-        ||
+
+;; @slots pattern="$++"

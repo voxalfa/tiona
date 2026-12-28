@@ -1,0 +1,167 @@
+[#] title="NY VOARAIN'ANDRIAMANITRA ARY"
+[#] author="Nad. Stef. Rabehirahina, 1882 - 1937"
+[#] meter="12.6.7.13"
+[#] language="mg"
+[#] verses={5}
+
+[$] key={G} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :l-1 |l-1 :t-1 !d   :r   ||
+[A] :l-1 |l-1 :si-1!l-1 :t-1 ||
+[T] :d   |d   :m   !m   :f   ||
+[B] :l-1 |f-1 :m-1 !l-1 :l-1 ||
+
+[1] Ny   vo_  a_   ra_  i_   @@
+[2] Ny   ta_  fa_  fi_  ndra @@
+[3] Ny   vo_  a_   sa_  tro-_@@
+[4] Ny   o_   ndri_nao  i_   @@
+[5] Ny   fo   mi_  va_  nta_ @@
+
+--
+
+[S] |m   :-   !-   :m   ||
+[A] |t-1 :-   !-   :t-1 ||
+[T] |m   :-   !-   :r   ||
+[B] |si-1:-   !-   :si-1||
+
+[1] n’A@3_        ndria_@@
+[2] mo@3_          ni_  @@
+[3] bo@3_          ni_  @@
+[4] zay@3          ma_  @@
+[5] (na a)@3_      mi_  @@
+
+--
+
+[S] |m   :r   !d   :r   ||
+[A] |l-1 :l-1 !l-1 :l-1 ||
+[T] |d   :r   !m   :f   ||
+[B] |l-1 :f-1 !m-1 :r-1 ||
+
+[1] ma_  ni_  tra  a_   @@
+[2] (na ao) an-_da_ni_  @@
+[3] na_  hi_  tra  tsy  @@
+[4] na_  ra_  ka   A_   @@
+[5] (nao I)_zay na_no_  @@
+
+--
+
+[S] |t-1 :-   !-   :t-1 ||
+[A] |si-1:-   !-   :t-1 ||
+[T] |m   :-   !-   :m   ||
+[B] |m-1 :-   !-   :si-1||
+
+[1] rý@3\          Ka   @@
+[2] (tra ao,)@3\   Na_  @@
+[3] lo,@3\         Ka   @@
+[4] nao@3\         Ho   @@
+[5] me@3\          Ny   @@
+
+--
+
+[S] |d   :r   !m   :m   ||
+[A] |t-1 :l-1 !d   :d   ||
+[T] |m   :s   !s   :s   ||
+[B] |l-1 :s-1 !d-1 :m-1 ||
+
+[1] a_   fa_  ka   ta_  @@
+[2] nkao an-_ ta_  ny   @@
+[3] ao   ma_  na_  ram-_@@
+[4] ao   am-_ ba_  la_  @@
+[5] ha_  sa_  mba_ ram-_@@
+
+--
+
+[$] barline={double:2}
+
+[S] |`r  :-   !m`  :m   ||
+[A] |`d  :t-1 !d`  :d   ||
+[T] |`l  :s   !s`  :s   ||
+[B] |`f-1:s-1 !d`  :m-1 ||
+
+[1] tý@3\          An-_ @@
+[2] vao@3\         Fo_  @@
+[3] po@3\          Mi_  @@
+[4] nao,@3\        Ry   @@
+[5] be@3\          Na_  @@
+
+--
+
+[S] |d   :r   !m   :m   ||
+[A] |d   :d   !d   :d   ||
+[T] |m   :f   !s   :s   ||
+[B] |l-1 :l-1 !s-1 :s-1 ||
+
+[1] ta_  ny   be   ma_  @@
+[2] ne_  na_  n’ny ma_  @@
+[3] so_  tro  ra_  no_  @@
+[4] I_   lay  Mpia_ndry @@
+[5] ndra_ma_  ny   sa_  @@
+
+--
+
+[S] |r   :-   !d   :m   ||
+[A] |`d  :t-1`!d   :d   ||
+[T] |s   :-   !s   :m   ||
+[B] |s-1 :-   !d   :si-1||
+
+[1] ho@2_     ry,\ Dia  @@
+[2] za@2_     va,\ Dia  @@
+[3] n’ai@2_   na,\ Dia  @@
+[4] Tsa@2_    ra,\ Di_  @@
+[5] ha@2_     dy,\ Dia  @@
+
+--
+
+[S] |s   :m   !m   :m   ||
+[A] |s-1 :s-1 !s-1 :s-1 ||
+[T] |r   :m   !m   :d   ||
+[B] |t-1 :d   !d   :m-1 ||
+
+[1] la_  sa   no_  dy,  @@
+[2] tsy  mba  ma_  ty,  @@
+[3] tsy  mba  ma_  ty,  @@
+[4] a    tsy  mba  ma_  @@
+[5] tsy  mba  ma_  ty,  @@
+
+--
+
+[S] |r   :-   !-   :r   ||
+[A] |`l-1:-   !s-1`:l-1 ||
+[T] |`d  :-   !t-1`:l-1 ||
+[B] |`f-1:-   !s-1`:f-1 ||
+
+[1] fa@3           tsy  @@
+[2] fa@3           na_  @@
+[3] fa@3           na_  @@
+[4] ty@3           re,  @@
+[5] fa@3           mpa_ @@
+
+--
+
+[S] |m   :r   !d   :r   ||
+[A] |si-1:t-1 !l-1 :l-1 ||
+[T] |t-1 :m   !m   :f   ||
+[B] |m-1 :si-1!l-1 :r-1 ||
+
+[1] ma_  ty   tsy  a_   @@
+[2] ndao ny   me_  ty   @@
+[3] ndray ny  na_  nte_ @@
+[4] fa   tsa_ ra   fia_ @@
+[5] ndre_sy   a_   fa_  @@
+
+--
+
+[$] touches={fermata:2}
+
+[S] |t-1 :-   !l-1 ||
+[A] |`l-1:si-1`!l-1 ||
+[T] |r   :-   !d   ||
+[B] |m-1 :-   !l-1 ||
+
+[1] ko@2_     ry.
+[2] ra@2_     va.
+[3] nai@2_    na.
+[4] fa@2_     ra.
+[5] (ka a)@2_ dy.

@@ -1,0 +1,126 @@
+[#] title="RAHA MAFY NY MANJO."
+[#] author={"H.H. Milman, 1791 - 1868","Nad. W.E. Cousins, 1840 - 1939"}
+[#] composer="Ch. Rasoanaivo, 1876 - 1966"
+[#] meter="7.7.7.7"
+[#] language="mg"
+[#] verses={6}
+
+[$] key={G} | time={4,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] :d            .,d   |d                  :-        .d        !r                  :d                  ||
+[A] :l-1          .,l-1 |l-1                :-        .l-1      !t-1                :l-1                ||
+[T] :m            .,m   |m                  :-        .m        !f                  :m                  ||
+[B] :l-1          .,l-1 |l-1                :-        .l-1      !si-1               :l-1                ||
+
+[1] Ra_            ha   ma@2_                         fy        ny                  ma_                 @@
+[2] E_             ndri_kay@2                         no_       ta_                 fi_                 @@
+[3] Ma_            fy   ny@2                          na_       njo                 A_                  @@
+[4] Vo_            a_   ho@2_                         mbo       Hi_                 a_                  @@
+[5] Ra_            ha   o@2_                          ry        i_                  za_                 @@
+[6] Ra_            ha   ta@2_                         pi_       (tra a)_            mi_                 @@
+
+--
+
+[S] |t-1                :-                  !-                  :t-1          .,t-1 ||
+[A] |si-1               :-                  !-                  :si-1         .,si-1||
+[T] |m                  :-                  !-                  :m            .,m   ||
+[B] |m-1                :-                  !-                  :m-1          .,m-1 ||
+
+[1] njo,@3\                                                     Ra_            ha   @@
+[2] nao,@3\                                                     Ne_            nti_ @@
+[3] nao@3\                                                      Ne_            fa   @@
+[4] nao,@3\                                                     Vo_            a_   @@
+[5] hay,@3\                                                     Ka             ny   @@
+[6] nay@3\                                                      Ny             fe-_ @@
+
+--
+
+[$] touches={fermata:2}
+
+[S] |d                  :-        .d        !r                  :r                  ||
+[A] |l-1                :-        .l-1      !t-1                :t-1                ||
+[T] |m                  :-        .m        !s                  :s                  ||
+[B] |l-1                :-        .l-1      !s-1                :s-1                ||
+
+[1] be@2                          ny        ho_                 vi_                 @@
+[2] nao@2                         ny        e_                  nta_                @@
+[3] tsy@2                         mba       me_                 lo_                 @@
+[4] tsi@2_                        ndron-_   de_                 fo_                 @@
+[5] fi@2_                         ta_       rai_                na_                 @@
+[6] taom-@2_                      boa_      te_                 ndri_               @@
+
+--
+
+[$] barline={double:2}
+
+[S] |m                  :-                  !-                  :s            .,s   ||
+[A] |d                  :-                  !-                  :d            .,d   ||
+[T] |s                  :-                  !-                  :s            .,s   ||
+[B] |d                  :-                  !-                  :m            .,m   ||
+
+[1] tray,@3\                                                    Ra_            ha   @@
+[2] nay,@3\                                                     Ni_            to_  @@
+[3] ka&scl@3\                                                   He_            lo_  @@
+[4] na,@3\                                                      Na_            ndry @@
+[5] nay@3\                                                      To_         (nga e)_@@
+[6] nao,@3\                                                     A_             za   @@
+
+--
+
+[S] |f                  :-        .f        !m                  :m                  ||
+[A] |t-1                :-        .t-1      !d                  :d                  ||
+[T] |s                  :-        .s        !s                  :s                  ||
+[B] |r                  :-        .r        !d                  :d                  ||
+
+[1] ma@2_                         la_       he_                 lo                  @@
+[2] ma@2_                         ny        Hi_                 a_                  @@
+[3] kay@2                         ny        ne_                 nti_                @@
+[4] tao@2                         am-_      pa_                 sa_                 @@
+[5] o@2                           an-_      tso_                fi_                 @@
+[6] mba@2                         ma_       ndao                a_                  @@
+
+--
+
+[S] |r                  :-                  !-                  :f            .,f   ||
+[A] |t-1                :-                  !-                  :t-1          .,t-1 ||
+[T] |s                  :-                  !-                  :r            .,r   ||
+[B] |s-1                :-                  !-                  :si-1         .,si-1||
+
+[1] fo,@3\                                                      Mi_            hai_ @@
+[2] nao,@3\                                                     Mi_            hai_ @@
+[3] nao,@3\                                                     Mi_            hai_ @@
+[4] na,@3\                                                      Mi_            hai_ @@
+[5] nao,@3\                                                     Mi_            hai_ @@
+[6] nay,@3\                                                     Mi_            hai_ @@
+
+--
+
+[$] tempo={rall:0..3}
+
+[S] |m                  :-        .r        !d                  :t-1                ||
+[A] |d                  :-        .t-1      !l-1                :si-1               ||
+[T] |d                  :-        .f        !m                  :r                  ||
+[B] |l-1                :-        .r        !m                  :m-1                ||
+
+[1] no@2_                         a,        Je_                 so                  @@
+[2] no@2_                         a,        Je_                 so                  @@
+[3] no@2_                         a,        Je_                 so                  @@
+[4] no@2_                         a,        Je_                 so                  @@
+[5] no@2_                         a,        Je_                 so                  @@
+[6] no@2_                         a,        Je_                 so                  @@
+
+--
+
+[S] |l-1                :-                  !-                  ||
+[A] |l-1                :-                  !-                  ||
+[T] |d                  :-                  !-                  ||
+[B] |l-1                :-                  !-                  ||
+
+[1] ô!@3
+[2] ô!@3
+[3] ô!@3
+[4] ô!@3
+[5] ô!@3
+[6] ô!@3

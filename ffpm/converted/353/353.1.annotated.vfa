@@ -1,0 +1,163 @@
+[#] title="MBA SAINONAO ANGE"
+[#] author={"Frances. R. Havergal, 1836 - 1879","Nad. Rabary, 1864 - 1947"}
+[#] composer="P.P. Bliss, 1838 - 1876"
+[#] meter="6.6.6.6.8.6.8.6"
+[#] language="mg"
+
+[$] key={C} | time={6,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s   |s   :-   :s   !m   :-   :s   ||
+[A] :m   |m   :-   :m   !d   :-   :m   ||
+[T] :d+1 |d+1 :-   :d+1 !s   :-   :d+1 ||
+[B] :d   |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |`l  :-   :-   !d+1 :t`  :l   ||
+[A] |`f  :-   :-   !l   :s`  :f   ||
+[T] |d+1 :-   :-   !-   :-   :d+1 ||
+[B] |f   :-   :-   !-   :-   :f   ||
+
+;; @slots pattern="$++++$"
+
+--
+
+[S] |s   :-   :s   !f   :-   :s   ||
+[A] |m   :-   :m   !r   :-   :t-1 ||
+[T] |d+1 :-   :d+1 !t   :-   :s   ||
+[B] |s   :-   :s   !s   :-   :s   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |m   :-   :-   !-   :-   :s   ||
+[A] |d   :-   :-   !-   :-   :m   ||
+[T] |s   :-   :-   !-   :-   :d+1 ||
+[B] |d   :-   :-   !-   :-   :d   ||
+
+;; @slots pattern="$++++$"
+
+--
+
+[S] |s   :-   :s   !m   :-   :s   ||
+[A] |m   :-   :m   !d   :-   :d   ||
+[T] |d+1 :-   :d+1 !s   :-   :d+1 ||
+[B] |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |`l  :-   :-   !d+1 :t`  :l   ||
+[A] |`f  :-   :-   !l   :s`  :f   ||
+[T] |d+1 :-   :-   !-   :-   :d+1 ||
+[B] |f   :-   :-   !-   :-   :f   ||
+
+;; @slots pattern="$++++$"
+
+--
+
+[S] |s   :-   :s   !`t  :l`  :t   ||
+[A] |m   :-   :s   !f   :-   :f   ||
+[T] |d+1 :-   :m+1 !r+1 :-   :r+1 ||
+[B] |s   :-   :s   !s   :-   :s   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |d+1 :-   :-   !-   :-   :d+1 ||
+[A] |m   :-   :-   !-   :-   :m   ||
+[T] |d+1 :-   :-   !-   :-   :d+1 ||
+[B] |d   :-   :-   !-   :-   :d   ||
+
+;; @slots pattern="$++++$"
+
+--
+
+[S] |r+1 :-   :r+1 !`r+1:d+1`:t   ||
+[A] |f   :-   :f   !`f  :m`  :r   ||
+[T] |t   :-   :t   !`t  :d+1`:r+1 ||
+[B] |s   :-   :s   !s   :-   :s   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |d+1 :-   :d+1 !s   :-   :d+1 ||
+[A] |m   :-   :m   !m   :-   :m   ||
+[T] |d+1 :-   :d+1 !d+1 :-   :d+1 ||
+[B] |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |t   :-   :t   !`t  :l`  :t   ||
+[A] |f   :-   :f   !f   :-   :f   ||
+[T] |r+1 :-   :r+1 !r+1 :-   :s   ||
+[B] |s   :-   :s   !s   :-   :s   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |d+1 :-   :-   !-   :-   :d+1 ||
+[A] |m   :-   :-   !-   :-   :m   ||
+[T] |s   :-   :-   !-   :-   :d+1 ||
+[B] |d   :-   :-   !-   :-   :d   ||
+
+;; @slots pattern="$++++$"
+
+--
+
+[$] mark={S:0}
+
+[S] |r+1 :-   :r+1 !`r+1:d+1`:t   ||
+[A] |f   :-   :f   !`f  :m`  :r   ||
+[T] |t   :-   :t   !`t  :d+1`:r+1 ||
+[B] |s   :-   :s   !s   :-   :s   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |d+1 :-   :d+1 !s   :-   :d+1 ||
+[A] |m   :-   :m   !m   :-   :m   ||
+[T] |d+1 :-   :d+1 !d+1 :-   :d+1 ||
+[B] |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |t   :-   :t   !`t  :l`  :t   ||
+[A] |f   :-   :f   !f   :-   :f   ||
+[T] |r+1 :-   :r+1 !r+1 :-   :s   ||
+[B] |s   :-   :s   !s   :-   :s   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] jump={DS}
+
+[S] |d+1 :-   :-   !-   :-   ||
+[A] |m   :-   :-   !-   :-   ||
+[T] |s   :-   :-   !-   :-   ||
+[B] |d   :-   :-   !-   :-   ||
+
+;; @slots pattern="$++++"

@@ -1,0 +1,279 @@
+[#] title="AO NY ANDRO LEHIBE"
+[#] author={"J. Rowe, 1865 - 1933","Nad. Stef. Ramaka, 1874 - 1957"}
+[#] composer="Ch. Gabriel, 1856 - 1932"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={108} | voices={S,A,T,B}
+
+---
+
+[S] !d        :r        |m        :-   .m   !m        :f        ||
+[A] !s-1      :t-1      |d        :-   .d   !d        :d        ||
+[T] !m        :f        |s        :-   .s   !l        :l        ||
+[B] !m        :r        |d        :-   .t-1 !l-1      :f-1      ||
+
+;; @slots pattern="$$$+$$$"
+
+--
+
+[$] barline={double:1.5}
+
+[S] |m        :-   .    !m        :r        ||
+[A] |d        :-   .    !s-1      :s-1      ||
+[T] |s        :-   .    !d        :r        ||
+[B] |d        :-   .    !d        :t-1      ||
+
+;; @slots pattern="$+~$$"
+
+--
+
+[S] |d        :-   .d   !d        :r        ||
+[A] |l-1      :-   .l-1 !l-1      :l-1      ||
+[T] |m        :-   .m   !f        :f        ||
+[B] |l-1      :-   .s-1 !f-1      :r-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d        :-        !d        :l-1      ||
+[A] |l-1      :-        !l-1      :f-1      ||
+[T] |m        :-        !m        :d        ||
+[B] |l-1      :-        !l-1      :f-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s-1      :d        !m        :ri  .m   ||
+[A] |m-1      :s-1      !s-1      :fi-1.fi-1||
+[T] |d        :d        !d        :d   .d   ||
+[B] |d-1      :m-1      !s-1      :l-1 .d   ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |s        :-        !s        :-        ||
+[A] |s-1      :-        !s-1      :-        ||
+[T] |r        :-        !m        :-        ||
+[B] |t-1      :-        !d        :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[$] touches={fermata:0} | barline={double:1}
+
+[S] |r        :-        !d        :r        ||
+[A] |s-1      :-        !s-1      :t-1      ||
+[T] |t-1      :-        !m        :f        ||
+[B] |s-1      :-        !m        :r        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :-   .m   !m        :f        ||
+[A] |d        :-   .d   !d        :d        ||
+[T] |s        :-   .s   !l        :l        ||
+[B] |d        :-   .t-1 !l-1      :f-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:1.5}
+
+[S] |m        :-   .    !m        :r        ||
+[A] |d        :-   .    !s-1      :s-1      ||
+[T] |s        :-   .    !d        :r        ||
+[B] |d        :-   .    !d        :t-1      ||
+
+;; @slots pattern="$+~$$"
+
+--
+
+[S] |d        :-   .d   !d        :r        ||
+[A] |l-1      :-   .l-1 !l-1      :l-1      ||
+[T] |m        :-   .m   !f        :f        ||
+[B] |l-1      :-   .s-1 !f-1      :r-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:1.5}
+
+[S] |d        :-   .    !d        :l-1      ||
+[A] |l-1      :-   .    !m-1      :f-1      ||
+[T] |m        :-   .    !d        :r        ||
+[B] |l-1      :-   .    !l-1      :t-1      ||
+
+;; @slots pattern="$+~$$"
+
+--
+
+[S] |s-1      :s        !s        :m   .d   ||
+[A] |s-1      :t-1      !d        :d   .d   ||
+[T] |m        :f        !s        :s   .l   ||
+[B] |d        :r        !m        :m   .f   ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |m        :-        !-        :r        ||
+[A] |l-1      :-        !t-1      :-        ||
+[T] |s        :-        !f        :-        ||
+[B] |s        :-        !s-1      :-        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] touches={fermata:0} | barline={double:1}
+
+[S] |d        :-        !m        :s        ||
+[A] |s-1      :-        !s-1      :d        ||
+[T] |m        :-        !m        :s        ||
+[B] |d-1      :-        !d        :m        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s        :-   .s   !s        :m        ||
+[A] |t-1      :-   .d   !r        :d        ||
+[T] |f        :-   .m   !s        :m        ||
+[B] |r        :-   .d   !t-1      :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d        :s        !m        :d        ||
+[A] |d        :t-1      !d        :d        ||
+[T] |f        :f        !m        :s        ||
+[B] |f        :r        !m        :m        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l        :-        !s        :-        ||
+[A] |d        :-        !t-1      :-        ||
+[T] |f        :-        !f        :-        ||
+[B] |f        :-        !r        :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[$] touches={fermata:0} | barline={double:1}
+
+[S] |s        :-        !m        :f        ||
+[A] |d        :-        !d        :d        ||
+[T] |s        :-        !s        :l        ||
+[B] |m        :-        !d        :l-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s        :s        !s        :m        ||
+[A] |r        :d        !t-1      :t-1      ||
+[T] |s        :m        !r        :s        ||
+[B] |t-1      :d        !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :-        !m        :m        ||
+[A] |d        :-        !d        :d        ||
+[T] |s        :-        !s        :s        ||
+[B] |m-1      :-        !d-1      :d-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] touches={fermata:0} | barline={double:1} | dynamics={cresc:2..8}
+
+[S] |r        :-        !d        :r        ||
+[A] |t-1      :-        !l-1      :l-1      ||
+[T] |s        :-        !m        :f        ||
+[B] |s-1      :-        !l-1      :f-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :-   .m   !m        :f        ||
+[A] |d        :-   .d   !d        :l-1      ||
+[T] |s        :r        !d        :d        ||
+[B] |d        :t-1      !l-1      :f-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1} | dynamics={decresc:2..3}
+
+[S] |m        :-        !m        :r        ||
+[A] |s-1      :-        !si-1     :t-1      ||
+[T] |d        :-        !m        :m        ||
+[B] |d-1      :-        !m-1      :m-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :-   .d   !d        :r        ||
+[A] |t-1      :l-1      !l-1      :l-1      ||
+[T] |m        :-   .m   !f        :f        ||
+[B] |l-1      :s-1      !f-1      :r-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1.5} | dynamics={decresc:0..2}
+
+[S] |d        :-   .    !d        :l-1      ||
+[A] |l-1      :-   .    !m-1      :f-1      ||
+[T] |m        :-   .    !d        :r        ||
+[B] |l-1      :-   .    !l-1      :t-1      ||
+
+;; @slots pattern="$+~$$"
+
+--
+
+[S] |s-1      :s        !s        :m   .d   ||
+[A] |s-1      :t-1      !d        :d   .d   ||
+[T] |m        :f        !s        :fi  .fi  ||
+[B] |d        :r        !m        :l-1 .l-1 ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |m        :-        !-        :r        ||
+[A] |t-1      :-        !t-1      :-        ||
+[T] |f        :-        !f        :-        ||
+[B] |s-1      :-        !s-1      :-        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] touches={fermata:1}
+
+[S] |d        :-        ||
+[A] |d        :-        ||
+[T] |m        :-        ||
+[B] |d-1      :-        ||
+
+;; @slots pattern="$+"

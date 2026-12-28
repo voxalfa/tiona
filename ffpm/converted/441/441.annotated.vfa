@@ -1,0 +1,83 @@
+[#] title="RAISO AHO, TOMPO O"
+[#] author={"Frances R. Havergal, 1836 - 1879","Nad. A.E. Brockway, 1868 - 1963"}
+[#] composer="J.B. Dykes, 1823 - 1876"
+[#] meter="7.7.7.7"
+[#] language="mg"
+
+[$] key={Ab} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |d        :d        !d        :-   .t-1 ||
+[A] |s-1      :s-1      !f-1      :-   .f-1 ||
+[T] |m        :m        !r        :-   .r   ||
+[B] |d        :d        !s-1      :-   .s-1 ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[$] barline={double}
+
+[S] |l-1      :t-1      !d        :-        ||
+[A] |f-1      :f-1      !m-1      :-        ||
+[T] |d        :r        !m        :-        ||
+[B] |s-1      :s-1      !d        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |r        :r        !m        :s-1      ||
+[A] |s-1      :s-1      !s-1      :s-1      ||
+[T] |r        :f        !m        :d        ||
+[B] |t-1      :t-1      !d        :m-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l-1      :r        !t-1      :-        ||
+[A] |s-1      :f-1      !r-1      :-        ||
+[T] |d        :l-1      !r-1      :-        ||
+[B] |f-1      :f-1      !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |r        :f        !m        :-   .d   ||
+[A] |s-1      :s-1      !s-1      :-   .s-1 ||
+[T] |r        :r        !m        :-   .m   ||
+[B] |t-1      :t-1      !d        :-   .d   ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[$] barline={double}
+
+[S] |t-1      :r-1      !d        :-        ||
+[A] |f-1      :f-1      !m-1      :-        ||
+[T] |r        :t-1      !d        :-        ||
+[B] |s-1      :s-1      !l-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |d        :r        !d        :d        ||
+[A] |l-1      :l-1      !s-1      :s-1      ||
+[T] |f        :f        !m        :`r  .d`  ||
+[B] |f-1      :f-1      !s-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :-   .t-1 !d        :-        ||
+[A] |s-1      :-   .s-1 !s-1      :-        ||
+[T] |r        :-   .r   !m        :-        ||
+[B] |s-1      :-   .s-1 !d-1      :-        ||
+
+;; @slots pattern="$+$$+"

@@ -1,0 +1,155 @@
+[#] title="NY TAOM-BAOVAO DIA TONGA INDRAY"
+[#] author="Rainitovo, 1852 - 1943"
+[#] composer="R.W. Dixon"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={Eb} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :m        |`m       :ri`      :m        ||
+[A] :d        |d        :-        :d        ||
+[T] :s        |`s       :fi`      :s        ||
+[B] :d        |d        :-        :d        ||
+
+;; @slots pattern="$$+$"
+
+--
+
+[S] |f        :-        :m        ||
+[A] |d        :-        :d        ||
+[T] |l        :-        :s        ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |m        :-        :r        ||
+[A] |t-1      :-        :t-1      ||
+[T] |s        :-        :f        ||
+[B] |s-1      :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |d        :-        :s        ||
+[A] |d        :-        :r        ||
+[T] |m        :-        :s        ||
+[B] |l-1      :-        :t-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s       :fi`      :s        ||
+[A] |`m       :ri`      :m        ||
+[T] |`s       :l`       :s        ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d+1      :-        :s        ||
+[A] |m        :-        :d        ||
+[T] |l        :-        :s        ||
+[B] |l-1      :-        :m        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s       :f`       :m        ||
+[A] |t-1      :-        :d        ||
+[T] |s        :-        :s        ||
+[B] |r        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double:1}
+
+[S] |`m       :r`       :s        ||
+[A] |`d       :t-1`     :t-1      ||
+[T] |s        :-        :s        ||
+[B] |s-1      :-        :s        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s       :r`       :m        ||
+[A] |t-1      :-        :d        ||
+[T] |s        :-        :s        ||
+[B] |f        :-        :m        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |f        :-        :m        ||
+[A] |`d       :t-1`     :d        ||
+[T] |`l       :s`       :s        ||
+[B] |r        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`m       :f`       :s        ||
+[A] |d        :-        :d        ||
+[T] |`ta      :l`       :s        ||
+[B] |`s       :f`       :m        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |l        :-        :s        ||
+[A] |d        :-        :d        ||
+[T] |f        :-        :s        ||
+[B] |f        :-        :m        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`s       :t`       :l        ||
+[A] |t-1      :-        :d        ||
+[T] |f        :-        :m        ||
+[B] |r        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |s        :-        :`d  .r`  ||
+[A] |`r       :d`       :d        ||
+[T] |`f       :m`       :`m  .l`  ||
+[B] |`t-1     :d`       :`l-1.f`  ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |m        :-        :r        ||
+[A] |d        :-        :t-1      ||
+[T] |s        :-        :f        ||
+[B] |s        :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d        :-        ||
+[A] |s-1      :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+;; @slots pattern="$+"

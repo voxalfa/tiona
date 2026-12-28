@@ -1,0 +1,198 @@
+[#] title="FINARITRA NY MANOME"
+[#] author="Rainitovo 1852 - 1943"
+[#] composer="Phoebe Palmer Knapp, 1839 - 1908"
+[#] meter="L.M.D"
+[#] language="mg"
+[#] verses={3}
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s-1                |s-1                :-                  !-        .d        :t-1      .d        ||
+[A] :m-1                |m-1                :-                  !-        .s-1      :s-1      .s-1      ||
+[T] :d                  |d                  :-                  !-        .m        :r        .d        ||
+[B] :d-1                |d-1                :-                  !-        .d-1      :s-1      .m-1      ||
+
+[1] Fi_                 na@3_                                             ri_       tra       ny        @@
+[2] Ry                  o@3_                                              lo_       n’A_      ndria_    @@
+[3] Ny                  vo@3_                                             la        i_        zay       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |r            .,l-1 :r                  !-                  :d                  ||
+[A] |l-1          .,l-1 :l-1                !-                  :l-1                ||
+[T] |l-1          .,f   :f                  !-                  :f                  ||
+[B] |f-1          .,f-1 :f-1                !-                  :f-1                ||
+
+[1] ma_            no_  me@2\                                   I_                  @@
+[2] ma_            ni_  tra!@2\                                 Mba                 @@
+[3] na_            foi_ nao@2\                                  Dia                 @@
+
+--
+
+[S] |t-1                :-        .d        !r        .di       :r        .m        ||
+[A] |s-1                :-        .s-1      !s-1      .s-1      :t-1      .t-1      ||
+[T] |r                  :-        .m        !f        .m        :f        .s        ||
+[B] |s-1                :-        .s-1      !s-1      .s-1      :s-1      .s-1      ||
+
+[1] reo@2                         ma_       ha_       ntra      ma_       ro        @@
+[2] mi@2_                         he_       tse_      ha        fa_       tra_      @@
+[3] tsy@2                         mba       ve_       ry        foa_      (na i)_   @@
+
+--
+
+[$] barline={double:2}
+
+[S] |d                  :-                  !-        .s-1      :d        .m        ||
+[A] |`d                 :-                  !s-1`     .s-1      :s-1      .s-1      ||
+[T] |m                  :-                  !-        .m        :m        .m        ||
+[B] |d                  :-                  !-        .d        :d        .d        ||
+
+[1] be,@3\                                            Ka        ma_       ha_       @@
+[2] tra@3\                                            Ha_       mo_       njy       @@
+[3] zao,@3\                                           Fa        ny        ma_       @@
+
+--
+
+[S] |s                  :-                  !-        .m        :d        .s-1      ||
+[A] |d                  :-                  !-        .s-1      :s-1      .s-1      ||
+[T] |m                  :-                  !-        .d        :d        .d        ||
+[B] |d                  :-                  !-        .d-1      :m-1      .m-1      ||
+
+[1] foy@3                                             fa_       na_       na_       @@
+[2] sy@3                                              ha_       na_       fa_       @@
+[3] ha@3_                                             ntra      no        ma_       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |`t-1               :l-1`               !         .f        :m        .r        ||
+[A] |f-1                :-                  !         .l-1      :l-1      .l-1      ||
+[T] |d                  :-                  !         .r        :s        .f        ||
+[B] |f-1                :-                  !         .r-1      :m-1      .f-1      ||
+
+[1] na@2\                                   ~         Hi_       a_        ntra      @@
+[2] ka,@2\                                  ~         Ha_       na_       (mpy i)_  @@
+[3] ndray,@2\                               ~         Ka        la_       sa_       @@
+
+--
+
+[S] |d                  :-        .m        !r                  :-        .s-1      ||
+[A] |s-1                :-        .s-1      !f-1                :-        .f-1      ||
+[T] |m                  :-        .d        !t-1                :-        .t-1      ||
+[B] |s-1                :-        .s-1      !s-1                :-        .s-1      ||
+
+[1] ny@2                          tsy       ma@2_                         na_       @@
+[2] reo@2                         ma_       di@2_                         ni_       @@
+[3] n’i@2                         Je_       ho@2_                         vah       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |d                  :-                  !-                  :s-1                ||
+[A] |m-1                :-                  !-                  :s-1                ||
+[T] |d                  :-                  !-                  :t-1                ||
+[B] |d-1                :-                  !-                  :s-1                ||
+
+[1] na.@3\                                                      I_                  @@
+[2] ka.@3\                                                      I_                  @@
+[3] Ray,@3\                                                     I_                  @@
+
+--
+
+[S] |t-1                :-        .d        !r        .di       :r        .m        ||
+[A] |s-1                :-        .s-1      !s-1      .m-1      :f-1      .s-1      ||
+[T] |r                  :-        .m        !t-1      .li-1     :t-1      .s-1      ||
+[B] |s-1                :-        .s-1      !s-1      .s-1      :s-1      .s-1      ||
+
+[1] zao@2                         (no a)_   sa        ma_       ha_       so_       @@
+[2] zay@2                         ma_       mo_       nkin-_    ta_       na_       @@
+[3] reo@2                         ka_       mbo_      ty        mba       va_       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |`d                 :-                  !s-1`               :d                  ||
+[A] |m-1                :-                  !-                  :s-1                ||
+[T] |`s-1               :-                  !d`                 :m                  ||
+[B] |`d-1               :-                  !d`                 :d                  ||
+
+[1] a@3\                                                        I_                  @@
+[2] na@3\                                                       Ma_                 @@
+[3] ngio,@3\                                                    Mpi_                @@
+
+--
+
+[S] |m                  :-        .f        !s        .m        :r        .d        ||
+[A] |m-1                :-        .d        !d        .s-1      :s-1      .fi-1     ||
+[T] |d                  :-        .s        !s        .d        :r        .r        ||
+[B] |d-1                :-        .r        !m        .d        :t-1      .l-1      ||
+
+[1] zay@2                         ma_       ne_       ndri_     ka        to_       @@
+[2] la@2_                         in-_      kia_      ntra      na_       ma_       @@
+[3] to@2_                         ndra_     te_       na        mba       je_       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |r                  :-                  !-                  :s-1                ||
+[A] |s-1                :-                  !-                  :s-1                ||
+[T] |t-1                :-                  !-                  :t-1                ||
+[B] |s-1                :-                  !-                  :s-1                ||
+
+[1] koa&scl@3\                                                  Ny                  @@
+[2] na,@3\                                                      I_                  @@
+[3] reo&scl@3\                                                  I_                  @@
+
+--
+
+[S] |m                  :-        .f        !m        .r        :d        .s-1      ||
+[A] |s-1                :-        .l        !s-1      .s-1      :s-1      .s-1      ||
+[T] |d                  :-        .d        !d        .t-1      :d        .d        ||
+[B] |d-1                :-        .d-1      !d-1      .r-1      :m-1      .m-1      ||
+
+[1] ma@2_                         no_       me        an-_      tsi_      tra_      @@
+[2] zay@2                         mi_       hi_       rim-_     be_       lo_       @@
+[3] zao@2                         no        fi_       va_       va_       ha_       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |`t-1               :l-1`               !         .f        :m        .r        ||
+[A] |`s-1               :f-1`               !         .l-1      :l-1      .l-1      ||
+[T] |d                  :-                  !         .r        :s        .f        ||
+[B] |f-1                :-                  !         .r-1      :m-1      .f-1      ||
+
+[1] po@2\                                   ~         Hi_       tsi_      (njo o)_  @@
+[2] na@2\                                   ~         Tsy       ha_       nam-_     @@
+[3] na@2\                                   ~         I_        zay       ma_       @@
+
+--
+
+[S] |d                  :-        .m        !r                  :-        .s-1      ||
+[A] |s-1                :-        .s-1      !f-1                :-        .f-1      ||
+[T] |m                  :-        .d        !t-1                :-        .t-1      ||
+[B] |s-1                :-        .s-1      !s-1                :-        .s-1      ||
+
+[1] lo@2_                         na        o@2_                          ry        @@
+[2] pi@2_                         a_        da@2_                         na_       @@
+[3] dio@2                         sy        ma@2_                         si_       @@
+
+--
+
+[S] |d                  :-                  !-                  ||
+[A] |m-1                :-                  !-                  ||
+[T] |d                  :-                  !-                  ||
+[B] |d-1                :-                  !-                  ||
+
+[1] fo.@3
+[2] na.@3
+[3] na.@3

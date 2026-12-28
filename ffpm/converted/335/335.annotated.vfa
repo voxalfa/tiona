@@ -1,0 +1,87 @@
+[#] title="HODY IZAHAY, ZANAHARY"
+[#] author="Hira Maintimolaly"
+[#] composer="(Feon-kira Sicilien)"
+[#] meter="8.7.8.7.4.7"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={132} | voices={S,A,T,B}
+
+---
+
+[S] |s                  :l                  !`s           .,f`  :`m       .f`       ||
+[A] |m                  :f                  !`m           .,r`  :`d       .r`       ||
+[T] |d+1                :d+1                !`d+1         .,s`  :`s       .f`       ||
+[B] |d                  :d                  !d                  :d                  ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s                  :l                  !`s           .,f`  :`m       .f`       ||
+[A] |`d       .ta-1`    :`l-1     .t-1`     !d                  :d                  ||
+[T] |m                  :f                  !`m           .,r`  :`d       .r`       ||
+[B] |d                  :d                  !d                  :d                  ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s                  :s                  !l                  :`t       .d+1`     ||
+[A] |m                  :r                  !r                  :`r       .m`       ||
+[T] |s                  :s                  !`s       .fi`      :s                  ||
+[B] |d                  :t-1                !l-1                :`s-1     .d`       ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[$] jump={DC:3}
+
+[S] |t                  :l                  !s                  :-                  ||
+[A] |r                  :-        .d        !t-1                :-                  ||
+[T] |s                  :fi                 !s                  :-                  ||
+[B] |r                  :r                  !s-1                :-                  ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[$] barline={double}
+
+[S] |`r           .,m`  :`r       .m`       !f                  :f                  ||
+[A] |`t-1         .,d`  :`t-1     .d`       !r                  :r                  ||
+[T] |s                  :s                  !s                  :s                  ||
+[B] |s                  :`f       .m`       !`r       .d`       :`t-1     .s`  ,    ||
+
+;; @slots pattern="$++$"
+
+--
+
+[$] barline={double}
+
+[S] |`m           .,f`  :`m       .f`       !s                  :s                  ||
+[A] |`d           .,r`  :`d       .r`       !m                  :m                  ||
+[T] |s                  :s                  !`s       .f`       :`m       .d`       ||
+[B] |d                  :d                  !d                  :d                  ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |`d+1     .t`       :`l       .s`       !`d+1     .l`       :`s       .f`       ||
+[A] |d                  :`d       .m`       !`d       .t-1`     :`d       .r`       ||
+[T] |`m       .s`       :`f       .s`       !`m       .f`       :`s       .l`       ||
+[B] |`d       .m`       :`f       .d`       !`d       .r`       :`m       .f`       ||
+
+;; @slots pattern="+$+$+$+"
+
+--
+
+[S] |m                  :r                  !d                  :-                  ||
+[A] |d                  :t-1                !d                  :-                  ||
+[T] |s                  :f                  !m                  :-                  ||
+[B] |s                  :s-1                !d                  :-                  ||
+
+;; @slots pattern="$$$+"

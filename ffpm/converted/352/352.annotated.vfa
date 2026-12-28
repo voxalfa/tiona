@@ -1,0 +1,159 @@
+[#] title="FANTATRAO VA NY MPAMONJY"
+[#] author="Ratovondrahety Rafihavanana 1919-"
+[#] composer="Ratovondrahety Rafihavanana 1919-"
+[#] meter="8.7.8.7.D"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |s        :s        !d+1      :d+1      ||
+[A] |s        :s        !s        :`f  .m`  ||
+[T] |m+1      :r+1      !d+1      :l        ||
+[B] |d+1      :t        !l        :s        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d+1      :t        !d+1      :s        ||
+[A] |r        :r        !d        :t-1      ||
+[T] |l        :s        !s        :f        ||
+[B] |f        :`s  .f`  !m        :r        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |m        :f        !s        :s        ||
+[A] |d        :d        !t-1      :d        ||
+[T] |s        :f        !r        :m        ||
+[B] |d        :l-1      !s-1      :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |l        :l        !s        :-        ||
+[A] |d        :d        !t-1      :-        ||
+[T] |f        :m        !r        :-        ||
+[B] |f-1      :f-1      !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |s        :l        !t        :d+1      ||
+[A] |r        :r        !r        :d        ||
+[T] |s        :fi       !s        :s        ||
+[B] |t-1      :r        !s        :m        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |r+1      :l        !d+1      :t        ||
+[A] |d        :r        !r        :r        ||
+[T] |fi       :`s  .l`  !l        :s        ||
+[B] |r        :`m  .fi` !s        :f        ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d+1      :l        !s        :m        ||
+[A] |d        :d        !t-1      :d        ||
+[T] |s        :f        !f        :s        ||
+[B] |m        :f        !r        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r        :s        !d        :-        ||
+[A] |d        :t-1      !d        :-        ||
+[T] |f        :f        !m        :-        ||
+[B] |l-1      :s-1      !d        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |m        :fi       !s        :l        ||
+[A] |d        :r        !r        :r        ||
+[T] |s        :l        !s        :fi       ||
+[B] |d        :d        !t-1      :r        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |t        :s        !d+1      :d+1      ||
+[A] |r        :t-1      !d        :m        ||
+[T] |s        :s        !s        :s        ||
+[B] |s        :f        !m        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r+1      :s        !s        :d+1      ||
+[A] |f        :f        !m        :s        ||
+[T] |s        :r+1      !d+1      :d+1      ||
+[B] |t-1      :t-1      !d        :m        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m+1      :d+1      !r+1      :-        ||
+[A] |s        :fi       !s        :-        ||
+[T] |d+1      :d+1      !`d+1     :t`       ||
+[B] |s        :l        !s        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |m+1      :d+1      !d+1      :t        ||
+[A] |s        :m        !r        :r        ||
+[T] |d+1      :d+1      !l        :s        ||
+[B] |d+1      :l        !f        :s        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d+1      :l        !l        :s        ||
+[A] |d        :d        !t-1      :d        ||
+[T] |s        :f        !f        :s        ||
+[B] |m        :f        !r        :m        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :s        !d+1      :d+1      ||
+[A] |m        :r        !d        :`f  .m`  ||
+[T] |s        :s        !s        :l        ||
+[B] |d        :t-1      !l-1      :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d+1      :t        !d+1      :-        ||
+[A] |r        :r        !m        :-        ||
+[T] |l        :s        !s        :-        ||
+[B] |f-1      :s-1      !d        :-        ||
+
+;; @slots pattern="$$$+"

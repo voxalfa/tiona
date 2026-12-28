@@ -1,0 +1,155 @@
+[#] title="ATREHO NY MPANOMPONAO"
+[#] author="Randrianjafy, Abe 1912 - 1984"
+[#] composer="Randrianjafy, Abe 1912 - 1984"
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={D} | time={3,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] |m        :m        :m        ||
+[A] |d        :d        :d        ||
+[T] |s        :s        :s        ||
+[B] |d        :d        :d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`m       :-   .f`  :s        ||
+[A] |`d       :-   .r`  :m        ||
+[T] |s        :-        :s        ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`m       :d`       :r        ||
+[A] |d        :-        :t-1      ||
+[T] |`s       :m`       :f        ||
+[B] |s-1      :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |d        :-        :         ||
+[A] |d        :-        :         ||
+[T] |m        :-        :         ||
+[B] |d        :-        :         ||
+
+;; @slots pattern="$+~"
+
+--
+
+[S] |s        :s        :s        ||
+[A] |m        :m        :m        ||
+[T] |d+1      :d+1      :d+1      ||
+[B] |d        :d        :d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`d+1     :-   .s`  :m        ||
+[A] |m        :-        :d        ||
+[T] |s        :-        :s        ||
+[B] |d        :-        :d        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`m       :r`       :d        ||
+[A] |d        :-        :d        ||
+[T] |`s       :fi`      :fi       ||
+[B] |l-1      :-        :r        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[$] barline={double}
+
+[S] |r        :-        :         ||
+[A] |t-1      :-        :         ||
+[T] |s        :-        :         ||
+[B] |s-1      :-        :         ||
+
+;; @slots pattern="$+~"
+
+--
+
+[S] |s        :s        :s        ||
+[A] |r        :r        :r        ||
+[T] |t        :t        :t        ||
+[B] |s        :s        :s        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`s       :-   .fi` :s        ||
+[A] |r        :-        :r        ||
+[T] |`t       :-   .l`  :s        ||
+[B] |s        :-        :s        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |`l       :t`       :d+1      ||
+[A] |r        :-        :r        ||
+[T] |`fi      :s`       :l        ||
+[B] |r        :-        :r        ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |t        :-        :         ||
+[A] |r        :-        :         ||
+[T] |s        :-        :         ||
+[B] |s        :-        :         ||
+
+;; @slots pattern="$+~"
+
+--
+
+[S] |t        :t        :t        ||
+[A] |r        :r        :r        ||
+[T] |s        :s        :s        ||
+[B] |s        :s        :f        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`d+1     :-   .s`  :s        ||
+[A] |`d       :-   .t-1`:d        ||
+[T] |`s       :-   .f`  :m        ||
+[B] |`m       :-   .r`  :d        ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |`m       :f`       :r        ||
+[A] |`d       :t-1`     :t-1      ||
+[T] |`s       :f`       :f        ||
+[B] |s-1      :-        :s-1      ||
+
+;; @slots pattern="$+$"
+
+--
+
+[S] |d        :-        :         ||
+[A] |d        :-        :         ||
+[T] |m        :-        :         ||
+[B] |d        :-        :         ||
+
+;; @slots pattern="$+~"

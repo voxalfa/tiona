@@ -1,0 +1,222 @@
+[#] title="JESO, NY HAMARINANAO"
+[#] author={"N.L. von Zinzendorf, 1700 - 1760","Nad. R.G. Hartley, 1836 - 1870"}
+[#] composer="G.F. Haendel, 1685 - 1759"
+[#] meter="L.M"
+[#] language="mg"
+[#] verses={5}
+
+[$] key={F} | time={2,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :d        |m        :-   .f   ||
+[A] :d        |d        :-   .t-1 ||
+[T] :m        |s        :-   .s   ||
+[B] :d        |d        :-   .r   ||
+
+[1] Je_       so!@2          ny   @@
+[2] Ra_       ha@2           hi_  @@
+[3] Io        la@2_       (mba i)_@@
+[4] Ny        he@2_          ry   @@
+[5] Ny        ma@2_          ty   @@
+
+--
+
+[S] |s        :m        ||
+[A] |d        :d        ||
+[T] |s        :s        ||
+[B] |m        :d        ||
+
+[1] ha_       ma_       @@
+[2] tsa_      nga_      @@
+[3] o         no        @@
+[4] sy        ny        @@
+[5] ha_       ha_       @@
+
+--
+
+[S] |l        :t        ||
+[A] |d        :r        ||
+[T] |f        :f        ||
+[B] |f        :r        ||
+
+[1] ri_       na_       @@
+[2] (na i)_   za_       @@
+[3] mbo_      la        @@
+[4] a_        ntra_     @@
+[5] re        ny        @@
+
+--
+
+[$] barline={double:0}
+
+[S] |d+1      :d+1      ||
+[A] |m        :m        ||
+[T] |s        :s        ||
+[B] |d        :d        ||
+
+[1] nao\      No        @@
+[2] hay\      Ha_       @@
+[3] vao,\     Na        @@
+[4] nao\      To_       @@
+[5] feo\      Hia_      @@
+
+--
+
+[S] |s        :l        ||
+[A] |d        :d        ||
+[T] |s        :f        ||
+[B] |m        :f        ||
+
+[1] la_       mba       @@
+[2] ndray     ny        @@
+[3] le_       vo_       @@
+[4] (roy i)_  zao       @@
+[5] ntso      a_        @@
+
+--
+
+[S] |s        :m        ||
+[A] |d        :t-1      ||
+[T] |s        :s        ||
+[B] |m        :s-1      ||
+
+[1] hi_       ta_       @@
+[2] lo_       va        @@
+[3] (na i)_   zao       @@
+[4] to_       nto_      @@
+[5] zy        ho        @@
+
+--
+
+[S] |d        :r        ||
+[A] |l-1      :s-1      ||
+[T] |s   .f   :f        ||
+[B] |l-1      :t-1      ||
+
+[1] fi_       a_        @@
+[2] a_        mi_       @@
+[3] ta_       (ny i)_   @@
+[4] lo        i_        @@
+[5] ve_       lo_       @@
+
+--
+
+[S] |m        ||
+[A] |s-1      ||
+[T] |m        ||
+[B] |d        ||
+
+[1] nay,\     @@
+[2] nao,\     @@
+[3] zao,\     @@
+[4] zao&scl\  @@
+[5] na&scl\   @@
+
+--
+
+[S] :s        |l   .d+1 :t   .l   ||
+[A] :d        |d        :d        ||
+[T] :m        |f   .l   :s   .f   ||
+[B] :d        |d        :d        ||
+
+[1] A_        mi_       n’ny      @@
+[2] Dia       tsy       ho        @@
+[3] Ha_       ha_       ri_       @@
+[4] A_        mpa_      ndro_     @@
+[5] Je_       so!       ny        @@
+
+--
+
+[S] |s        :m        ||
+[A] |d        :s-1      ||
+[T] |m        :d        ||
+[B] |d        :d        ||
+
+[1] a_        ndro      @@
+[2] re_       sy        @@
+[3] tra       tsy       @@
+[4] soy       ny        @@
+[5] ha_       ma_       @@
+
+--
+
+[S] |f   .l   :s   .f   ||
+[A] |l-1 .d   :t-1 .r   ||
+[T] |f        :s        ||
+[B] |d        :d        ||
+
+[1] fa_       ra_       @@
+[2] la_       ha_       @@
+[3] ro_       vi_       @@
+[4] te_       ni_       @@
+[5] ri_       na_       @@
+
+--
+
+[$] barline={double:0}
+
+[S] |m        :d+1      ||
+[A] |d        :m        ||
+[T] |s        :s        ||
+[B] |d        :d        ||
+
+[1] ny,\      I_        @@
+[2] tra,\     Fa        @@
+[3] tra,\     Ha_       @@
+[4] nao,\     A_        @@
+[5] nao\      No        @@
+
+--
+
+[S] |t        :-   .l   ||
+[A] |r        :-   .t-1 ||
+[T] |s        :-   .s   ||
+[B] |s        :-   .f   ||
+
+[1] za@2_          ny   @@
+[2] Kri@2_         sty  @@
+[3] vao@2_         zi_  @@
+[4] mpa@2_         ne_  @@
+[5] la@2_          mba  @@
+
+--
+
+[S] |s        :d   .r   ||
+[A] |d        :d        ||
+[T] |s        :m        ||
+[B] |m        :l-1      ||
+
+[1] hi_       fa_       @@
+[2] no        Mpa_      @@
+[3] n’A_      ndria_    @@
+[4] keo       ny        @@
+[5] hi_       ta_       @@
+
+--
+
+[S] |m        :r        ||
+[A] |d        :t-1      ||
+[T] |s        :s   .f   ||
+[B] |s-1      :s-1      ||
+
+[1] li_       a_        @@
+[2] na_       vo_       @@
+[3] ma_       ni_       @@
+[4] ra_       fi_       @@
+[5] fi_       a_        @@
+
+--
+
+[$] touches={fermata:0}
+
+[S] |d        ||
+[A] |d        ||
+[T] |m        ||
+[B] |d        ||
+
+[1] nay.
+[2] tra.
+[3] tra.
+[4] nao.
+[5] nay.

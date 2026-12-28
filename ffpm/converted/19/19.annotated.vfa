@@ -1,0 +1,127 @@
+[#] title="MISAOTRA ANAO, 'ZAHAY IZAO"
+[#] author={"Adelaide Anne Procter, 1825 - 1864","R. Baron, 1847 - 1907 ; (dikany malalaka)"}
+[#] composer="F.C. Maker, 1844 - 1927"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s   |d+1 :d+1 !t   :l   ||
+[A] :s   |d+1 :d+1 !t   :l   ||
+[T] :s   |d+1 :d+1 !t   :l   ||
+[B] :s   |d+1 :d+1 !t   :l   ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s   :m   !d   :r   ||
+[A] |s   :m   !d   :t-1 ||
+[T] |s   :m   !d   :s   ||
+[B] |s   :m   !d   :s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m   :-   !l   :-   ||
+[A] |d   :-   !d   :-   ||
+[T] |s   :-   !l   :-   ||
+[B] |d   :-   !f   :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |r   :-   !-   :m   ||
+[A] |t-1 :-   !-   :d   ||
+[T] |s   :-   !-   :s   ||
+[B] |s   :-   !-   :d   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[$] dynamics={cresc:0..5}
+
+[S] |m   :m   !d+1 :t   ||
+[A] |d   :r   !m   :m   ||
+[T] |s   :si  !l   :r+1 ||
+[B] |d   :t-1 !l-1 :t-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |l   :s   !fi  :m   ||
+[A] |m   :m   !r   :r   ||
+[T] |d+1 :ta  !l   :s   ||
+[B] |d   :di  !r   :m   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r   :-   !l   :-   ||
+[A] |d   :-   !d   :-   ||
+[T] |l   :-   !fi  :-   ||
+[B] |fi  :-   !r   :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |s   :-   !-   :s   ||
+[A] |t-1 :-   !-   :r   ||
+[T] |s   :-   !-   :t   ||
+[B] |s-1 :-   !-   :s   ||
+
+;; @slots pattern="$++$"
+
+--
+
+[$] dynamics={cresc:0..5}
+
+[S] |l   :l   !s   :d   ||
+[A] |r   :r   !m   :d   ||
+[T] |t   :t   !d+1 :s   ||
+[B] |f   :f   !m   :m   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |f   :f   !m   :d   ||
+[A] |d   :t-1 !d   :d   ||
+[T] |l   :s   !s   :s   ||
+[B] |r   :r   !d   :m-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] dynamics={decresc:0..6}
+
+[S] |r   :-   !f   :-   ||
+[A] |d   :-   !t-1 :-   ||
+[T] |l   :-   !s   :-   ||
+[B] |f-1 :-   !s-1 :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |m   :-   !-   ||
+[A] |d   :-   !-   ||
+[T] |s   :-   !-   ||
+[B] |d   :-   !-   ||
+
+;; @slots pattern="$++"

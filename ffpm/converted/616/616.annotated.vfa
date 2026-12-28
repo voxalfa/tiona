@@ -1,0 +1,103 @@
+[#] title="RAINAY BE FITIA"
+[#] author="W.E. Cousins, 1840 - 1939"
+[#] composer="L. Mason, 1792 - 1872"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={E} | time={4,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] |m        :-   .m   !m        :f        ||
+[A] |d        :-   .d   !d        :r        ||
+[T] |s        :-   .s   !s        :s        ||
+[B] |d        :-   .d   !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s        :-        !m        :-        ||
+[A] |m        :-        !d        :-        ||
+[T] |s        :-        !s        :-        ||
+[B] |d        :-        !d        :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |f        :-   .r   !m        :m        ||
+[A] |r        :-   .t-1 !d        :d        ||
+[T] |s        :-   .s   !s        :s        ||
+[B] |s-1      :-   .s-1 !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |r        :-        !-        :-        ||
+[A] |t-1      :-        !-        :-        ||
+[T] |s        :-        !-        :-        ||
+[B] |s-1      :-        !-        :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |m        :-   .f   !`s  .m`  :`f  .s`  ||
+[A] |d        :-   .r   !`m  .d`  :`r  .m`  ||
+[T] |s        :-   .s   !s        :s        ||
+[B] |d        :-   .d   !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |`l       :d+1      !t   .l`  :`s  .f`  ||
+[A] |`f       :l        !s   .f`  :`m  .r`  ||
+[T] |f        :-        !-        :l        ||
+[B] |f-1      :-        !-        :f-1      ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |m        :-   .m   !r        :r        ||
+[A] |d        :-   .d   !d        :t-1      ||
+[T] |s        :-   .s   !s        :f        ||
+[B] |s-1      :-   .s-1 !s-1      :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |d        :-        !l-1      :l-1      ||
+[A] |d        :-        !l-1      :l-1      ||
+[T] |m        :-        !l-1      :l-1      ||
+[B] |l-1      :-        !l-1      :l-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |r        :-        !t-1      :-        ||
+[A] |l-1      :-        !s-1      :-        ||
+[T] |f        :-        !r        :-        ||
+[B] |f-1      :-        !s-1      :-        ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |s-1      :-        !-        :-        ||
+[T] |m        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"

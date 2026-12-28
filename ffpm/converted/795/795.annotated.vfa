@@ -1,0 +1,81 @@
+[#] title="JESO O, SAKAIZANAY"
+[#] author="J. Ramala, 1867 - 1916"
+[#] composer="J. Ramala, 1867 - 1916"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |d        :-   .r   !m        :r        ||
+[A] |s-1      :-   .t-1 !d        :t-1      ||
+[T] |m        :-   .f   !s        :f        ||
+[B] |d        :-   .d   !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d        :r        !m        :-        ||
+[A] |s-1      :t-1      !d        :-        ||
+[T] |m        :f        !s        :-        ||
+[B] |d        :d        !d        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |m        :-   .f   !s        :f        ||
+[A] |d        :-   .r   !m        :r        ||
+[T] |s        :-   .s   !s        :s        ||
+[B] |d        :-   .d   !d        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |m        :f        !s        :-        ||
+[A] |d        :r        !m        :-        ||
+[T] |s        :s        !s        :-        ||
+[B] |d        :d        !d        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |l        :l        !s        :s        ||
+[A] |d        :d        !d        :m        ||
+[T] |f        :f        !s        :s        ||
+[B] |f        :f        !m        :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |f        :f        !m        :-   .s   ||
+[A] |t-1      :r        !d        :-   .m   ||
+[T] |s        :s        !s        :-   .s   ||
+[B] |r        :t-1      !d        :-   .d   ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[S] |s        :-   .f   !m        :r        ||
+[A] |m        :-   .r   !d        :s-1      ||
+[T] |s        :-   .l   !s        :f        ||
+[B] |d        :-   .f-1 !s-1      :s-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |s-1      :-        !-        :-        ||
+[T] |m        :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"

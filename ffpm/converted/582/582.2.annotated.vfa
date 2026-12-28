@@ -1,0 +1,227 @@
+[#] title="RY JESO O, TAHIO IZAHAY"
+[#] author="J. Richardson, 1844 - 1922"
+[#] composer="J.B. Dykes, 1823 - 1876"
+[#] meter="8.8.8.8.8.8"
+[#] language="mg"
+
+[$] key={C} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :d        |m        :-   .m   !s        :s        ||
+[A] :d        |d        :-   .d   !m        :m        ||
+[T] :m        |s        :-   .s   !d+1      :-   .t   ||
+[B] :d        |d        :-   .d   !d        :d        ||
+
+;; @slots pattern="$$+$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |l        :l        !s        :s        ||
+[A] |f        :f        !m        :s        ||
+[T] |l   .t   :d+1 .r+1 !m+1      :r+1      ||
+[B] |f   .s   :l   .t   !d+1      :t        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d+1      :r+1      !t        :s        ||
+[A] |s        :-   .fi  !s        :-   .m   ||
+[T] |d+1      :l        !`t       :r+1`.d+1 ||
+[B] |l        :r        !`s       :t-1`.d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :fi       !s        :r        ||
+[A] |r        :r        !r        :t-1      ||
+[T] |l        :l        !t        :s        ||
+[B] |r        :r        !s        :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] key={G}
+
+[S] |f        :-   .f   !m        :l-1      ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[A] |r        :-   .r   !d        :f-1      ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[T] |s        :-   .s   !s        :d        ||
+[B] |t-1      :-   .t-1 !d        :f-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |d        :-   .d   !t-1      :m        ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[A] |l-1      :-   .l-1 !s-1      :t-1      ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[T] |r        :-   .r   !r        :m        ||
+[B] |fi-1     :-   .fi-1!s-1      :si-1     ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |d        :t-1      !l-1      :r        ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[A] |l-1      :si-1     !l-1      :-   .t-1 ||
+
+;; @slots pattern="$$$+$"
+
+++
+
+[T] |m        :r        !m        :f        ||
+[B] |l-1      :t-1      !d        :r        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d        :t-1      !l-1      :m        ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[A] |l-1      :si-1     !l-1      :t-1      ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[T] |m        :m        !d        :s        ||
+[B] |m        :m        !l-1      :m        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] key={C}
+
+[S] |m        :-   .m   !f        :f        ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[A] |ta-1     :-   .ta-1!l-1      :d        ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[T] |s        :-   .s   !f        :l        ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[B] |d        :-   .d   !f        :f        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |fi       :-   .fi  !s        :s        ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[A] |d        :-   .d   !t-1      :f        ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[T] |l        :-   .l   !s        :r+1      ||
+
+;; @slots pattern="$+$$$"
+
+++
+
+[B] |r        :-   .r   !s        :t-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |s        :l        !s        :m        ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[A] |m        :r        !m        :d        ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[T] |d+1      :d+1      !d+1      :s        ||
+
+;; @slots pattern="$$$$"
+
+++
+
+[B] |d        :fi       !s        :s-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2}
+
+[S] |r        :-   .d   !d        ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[A] |t-1      :-   .d   !d        ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[T] |f        :-   .m   !m        ||
+
+;; @slots pattern="$+$$"
+
+++
+
+[B] |s-1      :-   .d   !d        ||
+
+;; @slots pattern="$+$$"

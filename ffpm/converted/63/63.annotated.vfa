@@ -1,0 +1,150 @@
+[#] title="TANY FINARITRA"
+[#] author={"B.S. Ingemann, 1789 - 1862","Nad. I O. Strand, 1887 - 1941"}
+[#] composer="T iona Alemàna"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={84} | voices={S,A,T,B}
+
+---
+
+[S] |d   :-   !d   :d   ||
+[A] |s-1 :-   !l-1 :l-1 ||
+[T] |m   :-   !m   :m   ||
+[B] |d   :-   !l-1 :l-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] barline={double}
+
+[S] |r   :t-1 !d   :-   ||
+[A] |l-1 :s-1 !s-1 :-   ||
+[T] |f   :r   !m   :-   ||
+[B] |f-1 :s-1 !d   :-   ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |m   :-   !m   :m   ||
+[A] |d   :-   !d   :d   ||
+[T] |s   :-   !l   :l   ||
+[B] |`d  :t-1`!l-1 :s-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |f   :r   !m   :-   ||
+[A] |r   :t-1 !d   :-   ||
+[T] |l   :s   !s   :-   ||
+[B] |f-1 :s-1 !d   :-   ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |s   :-   !d+1 :l   ||
+[A] |d   :-   !d   :d   ||
+[T] |m   :-   !l   :f   ||
+[B] |d   :-   !f-1 :l-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] barline={double}
+
+[S] |s   :-   !f   :m   ||
+[A] |d   :-   !r   :d   ||
+[T] |m   :-   !s   :s   ||
+[B] |d   :-   !d   :d   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |f   :-   !m   :-   ||
+[A] |r   :-   !d   :-   ||
+[T] |s   :-   !s   :-   ||
+[B] |t-1 :-   !d   :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |r   :-   !-   :    ||
+[A] |t-1 :-   !-   :    ||
+[T] |s   :-   !-   :    ||
+[B] |s-1 :-   !-   :    ||
+
+;; @slots pattern="$++~"
+
+--
+
+[S] |s   :-   !l   :s   ||
+[A] |d   :-   !d   :d   ||
+[T] |s   :-   !f   :s   ||
+[B] |m   :-   !f   :m   ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] barline={double}
+
+[S] |s   :m   !f   :-   ||
+[A] |di  :di  !r   :-   ||
+[T] |l   :l   !l   :-   ||
+[B] |l-1 :l-1 !r   :-   ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |f   :-   !s   :f   ||
+[A] |t-1 :-   !t-1 :t-1 ||
+[T] |s   :-   !r   :s   ||
+[B] |s-1 :-   !s-1 :s-1 ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |f   :r   !m   :m   ||
+[A] |r   :t-1 !d   :r   ||
+[T] |t   :s   !s   :si  ||
+[B] |s-1 :s-1 !d   :t-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m   :m   !s   :f   ||
+[A] |d   :d   !d   :r   ||
+[T] |l   :ta  !l   :l   ||
+[B] |l-1 :s-1 !f-1 :f-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m   :-   !r   :-   ||
+[A] |d   :-   !t-1 :-   ||
+[T] |s   :-   !`s  :f`  ||
+[B] |s-1 :-   !s-1 :-   ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[S] |d   :-   !-   :    ||
+[A] |s-1 :-   !-   :    ||
+[T] |m   :-   !-   :    ||
+[B] |d   :-   !-   :    ||
+
+;; @slots pattern="$++~"

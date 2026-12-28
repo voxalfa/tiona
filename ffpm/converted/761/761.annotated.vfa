@@ -1,0 +1,161 @@
+[#] title="RY JESO, ZOKY BE FITIA"
+[#] author="V. Rasamoelina"
+[#] composer="G. F. Root, 1820 - 1895"
+[#] meter="8.7.8.7.D"
+[#] language="mg"
+
+[$] key={G} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s-1      |s-1 .d   :d        :r        ||
+[A] :s-1      |s-1 .s-1 :s-1      :s-1      ||
+[T] :s        |m   .m   :d        :t-1      ||
+[B] :s-1      |d   .s-1 :m-1      :r-1      ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |m   .d   :r        :m        ||
+[A] |s-1 .s-1 :s   .    :`s-1.d`  ||
+[T] |d   .d   :t-1      :d        ||
+[B] |d-1 .m-1 :s-1      :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-   .m   :r   .d   ||
+[A] |r        :-   .d   :t-1 .d   ||
+[T] |s        :-   .s   :s   .s   ||
+[B] |t-1      :-   .d   :s-1 .m-1 ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |l-1      :d        :l-1      ||
+[A] |l-1      :l-1      :f-1      ||
+[T] |d        :d        :`d  .r`  ||
+[B] |f-1      :`f-1.s-1`:`l-1.t-1`||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |s-1 .d   :d        :r        ||
+[A] |m-1 .s-1 :s-1      :s-1      ||
+[T] |m   .m   :d        :t-1      ||
+[B] |d   .s-1 :m-1      :r-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |m   .d   :r        :m        ||
+[A] |s-1 .s-1 :s   .    :`s-1.d`  ||
+[T] |d   .d   :t-1      :s        ||
+[B] |d-1 .m-1 :s-1      :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-   .m   :r   .d   ||
+[A] |r        :-   .d   :t-1 .d   ||
+[T] |s        :-   .s   :s   .m   ||
+[B] |t-1      :-   .d   :s-1 .l-1 ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |r        :d        :m        ||
+[A] |t-1      :d        :d        ||
+[T] |f        :m        :s        ||
+[B] |s-1      :d        :d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s   .m   :s        :l        ||
+[A] |d   .d   :d        :d        ||
+[T] |m   .s   :m        :f        ||
+[B] |d   .d   :d        :f-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |s   .m   :r        :m        ||
+[A] |d   .d   :t-1      :d        ||
+[T] |m   .s   :s        :s        ||
+[B] |d   .d   :s-1      :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s   .m   :l        :s        ||
+[A] |d   .d   :d        :d        ||
+[T] |m   .s   :f        :m        ||
+[B] |d   .d   :f-1      :`d-1.m-1`||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |m        :r        :s-1      ||
+[A] |d        :s-1      :`s-1.f-1`||
+[T] |d        :t-1      :`d  .r`  ||
+[B] |s-1      :s-1      :`l-1.t-1`||
+
+;; @slots pattern="$$+"
+
+--
+
+[S] |s-1 .d   :d        :r        ||
+[A] |m-1 .s-1 :s-1      :s-1      ||
+[T] |m   .m   :d        :t-1      ||
+[B] |d   .s-1 :m-1      :r-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:1}
+
+[S] |m   .d   :r        :m        ||
+[A] |s-1 .s-1 :s   .    :`s-1.d`  ||
+[T] |d   .d   :t-1      :s        ||
+[B] |d-1 .m-1 :s-1      :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-   .m   :r   .d   ||
+[A] |d        :-   .d   :t-1 .d   ||
+[T] |s        :-   .s   :s   .m   ||
+[B] |m        :-   .d   :s-1 .l-1 ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[$] touches={fermata:1}
+
+[S] |r        :d        ||
+[A] |t-1      :d        ||
+[T] |f        :m        ||
+[B] |s-1      :d        ||
+
+;; @slots pattern="$$"

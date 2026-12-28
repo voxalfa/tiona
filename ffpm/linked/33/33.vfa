@@ -1,0 +1,192 @@
+[#] title="TOMPO O, TSY TAKATRAY"
+[#] author="J.Rakotonirainy"
+[#] composer="J.Rakotonirainy"
+[#] meter="7.7.7.6.D"
+[#] language="mg"
+[#] verses={3}
+
+[$] key={A} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m   :d   !f   :d   ||
+[A] |d   :s-1 !d   :s-1 ||
+[T] |s   :m   !l   :m   ||
+[B] |d-1 :d-1 !d-1 :d-1 ||
+
+[1] To_  mpo  ô,   tsy  @@
+[2] To_  mpo  ô,   Mpa_ @@
+[3] To_  mpo  A_  ndria_@@
+
+--
+
+[$] barline={double}
+
+[S] |m   :r   !d   :-   ||
+[A] |d   :t-1 !`s-1:ta-1`||
+[T] |s   :f   !m   :-   ||
+[B] |s-1 :s-1 !d-1 :-   ||
+
+[1] ta_  ka_  tray@2\   @@
+[2] nja_ ka_  nay,@2\   @@
+[3] ma_  ni_  tray,@2\  @@
+
+--
+
+[S] |d   :t-1 !d   :r   ||
+[A] |l-1 :si-1!l-1 :l-1 ||
+[T] |d   :d   !d   :d   ||
+[B] |f-1 :f-1 !f-1 :f-1 ||
+
+[1] Ny   ha_  so_  a_   @@
+[2] Fa_  tra_ tra  ny   @@
+[3] A_   vy   i_   za_  @@
+
+--
+
+[S] |d   :l-1 !s-1 :-   ||
+[A] |l-1 :f-1 !m-1 :-   ||
+[T] |d   :d   !d   :-   ||
+[B] |f-1 :f-1 !d-1 :-   ||
+
+[1] (n’ny a)_ntra_nao&scl@2\@@
+[2] he_  ri_  nao:@2\   @@
+[3] hay  i_   zao:@2\   @@
+
+--
+
+[S] |d   :t-1 !d   :r   ||
+[A] |s-1 :s-1 !s-1 :t-1 ||
+[T] |d   :t-1 !d   :r   ||
+[B] |m-1 :r-1 !m-1 :s-1 ||
+
+[1] Za_  va-_ ma_  ha_  @@
+[2] Ts’i_sy   za_  va_  @@
+[3] Rai_ so   ny   fia_ @@
+
+--
+
+[$] barline={double:2}
+
+[S] |m   :f   !s   :m   ||
+[A] |d   :d   !d   :d   ||
+[T] |m   :l   !m   :s   ||
+[B] |d   :l-1 !m-1 :d-1 ||
+
+[1] ga_(ga a)_nay\ Ny   @@
+[2] tra  i_   zay\ Ma_  @@
+[3] i_   na_  nay&scl\A_@@
+
+--
+
+[S] |r   :d   !t-1 :l-1 ||
+[A] |t   :s-1 !s-1 :fi-1||
+[T] |s   :m   !r   :d   ||
+[B] |t   :d-1 !r-1 :r-1 ||
+
+[1] fi_  ti_  a_   va_  @@
+[2] ha_  sa_  ka_(na A)_@@
+[3] nao, ka   a_   nja_ @@
+
+--
+
+[S] |s-1 :-   !-   :-   ||
+[A] |s-1 :-   !-   :-   ||
+[T] |t-1 :-   !-   :-   ||
+[B] |`s-1:f-1 !m-1 :r-1`||
+
+[1] nao.@4\             @@
+[2] nao!@4\             @@
+[3] kao.@4\             @@
+
+--
+
+[S] |m   :d   !f   :d   ||
+[A] |d   :s-1 !d   :s-1 ||
+[T] |s   :m   !l   :m   ||
+[B] |d-1 :d-1 !d-1 :d-1 ||
+
+[1] He,  mpa_ no_  ta   @@
+[2] Ne_  fa   mo_  ra   @@
+[3] To_  mpo  ô,   tsy  @@
+
+--
+
+[$] barline={double}
+
+[S] |m   :r   !d   :-   ||
+[A] |d   :t-1 !`s-1:ta-1`||
+[T] |s   :f   !m   :-   ||
+[B] |d-1 :s-1 !s-1 :-   ||
+
+[1] i_   za_  hay,@2\   @@
+[2] fo   Hia_ nao@2\    @@
+[3] ta_  ka_  tray@2\   @@
+
+--
+
+[S] |d   :t-1 !d   :r   ||
+[A] |l-1 :si-1!l-1 :t-1 ||
+[T] |d   :d   !d   :d   ||
+[B] |f-1 :f-1 !f-1 :f-1 ||
+
+[1] Ne_  fa   ha_  so_  @@
+[2] Fa   ma_  nde_ fi_  @@
+[3] Ny   ha_  so_  a_   @@
+
+--
+
+[S] |d   :l-1 !s-1 :-   ||
+[A] |l-1 :f-1 !m-1 :-   ||
+[T] |d   :d   !d   :-   ||
+[B] |f-1 :f-1 !d-1 :-   ||
+
+[1] a_   vi_  nao&scl@2\@@
+[2] (tra a)_mi_nay,@2\  @@
+[3] (n’ny a)_ntra_nao&scl@2\@@
+
+--
+
+[S] |d   :t-1 !d   :r   ||
+[A] |s-1 :s-1 !s-1 :t-1 ||
+[T] |d   :t-1 !d   :r   ||
+[B] |m-1 :r-1 !m-1 :s-1 ||
+
+[1] A_   vo_ tr’ai_na   @@
+[2] Ko_  a    dia  mi_  @@
+[3] Za_  va-_ ma_  ha_  @@
+
+--
+
+[$] barline={double:2}
+
+[S] |m   :f   !s   :f   ||
+[A] |d   :d   !d   :d   ||
+[T] |m   :l   !m   :l   ||
+[B] |d   :l-1 !m-1 :f-1 ||
+
+[1] a_   zo_  nay,\Mi_  @@
+[2] sao_ (tra A)_nao\(Fa a)_@@
+[3] ga_(ga a)_nay\ Ny   @@
+
+--
+
+[S] |m   :d   !m   :r   ||
+[A] |d   :s-1 !d   :t-1 ||
+[T] |s   :m   !s   :f   ||
+[B] |s-1 :s-1 !s-1 :s   ||
+
+[1] sao_ tra  no   a_   @@
+[2] fa_  ka   i_   za_  @@
+[3] fi_  ti_  a_   va_  @@
+
+--
+
+[S] |d   :-   !-   :-   ||
+[A] |s-1 :-   !-   :-   ||
+[T] |m   :-   !-   :-   ||
+[B] |d-1 :-   !-   :-   ||
+
+[1] tao.@4
+[2] hay.@4
+[3] nao.@4

@@ -1,0 +1,121 @@
+[#] title="ANY NARAINA ILAY AVOTR'AINA"
+[#] author={"N.F.S. Grundvig, 1783 - 1872","Nad. i Borchgrevink, 1841 - 1919"}
+[#] composer="L.M. Lindeman, 1812 - 1887"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |d        :s-1 .s-1 !l-1      :l-1      ||
+[A] |s-1      :s-1 .s-1 !f-1      :f-1      ||
+[T] |m        :d   .d   !d        :d        ||
+[B] |d-1      :m-1 .m-1 !f-1      :`f-1.m-1`||
+
+;; @slots pattern="$$$$+"
+
+--
+
+[$] barline={double}
+
+[S] |f        :t-1 .t-1 !r        :d   .    ||
+[A] |f-1      :f-1 .f-1 !f-1      :m-1 .    ||
+[T] |r        :r   .r   !t-1      :d   .    ||
+[B] |r-1      :s-1 .s-1 !s-1      :l-1      ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |s        :m   .m   !m        :r   .m   ||
+[A] |s-1      :s-1 .s-1 !l-1      :l-1 .s-1 ||
+[T] |d        :d   .d   !d        :d   .d   ||
+[B] |m-1      :d-1 .d-1 !f-1      :f-1 .m-1 ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[S] |f        :r        !m        :-        ||
+[A] |f-1      :s-1      !s-1      :-        ||
+[T] |d        :t-1      !d        :-        ||
+[B] |r-1      :s-1      !d-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |r        :l-1 .t-1 !d        :d        ||
+[A] |fi-1     :fi-1.s-1 !l-1      :l-1      ||
+[T] |l-1      :r   .r   !d        :m        ||
+[B] |r-1      :d   .t-1 !l-1      :s-1      ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |l        :fi  .r   !m        :r   .    ||
+[A] |l-1      :l-1 .l-1 !s-1      :s-1 .    ||
+[T] |r        :d   .d   !t-1      :t-1 .    ||
+[B] |fi-1     :r   .fi-1!s-1      :s-1 .    ||
+
+;; @slots pattern="$$$$$~"
+
+--
+
+[S] |s        :r   .t-1 !l-1      :l-1 .t-1 ||
+[A] |s-1      :t-1 .s-1 !s-1      :fi-1.s-1 ||
+[T] |r        :s   .r   !m        :r   .r   ||
+[B] |t-1      :s-1 .t-1 !d        :d   .t-1 ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[S] |d        :r        !t-1      :-        ||
+[A] |s-1      :fi-1     !s-1      :-        ||
+[T] |m        :r        !r        :-        ||
+[B] |l-1      :r-1      !s-1      :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |d        :s-1 .s-1 !l-1      :l-1      ||
+[A] |s-1      :s-1 .s-1 !f-1      :f-1      ||
+[T] |m        :d   .d   !d        :d        ||
+[B] |d-1      :m-1 .m-1 !f-1      :`f-1.m-1`||
+
+;; @slots pattern="$$$$+"
+
+--
+
+[$] barline={double}
+
+[S] |f        :t-1 .t-1 !r        :d   .    ||
+[A] |f-1      :f-1 .f-1 !f-1      :m-1 .    ||
+[T] |r        :r   .r   !t-1      :d   .    ||
+[B] |r-1      :s-1 .s-1 !s-1      :l-1      ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |s        :m   .m   !m        :r   .m   ||
+[A] |s-1      :s-1 .s-1 !l-1      :l-1 .s-1 ||
+[T] |d        :d   .d   !d        :d   .d   ||
+[B] |m-1      :d-1 .d-1 !f-1      :f-1 .m-1 ||
+
+;; @slots pattern="$$$$$$"
+
+--
+
+[S] |f        :t-1      !d        :-        ||
+[A] |f-1      :s-1      !s-1      :-        ||
+[T] |r        :r        !m        :-        ||
+[B] |r-1      :s-1      !d-1      :-        ||
+
+;; @slots pattern="$$$+"

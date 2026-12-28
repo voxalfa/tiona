@@ -1,0 +1,83 @@
+[#] title="ZAZA SAMBATRA TOKOA,"
+[#] author="C. Borchgrevink, 1841 - 1919"
+[#] composer="C.F. Witt 1660 - 1716"
+[#] meter="8.7.8.7"
+[#] language="mg"
+
+[$] key={G} | time={4,4} | tempo={96} | voices={S,A,T,B}
+
+---
+
+[S] |s-1 :s-1 !d   :d   ||
+[A] |s-1 :s-1 !s-1 :s-1 ||
+[T] |s-1 :s-1 !m   :m   ||
+[B] |s-1 :s-1 !m-1 :d-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |r   :r   !m   :d   ||
+[A] |t-1 :t-1 !d   :d   ||
+[T] |s   :s   !s   :m   ||
+[B] |s-1 :s-1 !d   :d   ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s   :s   !l   :f   ||
+[A] |r   :d   !d   :d   ||
+[T] |s   :m   !f   :l   ||
+[B] |t-1 :d   !f-1 :f-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |r   :s   !m   :-   ||
+[A] |d   :t-1 !d   :-   ||
+[T] |s   :s   !s   :-   ||
+[B] |s-1 :s-1 !d   :-   ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |m   :m   !r   :m   ||
+[A] |d   :d   !t-1 :t-1 ||
+[T] |l   :m   !f   :m   ||
+[B] |l-1 :l-1 !s-1 :si-1||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |d   :r   !d   :t-1 ||
+[A] |l-1 :l-1 !s-1 :s-1 ||
+[T] |m   :r   !r   :r   ||
+[B] |l-1 :f-1 !s-1 :s-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d   :l-1 !s-1 :d   ||
+[A] |s-1 :f-1 !m-1 :s-1 ||
+[T] |d   :d   !d   :d   ||
+[B] |m-1 :f-1 !d   :m-1 ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d   :t-1 !d   :-   ||
+[A] |s-1 :s-1 !s-1 :-   ||
+[T] |r   :r   !m   :-   ||
+[B] |s-1 :s-1 !d-1 :-   ||
+
+;; @slots pattern="$$$+"

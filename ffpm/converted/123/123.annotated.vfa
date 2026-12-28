@@ -1,0 +1,119 @@
+[#] title="VELONA JESOSY"
+[#] author={"N.F.S. Grundtvig, 1783 - 1872","Nad B. Ebbell, 1865 - 1941"}
+[#] composer="L.M. Lindeman, 1812 - 1887"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={D} | time={4,4} | tempo={96} | voices={S,A,T,B}
+
+---
+
+[S] |d        :d        !m        :m        ||
+[A] |s-1      :s-1      !d        :d        ||
+[T] |m        :m        !d        :d        ||
+[B] |d        :d        !l-1      :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2.5}
+
+[S] |l        :-        !s   .    :m        ||
+[A] |d        :-        !t-1 .    :d        ||
+[T] |f        :-        !r   .    :m        ||
+[B] |f-1      :-        !s-1 .    :d        ||
+
+;; @slots pattern="$+$~$"
+
+--
+
+[S] |s        :d+1      !t        :l        ||
+[A] |r        :d        !r        :r        ||
+[T] |r        :m        !f        :l        ||
+[B] |t-1      :l-1      !r        :f        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double:2.5}
+
+[S] |t        :-        !m   .    :m        ||
+[A] |m        :-        !m   .    :m        ||
+[T] |s        :-        !s   .    :m        ||
+[B] |m        :-        !m   .    :r        ||
+
+;; @slots pattern="$+$~$"
+
+--
+
+[S] |l        :t        !d+1      :l        ||
+[A] |m        :r        !d        :m        ||
+[T] |m        :m        !m        :l        ||
+[B] |d        :t-1      !l-1      :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |fi       :l        !r+1      :d+1      ||
+[A] |r        :r        !r        :s        ||
+[T] |l        :fi       !s        :s        ||
+[B] |r        :d        !t-1      :m        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |t        :-   .s   !t        :d+1      ||
+[A] |s        :-   .s   !s        :s        ||
+[T] |r+1      :-   .t   !r+1      :m+1      ||
+[B] |r        :-   .m   !r        :d        ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |l        :t        !s        :-        ||
+[A] |s        :fi       !r        :-        ||
+[T] |d+1      :d+1      !t        :-        ||
+[B] |r        :r        !s        :-        ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |d+1      :-   .s   !m        :d        ||
+[A] |m        :-   .r   !d        :d+1      ||
+[T] |s        :-   .s   !s        :l        ||
+[B] |d        :-   .t-1 !d        :l-1      ||
+
+;; @slots pattern="$+$$$"
+
+--
+
+[S] |l        :-        !s        :d+1      ||
+[A] |`d       :r`       !m        :m        ||
+[T] |`l       :t`       !d+1      :d+1      ||
+[B] |f-1      :-        !d        :l-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |r+1      :-        !-        :-        ||
+[A] |f        :-        !-        :-        ||
+[T] |`l       :-        !t`       :-        ||
+[B] |`f-1     :-        !s-1`     :-        ||
+
+;; @slots pattern="$+++"
+
+--
+
+[S] |d+1      :-        !-        :-        ||
+[A] |m        :-        !-        :-        ||
+[T] |d+1      :-        !-        :-        ||
+[B] |d        :-        !-        :-        ||
+
+;; @slots pattern="$+++"

@@ -1,0 +1,116 @@
+[#] title="RAHOVIANA NO HO LANY"
+[#] author="L. Stueland 1843 - 1930"
+[#] composer="A.P. Berggreen 1801 - 1880"
+[#] meter="8.8.7.7"
+[#] language="mg"
+[#] verses={5}
+
+[$] key={C} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] :s   .f   |m        :m        !f        :l        ||
+[A] :r   .r   |d        :d        !d        :f        ||
+[T] :s   .s   |s        :s        !d+1      :d+1      ||
+[B] :t-1 .t-1 |d        :ta-1     !l-1      :f-1      ||
+
+[1] Ra_  ho_  via_      na        no        ho        @@
+[2] Ma_  he_  re_       za,       ry        fa_       @@
+[3] Ny   ma_  ho_       ry        dia       ma_       @@
+[4] Mi_  no   a_        ho,       ry        Mpa_      @@
+[5] Dia  ho   la_       ny        ny        ma_       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |l        :-        !s        :d+1 .t   ||
+[A] |f        :-        !m        :s   .s   ||
+[T] |d+1      :-        !d+1      :d+1 .d+1 ||
+[B] |d        :-        !d        :m   .m   ||
+
+[1] la@2_               ny\       Ny   ma_  @@
+[2] na@2_               hy\       A_   za   @@
+[3] nda@2_              la,\      Ri_  nga_ @@
+[4] mo@2_               njy,\     Fa   ho   @@
+[5] ho@2_               ry,\      Ka   ho   @@
+
+--
+
+[S] |l        :l        !r+1      :d+1      ||
+[A] |s        :f        !l        :l        ||
+[T] |d+1      :d+1      !r+1      :r+1      ||
+[B] |f        :f        !fi       :fi       ||
+
+[1] njo       a_        tý        an-_      @@
+[2] ma_       na_       na        a_        @@
+[3] na        ny        fa_       ha_       @@
+[4] te_       na        vo_       a_        @@
+[5] sa_       my        ta_       fa_       @@
+
+--
+
+[S] |d+1      :-        !t        :l   .s   ||
+[A] |l        :-        !s        :r   .r   ||
+[T] |r+1      :-        !r+1      :t   .t   ||
+[B] |s        :-        !s        :f   .f   ||
+
+[1] ta@2_               ny?\      Je_  so   @@
+[2] hia@2_              hy,\      Je_  so   @@
+[3] va@2_               lo,\      Ny   a_   @@
+[4] vo@2_               njy:\     A_   fa_  @@
+[5] vo@2_               ry\       E_   o    @@
+
+--
+
+[S] |s        :m        !l        :s        ||
+[A] |d        :m        !m        :m        ||
+[T] |d+1      :t        !l        :l        ||
+[B] |m        :d        !di       :di       ||
+
+[1] Va_       to_       la_       mpi_      @@
+[2] i_        to_       ki_       a_        @@
+[3] tý        hi_       lao_      za_       @@
+[4] kao       ny        he_       lo_       @@
+[5] a_        na_       tre_      ha_       @@
+
+--
+
+[$] barline={double:2}
+
+[S] |f        :-        !-        :s   .f   ||
+[A] |r        :-        !-        :r   .r   ||
+[T] |l        :-        !-        :s   .s   ||
+[B] |r        :-        !-        :t-1 .t-1 ||
+
+[1] ko@3\                         A_   mpy  @@
+[2] ko,@3\                        Ha_  mpi_ @@
+[3] ko,@3\                        Mba  ha_  @@
+[4] ko,@3\                        Hi_  a_   @@
+[5] nao,@3\                       I_   za_  @@
+
+--
+
+[S] |m        :d+1      !d+1      :t        ||
+[A] |d        :m        !r        :r        ||
+[T] |s        :l        !l        :s        ||
+[B] |d        :l-1      !f-1      :s-1      ||
+
+[1] hi_       a_        nki_      na_       @@
+[2] o_        no_       na        ny        @@
+[3] ndray     ny        lo_       va_       @@
+[4] nao       i_        sao_      ra_       @@
+[5] hay       mpa_      no_       mpo_      @@
+
+--
+
+[S] |d+1      :-        !-        ||
+[A] |m        :-        !-        ||
+[T] |s        :-        !-        ||
+[B] |d        :-        !-        ||
+
+[1] ko.@3
+[2] fo.@3
+[3] ko.@3
+[4] ko.@3
+[5] nao.@3

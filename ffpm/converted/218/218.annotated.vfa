@@ -1,0 +1,86 @@
+[#] title="MBA MIANGAVY, TOMPO O"
+[#] author={"Wilhelm II Sachsen - Weimar 1598 - 1662","Nad. L. Dahle 1843 - 1925"}
+[#] meter="L.M"
+[#] language="mg"
+
+[$] key={Eb} | time={4,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] :d        |m        :s        !m        :r        ||
+[A] :d        |d        :r        !d        :t-1      ||
+[T] :m        |l        :`t  .l`  !s        :f        ||
+[B] :d        |l-1      :s-1      !d        :r        ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[$] touches={fermata:2} | barline={double:2}
+
+[S] |m        :fi       !s        :l        ||
+[A] |l-1      :d        !t-1      :d        ||
+[T] |m        :r        !r        :f        ||
+[B] |d        :l-1      !s-1      :f-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :m        !r        :d        ||
+[A] |t-1      :d        !t-1      :l-1      ||
+[T] |r        :d        !s        :`m  .f`  ||
+[B] |s-1      :l-1      !t-1      :d        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2}
+
+[S] |m        :r        !d        :r        ||
+[A] |d        :t-1      !l-1      :s-1      ||
+[T] |s        :f        !m        :r        ||
+[B] |s-1      :s-1      !l-1      :t-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m        :m        !r        :s        ||
+[A] |d        :d        !t-1      :`t-1.d`  ||
+[T] |s        :s        !s        :`s  .l`  ||
+[B] |d        :m        !s        :m        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] touches={fermata:2} | barline={double:2}
+
+[S] |s        :fi       !s        :m        ||
+[A] |r        :r        !r        :d        ||
+[T] |t        :l        !s        :s        ||
+[B] |r        :d        !t   .    :`d  .t-1`||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |f        :m        !r        :d        ||
+[A] |d        :d        !`d  .t-1`:l-1      ||
+[T] |f        :s        !l        :r        ||
+[B] |l-1      :`l-1.s-1`!f-1      :fi-1     ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[$] touches={fermata:2}
+
+[S] |d        :t-1      !d        ||
+[A] |s-1      :f-1      !m-1      ||
+[T] |m        :r        !d        ||
+[B] |s-1      :s-1      !d-1      ||
+
+;; @slots pattern="$$$"

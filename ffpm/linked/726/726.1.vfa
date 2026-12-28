@@ -1,0 +1,116 @@
+[#] title="EFA HARIVA, JESO TIA"
+[#] author="R.G. Hartley, 1836 - 1870"
+[#] composer="J.B. Dykes, 1823 - 1876"
+[#] meter="8.7.8.7"
+[#] language="mg"
+[#] verses={5}
+
+[$] key={D} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |s        :-   .m   !l        :d+1      ||
+[A] |d        :-   .d   !d        :d        ||
+[T] |m        :-   .s   !f        :l        ||
+[B] |d        :-   .d   !d        :d        ||
+
+[1] E@2_           fa   ha_       ri_       @@
+[2] Fa@2           ny   he_       lo_       @@
+[3] A@2_           li_  na        ma_       @@
+[4] Hi@2_          a_   nao       no        @@
+[5] Ra@2_        (ha a)_nio       no        @@
+
+--
+
+[$] barline={double}
+
+[S] |t        :l        !s        :m        ||
+[A] |d        :d        !d        :d        ||
+[T] |s        :f        !m        :s        ||
+[B] |d        :d        !d        :d        ||
+
+[1] va,       Je_       so        tia!\     @@
+[2] kay       e_        ke_       nay,\     @@
+[3] ha_       ri_       (tra e)_  la,\      @@
+[4] mi_       ta_       hi_       ry\       @@
+[5] ta_       pi_       (tra a)_  ndro\     @@
+
+--
+
+[S] |d        :d        !r        :m        ||
+[A] |l-1      :d        !t-1      :d        ||
+[T] |f        :s        !s        :s        ||
+[B] |f        :m        !r        :d        ||
+
+[1] To_       mo_       e_        ra        @@
+[2] Ma_       ha_       vo_       njy       @@
+[3] Ai_       zi-_      ma_       mpi_      @@
+[4] Ny        mia_      nki_      na        @@
+[5] I_        za_       hay       mpa_      @@
+
+--
+
+[S] |s        :l        !s        :-        ||
+[A] |t-1      :d        !t-1      :-        ||
+[T] |s        :fi       !s        :-        ||
+[B] |r        :r        !s-1      :-        ||
+
+[1] a_        mi_       nay&scl@2\          @@
+[2] Hi_       a_        nao&scl@2\          @@
+[3] va_       di-_      po,@2\              @@
+[4] a_        mi_       nao&scl@2\          @@
+[5] no_       mpo_      nao,@2\             @@
+
+--
+
+[S] |s        :-   .m   !l        :d+1      ||
+[A] |d        :-   .d   !d        :m        ||
+[T] |m        :-   .s   !l        :s        ||
+[B] |d        :-   .d   !l-1      :l-1      ||
+
+[1] Ny@2           fa_  na_       hi_       @@
+[2] Ny@2           ma_  njo       a_        @@
+[3] Fa@2           ny   o_        lo_       @@
+[4] Vo@2_          a_   ho_       di_       @@
+[5] Ao@2_          ka   i_        za_       @@
+
+--
+
+[$] barline={double}
+
+[S] |t        :l        !s        :s        ||
+[A] |ri       :ri       !m        :t-1      ||
+[T] |fi       :fi       !s        :f        ||
+[B] |t-1      :t-1      !m        :r        ||
+
+[1] nay       ta_       hi_       o,\       @@
+[2] nay       la_       zai_      nay,\     @@
+[3] na        fi_       di_       nao\      @@
+[4] di_       (n’ny a)_ nje_      ly\       @@
+[5] hay       hi_       fo_       ha\       @@
+
+--
+
+[S] |s        :d+1      !d+1      :m        ||
+[A] |d        :d        !d        :d        ||
+[T] |m        :f        !m        :s        ||
+[B] |d        :l-1      !s-1      :s-1      ||
+
+[1] Fa        ha_       to_       ry        @@
+[2] Fa        mi_       a_        ntra      @@
+[3] Tsy       mba       ta_       ko_       @@
+[4] Ny        mia_      lo_       ka        @@
+[5] Ao        an-_      da_       pa        @@
+
+--
+
+[S] |s        :r        !d        :-        ||
+[A] |d        :t-1      !s-1      :-        ||
+[T] |`r  .m`  :f        !m        :-        ||
+[B] |s-1      :s-1      !d        :-        ||
+
+[1] i_        za_       hay.@2
+[2] ny        fo_       nao.@2
+[3] (na a)_   mi_       nao.@2
+[4] a_        mi_       nao.@2
+[5] so_       a_        nao.@2

@@ -1,0 +1,163 @@
+[#] title="JESO SAKAIZANAY, JESO ANAY"
+[#] author="Rajaonary 1850 - 1903"
+[#] composer="(Song of gladness 179)"
+[#] meter="6.4.6.4.6.6.6.4"
+[#] language="mg"
+
+[$] key={E} | time={2,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] |s                  :m        .f        ||
+[A] |m                  :d        .d        ||
+[T] |s                  :d+1      .l        ||
+[B] |d                  :d        .d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] barline={double}
+
+[S] |l        .s        :s                  ||
+[A] |d        .m        :m                  ||
+[T] |f        .d+1      :d+1                ||
+[B] |d        .d        :d                  ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s                  :f        .r        ||
+[A] |`m       .d`       :r        .t-1      ||
+[T] |`d+1     .s`       :s        .s        ||
+[B] |s-1                :s-1      .s-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] barline={double}
+
+[S] |m                  :-                  ||
+[A] |d                  :-                  ||
+[T] |s                  :-                  ||
+[B] |d                  :-                  ||
+
+;; @slots pattern="$+"
+
+--
+
+[S] |s                  :m        .f        ||
+[A] |m                  :d        .d        ||
+[T] |s                  :d+1      .l        ||
+[B] |d                  :d        .d        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] barline={double}
+
+[S] |l        .s        :s                  ||
+[A] |d        .m        :m                  ||
+[T] |f        .s        :s                  ||
+[B] |d        .d        :d                  ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |t                  :l        .fi       ||
+[A] |`r       .s`       :r        .r        ||
+[T] |s                  :d+1      .l        ||
+[B] |`s-1     .t-1`     :r        .r        ||
+
+;; @slots pattern="+$$"
+
+--
+
+[S] |s                  :-                  ||
+[A] |r                  :-                  ||
+[T] |t                  :-                  ||
+[B] |`s                 :f`                 ||
+
+;; @slots pattern="$+"
+
+--
+
+[S] |d+1                :t        .d+1      ||
+[A] |`d       .m`       :f        .s        ||
+[T] |s                  :s        .d+1      ||
+[B] |`m       .d`       :r        .m        ||
+
+;; @slots pattern="+$$"
+
+--
+
+[$] barline={double}
+
+[S] |t            .,l   :l                  ||
+[A] |f            .,d   :`d       .r`       ||
+[T] |d+1          .,d+1 :`l       .t`       ||
+[B] |f            .,f   :f                  ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |l                  :s        .l        ||
+[A] |d                  :d        .d        ||
+[T] |`d+1     .f`       :s        .f        ||
+[B] |f                  :m        .f        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s            .,f   :m                  ||
+[A] |d            .,t-1 :d                  ||
+[T] |s            .,s   :s                  ||
+[B] |m            .,r   :d                  ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |d+1                :t        .d+1      ||
+[A] |`m       .d`       :f        .s        ||
+[T] |`s       .m`       :s        .d+1      ||
+[B] |d                  :r        .m        ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] barline={double}
+
+[S] |t            .,l   :l                  ||
+[A] |f            .,d   :`d       .r`       ||
+[T] |d+1          .,d+1 :`l       .t`       ||
+[B] |f            .,f   :f                  ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |s                  :f        .r        ||
+[A] |`m       .d`       :r        .t-1      ||
+[T] |`d+1     .s`       :s        .f        ||
+[B] |s                  :s-1      .s-1      ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |d                  :-                  ||
+[A] |d                  :-                  ||
+[T] |m                  :-                  ||
+[B] |d                  :-                  ||
+
+;; @slots pattern="$+"

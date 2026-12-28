@@ -1,0 +1,100 @@
+[#] title="MAMY NY FITIANAO"
+[#] author="W.E. Cousins 1840 - 1939"
+[#] composer="C.M. von Weber 1786 - 1826"
+[#] meter="7.7.7.7"
+[#] language="mg"
+[#] verses={3}
+
+[$] key={E} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |m        :r        !f        :m        ||
+[A] |d        :d        !d        :d        ||
+[T] |s        :f        !l        :s        ||
+[B] |d        :d        !d        :d        ||
+
+[1] Ma_       my        ny        fi_       @@
+[2] Ma_       my        ny        a_        @@
+[3] Ny        Fa_       na_       hi_       @@
+
+--
+
+[$] barline={double}
+
+[S] |l        :`s  .m`  !r        :-        ||
+[A] |ri       :`m  .d`  !t-1      :-        ||
+[T] |fi       :s        !f        :-        ||
+[B] |d        :d        !s-1      :-        ||
+
+[1] ti_       a_        nao,@2\             @@
+[2] ntra_     na_       o,@2\               @@
+[3] nay       o_        vay@2\              @@
+
+--
+
+[S] |m        :m        !m        :m        ||
+[A] |d        :d        !t-1      :ta-1     ||
+[T] |m        :l        !si       :s        ||
+[B] |d        :l-1      !m        :di       ||
+
+[1] Ry        Je_       ho_       vah       @@
+[2] Ry        Je_       so        Mpa_      @@
+[3] Ha_       nka_      tò        ny        @@
+
+--
+
+[S] |f        :t-1      !d        :-        ||
+[A] |l-1      :s-1      !s-1      :-        ||
+[T] |f        :f        !m        :-        ||
+[B] |r        :s-1      !d        :-        ||
+
+[1] To_       mpo       ô!@2\               @@
+[2] mo_       njy       ô!@2\               @@
+[3] a_        na_       trao.@2\            @@
+
+--
+
+[S] |m        :r        !f        :m        ||
+[A] |d        :d        !d        :d        ||
+[T] |s        :f        !l        :s        ||
+[B] |d        :d        !d        :d        ||
+
+[1] Na_       ha_       foy       ny        @@
+[2] Ta-_      ha_       mo_       njy       @@
+[3] NY        SO_       RA_       TRA       @@
+
+--
+
+[$] barline={double}
+
+[S] |l        :`s  .m`  !r        :-        ||
+[A] |ri       :`m  .d`  !t-1      :-        ||
+[T] |fi       :s        !f        :-        ||
+[B] |d        :d        !s-1      :-        ||
+
+[1] Za_       na_       kao@2\              @@
+[2] Hi_       a_        nao@2\              @@
+[3] MA_       SI_       NA,@2\              @@
+
+--
+
+[S] |m        :s        !`s  .f`  :`m  .r`  ||
+[A] |d        :m        !`m  .r`  :l-1      ||
+[T] |`m  .s`  :ta       !l        :f        ||
+[B] |d        :di       !r        :f-1      ||
+
+[1] Ha_       na_       vo_       ta_       @@
+[2] Sy        ha_       na_       fa-_      @@
+[3] TE_       NI_       N’A_      DRIA_     @@
+
+--
+
+[S] |d        :t-1      !d        :-        ||
+[A] |s-1      :s-1      !s-1      :-        ||
+[T] |m        :r        !m        :-        ||
+[B] |s-1      :s-1      !d-1      :-        ||
+
+[1] nao       a_        nay.@2
+[2] ke_       lo_       ka.@2
+[3] MA_       NI_       TRA@2

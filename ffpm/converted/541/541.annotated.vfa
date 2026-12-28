@@ -1,0 +1,157 @@
+[#] title="HE, IZANY HIRA MANAKO RE"
+[#] author="A. Rakotovao 1880 - 1956"
+[#] composer="I.D. Sankey 1840 - 1908"
+[#] meter="9.9.9.9"
+[#] language="mg"
+
+[$] key={Eb} | time={3,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] |s                  :m                  :f                  ||
+[A] |m                  :d                  :r                  ||
+[T] |s                  :s                  :s                  ||
+[B] |d                  :d                  :d                  ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`s           .,fi` :s                  :-                  ||
+[A] |`m           .,ri` :m                  :-                  ||
+[T] |d+1                :d+1                :-                  ||
+[B] |d                  :d                  :-                  ||
+
+;; @slots pattern="$$+"
+
+--
+
+[S] |l                  :m                  :s                  ||
+[A] |m                  :di                 :m                  ||
+[T] |di+1               :l                  :l                  ||
+[B] |l-1                :l-1                :l-1                ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] barline={double}
+
+[S] |f                  :-                  :-                  ||
+[A] |r                  :-                  :-                  ||
+[T] |l                  :-                  :-                  ||
+[B] |r                  :-                  :-                  ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |f                  :r                  :m                  ||
+[A] |r                  :t-1                :d                  ||
+[T] |s                  :s                  :s                  ||
+[B] |s-1                :s-1                :s-1                ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`f           .,m`  :f                  :-                  ||
+[A] |`r           .,di` :r                  :-                  ||
+[T] |s                  :s                  :-                  ||
+[B] |s-1                :s-1                :-                  ||
+
+;; @slots pattern="$$+"
+
+--
+
+[S] |s                  :r                  :f                  ||
+[A] |t-1                :t-1                :t-1                ||
+[T] |r                  :s                  :s                  ||
+[B] |s-1                :s-1                :s-1                ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] barline={double}
+
+[S] |m                  :-                  :-                  ||
+[A] |d                  :-                  :-                  ||
+[T] |s                  :-                  :-                  ||
+[B] |d                  :-                  :-                  ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |s                  :m                  :f                  ||
+[A] |m                  :d                  :r                  ||
+[T] |d+1                :s                  :s                  ||
+[B] |d                  :d                  :d                  ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`s           .,fi` :s                  :-                  ||
+[A] |`m           .,ri` :m                  :-                  ||
+[T] |d+1                :d+1                :-                  ||
+[B] |d                  :d                  :-                  ||
+
+;; @slots pattern="$$+"
+
+--
+
+[S] |d+1                :t                  :l                  ||
+[A] |d                  :d                  :d                  ||
+[T] |l                  :s                  :f                  ||
+[B] |d                  :d                  :d                  ||
+
+;; @slots pattern="$$$"
+
+--
+
+[$] barline={double}
+
+[S] |s                  :-                  :-                  ||
+[A] |d                  :-                  :-                  ||
+[T] |m                  :-                  :-                  ||
+[B] |d                  :-                  :-                  ||
+
+;; @slots pattern="$++"
+
+--
+
+[S] |l                  :t                  :d+1                ||
+[A] |d                  :f                  :f                  ||
+[T] |f                  :s                  :l                  ||
+[B] |f                  :r                  :d                  ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |`d+1         .,s`  :s                  :-                  ||
+[A] |m                  :d                  :-                  ||
+[T] |s                  :m                  :-                  ||
+[B] |d                  :d                  :-                  ||
+
+;; @slots pattern="$$+"
+
+--
+
+[S] |m                  :f                  :r                  ||
+[A] |d                  :t-1                :t-1                ||
+[T] |s                  :r                  :f                  ||
+[B] |s-1                :s-1                :s-1                ||
+
+;; @slots pattern="$$$"
+
+--
+
+[S] |d                  :-                  :-                  ||
+[A] |d                  :-                  :-                  ||
+[T] |m                  :-                  :-                  ||
+[B] |d                  :-                  :-                  ||
+
+;; @slots pattern="$++"

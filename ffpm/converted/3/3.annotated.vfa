@@ -1,0 +1,155 @@
+[#] title="ISAORANA ANIE ANDRIAMANINTSIKA"
+[#] author={"M.J. Meeg, 1851-1924","Martin Rinckart, 1586-1649"}
+[#] composer="J. Crüger, 1598-1662"
+[#] meter="6.7.6.7.6.6.6.6"
+[#] language="mg"
+
+[$] key={F} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s        |s        :s        !l        :l        ||
+[A] :d        |t-1      :d        !d        :d        ||
+[T] :m        |r        :m        !f        :f        ||
+[B] :d        |s-1      :d        !f-1      :l-1      ||
+
+;; @slots pattern="$$$$$"
+
+--
+
+[S] |s        :-        !         :m        ||
+[A] |d        :-        !         :d        ||
+[T] |m        :-        !         :s        ||
+[B] |d        :-        !         :d        ||
+
+;; @slots pattern="$+~$"
+
+--
+
+[S] |f        :m        !r        :m        ||
+[A] |d        :d        !d        :d        ||
+[T] |f        :s        !l        :s        ||
+[B] |l-1      :s-1      !f-1      :`m-1.f-1`||
+
+;; @slots pattern="$$$+"
+
+--
+
+[$] touches={fermata:2}
+
+[S] |r        :-        !d        :s        ||
+[A] |`d       :t-1`     !s-1      :r        ||
+[T] |f        :-        !m        :r        ||
+[B] |s-1      :-        !d-1      :t-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |s        :s        !l        :l        ||
+[A] |r        :d        !d        :t-1      ||
+[T] |m        :s        !f        :f        ||
+[B] |d        :m        !f        :r        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-        !         :m        ||
+[A] |d        :-        !         :ta-1     ||
+[T] |s        :-        !         :s        ||
+[B] |m        :-        !         :d        ||
+
+;; @slots pattern="$+~$"
+
+--
+
+[S] |f        :m        !r        :m        ||
+[A] |`l-1.t-1`:d        !d        :d        ||
+[T] |f        :s        !f        :`s  .l`  ||
+[B] |r        :d        !l-1      :`s-1.f-1`||
+
+;; @slots pattern="$$$+"
+
+--
+
+[$] touches={fermata:2}
+
+[S] |r        :-        !d        :r        ||
+[A] |`d       :t-1`     !s-1      :t-1      ||
+[T] |f        :-        !m        :s        ||
+[B] |s-1      :-        !d        :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |r        :r        !m        :m        ||
+[A] |l-1      :r        !r        :d        ||
+[T] |fi       :s        !s        :s        ||
+[B] |`r  .d`  :t-1      !d        :d        ||
+
+;; @slots pattern="+$$$"
+
+--
+
+[S] |r        :-        !         :r        ||
+[A] |t-1      :-        !         :r        ||
+[T] |s        :-        !         :s        ||
+[B] |s-1      :-        !         :t-1      ||
+
+;; @slots pattern="$+~$"
+
+--
+
+[S] |m        :s        !s        :fi       ||
+[A] |r        :d        !r        :d        ||
+[T] |s        :s        !t        :l        ||
+[B] |d        :m        !r        :r        ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |s        :-        !         :s        ||
+[A] |t-1      :-        !         :d        ||
+[T] |s        :-        !         :s        ||
+[B] |s-1      :-        !         :m-1      ||
+
+;; @slots pattern="$+~$"
+
+--
+
+[S] |l        :s        !f        :m        ||
+[A] |d        :d        !l-1      :di       ||
+[T] |f        :m        !f        :l        ||
+[B] |f-1      :d        !r        :l-1      ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |f        :-        !         :m        ||
+[A] |r        :-        !         :d        ||
+[T] |l        :-        !         :l        ||
+[B] |r        :-        !         :l-1      ||
+
+;; @slots pattern="$+~$"
+
+--
+
+[S] |r        :m        !r        :r        ||
+[A] |`l-1.t-1`:d        !d        :t-1      ||
+[T] |l        :s        !s        :f        ||
+[B] |f-1      :`m-1.f-1`!s-1      :s-1      ||
+
+;; @slots pattern="$+$$"
+
+--
+
+[S] |d        :-        !         :         ||
+[A] |s-1      :-        !         :         ||
+[T] |m        :-        !         :         ||
+[B] |d-1      :-        !         :         ||
+
+;; @slots pattern="$+~~"

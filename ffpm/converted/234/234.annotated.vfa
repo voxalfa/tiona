@@ -1,0 +1,83 @@
+[#] title="MAHERY, HIANAO"
+[#] author="J. Andrianaivoravelona, 1835 - 1897"
+[#] composer="C. Malan, 1787 - 1864"
+[#] meter="S.M"
+[#] language="mg"
+
+[$] key={E} | time={4,4} | tempo={100} | voices={S,A,T,B}
+
+---
+
+[S] :s                  |s                  :`m       .f`       !s                  :l                  ||
+[A] :m                  |m                  :d                  !d                  :d                  ||
+[T] :d+1                |s                  :s                  !s                  :f                  ||
+[B] :d                  |d                  :`d       .r`       !m                  :f                  ||
+
+;; @slots pattern="$$+$$"
+
+--
+
+[$] barline={double:2}
+
+[S] |s                  :-                  !-                  :s                  ||
+[A] |d                  :-                  !-                  :d                  ||
+[T] |m                  :-                  !-                  :m                  ||
+[B] |d                  :-                  !-                  :d                  ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |l        .d+1      :t        .l        !s                  :f                  ||
+[A] |d                  :`d       .r`       !`m       .d`       :`r       .t-1`     ||
+[T] |f        .l        :`s       .f`       !m                  :s                  ||
+[B] |f-1                :f-1                !s-1                :s-1                ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |m                  :-                  !-                  :d+1                ||
+[A] |d                  :-                  !-                  :m                  ||
+[T] |s                  :-                  !-                  :s                  ||
+[B] |d                  :-                  !-                  :d                  ||
+
+;; @slots pattern="$++$"
+
+--
+
+[S] |d+1                :t        .l        !s                  :-        .f        ||
+[A] |m                  :`s       .f`       !m                  :-        .r        ||
+[T] |s                  :`s       .l   ,t`  !d+1                :-        .s        ||
+[B] |d                  :d                  !d                  :-        .d        ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[$] barline={double:2}
+
+[S] |`m       .f`       :`s       .l`       !s                  :-        .s        ||
+[A] |`d       .r`       :`m       .f`       !m                  :-        .m        ||
+[T] |s                  :s        .f        !s                  :-        .d+1      ||
+[B] |d                  :d                  !d                  :-        .d        ||
+
+;; @slots pattern="$$$+$"
+
+--
+
+[S] |l                  :l                  !t                  :t                  ||
+[A] |f                  :f                  !r                  :r                  ||
+[T] |l                  :l                  !s                  :s                  ||
+[B] |f                  :r                  !s                  :s-1                ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |d+1                :-                  !-                  ||
+[A] |m                  :-                  !-                  ||
+[T] |s                  :-                  !-                  ||
+[B] |d                  :-                  !-                  ||
+
+;; @slots pattern="$++"

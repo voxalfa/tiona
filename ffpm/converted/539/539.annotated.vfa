@@ -1,0 +1,157 @@
+[#] title="FALY DIA FALY IZAHAY MPANOMPONAO"
+[#] author="J.A. Houlder 1844 - 1932"
+[#] composer="(Plaistow, 67)"
+[#] meter="P.M"
+[#] language="mg"
+
+[$] key={E} | time={6,4} | tempo={120} | voices={S,A,T,B}
+
+---
+
+[S] |m   :-   :m   !`f  :m`  :f   ||
+[A] |d   :-   :d   !`r  :d`  :r   ||
+[T] |s   :-   :s   !s   :-   :s   ||
+[B] |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |`s  :-   :d+1`!d+1 :-   :-   ||
+[A] |m   :-   :-   !m   :-   :-   ||
+[T] |`d+1:-   :s`  !s   :-   :-   ||
+[B] |d   :-   :-   !d   :-   :-   ||
+
+;; @slots pattern="$++$++"
+
+--
+
+[S] |d   :-   :d   !`r  :d`  :r   ||
+[A] |d   :-   :d   !`t-1:l-1`:t-1 ||
+[T] |m   :-   :m   !s   :-   :s   ||
+[B] |d   :-   :d   !s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |`m  :f`  :m   !r   :-   :-   ||
+[A] |`d  :r`  :d   !t-1 :-   :-   ||
+[T] |s   :-   :s   !s   :-   :-   ||
+[B] |d   :-   :d   !s-1 :-   :-   ||
+
+;; @slots pattern="$+$$++"
+
+--
+
+[S] |m   :-   :m   !`f  :m`  :f   ||
+[A] |d   :-   :d   !`r  :d`  :r   ||
+[T] |s   :-   :s   !s   :-   :s   ||
+[B] |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |`s  :-   :d+1`!d+1 :-   :-   ||
+[A] |m   :-   :-   !m   :-   :-   ||
+[T] |`d+1:-   :s`  !s   :-   :-   ||
+[B] |d   :-   :-   !d   :-   :-   ||
+
+;; @slots pattern="$++$++"
+
+--
+
+[S] |m   :-   :m   !`r  :d`  :r   ||
+[A] |d   :-   :d   !`t-1:l-1`:t-1 ||
+[T] |s   :-   :s   !s   :-   :f   ||
+[B] |s-1 :-   :s-1 !s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |d   :-   :-   !-   :-   :s   ||
+[A] |d   :-   :-   !-   :-   :d   ||
+[T] |m   :-   :-   !-   :-   :m   ||
+[B] |d   :-   :-   !-   :-   :d   ||
+
+;; @slots pattern="$++++$"
+
+--
+
+[S] |s   :-   :f   !`r  :m`  :f   ||
+[A] |t-1 :-   :t-1 !`t-1:d`  :r   ||
+[T] |r   :-   :r   !`f  :m`  :r   ||
+[B] |s-1 :-   :s-1 !s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |s   :-   :m   !d   :-   :s   ||
+[A] |m   :-   :d   !s-1 :-   :d   ||
+[T] |d   :-   :s   !m   :-   :m   ||
+[B] |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |s   :-   :f   !`r  :m`  :f   ||
+[A] |t-1 :-   :t-1 !`t-1:d`  :r   ||
+[T] |r   :-   :r   !`f  :m`  :r   ||
+[B] |s-1 :-   :s-1 !s-1 :-   :s-1 ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] barline={double:4}
+
+[S] |s   :-   :m   !d   :-   :s   ||
+[A] |m   :-   :s-1 !s-1 :-   :d   ||
+[T] |d   :-   :s   !m   :-   :m   ||
+[B] |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |l   :-   :f   !d+1 :-   :l   ||
+[A] |d   :-   :d   !l-1 :-   :d   ||
+[T] |f   :-   :l   !f   :-   :f   ||
+[B] |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |s   :-   :m   !d+1 :-   :s   ||
+[A] |d   :-   :d   !d   :-   :m   ||
+[T] |m   :-   :s   !m   :-   :s   ||
+[B] |d   :-   :d   !d   :-   :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[S] |`s  :l`  :s   !`s  :f`  :m   ||
+[A] |`m  :f`  :m   !r   :-   :d   ||
+[T] |d+1 :-   :s   !s   :-   :s   ||
+[B] |d   :-   :d   !t-1 :-   :d   ||
+
+;; @slots pattern="$+$$+$"
+
+--
+
+[$] jump={DC:3}
+
+[S] |`m  :-   :-   !r`  :-   :-   ||
+[A] |`d  :-   :-   !t-1`:-   :-   ||
+[T] |s   :-   :-   !-   :-   :-   ||
+[B] |s-1 :-   :-   !-   :-   :-   ||
+
+;; @slots pattern="$+++++"

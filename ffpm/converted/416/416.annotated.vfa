@@ -1,0 +1,139 @@
+[#] title="MAMINDRA FO AMIKO"
+[#] author="Maintimolaly"
+[#] composer="(Union, 37)"
+[#] meter="7.7.7.7"
+[#] language="mg"
+
+[$] key={A} | time={4,4} | tempo={60} | voices={S,A,T,B}
+
+---
+
+[S] |d                  :`t-1     .d`       !`t-1     .l-1`     :`s-1     .l-1`     ||
+[A] |s-1                :s-1                !f-1                :`s-1     .f-1`     ||
+[T] |m                  :r        .d        !d                  :d                  ||
+[B] |d-1                :`r-1     .m-1`     !f-1                :`m-1     .f-1`     ||
+
+;; @slots pattern="$+$+"
+
+--
+
+[$] barline={double}
+
+[S] |s-1                :`f-1     .s-1 ,f-1`!m-1                :-                  ||
+[A] |m-1                :`r-1     .d-1 ,r-1`!d-1                :-                  ||
+[T] |d                  :`t-1     .s-1`     !s-1                :-                  ||
+[B] |s-1                :s-1                !d-1                :-                  ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |d        .r        :`m       .f`       !s                  :s                  ||
+[A] |s-1                :`s-1     .f-1`     !d                  :s-1                ||
+[T] |`m       .r`       :d        .r        !m                  :m                  ||
+[B] |d-1                :d-1                !d                  :d                  ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[$] barline={double}
+
+[S] |`s       .f`       :`f       .m`       !`m                 :r`                 ||
+[A] |s-1                :s-1                !s-1                :-                  ||
+[T] |`m       .r`       :`r       .d`       !`d                 :t-1`               ||
+[B] |t-1                :d                  !s-1                :-                  ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |r                  :`m       .f`       !m                  :f        .s        ||
+[A] |s-1                :s-1                !s-1                :`f-1     .s-1`     ||
+[T] |t-1                :`d       .r`       !d                  :`r       .m`       ||
+[B] |s-1                :s-1                !d-1                :d                  ||
+
+;; @slots pattern="$$$$"
+
+--
+
+[S] |`s       .f`       :`m       .r`       !`r                 :m`                 ||
+[A] |s-1                :s-1                !s-1                :-                  ||
+[T] |`m       .r`       :`d       .t-1`     !`t-1               :d`                 ||
+[B] |s-1                :s-1                !d-1                :-                  ||
+
+;; @slots pattern="$$$+"
+
+--
+
+[S] |s                  :`f       .s   ,f`  !`m       .m`       :                   ||
+
+;; @slots pattern="$$++$+~"
+
+++
+
+[A] |                   :                   !s-1                :`f-1     .s-1 ,f-1`||
+
+;; @slots pattern="~~$$++"
+
+++
+
+[T] |m                  :`r       .m   ,r`  !`d       .d`       :                   ||
+
+;; @slots pattern="$$++$+~"
+
+++
+
+[B] |                   :                   !`d-1     .m-1`     :`s-1     .t-1`     ||
+
+;; @slots pattern="~~$+$+"
+
+--
+
+[$] barline={double:0}
+
+[S] |m                  :`r       .m   ,r`  !d                  :`r       .f   ,r`  ||
+
+;; @slots pattern="$$++$$++"
+
+++
+
+[A] |`m-1     .m`  ,    :`t-1     .t-1`     !d                  :l-1                ||
+
+;; @slots pattern="$+~$+$$"
+
+++
+
+[T] |s                  :`f       .s   ,f`  !m                  :f                  ||
+
+;; @slots pattern="$$++$$"
+
+++
+
+[B] |`d       .d`       :s-1      .s-1      !l-1                :f-1                ||
+
+;; @slots pattern="$+$$$$"
+
+--
+
+[S] |d                  :t-1                !d                  :-                  ||
+
+;; @slots pattern="$$$+"
+
+++
+
+[A] |s-1                :s-1                !s-1                :-                  ||
+
+;; @slots pattern="$$$+"
+
+++
+
+[T] |m                  :r                  !m                  :-                  ||
+
+;; @slots pattern="$$$+"
+
+++
+
+[B] |s-1                :s-1                !d-1                :-                  ||
+
+;; @slots pattern="$$$+"

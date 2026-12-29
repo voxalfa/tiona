@@ -9,7 +9,7 @@ A collection of auto-generated [Voxalfa](https://github.com/voxalfa/voxalfa) fil
 
 ### FFPM
 
-- **Scores:** 948/972 (97.53%) versions; 827 unique files.
+- **Scores:** 948/972 versions (97.53%) across 827 unique files.
 - **Lyrics source:** [Fihirana FFPM JSON](https://github.com/Rohan29-AN/Fihirana-FFPM/blob/master/01_fihirana_ffpm.json).
 - **Token files:** 914/948 (96.41%) versions.
   - Clean: 571
@@ -23,3 +23,7 @@ A collection of auto-generated [Voxalfa](https://github.com/voxalfa/voxalfa) fil
   - Underfit: 374
   - Overfit: 308
   - Validation failed: 4
+
+### Antema
+
+- **Scores:** 21/24 files (87.50%).
